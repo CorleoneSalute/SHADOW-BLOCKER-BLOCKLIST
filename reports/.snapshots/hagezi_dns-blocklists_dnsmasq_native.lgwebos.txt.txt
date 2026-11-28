@@ -266,6 +266,7 @@ lu-ad-lgsmartad-com.aws-prd.net
 lu-rdx2-lgtvsdp-com.aws-prd.net
 lv-ad-lgsmartad-com.aws-prd.net
 lv-info-lgsmartad-com.aws-prd.net
+lv-rdx2-lgtvsdp-com.aws-prd.net
 ly-ad-lgsmartad-com.aws-prd.net
 ly-info-lgsmartad-com.aws-prd.net
 ly-rdx2-lgtvsdp-com.aws-prd.net

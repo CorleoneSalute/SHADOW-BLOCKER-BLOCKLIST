@@ -5041,6 +5041,7 @@ affiliate.rakuten.co.jp
 affiliate.rise-jms.jp
 affiliateedge.eu
 affiliateport.eu
+affiliates.purevpn.com
 affiliation.planethoster.info
 affiliatly.com
 affilimate.com
@@ -11462,6 +11463,7 @@ data.cdnbasket.net
 data.charles-colby.com
 data.chelseafc.com
 data.circulate.com
+data.clickocean.io
 data.client-comms.nedbank.co.za
 data.cliente.clubeextra.com.br
 data.clientemais.paodeacucar.com
@@ -15329,6 +15331,7 @@ form.harvardbusiness.org
 form.innovative-design-lab.com
 form.vocalink.com
 formaciones.arin-innovation.com
+formalytics.dev
 formalyzer.com
 formisimo.com
 forms-emea.lenovo.com
@@ -24192,6 +24195,7 @@ mateti.net
 math.meistercody.com
 matheranalytics.com
 mathilde-ads.com
+mathrevolt.com
 mathtag.com
 mato.clanto.cloud
 matomo.clanto.cloud
@@ -24544,6 +24548,7 @@ melodiousharmony.com
 melodioussymphony.com
 melodothogy.meng2x.com
 melodyglobe.com
+melodyivory.com
 meltmilk.com
 member-app.rightwayhealthcare.com
 member.usenix.org
@@ -24588,6 +24593,7 @@ message.sonicwall.com
 messagelists.com
 messages.blackhat.com
 messmonster.com
+messrod.com
 messyoranges.com
 mesure-pro.engie.fr
 met.jasperforge.org
@@ -26452,6 +26458,7 @@ monitor.channel4.com
 monitor.ebay.com
 monitor.fraudblocker.com
 monitor.music.qq.com
+monitor.tapper.ai
 monitoring.iraiser.eu
 monitus.net
 monkeyapes.com
@@ -26775,6 +26782,7 @@ mystat.it
 mystats.nl
 mystery.vfmleonardo.com
 mysticalagoon.com
+mythweaver.net
 mytictac.com
 mytopf.com
 mytrack.pro
@@ -27178,6 +27186,7 @@ noa.yahoo.com
 noa0.compteczam.fr
 noblecables.com
 noblefellow.com
+nobleflash.com
 nocaadobefpc.optus.com.au
 nodals.io
 nodenotify.com
@@ -27482,6 +27491,7 @@ oci.dyn.com
 ocmxbu.hanatour.com
 ocpgll.bannerbuzz.ca
 ocpi.americanexpress.ca
+ocs.ameriprise.com
 ocs.hagerty.com
 octaneai.com
 octavius.rocks
@@ -28431,6 +28441,7 @@ palramamericas.actonservice.com
 pamelarandom.com
 pampopholf.com
 panda.kasika.io
+pandect.es
 panickypancake.com
 panorama.wixapps.net
 panoramicplane.com
@@ -28582,6 +28593,7 @@ pegsbuttons.com
 pehkmy.edreams.pt
 peiq.services
 pemskb.unitedcinemas.jp
+penbuzz.com
 penza-online.ru
 people.mbtionline.com
 peoplebrain.net
@@ -28753,6 +28765,7 @@ pitatisisminis.openapp.link
 pitcher.actonservice.com
 pitmanmusic.com
 pittaking.openapp.link
+pivotfresh.com
 pivotpointsecurity.actonservice.com
 piwik.pro
 pix.airbusgroup.com
@@ -44173,6 +44186,7 @@ u.strike.bz
 u0crsrah75fy.camberlion.com
 u1sdata.webullfintech.com
 u299.libelle-lekker.be
+u44.pnc.com
 u46.pnc.com
 u47.pnc.com
 u5e.com
