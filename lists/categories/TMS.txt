@@ -9,6 +9,7 @@ googletagmanager.com !
 tagmanager.google.com ! 
 tagassistant.google.com ! 
 tx.mailfoogae.appspot.com
+googietagmanager.com # ⚠️ typosquatting
 
 # Tealium
 tealiumiq.com
