@@ -569,3 +569,7 @@ tracking.bet-match.io
 analyticsmaxbet.maxbet.ro
 track.maxbet.ro
 tracker-pm2.maxbet.ro
+
+# Laduma Bet
+
+track.ladumabet.co.za
