@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 10942
+# Total domains: 10944
 # Generated: 2026-11-29 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -5849,6 +5849,7 @@ log.oppo.com
 log.optimizely.com
 log.outbrain.com
 log.pandora.xiaomi.com
+log.paybyrd.com
 log.pgre.dell.com
 log.pinterest.com
 log.pinterest.com.eg
@@ -9756,6 +9757,7 @@ track.outbrain.com
 track.ovia.com
 track.parsely.com
 track.passendo.com
+track.paybyrd.com
 track.paytm.com
 track.period-tracker.com
 track.periodcalendar.net

@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11440
+# Total domains: 11442
 # Generated: 2026-11-29 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -6126,6 +6126,7 @@
 0.0.0.0 log.optimizely.com
 0.0.0.0 log.outbrain.com
 0.0.0.0 log.pandora.xiaomi.com
+0.0.0.0 log.paybyrd.com
 0.0.0.0 log.pgre.dell.com
 0.0.0.0 log.pinterest.com
 0.0.0.0 log.pinterest.com.eg
@@ -10202,6 +10203,7 @@
 0.0.0.0 track.ovia.com
 0.0.0.0 track.parsely.com
 0.0.0.0 track.passendo.com
+0.0.0.0 track.paybyrd.com
 0.0.0.0 track.paytm.com
 0.0.0.0 track.period-tracker.com
 0.0.0.0 track.periodcalendar.net

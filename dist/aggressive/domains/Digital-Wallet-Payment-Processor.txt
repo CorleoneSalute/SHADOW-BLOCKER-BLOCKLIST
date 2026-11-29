@@ -1,6 +1,6 @@
 # ============================================================
 # DIGITAL WALLET PAYMENT PROCESSOR BLOCKLIST - AGGRESSIVE
-# Total domains: 75
+# Total domains: 77
 # Generated: 2026-11-29 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -29,6 +29,7 @@ errors.stripe.com
 feedback-analytics.services.production.infinitepay.io
 fp.infinitepay.io
 log.alipay.com
+log.paybyrd.com
 log01.mtv.squareup.com
 logger.in-west-1.juspay.in
 logs.alipay.com
@@ -65,6 +66,7 @@ sgtm.skrill.com
 stat.tiara.kakaopay.com
 stats.paypal.com
 track-marketing.coins.ph
+track.paybyrd.com
 track.paytm.com
 track.useepay.com
 tracker.iv.airpay.com.my
