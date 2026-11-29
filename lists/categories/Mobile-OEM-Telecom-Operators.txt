@@ -1114,6 +1114,8 @@ tr-prt-stsdk.vivoglobal.com
 tr-st-sl.vivoglobal.com
 tr-st-sysupgrade.vivoglobal.com
 tr-stsdk.vivoglobal.com
+eu-nrt-stsdk.vivoglobal.com
+ru-rt-stsdk.vivoglobal.com
 trace-h5sdk.vivo.com.cn
 trackercollect.ddxq.mobi
 trackerfeed.ddxq.mobi
