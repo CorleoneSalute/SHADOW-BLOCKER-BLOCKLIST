@@ -773,6 +773,8 @@ adx-vn.ads.heytapmobile.com
 adx.ads.heytapmobi.com
 adx.ads.heytapmobile.com
 adx.ads.oppomobile.com
+adx-ads-fr-heytapmobila-c7870.fr-w01.cngw.heytapmobile.com
+adx-u-fr.heytapmobile.com
 analytics.oppo.com
 analytics.realme.com
 iot-cn-logser.realme.com
