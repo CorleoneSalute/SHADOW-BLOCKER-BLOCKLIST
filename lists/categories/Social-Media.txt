@@ -591,6 +591,7 @@ location.tiktok.com
 location.tiktokv.com
 location.us.tiktokv.com
 location-ru.tiktokv.com
+location-i18n.tiktok.com
 ```
 
 **us.tiktokv.com Telemetry** (20 domain)
@@ -733,6 +734,8 @@ analytics.snssdk.com.bytedns1.com
 metrics-producer-proxy-asia-south-eastbd.byteglb.com
 abtestvm.bytedance.com !
 log0-applog-lq.ixigua.com.bytedns3.com
+mon16-normal-alisg.tiktokv.com.www.sterenwifi.com
+rtlog16-normal-useastred.tiktokv.eu.intern.schreinereistumpf.de
 ```
 
 **Monitoring** (1 domain)
