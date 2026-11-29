@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 10946
+# Total domains: 10948
 # Generated: 2026-11-29 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1117,6 +1117,7 @@
 0.0.0.0 adwidecenter.com
 0.0.0.0 adwiser.kr
 0.0.0.0 adwoox.com
+0.0.0.0 adx-ads-fr-heytapmobila-c7870.fr-w01.cngw.heytapmobile.com
 0.0.0.0 adx-ads-fr.heytapmobile.com
 0.0.0.0 adx-ads-ru.heytapmobile.com
 0.0.0.0 adx-ads.realmemobile.com
@@ -1153,6 +1154,7 @@
 0.0.0.0 adx-sg.ads.heytapmobile.com
 0.0.0.0 adx-th.ads.heytapmobile.com
 0.0.0.0 adx-tw.ads.heytapmobile.com
+0.0.0.0 adx-u-fr.heytapmobile.com
 0.0.0.0 adx-vn.ads.heytapmobile.com
 0.0.0.0 adx.adform.net
 0.0.0.0 adx.ads.heytapmobi.com

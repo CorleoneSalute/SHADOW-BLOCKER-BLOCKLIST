@@ -1,6 +1,6 @@
 # ============================================================
 # MOBILE OEM TELECOM OPERATORS BLOCKLIST - BASIC
-# Total domains: 1115
+# Total domains: 1117
 # Generated: 2026-11-29 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -69,6 +69,7 @@
 0.0.0.0 adv.sec.intl.miui.com
 0.0.0.0 adv.sec.miui.com
 0.0.0.0 advertising.att.com
+0.0.0.0 adx-ads-fr-heytapmobila-c7870.fr-w01.cngw.heytapmobile.com
 0.0.0.0 adx-ads-fr.heytapmobile.com
 0.0.0.0 adx-ads-ru.heytapmobile.com
 0.0.0.0 adx-ads.realmemobile.com
@@ -104,6 +105,7 @@
 0.0.0.0 adx-sg.ads.heytapmobile.com
 0.0.0.0 adx-th.ads.heytapmobile.com
 0.0.0.0 adx-tw.ads.heytapmobile.com
+0.0.0.0 adx-u-fr.heytapmobile.com
 0.0.0.0 adx-vn.ads.heytapmobile.com
 0.0.0.0 adx.ads.heytapmobi.com
 0.0.0.0 adx.ads.heytapmobile.com
