@@ -1,6 +1,6 @@
 # ============================================================
 # BETTING BLOCKLIST - AGGRESSIVE
-# Total domains: 323
+# Total domains: 324
 # Generated: 2026-11-29 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -271,6 +271,7 @@ track.collegefb.cbssports.com
 track.fantasy.cbssports.com
 track.football.cbssports.com
 track.hockey.cbssports.com
+track.ladumabet.co.za
 track.lider-bet.com
 track.lottery.com
 track.maxbet.ro

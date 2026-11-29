@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 10944
+# Total domains: 10945
 # Generated: 2026-11-29 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -9731,6 +9731,7 @@ track.joturl.com
 track.kajabi.com
 track.kakao.com
 track.kindara.com
+track.ladumabet.co.za
 track.lider-bet.com
 track.ligatus.com
 track.linkconnector.com

@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11442
+# Total domains: 11443
 # Generated: 2026-11-29 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -10177,6 +10177,7 @@
 0.0.0.0 track.kajabi.com
 0.0.0.0 track.kakao.com
 0.0.0.0 track.kindara.com
+0.0.0.0 track.ladumabet.co.za
 0.0.0.0 track.lider-bet.com
 0.0.0.0 track.ligatus.com
 0.0.0.0 track.linkconnector.com

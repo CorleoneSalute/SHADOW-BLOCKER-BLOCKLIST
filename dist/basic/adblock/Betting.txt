@@ -1,6 +1,6 @@
 # ============================================================
 # BETTING BLOCKLIST - BASIC
-# Total domains: 315
+# Total domains: 316
 # Generated: 2026-11-29 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -263,6 +263,7 @@
 ||track.fantasy.cbssports.com^
 ||track.football.cbssports.com^
 ||track.hockey.cbssports.com^
+||track.ladumabet.co.za^
 ||track.lider-bet.com^
 ||track.lottery.com^
 ||track.maxbet.ro^
