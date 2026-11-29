@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11443
+# Total domains: 11444
 # Generated: 2026-11-29 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -332,6 +332,7 @@
 ||ad.weibo.com^
 ||ad.weplayer.cc^
 ||ad.xiaomi.com^
+||ad.xiaomi.com.mgslb.com^
 ||ad.yahoo.com^
 ||ad.yieldlab.net^
 ||ad01.udb.bf1.yahoo.com^

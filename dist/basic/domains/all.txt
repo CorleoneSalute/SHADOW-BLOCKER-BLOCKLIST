@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 10945
+# Total domains: 10946
 # Generated: 2026-11-29 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -312,6 +312,7 @@ ad.weatherbug.com
 ad.weibo.com
 ad.weplayer.cc
 ad.xiaomi.com
+ad.xiaomi.com.mgslb.com
 ad.yahoo.com
 ad.yieldlab.net
 ad01.udb.bf1.yahoo.com

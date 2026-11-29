@@ -1,6 +1,6 @@
 # ============================================================
 # MOBILE OEM TELECOM OPERATORS BLOCKLIST - AGGRESSIVE
-# Total domains: 1165
+# Total domains: 1166
 # Generated: 2026-11-29 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -36,6 +36,7 @@
 ||ad.rus.xiaomi.com^
 ||ad.samsungadhub.com^
 ||ad.xiaomi.com^
+||ad.xiaomi.com.mgslb.com^
 ||ad1.xiaomi.com^
 ||adapt.t-mobile.com^
 ||adinfo.ra1.xlmc.sec.miui.com^
