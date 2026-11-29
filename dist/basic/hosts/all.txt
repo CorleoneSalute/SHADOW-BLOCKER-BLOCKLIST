@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 10950
+# Total domains: 10953
 # Generated: 2026-11-29 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -5738,6 +5738,7 @@
 0.0.0.0 lobyms.com
 0.0.0.0 localad.naver.com
 0.0.0.0 locate-x.com
+0.0.0.0 location-i18n.tiktok.com
 0.0.0.0 location-i18n.tiktokv.com
 0.0.0.0 location-ru.tiktokv.com
 0.0.0.0 location-sg.tiktokv.com
@@ -6803,6 +6804,7 @@
 0.0.0.0 mon15-normal-useast1a.tiktokv.com
 0.0.0.0 mon15-normal.tiktokv.com
 0.0.0.0 mon16-normal-alisg.tiktokv.com
+0.0.0.0 mon16-normal-alisg.tiktokv.com.www.sterenwifi.com
 0.0.0.0 mon16-normal-c-useast1a.tiktokv.com
 0.0.0.0 mon16-normal-c-useast2a.tiktokv.com
 0.0.0.0 mon16-normal-no1a.tiktokv.eu
@@ -8030,6 +8032,7 @@
 0.0.0.0 rtlog16-normal-useast8.tiktokv.us
 0.0.0.0 rtlog16-normal-useast8.us.tiktokv.com
 0.0.0.0 rtlog16-normal-useastred.tiktokv.eu
+0.0.0.0 rtlog16-normal-useastred.tiktokv.eu.intern.schreinereistumpf.de
 0.0.0.0 rtlog16-normal.tiktokv.com
 0.0.0.0 rtlog16-platform-useast5.us.tiktokv.com
 0.0.0.0 rtlog16-tmp-normal-useast1a.tiktokv.com
