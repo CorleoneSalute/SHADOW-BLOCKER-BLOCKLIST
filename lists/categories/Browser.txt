@@ -162,6 +162,7 @@ a-netstats-1.opera.com
 admanager.opera.com
 ads-config.op-mobile.opera.com
 ads.opera.com
+ads.thumbnails.opera.com
 af.geo.opera.com
 am4-af.opera.com
 ams-ads.op-mobile.opera.com
