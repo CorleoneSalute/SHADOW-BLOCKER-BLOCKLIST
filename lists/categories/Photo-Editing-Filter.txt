@@ -58,6 +58,7 @@ default.analytics.lightricks.com
 integration.analytics.lightricks.com
 notld-analytics.dp.lightricks.com
 xcode-metrics.lightricks.com
+device-logger-us-west-2.lightricks.com
 
 # Prequel
 l.prequel.app
@@ -68,8 +69,6 @@ log.snow.me
 
 # Adobe (Oracle)
 
-# ── Adobe Analytics / Omniture (Nesil 1-2) ───────────────────────────────
-# Adobe analytics hit collection
 sc.omtrdc.net
 tt.omtrdc.net
 cdn.tt.omtrdc.net
@@ -77,8 +76,6 @@ adobe.tt.omtrdc.net
 2o7.net
 adbemdigitalmediarebootprod2.112.2o7.net
 omniture.com
-
-# ── Adobe Audience Manager / Demdex ──────────────────────────────────────
 demdex.net
 dpm.demdex.net
 adobe.demdex.net
@@ -91,69 +88,35 @@ analytics.lon.appsvc.an.adobe.com
 analytics.discovery.adobe.net
 analytics-labs.ethos11-prod-va7.ethos.adobe.net
 appservice-analytics-prod.ethos11-prod-or1.ethos.adobe.net
-
-# ── Adobe Telemetry ──────────────────────────────────────────────────────
 sstats.adobe.com
 hbrt.adobe.com
 adobestats.com
-
-# ── adobestats.io — Obfuscated Telemetry ─────────────────────────────────
 adobestats.io
-
-# ── Adobe Tag Management (DTM / Launch) ──────────────────────────────────
 adobedtm.com
 assets.adobedtm.com
 adobetag.com
-
-# ── Adobe Advertising Cloud / EverestTech ────────────────────────────────
 everesttech.net
 cm.everesttech.net
 www.everestjs.net
 advertising.adobe.com
-
-# ── AEP Edge — Org-Specific Data Collection ──────────────────────────────
 data.adobedc.net
-
-# ── Telemetry / Log / Crash Reporter ─────────────────────────────────────
 telemetry.adobe.io
 rdc.adobe.io
 udp.adobe.io
 cc-metrics.adobe.io
 crs.cr.adobe.com
 tracker.adobe.com
-
-# ── Third Party Performance Monitoring ───────────────────────────────────────
 o1383653.ingest.sentry.io
 bam.nr-data.net
-
-# --- VSCO (US) ---
 experiment-api.vsco.co !
-
-# --- Lightricks (IL) ---
 popularpays.com !
-
-# ── cc-api-data.adobe.io ─────────────────────────────────────────────────
 cc-api-data.adobe.io !
-
-# ── hz-telemetry.adobe.io ────────────────────────────────────────────────
 hz-telemetry.adobe.io !
-
-# ── edge.adobedc.net ─────────────────────────────────────────────────────
 edge.adobedc.net !
-
-# ── *.adobedc.net (wildcard) ─────────────────────────────────────────────
 adobedc.net !
-
-# ── dmp-data.adobe.io ────────────────────────────────────────────────────
 dmp-data.adobe.io !
-
-# ── p13n.adobe.io / p13n-mr.adobe.io ────────────────────────────────────
 p13n.adobe.io !
 p13n-mr.adobe.io !
-
-# ── esp.aptrinsic.com / esp-m.aptrinsic.com (Gainsight PX) ──────────────
 esp.aptrinsic.com !
 esp-m.aptrinsic.com !
-
-# ── js-agent.newrelic.com ────────────────────────────────────────────────
 js-agent.newrelic.com !
