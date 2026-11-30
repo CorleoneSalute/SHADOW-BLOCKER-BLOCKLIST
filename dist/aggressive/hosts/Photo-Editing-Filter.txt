@@ -1,6 +1,6 @@
 # ============================================================
 # PHOTO EDITING FILTER BLOCKLIST - AGGRESSIVE
-# Total domains: 85
+# Total domains: 86
 # Generated: 2026-11-30 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -45,6 +45,7 @@
 0.0.0.0 data.adobedc.net
 0.0.0.0 default.analytics.lightricks.com
 0.0.0.0 demdex.net
+0.0.0.0 device-logger-us-west-2.lightricks.com
 0.0.0.0 dmp-data.adobe.io
 0.0.0.0 dpm.demdex.net
 0.0.0.0 edge.adobedc.net

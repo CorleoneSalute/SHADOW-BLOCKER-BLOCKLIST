@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 10954
+# Total domains: 10955
 # Generated: 2026-11-30 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -4101,6 +4101,7 @@ dev.jwpltx.com
 device-analytics.hulu.com
 device-fingerprint.socure.com
 device-identity.bamgrid.com
+device-logger-us-west-2.lightricks.com
 device-metrics-us-2.amazon.com
 device-metrics-us-ud.amazon.com
 device-metrics-us.amazon.com

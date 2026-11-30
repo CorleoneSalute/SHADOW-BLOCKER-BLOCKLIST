@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11452
+# Total domains: 11453
 # Generated: 2026-11-30 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -4222,6 +4222,7 @@
 0.0.0.0 device-analytics.hulu.com
 0.0.0.0 device-fingerprint.socure.com
 0.0.0.0 device-identity.bamgrid.com
+0.0.0.0 device-logger-us-west-2.lightricks.com
 0.0.0.0 device-metrics-us-2.amazon.com
 0.0.0.0 device-metrics-us-ud.amazon.com
 0.0.0.0 device-metrics-us.amazon.com
