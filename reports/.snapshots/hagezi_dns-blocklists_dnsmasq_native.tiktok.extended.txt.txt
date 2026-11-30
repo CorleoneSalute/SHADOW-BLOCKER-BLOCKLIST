@@ -501,6 +501,7 @@ mcs16-normal-no1a.tiktokw.eu.edgesuite.net
 mcs16-normal-us-ttp.capcutapi.us
 mcs16-normal-useastred.tiktokw.eu
 mcs16-normal-useastred.tiktokw.eu.edgesuite.net
+mcs16-normal-useastred.tiktokw.eu.homeonair.net
 mcs16-normal-ycru.tiktok.com
 mediation-gab-normal-sg.capcutapi.com
 mediation-gab-normal-sg.capcutapi.com.edgesuite.net
@@ -566,6 +567,7 @@ mon16-normal-useast5.tiktokv.us
 mon16-normal-useast8.tiktokv.us
 mon16-normal-useast8.us.tiktokv.com
 mon16-normal-useastred.tiktokv.eu
+mon16-normal-useastred.tiktokv.eu.homeonair.net
 mon16-normal-zr-alisg.tiktokv.com
 mon16-normal-zr-useast1a.tiktokv.com
 mon16-normal-zr.tiktokv.com
@@ -982,6 +984,9 @@ vcs-sg.capcutapi.com
 vcs-sg.capcutapi.com.edgesuite.net
 vcs-sg.capcutapi.com.ttdns2.com
 vcs-v2-boot.capcutapi.com
+vmweb-sg.byteoversea.com
+vmweb-sg.byteoversea.com.edgekey.net
+vmweb-va.byteoversea.com
 web-mon-useast2a.byteoversea.com
 xlog-o.byteoversea.com
 xlog-ru.tiktokv.com
