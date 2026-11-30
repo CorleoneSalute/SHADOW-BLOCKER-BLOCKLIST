@@ -1,7 +1,7 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 10953
-# Generated: 2026-11-29 (UTC) - auto-generated, do not edit by hand
+# Total domains: 10954
+# Generated: 2026-11-30 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -791,6 +791,7 @@
 ||ads.tcl.com^
 ||ads.tencent.com^
 ||ads.tenor.com^
+||ads.thumbnails.opera.com^
 ||ads.tiktok.com^
 ||ads.timesinternet.in^
 ||ads.tinu.be^

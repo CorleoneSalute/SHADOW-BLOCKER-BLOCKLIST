@@ -1,7 +1,7 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11451
-# Generated: 2026-11-29 (UTC) - auto-generated, do not edit by hand
+# Total domains: 11452
+# Generated: 2026-11-30 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -826,6 +826,7 @@
 0.0.0.0 ads.tcl.com
 0.0.0.0 ads.tencent.com
 0.0.0.0 ads.tenor.com
+0.0.0.0 ads.thumbnails.opera.com
 0.0.0.0 ads.tiktok.com
 0.0.0.0 ads.timesinternet.in
 0.0.0.0 ads.tinu.be

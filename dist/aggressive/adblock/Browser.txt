@@ -1,7 +1,7 @@
 # ============================================================
 # BROWSER BLOCKLIST - AGGRESSIVE
-# Total domains: 394
-# Generated: 2026-11-29 (UTC) - auto-generated, do not edit by hand
+# Total domains: 395
+# Generated: 2026-11-30 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -47,6 +47,7 @@
 ||ads.martech.yahoo.com^
 ||ads.mozilla.org^
 ||ads.opera.com^
+||ads.thumbnails.opera.com^
 ||ads.vip.bf1.yahoo.com^
 ||ads.vip.corp.yahoo.com^
 ||ads.vip.ne1.yahoo.com^

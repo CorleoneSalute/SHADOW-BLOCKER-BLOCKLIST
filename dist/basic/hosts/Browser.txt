@@ -1,7 +1,7 @@
 # ============================================================
 # BROWSER BLOCKLIST - BASIC
-# Total domains: 365
-# Generated: 2026-11-29 (UTC) - auto-generated, do not edit by hand
+# Total domains: 366
+# Generated: 2026-11-30 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -45,6 +45,7 @@
 0.0.0.0 ads.martech.yahoo.com
 0.0.0.0 ads.mozilla.org
 0.0.0.0 ads.opera.com
+0.0.0.0 ads.thumbnails.opera.com
 0.0.0.0 ads.vip.bf1.yahoo.com
 0.0.0.0 ads.vip.corp.yahoo.com
 0.0.0.0 ads.vip.ne1.yahoo.com
