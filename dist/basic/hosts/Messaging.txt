@@ -1,6 +1,6 @@
 # ============================================================
 # MESSAGING BLOCKLIST - BASIC
-# Total domains: 42
+# Total domains: 43
 # Generated: 2026-12-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -17,6 +17,7 @@
 0.0.0.0 ads.discord.com
 0.0.0.0 ads.line.me
 0.0.0.0 ads.viber.com
+0.0.0.0 analytics-conomi.line.me
 0.0.0.0 analytics.rocket.chat
 0.0.0.0 analytics.viber.com
 0.0.0.0 collector.jaeger.matrix.org

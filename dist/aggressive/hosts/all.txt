@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11469
+# Total domains: 11470
 # Generated: 2026-12-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1464,6 +1464,7 @@
 0.0.0.0 analytics-bridge01.pokerist.com
 0.0.0.0 analytics-cdn.obefitness.com
 0.0.0.0 analytics-cfe.webex.com
+0.0.0.0 analytics-conomi.line.me
 0.0.0.0 analytics-dc.of.tv
 0.0.0.0 analytics-embedded.cloud.vewd.com
 0.0.0.0 analytics-event.kakao.com

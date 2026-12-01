@@ -1,6 +1,6 @@
 # ============================================================
 # MESSAGING BLOCKLIST - AGGRESSIVE
-# Total domains: 46
+# Total domains: 47
 # Generated: 2026-12-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -17,6 +17,7 @@ ads.cdn.viber.com
 ads.discord.com
 ads.line.me
 ads.viber.com
+analytics-conomi.line.me
 analytics.rocket.chat
 analytics.viber.com
 androiddiag.discord.com
