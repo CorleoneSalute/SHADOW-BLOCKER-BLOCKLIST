@@ -98,3 +98,8 @@ analytics.platejoy.com
 
 # Simply Recipes
 track.simplyrecipes.com
+
+# Hey Recipe
+
+track.heyrecipe.com
+track.smtp1.heyrecipe.com
