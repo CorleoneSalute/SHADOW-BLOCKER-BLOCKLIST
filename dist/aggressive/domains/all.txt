@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11474
+# Total domains: 11475
 # Generated: 2026-12-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -7109,6 +7109,7 @@ mon16-normal-useast5.tiktokv.us
 mon16-normal-useast8.tiktokv.us
 mon16-normal-useast8.us.tiktokv.com
 mon16-normal-useastred.tiktokv.eu
+mon16-normal-useastred.tiktokv.eu.homeonair.net
 mon16-normal-zr-useast1a.tiktokv.com
 mon16-normal.tiktokv.com
 mon16-platform-useast5.us.tiktokv.com

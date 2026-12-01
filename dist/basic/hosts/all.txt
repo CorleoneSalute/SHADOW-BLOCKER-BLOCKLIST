@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 10976
+# Total domains: 10977
 # Generated: 2026-12-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -6828,6 +6828,7 @@
 0.0.0.0 mon16-normal-useast8.tiktokv.us
 0.0.0.0 mon16-normal-useast8.us.tiktokv.com
 0.0.0.0 mon16-normal-useastred.tiktokv.eu
+0.0.0.0 mon16-normal-useastred.tiktokv.eu.homeonair.net
 0.0.0.0 mon16-normal-zr-useast1a.tiktokv.com
 0.0.0.0 mon16-normal.tiktokv.com
 0.0.0.0 mon16-platform-useast5.us.tiktokv.com
