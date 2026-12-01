@@ -1,6 +1,6 @@
 # ============================================================
 # DIGITAL WALLET PAYMENT PROCESSOR BLOCKLIST - AGGRESSIVE
-# Total domains: 77
+# Total domains: 78
 # Generated: 2026-12-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -45,6 +45,7 @@
 ||logs.visabenefits.in1.juspay.io^
 ||logs.visabenefits.me1.juspay.io^
 ||logs.yesbank.upi.juspay.in^
+||mas-log.paas.paytm.com^
 ||meta-ads-connector.services.production.infinitepay.io^
 ||metrics-collector.paypal.com^
 ||metrics-tracking.revolut.com^

@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 10973
+# Total domains: 10974
 # Generated: 2026-12-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -6217,6 +6217,7 @@
 0.0.0.0 marketing.services.apple
 0.0.0.0 marketplace-analytics.canonical.com
 0.0.0.0 marlin.logs.roku.com
+0.0.0.0 mas-log.paas.paytm.com
 0.0.0.0 mastermind.pl
 0.0.0.0 match.360yield.com
 0.0.0.0 match.adsquare.com

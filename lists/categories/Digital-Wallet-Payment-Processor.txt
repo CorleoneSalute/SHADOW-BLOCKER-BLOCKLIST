@@ -1,7 +1,7 @@
 # Digital Wallet & Payment Processor Blocklist
 
-# Total domains: 77
-# Last update: 2026/11/29
+# Total domains: 78
+# Last update: 2026/12/01
 # Note: trailing "!" marks a domain as aggressive-only
 
 # SAMSUNG PAY
