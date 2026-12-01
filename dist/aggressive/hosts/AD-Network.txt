@@ -1,6 +1,6 @@
 # ============================================================
 # AD NETWORK BLOCKLIST - AGGRESSIVE
-# Total domains: 2541
+# Total domains: 2544
 # Generated: 2026-12-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -368,6 +368,7 @@
 0.0.0.0 adthink.com
 0.0.0.0 adtpix.com
 0.0.0.0 adtracker.inmobi.com
+0.0.0.0 adtrak.org
 0.0.0.0 adtrck.cc
 0.0.0.0 adtrck.com
 0.0.0.0 adtrck.net
@@ -1860,6 +1861,8 @@
 0.0.0.0 rocoads.com
 0.0.0.0 rocoads.net
 0.0.0.0 rollworks.com
+0.0.0.0 routingsrvr.co
+0.0.0.0 routingsrvr.com
 0.0.0.0 rss.revcontent.com
 0.0.0.0 rt.applovin.com
 0.0.0.0 rt.applvn.com

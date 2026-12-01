@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11478
+# Total domains: 11481
 # Generated: 2026-12-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1079,6 +1079,7 @@
 0.0.0.0 adtpix.com
 0.0.0.0 adtrack.hulu.com
 0.0.0.0 adtracker.inmobi.com
+0.0.0.0 adtrak.org
 0.0.0.0 adtrck.cc
 0.0.0.0 adtrck.com
 0.0.0.0 adtrck.net
@@ -8340,6 +8341,8 @@
 0.0.0.0 rollworks.com
 0.0.0.0 rosecitysoftware.com
 0.0.0.0 router.tracking.miui.com
+0.0.0.0 routingsrvr.co
+0.0.0.0 routingsrvr.com
 0.0.0.0 rover.bash-analytics.gsngames.com
 0.0.0.0 rpi-imager-stats.raspberrypi.com
 0.0.0.0 rplg.co
