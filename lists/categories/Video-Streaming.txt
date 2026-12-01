@@ -554,6 +554,11 @@ sentry.voka.tv
 
 9vad.com
 
+# Bolshoe TV / Big TV (Большое ТВ)
+
+sentry.bolshoe.tv
+sentry-back.bolshoe.tv
+
 # ============================================================
 # SPORT STREAMING
 # ============================================================
