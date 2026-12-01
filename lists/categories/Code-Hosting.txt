@@ -9,6 +9,7 @@ collector.github.com
 copilot-telemetry.githubusercontent.com
 default.exp-tas.com !
 origin-tracker.githubusercontent.com !
+analytics.githubnext.com
 
 # GitLab
 analytics.gitlab.com
