@@ -1,14 +1,19 @@
 # ============================================================
 # CDN EDGE NETWORK BLOCKLIST - AGGRESSIVE
-# Total domains: 9
+# Total domains: 14
 # Generated: 2026-12-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
 0.0.0.0 ads.cdn.live
 0.0.0.0 api-logging.bunnycdn.com
+0.0.0.0 cdn-origin-error-logging.bunny.net
+0.0.0.0 cdn-origin-logging.bunny.net
 0.0.0.0 cloudflareinsights.com
+0.0.0.0 logging-report-api.bunny.net
+0.0.0.0 logging-report.bunny.net
 0.0.0.0 logging.bunnycdn.com
+0.0.0.0 rum-metrics.bunny.net
 0.0.0.0 static.cloudflareinsights.com
 0.0.0.0 track.akamai.com
 0.0.0.0 user-metrics-3.bunnycdn.com

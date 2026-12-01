@@ -1,6 +1,6 @@
 # ============================================================
 # CDN EDGE NETWORK BLOCKLIST - BASIC
-# Total domains: 9
+# Total domains: 12
 # Generated: 2026-12-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -8,7 +8,10 @@
 ads.cdn.live
 api-logging.bunnycdn.com
 cloudflareinsights.com
+logging-report-api.bunny.net
+logging-report.bunny.net
 logging.bunnycdn.com
+rum-metrics.bunny.net
 static.cloudflareinsights.com
 track.akamai.com
 user-metrics-3.bunnycdn.com

@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11485
+# Total domains: 11490
 # Generated: 2026-12-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -3288,6 +3288,8 @@
 0.0.0.0 cdn-jp.pagesense.io
 0.0.0.0 cdn-lb.vungle.com
 0.0.0.0 cdn-lz.pagesense.io
+0.0.0.0 cdn-origin-error-logging.bunny.net
+0.0.0.0 cdn-origin-logging.bunny.net
 0.0.0.0 cdn-sa.pagesense.io
 0.0.0.0 cdn-sg.pagesense.io
 0.0.0.0 cdn-spotify-experiments.conductrics.com
@@ -6292,6 +6294,8 @@
 0.0.0.0 logger.streamyard.com
 0.0.0.0 logger.watchporn.to
 0.0.0.0 logging-janus.env.ubble.ai
+0.0.0.0 logging-report-api.bunny.net
+0.0.0.0 logging-report.bunny.net
 0.0.0.0 logging-web.env.ubble.ai
 0.0.0.0 logging.ai.sst.sophosapps.com
 0.0.0.0 logging.archlinux.org
@@ -8501,6 +8505,7 @@
 0.0.0.0 rugbymentalads.com
 0.0.0.0 rum-cust.perfops.cdb.cdn.orange.com
 0.0.0.0 rum-gateway.medallia.com
+0.0.0.0 rum-metrics.bunny.net
 0.0.0.0 rum-mkt.perfops.cdb.cdn.orange.com
 0.0.0.0 rum-obj.us-east-1.rumble.cloud
 0.0.0.0 rum-obj.us-east-2.rumble.cloud
