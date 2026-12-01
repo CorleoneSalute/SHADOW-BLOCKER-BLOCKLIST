@@ -736,6 +736,7 @@ abtestvm.bytedance.com !
 log0-applog-lq.ixigua.com.bytedns3.com
 mon16-normal-alisg.tiktokv.com.www.sterenwifi.com
 rtlog16-normal-useastred.tiktokv.eu.intern.schreinereistumpf.de
+applog.musical.ly.edgekey.net
 ```
 
 **Monitoring** (1 domain)
