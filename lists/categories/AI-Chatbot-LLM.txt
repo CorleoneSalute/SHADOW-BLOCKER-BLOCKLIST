@@ -82,3 +82,7 @@ stats.cursor.net !
 sentry.logging.deutschlandgpt.de
 sentry.logging.eu-de.prod.deutschlandgpt.de
 beacon.deutschlandgpt.de
+
+# YesChat
+
+ tracker.yeschat.ai
