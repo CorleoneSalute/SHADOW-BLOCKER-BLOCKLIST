@@ -1,10 +1,11 @@
 # ============================================================
 # CODE HOSTING BLOCKLIST - AGGRESSIVE
-# Total domains: 14
+# Total domains: 15
 # Generated: 2026-12-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
+||analytics.githubnext.com^
 ||analytics.gitlab.com^
 ||collector.github.com^
 ||copilot-telemetry.githubusercontent.com^

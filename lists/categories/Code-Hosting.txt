@@ -1,7 +1,7 @@
 # Code Hosting Blocklist
 
-# Total domains: 14
-# Last update: 2026/08/03
+# Total domains: 15
+# Last update: 2026/12/01
 # Note: trailing "!" marks a domain as aggressive-only
 
 # GitHub

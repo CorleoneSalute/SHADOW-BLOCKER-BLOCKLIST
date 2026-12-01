@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 10983
+# Total domains: 10984
 # Generated: 2026-12-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1711,6 +1711,7 @@
 ||analytics.gikken.co^
 ||analytics.gingersoftware.com^
 ||analytics.giphy.com^
+||analytics.githubnext.com^
 ||analytics.gitlab.com^
 ||analytics.givelify.com^
 ||analytics.glance.inmobi.com^
