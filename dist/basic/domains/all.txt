@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 10972
+# Total domains: 10973
 # Generated: 2026-12-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -2657,6 +2657,7 @@ application-logs-disk-production.s3-private.mds.yandex.net
 applog.bolt.eu
 applog.linguee.com
 applog.musical.ly
+applog.musical.ly.edgekey.net
 applog.snssdk.com
 applog.tiktokv.com
 applovin.com

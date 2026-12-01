@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11470
+# Total domains: 11471
 # Generated: 2026-12-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -2721,6 +2721,7 @@
 0.0.0.0 applog.bolt.eu
 0.0.0.0 applog.linguee.com
 0.0.0.0 applog.musical.ly
+0.0.0.0 applog.musical.ly.edgekey.net
 0.0.0.0 applog.snssdk.com
 0.0.0.0 applog.tiktokv.com
 0.0.0.0 applovin.com
