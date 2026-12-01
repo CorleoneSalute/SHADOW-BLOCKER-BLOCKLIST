@@ -1,6 +1,6 @@
 # ============================================================
 # ANTIVIRUS BLOCKLIST - BASIC
-# Total domains: 77
+# Total domains: 78
 # Generated: 2026-12-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -19,6 +19,7 @@
 0.0.0.0 analytics.bitdefender.com
 0.0.0.0 analytics.cba.kaspersky.com
 0.0.0.0 analytics.cms.avira.com
+0.0.0.0 analytics.csasecurityapp.com
 0.0.0.0 analytics.ff.awast.com
 0.0.0.0 analytics.ns1.ff.avast.com
 0.0.0.0 ans.avast.com

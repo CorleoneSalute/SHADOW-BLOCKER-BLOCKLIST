@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 10979
+# Total domains: 10980
 # Generated: 2026-12-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1612,6 +1612,7 @@
 ||analytics.crave.ca^
 ||analytics.crunchyroll.com^
 ||analytics.cs.zohohost.com^
+||analytics.csasecurityapp.com^
 ||analytics.curiositystream.com^
 ||analytics.current.us^
 ||analytics.cvshealth.com^
