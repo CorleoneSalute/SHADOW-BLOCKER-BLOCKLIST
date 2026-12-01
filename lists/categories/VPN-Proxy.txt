@@ -1,7 +1,7 @@
 # VPN & Proxy Blocklist
 
-# Total domains: 66
-# Last update: 2026/11/11
+# Total domains: 68
+# Last update: 2026/12/01
 # Note: trailing "!" marks a domain as aggressive-only
 
 # IVPN

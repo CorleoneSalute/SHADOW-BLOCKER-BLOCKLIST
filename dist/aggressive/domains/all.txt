@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11467
+# Total domains: 11469
 # Generated: 2026-12-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -327,6 +327,7 @@ ad.tiktokv.com
 ad.tiktokv.us
 ad.vbet.com
 ad.vera.bet.br
+ad.volna-vpn.sbs
 ad.vpn.garena.vn
 ad.vrvm.com
 ad.watchporn.to
@@ -10626,6 +10627,7 @@ trk.vodafone.com.tr
 trk.www.orange.com
 trk1.vivino.com
 trk2.vivino.com
+trk2.volna-vpn.sbs
 trk3.vivino.com
 trkapi.impact.com
 trkapi2.impact.com
