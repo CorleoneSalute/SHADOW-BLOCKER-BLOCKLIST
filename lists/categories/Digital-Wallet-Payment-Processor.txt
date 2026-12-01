@@ -50,6 +50,7 @@ track.paytm.com
 tracking.info.paytm.com
 tracking.paytm.com
 tracking1.paytm.com
+mas-log.paas.paytm.com
 
 # ALIPAY
 ad.alipay.com
