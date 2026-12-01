@@ -121,3 +121,8 @@ matomo-tracking.vsgitvpn.com
 # Volt Proxy
 
 analytics.voltboostproxy.com
+
+# Volna VPN
+
+ad.volna-vpn.sbs
+trk2.volna-vpn.sbs
