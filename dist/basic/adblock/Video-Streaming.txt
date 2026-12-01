@@ -1,6 +1,6 @@
 # ============================================================
 # VIDEO STREAMING BLOCKLIST - BASIC
-# Total domains: 455
+# Total domains: 457
 # Generated: 2026-12-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -378,6 +378,8 @@
 ||sanalytics.trutv.com^
 ||sdk-log.jowo.tv^
 ||sdk.conviva.com^
+||sentry-back.bolshoe.tv^
+||sentry.bolshoe.tv^
 ||sentry.clients.nowtv.it^
 ||sentry.justwatch.com^
 ||sentry.voka.tv^

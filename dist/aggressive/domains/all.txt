@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11463
+# Total domains: 11465
 # Generated: 2026-12-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -8857,6 +8857,7 @@ selectmedia.asia
 send.microad.jp
 seniorfriendfinder.com
 sense360.com
+sentry-back.bolshoe.tv
 sentry-kchat.infomaniak.com
 sentry-metrics.tools.element.io
 sentry-new.cams.run
@@ -8872,6 +8873,7 @@ sentry.antarcticwallet.com
 sentry.api.starzbet.com
 sentry.api.stronglifts.com
 sentry.audacityteam.org
+sentry.bolshoe.tv
 sentry.cams.run
 sentry.clickdealer.com
 sentry.clients.nowtv.it
