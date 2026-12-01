@@ -1,6 +1,6 @@
 # ============================================================
 # AI MUSIC TOOLS BLOCKLIST - BASIC
-# Total domains: 80
+# Total domains: 81
 # Generated: 2026-12-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -58,6 +58,7 @@
 0.0.0.0 metrics2.boomy.com
 0.0.0.0 metricstm.podcastle.ai
 0.0.0.0 multitrack.endel.io
+0.0.0.0 p.mubert.com
 0.0.0.0 sblog.lalal.ai
 0.0.0.0 segments.hitnmix.com
 0.0.0.0 stats.cleanvoice.ai

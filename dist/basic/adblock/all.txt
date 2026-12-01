@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 10974
+# Total domains: 10975
 # Generated: 2026-12-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -7293,6 +7293,7 @@
 ||p.ads.roku.com^
 ||p.adsymptotic.com^
 ||p.clarity.ms^
+||p.mubert.com^
 ||p.optisigns.com^
 ||p.plerdy.com^
 ||p.ravm.tv^

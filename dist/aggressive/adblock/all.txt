@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11472
+# Total domains: 11473
 # Generated: 2026-12-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -7600,6 +7600,7 @@
 ||p.ads.roku.com^
 ||p.adsymptotic.com^
 ||p.clarity.ms^
+||p.mubert.com^
 ||p.optisigns.com^
 ||p.plerdy.com^
 ||p.ravm.tv^
