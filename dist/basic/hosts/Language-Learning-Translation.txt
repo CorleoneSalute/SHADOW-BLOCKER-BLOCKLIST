@@ -1,11 +1,12 @@
 # ============================================================
 # LANGUAGE LEARNING TRANSLATION BLOCKLIST - BASIC
-# Total domains: 55
+# Total domains: 56
 # Generated: 2026-12-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
 0.0.0.0 a8clk.www.italki.com
+0.0.0.0 ad.bczcdn.com
 0.0.0.0 ads-api.duolingo.com
 0.0.0.0 ads.babbel.com
 0.0.0.0 analytics.babbel.com

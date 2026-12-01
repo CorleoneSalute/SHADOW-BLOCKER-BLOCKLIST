@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11462
+# Total domains: 11463
 # Generated: 2026-12-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -255,6 +255,7 @@
 0.0.0.0 ad.api.biligame.net
 0.0.0.0 ad.apsalar.com
 0.0.0.0 ad.baidu.com
+0.0.0.0 ad.bczcdn.com
 0.0.0.0 ad.betcity.ru
 0.0.0.0 ad.betou.bet.br
 0.0.0.0 ad.cdn.pandora.xiaomi.com
