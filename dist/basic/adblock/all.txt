@@ -1,7 +1,7 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 10955
-# Generated: 2026-11-30 (UTC) - auto-generated, do not edit by hand
+# Total domains: 10964
+# Generated: 2026-12-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -13,6 +13,7 @@
 ||02.sa.telemetry.zoom.us^
 ||0i.sh-cdn.com^
 ||1.upload.advertise.myspace.com^
+||123advertising.nl^
 ||15.taboola.com^
 ||17admob.com^
 ||192a9047-bf6e-0f35-22ef-116bf5b5b669-rum.cdnvideo.ru^
@@ -367,6 +368,8 @@
 ||adcaravan.uz^
 ||adcel.vrvm.com^
 ||adclarity.com^
+||adclick.lt^
+||adclick.lv^
 ||adclickserving.com^
 ||adcoffee.top^
 ||adcolony.com^
@@ -524,6 +527,7 @@
 ||adplayer.pro^
 ||adplayer.videoplaza.tv^
 ||adplify.com^
+||adpointrtb.com^
 ||adpopcorn.com^
 ||adportal.io^
 ||adportal.net^
@@ -890,6 +894,7 @@
 ||adsbase.ltd^
 ||adsboost.net^
 ||adscdn.baidu.com^
+||adschemist.com^
 ||adsclk.com^
 ||adscms.mdn.sbz.apple.com^
 ||adscms.msc.sbz.apple.com^
@@ -1049,6 +1054,7 @@
 ||adv.sec.intl.miui.com^
 ||adv.sec.miui.com^
 ||adv.wfpj.freefiremobile.com^
+||adv9.net^
 ||advads.net^
 ||advanalytics.underarmour.com^
 ||advanced-mac-cleaner.com^
@@ -1109,6 +1115,7 @@
 ||adviser.se^
 ||advisor-analytics.ouraring.com^
 ||advoxel.com^
+||advredir.com^
 ||advservert.com^
 ||adwatch.in^
 ||adwatchmedia.com^
@@ -5625,6 +5632,7 @@
 ||kr.info.lgsmartad.com^
 ||kromtech.com^
 ||ksn-stat.kaspersky.com^
+||kubiadserv.icu^
 ||kudoflow.com^
 ||kyson.ad.daum.net^
 ||kz-cname-sin01-bigdata.vivoglobal.com^
@@ -7959,6 +7967,7 @@
 ||rt.applvn.com^
 ||rt.gsspat.jp^
 ||rtax.criteo.com^
+||rtb-adingenious.com^
 ||rtb-config.samsungads.com^
 ||rtb-eu.admaster.cc^
 ||rtb-eu.linkedin.com^
