@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 10986
+# Total domains: 10987
 # Generated: 2026-12-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -9894,6 +9894,7 @@
 ||tracker.williamhill.com^
 ||tracker.yandex.com^
 ||tracker.yandex.net^
+||tracker.yeschat.ai^
 ||tracker1.reddit.com^
 ||tracker2.reddit.com^
 ||trackercollect.ddxq.mobi^

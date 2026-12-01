@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11484
+# Total domains: 11485
 # Generated: 2026-12-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -10340,6 +10340,7 @@ tracker.sina.com.cn
 tracker.williamhill.com
 tracker.yandex.com
 tracker.yandex.net
+tracker.yeschat.ai
 tracker1.reddit.com
 tracker2.reddit.com
 trackercollect.ddxq.mobi
