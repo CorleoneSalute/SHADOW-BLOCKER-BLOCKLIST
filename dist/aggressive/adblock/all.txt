@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11465
+# Total domains: 11467
 # Generated: 2026-12-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -10193,6 +10193,7 @@
 ||track.heatmap.com^
 ||track.helloclue.com^
 ||track.hellofresh.com^
+||track.heyrecipe.com^
 ||track.hockey.cbssports.com^
 ||track.infomaniak.com^
 ||track.joturl.com^
@@ -10251,6 +10252,7 @@
 ||track.shemale-club.com^
 ||track.simplyrecipes.com^
 ||track.smaato.net^
+||track.smtp1.heyrecipe.com^
 ||track.solvhealth.com^
 ||track.sonobi.com^
 ||track.speakol.com^

@@ -1,6 +1,6 @@
 # ============================================================
 # MEAL KIT RECIPE BLOCKLIST - BASIC
-# Total domains: 37
+# Total domains: 39
 # Generated: 2026-12-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -40,5 +40,7 @@
 0.0.0.0 track.factor75.com
 0.0.0.0 track.gobble.com
 0.0.0.0 track.hellofresh.com
+0.0.0.0 track.heyrecipe.com
 0.0.0.0 track.simplyrecipes.com
+0.0.0.0 track.smtp1.heyrecipe.com
 0.0.0.0 ziplog.marleyspoon.com

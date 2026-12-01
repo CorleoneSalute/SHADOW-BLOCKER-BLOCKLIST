@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 10967
+# Total domains: 10969
 # Generated: 2026-12-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -9747,6 +9747,7 @@ track.headway.co
 track.heatmap.com
 track.helloclue.com
 track.hellofresh.com
+track.heyrecipe.com
 track.hockey.cbssports.com
 track.infomaniak.com
 track.joturl.com
@@ -9805,6 +9806,7 @@ track.selectmedia.asia
 track.shemale-club.com
 track.simplyrecipes.com
 track.smaato.net
+track.smtp1.heyrecipe.com
 track.solvhealth.com
 track.sonobi.com
 track.speakol.com
