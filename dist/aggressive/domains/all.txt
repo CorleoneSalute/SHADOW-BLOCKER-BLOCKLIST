@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11475
+# Total domains: 11476
 # Generated: 2026-12-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -4322,6 +4322,7 @@ dm-event.net
 dm.bytedance.com
 dm.bytedance.net
 dm.hybrid.ai
+dmads.dailymotion.com
 dmp-data.adobe.io
 dmp.adform.net
 dmp.teads.tv

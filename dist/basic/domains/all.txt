@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 10977
+# Total domains: 10978
 # Generated: 2026-12-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -4194,6 +4194,7 @@ dm-event.net
 dm.bytedance.com
 dm.bytedance.net
 dm.hybrid.ai
+dmads.dailymotion.com
 dmp.adform.net
 dmp.teads.tv
 dmp.v.fwmrm.net
