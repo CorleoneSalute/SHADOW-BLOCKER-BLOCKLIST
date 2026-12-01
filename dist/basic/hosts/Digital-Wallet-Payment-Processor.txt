@@ -1,6 +1,6 @@
 # ============================================================
 # DIGITAL WALLET PAYMENT PROCESSOR BLOCKLIST - BASIC
-# Total domains: 73
+# Total domains: 74
 # Generated: 2026-12-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -64,6 +64,7 @@
 0.0.0.0 track-marketing.coins.ph
 0.0.0.0 track.paybyrd.com
 0.0.0.0 track.paytm.com
+0.0.0.0 track.paytm.com.edgekey.net
 0.0.0.0 track.useepay.com
 0.0.0.0 tracker.iv.airpay.com.my
 0.0.0.0 tracker.iv.airpay.com.ph

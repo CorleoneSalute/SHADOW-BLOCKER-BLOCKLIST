@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11473
+# Total domains: 11474
 # Generated: 2026-12-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -10234,6 +10234,7 @@ track.parsely.com
 track.passendo.com
 track.paybyrd.com
 track.paytm.com
+track.paytm.com.edgekey.net
 track.period-tracker.com
 track.periodcalendar.net
 track.plista.com
