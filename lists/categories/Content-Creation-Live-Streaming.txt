@@ -20,6 +20,7 @@ fr.advertising.dailymotion.com
 logger.dailymotion.com
 metrics.dailymotion.com
 telemetry.dailymotion.com
+dmads.dailymotion.com
 
 # TWITCH
 
