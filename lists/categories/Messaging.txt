@@ -51,6 +51,7 @@ sentry-th.line-apps.com
 logstash-deployment-tracking.linecorp.com
 a.line.me
 lineman-ads.line.me
+analytics-conomi.line.me
 
 # Mattermost
 telemetry.mattermost.com
