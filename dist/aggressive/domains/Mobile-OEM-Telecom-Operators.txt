@@ -1,6 +1,6 @@
 # ============================================================
 # MOBILE OEM TELECOM OPERATORS BLOCKLIST - AGGRESSIVE
-# Total domains: 1170
+# Total domains: 1171
 # Generated: 2026-12-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1082,6 +1082,7 @@ tracker.ai.xiaomi.com
 trackercollect.ddxq.mobi
 trackerfeed.ddxq.mobi
 tracking-adnet.vivo.com.cn
+tracking-sandbox.vodafone.com
 tracking.americas.business.samsung.com
 tracking.apac.business.samsung.com
 tracking.att.com

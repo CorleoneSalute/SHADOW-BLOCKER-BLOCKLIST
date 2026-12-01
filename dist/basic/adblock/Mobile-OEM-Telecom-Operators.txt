@@ -1,6 +1,6 @@
 # ============================================================
 # MOBILE OEM TELECOM OPERATORS BLOCKLIST - BASIC
-# Total domains: 1119
+# Total domains: 1120
 # Generated: 2026-12-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1035,6 +1035,7 @@
 ||trackercollect.ddxq.mobi^
 ||trackerfeed.ddxq.mobi^
 ||tracking-adnet.vivo.com.cn^
+||tracking-sandbox.vodafone.com^
 ||tracking.americas.business.samsung.com^
 ||tracking.apac.business.samsung.com^
 ||tracking.att.com^
