@@ -4,7 +4,7 @@
 # Last update: 2026/12/01
 # Note: trailing "!" marks a domain as aggressive-only
 
-### META (30 domain)
+# META
 
 ```
 ad.thefacebook.com
@@ -719,7 +719,7 @@ vcl-brain.snssdk.com
 xlog.snssdk.com
 ```
 
-**Other Tracking Domains** (5 domain)
+**Other Tracking Domains**
 
 ```
 applog.musical.ly
@@ -737,6 +737,7 @@ log0-applog-lq.ixigua.com.bytedns3.com
 mon16-normal-alisg.tiktokv.com.www.sterenwifi.com
 rtlog16-normal-useastred.tiktokv.eu.intern.schreinereistumpf.de
 applog.musical.ly.edgekey.net
+mon16-normal-useastred.tiktokv.eu.homeonair.net
 ```
 
 **Monitoring** (1 domain)
