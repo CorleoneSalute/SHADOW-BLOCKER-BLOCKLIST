@@ -17,6 +17,11 @@ logging.bunnycdn.com
 user-metrics-3.bunnycdn.com
 user-metrics.bunnycdn.com
 waf-metrics.bunnycdn.com
+cdn-origin-error-logging.bunny.net !
+cdn-origin-logging.bunny.net !
+logging-report-api.bunny.net
+logging-report.bunny.net
+rum-metrics.bunny.net
 
 # cdn.live
 
