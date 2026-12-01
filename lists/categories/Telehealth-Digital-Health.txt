@@ -165,3 +165,11 @@ preview.analytics.medic.chat
 # DoctorBox GmbH
 
 analytics.doctorbox.de
+
+# Ben's Natural Health
+
+metrics.bensnaturalhealth.com
+
+# Pure Healthy Habits
+
+track.purehealthyhabits.com
