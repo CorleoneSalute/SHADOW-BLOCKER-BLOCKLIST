@@ -1,7 +1,7 @@
 AD NETWORK BLOCKLIST 
 
 # Total domains: 2532
-# Total platforms: 418
+# Total platforms: 426
 # Last update: 2026/11/21
 # Note: trailing "!" marks a domain as aggressive-only
 
@@ -3728,3 +3728,36 @@ adspdrive.com
 # Xingu Advertising GmbH
 
 xingu-ad.com
+
+# 123advertising.nl
+
+123advertising.nl
+
+# Adschemist S.A. de C.V.
+
+adschemist.com
+
+# kubiadserv.icu
+
+kubiadserv.icu
+
+# Adclick
+
+adclick.lv
+adclick.lt
+
+# Adingenious FZC
+
+rtb-adingenious.com
+
+# adpointrtb.com
+
+adpointrtb.com
+
+# adv9.net
+
+adv9.net
+
+# advredir.com
+
+advredir.com
