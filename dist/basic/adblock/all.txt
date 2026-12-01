@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 10984
+# Total domains: 10986
 # Generated: 2026-12-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -6428,6 +6428,7 @@
 ||metrics.att.com^
 ||metrics.avast.com^
 ||metrics.baidu.com^
+||metrics.bensnaturalhealth.com^
 ||metrics.bereal.com^
 ||metrics.betinasia.com^
 ||metrics.binge.com.au^
@@ -9804,6 +9805,7 @@
 ||track.postrelease.com^
 ||track.premom.com^
 ||track.presentations.ai^
+||track.purehealthyhabits.com^
 ||track.pusher.com^
 ||track.reddit.com^
 ||track.register.webnovel.com^

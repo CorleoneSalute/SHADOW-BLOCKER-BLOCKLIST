@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11482
+# Total domains: 11484
 # Generated: 2026-12-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -6708,6 +6708,7 @@
 0.0.0.0 metrics.att.com
 0.0.0.0 metrics.avast.com
 0.0.0.0 metrics.baidu.com
+0.0.0.0 metrics.bensnaturalhealth.com
 0.0.0.0 metrics.bereal.com
 0.0.0.0 metrics.betinasia.com
 0.0.0.0 metrics.binge.com.au
@@ -10250,6 +10251,7 @@
 0.0.0.0 track.postrelease.com
 0.0.0.0 track.premom.com
 0.0.0.0 track.presentations.ai
+0.0.0.0 track.purehealthyhabits.com
 0.0.0.0 track.pusher.com
 0.0.0.0 track.reddit.com
 0.0.0.0 track.register.webnovel.com

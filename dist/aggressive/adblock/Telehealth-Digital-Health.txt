@@ -1,6 +1,6 @@
 # ============================================================
 # TELEHEALTH DIGITAL HEALTH BLOCKLIST - AGGRESSIVE
-# Total domains: 76
+# Total domains: 78
 # Generated: 2026-12-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -52,6 +52,7 @@
 ||logstash.carbonhealth.com^
 ||metrics-sentry-prod.cvshealth.com^
 ||metrics-sentry.cvshealth.com^
+||metrics.bensnaturalhealth.com^
 ||metrics.curaihealth.com^
 ||metrics.cvshealth.com^
 ||metrics.plushcare.com^
@@ -76,6 +77,7 @@
 ||tc-ai-metrics.transcarent.com^
 ||track.ecomms.mdlive.com^
 ||track.ecomms.mdlivetechnology.com^
+||track.purehealthyhabits.com^
 ||track.solvhealth.com^
 ||tracking-livestage.solvhealth.com^
 ||tracking.amwell.com^

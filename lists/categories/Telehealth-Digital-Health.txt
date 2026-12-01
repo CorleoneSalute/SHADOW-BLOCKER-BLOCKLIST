@@ -1,7 +1,7 @@
 TELEHEALTH & DIGITAL HEALTH BLOCKLIST
 
-# Total domains: 76
-# Last update: 2026/11/16
+# Total domains: 78
+# Last update: 2026/12/01
 
 # TELADOC / INTOUCH HEALTH
 
