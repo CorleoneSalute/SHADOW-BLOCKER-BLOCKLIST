@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11013
+# Total domains: 11015
 # Generated: 2026-12-02 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -6086,6 +6086,7 @@ logs.eyecon-app.com
 logs.facebook.com
 logs.fitbark.com
 logs.flaviar.com
+logs.freeview.fntvchannel.com
 logs.gaana.com
 logs.ghost.org
 logs.gnosis.io
@@ -8480,6 +8481,7 @@ segment-cdn.rarible.com
 segment-membership.qubit.com
 segment.beermenus.com
 segment.delectable.com
+segment.fntvchannel.com
 segment.opensea.io
 segment.statsig.com
 segment.taphunter.com

@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11513
+# Total domains: 11515
 # Generated: 2026-12-02 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -6365,6 +6365,7 @@
 0.0.0.0 logs.facebook.com
 0.0.0.0 logs.fitbark.com
 0.0.0.0 logs.flaviar.com
+0.0.0.0 logs.freeview.fntvchannel.com
 0.0.0.0 logs.gaana.com
 0.0.0.0 logs.ghost.org
 0.0.0.0 logs.gnosis.io
@@ -8875,6 +8876,7 @@
 0.0.0.0 segment-membership.qubit.com
 0.0.0.0 segment.beermenus.com
 0.0.0.0 segment.delectable.com
+0.0.0.0 segment.fntvchannel.com
 0.0.0.0 segment.opensea.io
 0.0.0.0 segment.statsig.com
 0.0.0.0 segment.taphunter.com

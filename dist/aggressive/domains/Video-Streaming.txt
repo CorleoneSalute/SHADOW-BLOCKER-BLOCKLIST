@@ -1,6 +1,6 @@
 # ============================================================
 # VIDEO STREAMING BLOCKLIST - AGGRESSIVE
-# Total domains: 503
+# Total domains: 505
 # Generated: 2026-12-02 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -286,6 +286,7 @@ log.usrdata.uums.cibn.cc
 logger.stardrama.tv
 logging.bamgrid.com
 logging.netflix.com
+logs.freeview.fntvchannel.com
 logs.hulu.com
 logs.netflix.com
 logs.of.tv
@@ -412,6 +413,7 @@ sanalytics.tntdrama.com
 sanalytics.trutv.com
 sdk-log.jowo.tv
 sdk.conviva.com
+segment.fntvchannel.com
 sentry-back.bolshoe.tv
 sentry.bolshoe.tv
 sentry.clients.nowtv.it
