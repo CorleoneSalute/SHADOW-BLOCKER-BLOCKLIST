@@ -1,7 +1,7 @@
 AD NETWORK BLOCKLIST 
 
 # Total domains: 2544
-# Total platforms: 429
+# Total platforms: 436
 # Last update: 2026/12/01
 # Note: trailing "!" marks a domain as aggressive-only
 
@@ -3774,3 +3774,43 @@ adspro.live ⚠️ TDS
 # adtrak.org
 
 adtrak.org
+
+# ad-feed.com
+
+ad-feed.com
+
+# AdsBridge
+
+adsb4all.com
+adsb4trk.com
+track4ref.com
+ad4hr.com
+ab4hr.com
+abadit5rckb.com
+abadit5rckc.com
+abadit5rckd.com
+
+# AdXXX
+
+adxxx.com
+adxxx.biz
+
+# baliadv.com
+
+baliadv.com
+
+# iGoal Media Group
+
+igoal.com.br
+igoal-ads.com.br
+gotarget.com.br
+
+# Yiwei Ads (邑维广告)
+
+yiweiads.com
+yiweiads.cn
+
+# AdXXX
+
+adxxx.com
+adxxx.biz
