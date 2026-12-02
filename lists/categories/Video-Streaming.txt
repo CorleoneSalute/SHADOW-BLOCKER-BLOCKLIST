@@ -559,6 +559,11 @@ sentry.voka.tv
 sentry.bolshoe.tv
 sentry-back.bolshoe.tv
 
+# Fascination TV (FNTV)
+
+segment.fntvchannel.com
+logs.freeview.fntvchannel.com
+
 # ============================================================
 # SPORT STREAMING
 # ============================================================
