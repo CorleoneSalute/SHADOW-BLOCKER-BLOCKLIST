@@ -1,7 +1,7 @@
 # ============================================================
 # AD NETWORK BLOCKLIST - AGGRESSIVE
-# Total domains: 2544
-# Generated: 2026-12-01 (UTC) - auto-generated, do not edit by hand
+# Total domains: 2561
+# Generated: 2026-12-02 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -41,13 +41,18 @@
 0.0.0.0 aax-us-east.amazon-adsystem.com
 0.0.0.0 aax-us-pdx.amazon-adsystem.com
 0.0.0.0 aax.amazon-adsystem.com
+0.0.0.0 ab4hr.com
 0.0.0.0 aba.gumgum.com
+0.0.0.0 abadit5rckb.com
+0.0.0.0 abadit5rckc.com
+0.0.0.0 abadit5rckd.com
 0.0.0.0 abc2.adtelligent.com
 0.0.0.0 acdn.adnxs.com
 0.0.0.0 acobt.tech
 0.0.0.0 actionads.ru
 0.0.0.0 acuityads.com
 0.0.0.0 acuityplatform.com
+0.0.0.0 ad-feed.com
 0.0.0.0 ad-host-backup-america.oss-us-west-1.aliyuncs.com
 0.0.0.0 ad-host-backup-asia.oss-ap-southeast-1.aliyuncs.com
 0.0.0.0 ad-host-backup-europe.oss-eu-central-1.aliyuncs.com
@@ -87,6 +92,7 @@
 0.0.0.0 ad131m.com
 0.0.0.0 ad132m.com
 0.0.0.0 ad1data.com
+0.0.0.0 ad4hr.com
 0.0.0.0 ad7.biz
 0.0.0.0 adadapted.com
 0.0.0.0 adap.tv
@@ -277,6 +283,8 @@
 0.0.0.0 ads54.adtelligent.com
 0.0.0.0 adsafeprotected.com
 0.0.0.0 adsailor.com
+0.0.0.0 adsb4all.com
+0.0.0.0 adsb4trk.com
 0.0.0.0 adsbase.ltd
 0.0.0.0 adsboost.net
 0.0.0.0 adschemist.com
@@ -402,6 +410,8 @@
 0.0.0.0 adx2.adform.net
 0.0.0.0 adxpro.agency
 0.0.0.0 adxpro.live
+0.0.0.0 adxxx.biz
+0.0.0.0 adxxx.com
 0.0.0.0 adyoulike.com
 0.0.0.0 adyoulike.net
 0.0.0.0 adz2you.net
@@ -714,6 +724,7 @@
 0.0.0.0 b.us5.us.criteo.com
 0.0.0.0 backend.asia-northeast1gcp0.pubnative.net
 0.0.0.0 backend.pubnative.net
+0.0.0.0 baliadv.com
 0.0.0.0 balihoo.com
 0.0.0.0 bappaads.com
 0.0.0.0 batch.datax.yahoo.com
@@ -1259,6 +1270,7 @@
 0.0.0.0 googleadservices.com
 0.0.0.0 googlesyndication.com
 0.0.0.0 got.pubnative.net
+0.0.0.0 gotarget.com.br
 0.0.0.0 grid-bidder.criteo.com
 0.0.0.0 groundtruth.com
 0.0.0.0 growads.net
@@ -1334,6 +1346,8 @@
 0.0.0.0 ie-g2.gumgum.com
 0.0.0.0 ifda.ai
 0.0.0.0 ifda.net
+0.0.0.0 igoal-ads.com.br
+0.0.0.0 igoal.com.br
 0.0.0.0 il-api-news-integration.taboola.com
 0.0.0.0 il-thumbs-gw.taboola.com
 0.0.0.0 il-vid-gw.taboola.com
@@ -2257,6 +2271,7 @@
 0.0.0.0 track.zergnet.com
 0.0.0.0 track2.adition.com
 0.0.0.0 track2.bidstack.com
+0.0.0.0 track4ref.com
 0.0.0.0 trackedevt.1rx.io
 0.0.0.0 tracking.bidstack.com
 0.0.0.0 tracking.cp.ligatus.com
@@ -2539,6 +2554,8 @@
 0.0.0.0 yieldmo.com
 0.0.0.0 yingliangads.cn
 0.0.0.0 yingliangads.com
+0.0.0.0 yiweiads.cn
+0.0.0.0 yiweiads.com
 0.0.0.0 youappi.com
 0.0.0.0 yoyi.com.cn
 0.0.0.0 yuppieads.com

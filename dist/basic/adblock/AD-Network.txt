@@ -1,7 +1,7 @@
 # ============================================================
 # AD NETWORK BLOCKLIST - BASIC
-# Total domains: 2534
-# Generated: 2026-12-01 (UTC) - auto-generated, do not edit by hand
+# Total domains: 2551
+# Generated: 2026-12-02 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -41,13 +41,18 @@
 ||aax-us-east.amazon-adsystem.com^
 ||aax-us-pdx.amazon-adsystem.com^
 ||aax.amazon-adsystem.com^
+||ab4hr.com^
 ||aba.gumgum.com^
+||abadit5rckb.com^
+||abadit5rckc.com^
+||abadit5rckd.com^
 ||abc2.adtelligent.com^
 ||acdn.adnxs.com^
 ||acobt.tech^
 ||actionads.ru^
 ||acuityads.com^
 ||acuityplatform.com^
+||ad-feed.com^
 ||ad-host-backup-america.oss-us-west-1.aliyuncs.com^
 ||ad-host-backup-asia.oss-ap-southeast-1.aliyuncs.com^
 ||ad-host-backup-europe.oss-eu-central-1.aliyuncs.com^
@@ -87,6 +92,7 @@
 ||ad131m.com^
 ||ad132m.com^
 ||ad1data.com^
+||ad4hr.com^
 ||ad7.biz^
 ||adadapted.com^
 ||adap.tv^
@@ -277,6 +283,8 @@
 ||ads54.adtelligent.com^
 ||adsafeprotected.com^
 ||adsailor.com^
+||adsb4all.com^
+||adsb4trk.com^
 ||adsbase.ltd^
 ||adsboost.net^
 ||adschemist.com^
@@ -401,6 +409,8 @@
 ||adx2.adform.net^
 ||adxpro.agency^
 ||adxpro.live^
+||adxxx.biz^
+||adxxx.com^
 ||adyoulike.com^
 ||adyoulike.net^
 ||adz2you.net^
@@ -712,6 +722,7 @@
 ||b.us5.us.criteo.com^
 ||backend.asia-northeast1gcp0.pubnative.net^
 ||backend.pubnative.net^
+||baliadv.com^
 ||balihoo.com^
 ||bappaads.com^
 ||batch.datax.yahoo.com^
@@ -1255,6 +1266,7 @@
 ||googleadservices.com^
 ||googlesyndication.com^
 ||got.pubnative.net^
+||gotarget.com.br^
 ||grid-bidder.criteo.com^
 ||groundtruth.com^
 ||growads.net^
@@ -1329,6 +1341,8 @@
 ||ie-g2.gumgum.com^
 ||ifda.ai^
 ||ifda.net^
+||igoal-ads.com.br^
+||igoal.com.br^
 ||il-api-news-integration.taboola.com^
 ||il-thumbs-gw.taboola.com^
 ||il-vid-gw.taboola.com^
@@ -2249,6 +2263,7 @@
 ||track.zergnet.com^
 ||track2.adition.com^
 ||track2.bidstack.com^
+||track4ref.com^
 ||trackedevt.1rx.io^
 ||tracking.bidstack.com^
 ||tracking.cp.ligatus.com^
@@ -2529,6 +2544,8 @@
 ||yieldmo.com^
 ||yingliangads.cn^
 ||yingliangads.com^
+||yiweiads.cn^
+||yiweiads.com^
 ||youappi.com^
 ||yoyi.com.cn^
 ||yuppieads.com^

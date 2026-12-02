@@ -1,7 +1,7 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11490
-# Generated: 2026-12-01 (UTC) - auto-generated, do not edit by hand
+# Total domains: 11507
+# Generated: 2026-12-02 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -98,7 +98,11 @@ ab-test.adikteev.com
 ab-test.hulu.com
 ab.apple.com.akadns.net
 ab.cams.com
+ab4hr.com
 aba.gumgum.com
+abadit5rckb.com
+abadit5rckc.com
+abadit5rckd.com
 abc2.adtelligent.com
 abc3-log.tv360.vn
 abilitec.acxiom.com
@@ -196,6 +200,7 @@ ad-constructor.yandex.com
 ad-dra.dt.dbankcloud.com
 ad-drru.dt.dbankcloud.com
 ad-engine.accuweather.com
+ad-feed.com
 ad-feedback.line-apps.com
 ad-format-ttp2.tiktokv.eu
 ad-format.tiktokv.us
@@ -356,6 +361,7 @@ ad3.gtie.dell.com
 ad3.reddit.com
 ad3.sina.com.cn
 ad360.jpn.panasonic.com
+ad4hr.com
 ad7.biz
 ad8641f3cff742de893d919add74c2bb.ssm1.internet.sony.tv
 ad8641f3cff742de893d919add74c2bb.ssm2.internet.sony.tv
@@ -929,6 +935,8 @@ adsapisam.snapchat.com
 adsapivalidator.iad.apple.com
 adsassets-ipv6.waze.com
 adsassets.waze.com
+adsb4all.com
+adsb4trk.com
 adsbase.ltd
 adsboost.net
 adscdn.baidu.com
@@ -1224,6 +1232,8 @@ adx2.adform.net
 adxlog-adnet.vivo.com.cn
 adxpro.agency
 adxpro.live
+adxxx.biz
+adxxx.com
 adyoulike.com
 adyoulike.net
 adz.wattpad.com
@@ -2935,6 +2945,7 @@ backend.pubnative.net
 backtrace.io
 backup.gosmspro.com
 bailey.logs.roku.com
+baliadv.com
 balihoo.com
 bam.fr.eu.criteo.com
 bam.nl.eu.criteo.com
@@ -5260,6 +5271,7 @@ gosms.com
 gosms.goforandroid.com
 gosmspro.com
 got.pubnative.net
+gotarget.com.br
 gozendata.com
 gplog-sg.byteoversea.com
 gplog-va-useast2a.byteoversea.com
@@ -5566,6 +5578,8 @@ iflow-in.browser.heytapmobile.com
 iflow-sg.browser.heytapmobile.com
 iflow-th.browser.heytapmobile.com
 iflow-vn.browser.heytapmobile.com
+igoal-ads.com.br
+igoal.com.br
 il-api-news-integration.taboola.com
 il-thumbs-gw.taboola.com
 il-vid-gw.taboola.com
@@ -10306,6 +10320,7 @@ track.zetaglobal.com
 track2.adition.com
 track2.bidstack.com
 track2.vodafone.com.au
+track4ref.com
 trackedevt.1rx.io
 tracker-novembers-347342.appspot.com
 tracker-pm2.maxbet.ro
@@ -11417,6 +11432,8 @@ yieldlab.net
 yieldmo.com
 yingliangads.cn
 yingliangads.com
+yiweiads.cn
+yiweiads.com
 ylcomputing.com
 ylog.huya.com
 ylog1.huya.com
