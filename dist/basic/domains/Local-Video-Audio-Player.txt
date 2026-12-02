@@ -1,6 +1,6 @@
 # ============================================================
 # LOCAL VIDEO AUDIO PLAYER BLOCKLIST - BASIC
-# Total domains: 40
+# Total domains: 44
 # Generated: 2026-12-02 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -24,7 +24,9 @@ analytics.realnetworks.com
 analytics.timesinternet.in
 analytics.xplayerapp.com
 crash.cyberlink.com
+crashes.videolan.org
 display.ad.daum.net
+fingerprint.videolan.org
 kyson.ad.daum.net
 log.dic.daum.net
 metrics.mxplayer.in
@@ -40,8 +42,10 @@ telemetry.divx.com
 telemetry.mxplayer.in
 telemetry.playit.pk
 tilanalytics.timesinternet.in
+trac.videolan.org
 track.tiara.daum.net
 tracking.bsplayer.com
 tracking.mxplayer.in
 tracking.playit.pk
 tracking.realnetworks.com
+win.crashes.videolan.org

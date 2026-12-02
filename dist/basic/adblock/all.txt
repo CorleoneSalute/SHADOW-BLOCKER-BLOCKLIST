@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11007
+# Total domains: 11011
 # Generated: 2026-12-02 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -3848,6 +3848,7 @@
 ||crashes.infra.owhealth.com^
 ||crashes.ivpn.net^
 ||crashes.owhealth.com^
+||crashes.videolan.org^
 ||crashlogs.whatsapp.net^
 ||crashlytics.com^
 ||crashlyticsreports-pa.googleapis.com^
@@ -4794,6 +4795,7 @@
 ||finalcut-events.apple.com^
 ||finalcutpro-events.apple.com^
 ||finderlog.volces.com^
+||fingerprint.videolan.org^
 ||fingerprintjs.com^
 ||fingerprintjs.net^
 ||fionread-ta-g7g.amazon.com^
@@ -9679,6 +9681,7 @@
 ||trac.reddit.com^
 ||trac.rockstargames.com^
 ||trac.thefacebook.com^
+||trac.videolan.org^
 ||trace-h5sdk.vivo.com.cn^
 ||trace.admaster.cc^
 ||trace.nordvpn.com^
@@ -10699,6 +10702,7 @@
 ||wildmeets.com^
 ||wildspank.com^
 ||win-guardian.com^
+||win.crashes.videolan.org^
 ||winback.remerge.io^
 ||windaloop.com^
 ||windsor.logs.roku.com^

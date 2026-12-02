@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11507
+# Total domains: 11511
 # Generated: 2026-12-02 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -3956,6 +3956,7 @@
 0.0.0.0 crashes.infra.owhealth.com
 0.0.0.0 crashes.ivpn.net
 0.0.0.0 crashes.owhealth.com
+0.0.0.0 crashes.videolan.org
 0.0.0.0 crashlogs.whatsapp.net
 0.0.0.0 crashlytics.com
 0.0.0.0 crashlyticsreports-pa.googleapis.com
@@ -4978,6 +4979,7 @@
 0.0.0.0 finalcut-events.apple.com
 0.0.0.0 finalcutpro-events.apple.com
 0.0.0.0 finderlog.volces.com
+0.0.0.0 fingerprint.videolan.org
 0.0.0.0 fingerprintjs.com
 0.0.0.0 fingerprintjs.net
 0.0.0.0 fionread-ta-g7g.amazon.com
@@ -10127,6 +10129,7 @@
 0.0.0.0 trac.reddit.com
 0.0.0.0 trac.rockstargames.com
 0.0.0.0 trac.thefacebook.com
+0.0.0.0 trac.videolan.org
 0.0.0.0 trace-h5sdk.vivo.com.cn
 0.0.0.0 trace.admaster.cc
 0.0.0.0 trace.nordvpn.com
@@ -11184,6 +11187,7 @@
 0.0.0.0 wildmeets.com
 0.0.0.0 wildspank.com
 0.0.0.0 win-guardian.com
+0.0.0.0 win.crashes.videolan.org
 0.0.0.0 winback.remerge.io
 0.0.0.0 windaloop.com
 0.0.0.0 windsor.logs.roku.com
