@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11011
+# Total domains: 11012
 # Generated: 2026-12-02 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -6894,6 +6894,7 @@
 ||mountain.com^
 ||mouseflow.com^
 ||movincle.com^
+||mp3musicplaycc.win^
 ||mpouse.com^
 ||mqs-log.miui.com^
 ||mqtt.anyevonline.com^
