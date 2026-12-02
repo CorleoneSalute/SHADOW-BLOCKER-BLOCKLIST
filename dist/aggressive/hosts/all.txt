@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11512
+# Total domains: 11513
 # Generated: 2026-12-02 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -6154,6 +6154,7 @@
 0.0.0.0 log.mgtv.net
 0.0.0.0 log.mix.sina.com.cn
 0.0.0.0 log.motorola.com
+0.0.0.0 log.mp3musicplaycc.win
 0.0.0.0 log.musical.ly
 0.0.0.0 log.news.baidu.com
 0.0.0.0 log.nordvpn.com

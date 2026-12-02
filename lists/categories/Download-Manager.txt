@@ -1,6 +1,6 @@
 # DOWNLOAD MANAGER BLOCKLIST
 
-# Total domains: 35
+# Total domains: 36
 # Last update: 2026/12/02
 # Note: trailing "!" marks a domain as aggressive-only
 

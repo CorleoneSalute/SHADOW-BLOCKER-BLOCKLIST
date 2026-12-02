@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11012
+# Total domains: 11013
 # Generated: 2026-12-02 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -5875,6 +5875,7 @@ log.map.baidu.com
 log.mgtv.net
 log.mix.sina.com.cn
 log.motorola.com
+log.mp3musicplaycc.win
 log.musical.ly
 log.news.baidu.com
 log.nordvpn.com
