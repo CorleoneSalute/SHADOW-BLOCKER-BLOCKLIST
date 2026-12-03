@@ -14,6 +14,7 @@ metrics.branch.io
 impression.link
 
 # AppsFlyer
+appsflyersdk.com !
 t.appsflyer.com
 click.appsflyer.com
 impression.appsflyer.com
@@ -35,7 +36,25 @@ adrevenue.appsflyersdk.com
 experience.appsflyer.com
 adsmeasurement.com
 af-sdk.com
-reqhfg-launches.appsflyersdk.com
-reqhfg-cdn-settings.appsflyersdk.com
-qbrere.cdn-settings.appsflyersdk.com
-9m71lc.cdn-settings.appsflyersdk.com
+app.appsflyersdk.com
+ars.appsflyersdk.com
+attr.appsflyersdk.com
+cdn-settings.appsflyersdk.com
+conversions.appsflyersdk.com
+dlsdk.appsflyersdk.com
+dynamic-config-api.appsflyersdk.com
+dynamic-report-api.appsflyersdk.com
+gcd.appsflyersdk.com
+gcdsdk.appsflyersdk.com
+impression.appsflyersdk.com
+inapps.appsflyersdk.com
+launches.appsflyersdk.com
+pia.appsflyersdk.com
+privacy-sandbox.appsflyersdk.com
+skadsdk.appsflyersdk.com
+skadsdkless.appsflyersdk.com
+t.appsflyersdk.com
+track.appsflyersdk.com
+validate-and-log.appsflyersdk.com
+validate.appsflyersdk.com
+viap.appsflyersdk.com
