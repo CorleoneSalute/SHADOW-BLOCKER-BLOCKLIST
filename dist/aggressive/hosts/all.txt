@@ -1,7 +1,7 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11515
-# Generated: 2026-12-02 (UTC) - auto-generated, do not edit by hand
+# Total domains: 11516
+# Generated: 2026-12-03 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -5633,6 +5633,7 @@
 0.0.0.0 impchkdsp.com
 0.0.0.0 impression.adikteev.com
 0.0.0.0 impression.appsflyer.com
+0.0.0.0 impression.link
 0.0.0.0 impression.remerge.io
 0.0.0.0 impression.trafficguard.ai
 0.0.0.0 impressions-explorer.data.dailymotion.com

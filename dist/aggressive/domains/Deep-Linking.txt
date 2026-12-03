@@ -1,7 +1,7 @@
 # ============================================================
 # DEEP LINKING BLOCKLIST - AGGRESSIVE
-# Total domains: 27
-# Generated: 2026-12-02 (UTC) - auto-generated, do not edit by hand
+# Total domains: 28
+# Generated: 2026-12-03 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -20,6 +20,7 @@ event.appsflyer.com
 evgen.appsflyer.com
 experience.appsflyer.com
 impression.appsflyer.com
+impression.link
 impressions.appsflyer.com
 inapps.appsflyer.com
 launches.appsflyer.com
