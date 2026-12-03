@@ -35,3 +35,7 @@ adrevenue.appsflyersdk.com
 experience.appsflyer.com
 adsmeasurement.com
 af-sdk.com
+reqhfg-launches.appsflyersdk.com
+reqhfg-cdn-settings.appsflyersdk.com
+qbrere.cdn-settings.appsflyersdk.com
+9m71lc.cdn-settings.appsflyersdk.com
