@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11016
+# Total domains: 11017
 # Generated: 2026-12-03 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -9572,6 +9572,7 @@
 ||thumbs.plista.com^
 ||thumbs.revcontent.com^
 ||thumbs.zergnet.com^
+||tiktok.tps.dv.tech^
 ||tiktokpangle.us^
 ||tilanalytics.timesinternet.in^
 ||tiles.springserve.com^

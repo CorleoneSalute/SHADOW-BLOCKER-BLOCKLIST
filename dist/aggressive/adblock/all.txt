@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11516
+# Total domains: 11517
 # Generated: 2026-12-03 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -10016,6 +10016,7 @@
 ||thumbs.plista.com^
 ||thumbs.revcontent.com^
 ||thumbs.zergnet.com^
+||tiktok.tps.dv.tech^
 ||tiktokpangle.us^
 ||tilanalytics.timesinternet.in^
 ||tiles.springserve.com^

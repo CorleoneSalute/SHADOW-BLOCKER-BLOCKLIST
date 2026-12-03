@@ -1,6 +1,6 @@
 # ============================================================
 # SOCIAL MEDIA BLOCKLIST - AGGRESSIVE
-# Total domains: 829
+# Total domains: 830
 # Generated: 2026-12-03 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -724,6 +724,7 @@
 0.0.0.0 telemetry.twitter.com
 0.0.0.0 tellapart.com
 0.0.0.0 temai.snssdk.com
+0.0.0.0 tiktok.tps.dv.tech
 0.0.0.0 tjs.sjs.sinajs.cn
 0.0.0.0 tlx.rtb.linkedin.com
 0.0.0.0 tnc-boot.tiktokv.com
