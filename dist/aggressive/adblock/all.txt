@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11520
+# Total domains: 11524
 # Generated: 2026-12-03 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -42,6 +42,7 @@
 ||7345023508.fxm9485766783.com^
 ||7345023508.fxmconnect.com^
 ||8e4c275e-fc8d-fde9-9c58-37dbf0125b6c-rum.cdnvideo.ru^
+||9m71lc.cdn-settings.appsflyersdk.com^
 ||9vad.com^
 ||a-ams-new.1rx.io^
 ||a-iad3.1rx.io^
@@ -8135,6 +8136,7 @@
 ||q.clarity.ms^
 ||q.gs^
 ||q.stripe.com^
+||qbrere.cdn-settings.appsflyersdk.com^
 ||qksrv.net^
 ||qksz.net^
 ||qlik.analytics.weather.com^
@@ -8297,6 +8299,8 @@
 ||reporting.playdigo.com^
 ||reports-api.yellowblue.io^
 ||reports.tunein.com^
+||reqhfg-cdn-settings.appsflyersdk.com^
+||reqhfg-launches.appsflyersdk.com^
 ||reqstat.api.mega.co.nz^
 ||res.adx.opera.com^
 ||res1-streaming.applovin.com^

@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11020
+# Total domains: 11024
 # Generated: 2026-12-03 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -37,6 +37,7 @@
 0.0.0.0 7345023508.fxm9485766783.com
 0.0.0.0 7345023508.fxmconnect.com
 0.0.0.0 8e4c275e-fc8d-fde9-9c58-37dbf0125b6c-rum.cdnvideo.ru
+0.0.0.0 9m71lc.cdn-settings.appsflyersdk.com
 0.0.0.0 9vad.com
 0.0.0.0 a-ams-new.1rx.io
 0.0.0.0 a-iad3.1rx.io
@@ -7782,6 +7783,7 @@
 0.0.0.0 pxlme.me
 0.0.0.0 q.clarity.ms
 0.0.0.0 q.gs
+0.0.0.0 qbrere.cdn-settings.appsflyersdk.com
 0.0.0.0 qksrv.net
 0.0.0.0 qksz.net
 0.0.0.0 qlik.analytics.weather.com
@@ -7919,6 +7921,8 @@
 0.0.0.0 reporting.playdigo.com
 0.0.0.0 reports-api.yellowblue.io
 0.0.0.0 reports.tunein.com
+0.0.0.0 reqhfg-cdn-settings.appsflyersdk.com
+0.0.0.0 reqhfg-launches.appsflyersdk.com
 0.0.0.0 reqstat.api.mega.co.nz
 0.0.0.0 res.adx.opera.com
 0.0.0.0 res1-streaming.applovin.com

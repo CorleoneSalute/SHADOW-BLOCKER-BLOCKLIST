@@ -1,11 +1,12 @@
 # ============================================================
 # DEEP LINKING BLOCKLIST - AGGRESSIVE
-# Total domains: 28
+# Total domains: 32
 # Generated: 2026-12-03 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
 0.0.0.0 1ckpad.adrevenue.appsflyersdk.com
+0.0.0.0 9m71lc.cdn-settings.appsflyersdk.com
 0.0.0.0 adrevenue.appsflyersdk.com
 0.0.0.0 adsmeasurement.com
 0.0.0.0 af-sdk.com
@@ -27,6 +28,9 @@
 0.0.0.0 metrics.branch.io
 0.0.0.0 origin-analytics.branch.io
 0.0.0.0 pixel.branch.io
+0.0.0.0 qbrere.cdn-settings.appsflyersdk.com
+0.0.0.0 reqhfg-cdn-settings.appsflyersdk.com
+0.0.0.0 reqhfg-launches.appsflyersdk.com
 0.0.0.0 skadpostbacks.appsflyer.com
 0.0.0.0 stats.appsflyer.com
 0.0.0.0 t.appsflyer.com
