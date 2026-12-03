@@ -1,6 +1,6 @@
 # Deep Linking Blocklist
 
-# Total domains: 32
+# Total domains: 51
 # Last update: 2026/12/03
 # Note: trailing "!" marks a domain as aggressive-only
 

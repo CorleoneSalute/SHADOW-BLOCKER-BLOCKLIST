@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11524
+# Total domains: 11543
 # Generated: 2026-12-03 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -42,7 +42,6 @@
 0.0.0.0 7345023508.fxm9485766783.com
 0.0.0.0 7345023508.fxmconnect.com
 0.0.0.0 8e4c275e-fc8d-fde9-9c58-37dbf0125b6c-rum.cdnvideo.ru
-0.0.0.0 9m71lc.cdn-settings.appsflyersdk.com
 0.0.0.0 9vad.com
 0.0.0.0 a-ams-new.1rx.io
 0.0.0.0 a-iad3.1rx.io
@@ -2693,6 +2692,7 @@
 0.0.0.0 app.adprofex.com
 0.0.0.0 app.analytics.coinbase.com
 0.0.0.0 app.analytics.t-mobile.com
+0.0.0.0 app.appsflyersdk.com
 0.0.0.0 app.bugsplat.com
 0.0.0.0 app.clicksfly.com
 0.0.0.0 app.coinis.com
@@ -2752,6 +2752,7 @@
 0.0.0.0 appservice-analytics-prod.ethos11-prod-or1.ethos.adobe.net
 0.0.0.0 appsflyer-events.vimeo.com
 0.0.0.0 appsflyer.flo.health
+0.0.0.0 appsflyersdk.com
 0.0.0.0 appsignal-endpoint.net
 0.0.0.0 appsignal.com
 0.0.0.0 appstat.stat.mi.com
@@ -2767,6 +2768,7 @@
 0.0.0.0 arcade-analytics.apple.com
 0.0.0.0 argenteutilities.com
 0.0.0.0 array-bid.applovin.com
+0.0.0.0 ars.appsflyersdk.com
 0.0.0.0 artaunt.com
 0.0.0.0 artilleryads.com
 0.0.0.0 as.telemetry.h5.wildrift.leagueoflegends.com
@@ -2850,6 +2852,7 @@
 0.0.0.0 atominik.com
 0.0.0.0 ats.eccmp.com
 0.0.0.0 attr.appsflyer.com
+0.0.0.0 attr.appsflyersdk.com
 0.0.0.0 attribution.adikteev.com
 0.0.0.0 attribution.branch.io
 0.0.0.0 attribution.remerge.io
@@ -3303,6 +3306,7 @@
 0.0.0.0 cdn-origin-error-logging.bunny.net
 0.0.0.0 cdn-origin-logging.bunny.net
 0.0.0.0 cdn-sa.pagesense.io
+0.0.0.0 cdn-settings.appsflyersdk.com
 0.0.0.0 cdn-sg.pagesense.io
 0.0.0.0 cdn-spotify-experiments.conductrics.com
 0.0.0.0 cdn-telemetry.netflix.com
@@ -3879,6 +3883,7 @@
 0.0.0.0 conversion.remerge.io
 0.0.0.0 conversion.zetaglobal.com
 0.0.0.0 conversions.appsflyer.com
+0.0.0.0 conversions.appsflyersdk.com
 0.0.0.0 convertexperiments.com
 0.0.0.0 conveump.taboola.com
 0.0.0.0 convhkmp.taboola.com
@@ -4336,6 +4341,7 @@
 0.0.0.0 dls-ddc.dqa.samsung.com
 0.0.0.0 dls-udc.dqa.samsung.com
 0.0.0.0 dls.di.runestone.samsung.com
+0.0.0.0 dlsdk.appsflyersdk.com
 0.0.0.0 dm-event.net
 0.0.0.0 dm.bytedance.com
 0.0.0.0 dm.bytedance.net
@@ -4466,6 +4472,8 @@
 0.0.0.0 dxi.decibelinsight.net
 0.0.0.0 dyinglinks.com
 0.0.0.0 dynadmic.com
+0.0.0.0 dynamic-config-api.appsflyersdk.com
+0.0.0.0 dynamic-report-api.appsflyersdk.com
 0.0.0.0 dynamic.3lift.com
 0.0.0.0 dynamic.adikteev.com
 0.0.0.0 dynamic.criteo.com
@@ -5159,6 +5167,8 @@
 0.0.0.0 gb-rdx2-lgtvsdp-com.aws-prd.net
 0.0.0.0 gb.info.lgsmartad.com
 0.0.0.0 gbidnep.admaster.cc
+0.0.0.0 gcd.appsflyersdk.com
+0.0.0.0 gcdsdk.appsflyersdk.com
 0.0.0.0 gdanstum.net
 0.0.0.0 gdown.baidu.com
 0.0.0.0 gecko-pangle-sg.byteoversea.com
@@ -5634,6 +5644,7 @@
 0.0.0.0 impchkdsp.com
 0.0.0.0 impression.adikteev.com
 0.0.0.0 impression.appsflyer.com
+0.0.0.0 impression.appsflyersdk.com
 0.0.0.0 impression.link
 0.0.0.0 impression.remerge.io
 0.0.0.0 impression.trafficguard.ai
@@ -5689,6 +5700,7 @@
 0.0.0.0 in.telemetry.zoomconnector.com
 0.0.0.0 inad.trafficguard.ai
 0.0.0.0 inapps.appsflyer.com
+0.0.0.0 inapps.appsflyersdk.com
 0.0.0.0 inboxdollars.com
 0.0.0.0 inboxpounds.co.uk
 0.0.0.0 incoming.telemetry.mozilla.org
@@ -5962,6 +5974,7 @@
 0.0.0.0 lasthashsol.com
 0.0.0.0 launch.apple.com
 0.0.0.0 launches.appsflyer.com
+0.0.0.0 launches.appsflyersdk.com
 0.0.0.0 lavasoft.com
 0.0.0.0 lax1-ib.adnxs-simple.com
 0.0.0.0 lax1-ib.adnxs.com
@@ -7805,6 +7818,7 @@
 0.0.0.0 pi.ias.xiaomi.com
 0.0.0.0 pi.reddit.com
 0.0.0.0 pi.subsplash.com
+0.0.0.0 pia.appsflyersdk.com
 0.0.0.0 piano.io
 0.0.0.0 pico.logs.roku.com
 0.0.0.0 picocurl.com
@@ -8028,6 +8042,7 @@
 0.0.0.0 preview.crm.sms.miui.com
 0.0.0.0 preview.e-planning.net
 0.0.0.0 primis.tech
+0.0.0.0 privacy-sandbox.appsflyersdk.com
 0.0.0.0 privacyreviver.com
 0.0.0.0 private.dianomi.com
 0.0.0.0 prlfee.com
@@ -8136,7 +8151,6 @@
 0.0.0.0 q.clarity.ms
 0.0.0.0 q.gs
 0.0.0.0 q.stripe.com
-0.0.0.0 qbrere.cdn-settings.appsflyersdk.com
 0.0.0.0 qksrv.net
 0.0.0.0 qksz.net
 0.0.0.0 qlik.analytics.weather.com
@@ -8299,8 +8313,6 @@
 0.0.0.0 reporting.playdigo.com
 0.0.0.0 reports-api.yellowblue.io
 0.0.0.0 reports.tunein.com
-0.0.0.0 reqhfg-cdn-settings.appsflyersdk.com
-0.0.0.0 reqhfg-launches.appsflyersdk.com
 0.0.0.0 reqstat.api.mega.co.nz
 0.0.0.0 res.adx.opera.com
 0.0.0.0 res1-streaming.applovin.com
@@ -9103,6 +9115,8 @@
 0.0.0.0 sjs.bizographics.com
 0.0.0.0 skadnetwork.iad-apple.com.akadns.net
 0.0.0.0 skadpostbacks.appsflyer.com
+0.0.0.0 skadsdk.appsflyersdk.com
+0.0.0.0 skadsdkless.appsflyersdk.com
 0.0.0.0 skamaker.com
 0.0.0.0 skamason.com
 0.0.0.0 skyads.com.vn
@@ -9660,6 +9674,7 @@
 0.0.0.0 t.adx.opera.com
 0.0.0.0 t.applovin.com
 0.0.0.0 t.appsflyer.com
+0.0.0.0 t.appsflyersdk.com
 0.0.0.0 t.cfjump.com
 0.0.0.0 t.clarity.ms
 0.0.0.0 t.collect.sutterhealth.org
@@ -10179,6 +10194,7 @@
 0.0.0.0 track.aniview.com
 0.0.0.0 track.anzu.io
 0.0.0.0 track.appsflyer.com
+0.0.0.0 track.appsflyersdk.com
 0.0.0.0 track.bagelcode.com
 0.0.0.0 track.baseball.cbssports.com
 0.0.0.0 track.basketball.cbssports.com
@@ -10945,6 +10961,8 @@
 0.0.0.0 vaali-mcs.byteoversea.com
 0.0.0.0 vad-bid.adsrvr.org
 0.0.0.0 vae-bid.adsrvr.org
+0.0.0.0 validate-and-log.appsflyersdk.com
+0.0.0.0 validate.appsflyersdk.com
 0.0.0.0 vam-bid.adsrvr.org
 0.0.0.0 various.com
 0.0.0.0 variousinc.com
@@ -10984,6 +11002,7 @@
 0.0.0.0 vi.lijit.com
 0.0.0.0 viahold.com
 0.0.0.0 viantinc.com
+0.0.0.0 viap.appsflyersdk.com
 0.0.0.0 victoria.logs.roku.com
 0.0.0.0 victoriametrics-europe-west1.f.pci.ravelin.com
 0.0.0.0 victoriametrics-europe-west1.live.pci.ravelin.com

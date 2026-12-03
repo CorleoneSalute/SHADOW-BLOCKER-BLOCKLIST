@@ -1,39 +1,57 @@
 # ============================================================
 # DEEP LINKING BLOCKLIST - BASIC
-# Total domains: 32
+# Total domains: 50
 # Generated: 2026-12-03 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
 0.0.0.0 1ckpad.adrevenue.appsflyersdk.com
-0.0.0.0 9m71lc.cdn-settings.appsflyersdk.com
 0.0.0.0 adrevenue.appsflyersdk.com
 0.0.0.0 adsmeasurement.com
 0.0.0.0 af-sdk.com
 0.0.0.0 analytics.appsflyer.com
 0.0.0.0 analytics.branch.io
+0.0.0.0 app.appsflyersdk.com
+0.0.0.0 ars.appsflyersdk.com
 0.0.0.0 attr.appsflyer.com
+0.0.0.0 attr.appsflyersdk.com
 0.0.0.0 attribution.branch.io
+0.0.0.0 cdn-settings.appsflyersdk.com
 0.0.0.0 click.appsflyer.com
 0.0.0.0 conversion.appsflyer.com
 0.0.0.0 conversions.appsflyer.com
+0.0.0.0 conversions.appsflyersdk.com
+0.0.0.0 dlsdk.appsflyersdk.com
+0.0.0.0 dynamic-config-api.appsflyersdk.com
+0.0.0.0 dynamic-report-api.appsflyersdk.com
 0.0.0.0 event.appsflyer.com
 0.0.0.0 evgen.appsflyer.com
 0.0.0.0 experience.appsflyer.com
+0.0.0.0 gcd.appsflyersdk.com
+0.0.0.0 gcdsdk.appsflyersdk.com
 0.0.0.0 impression.appsflyer.com
+0.0.0.0 impression.appsflyersdk.com
 0.0.0.0 impression.link
 0.0.0.0 impressions.appsflyer.com
 0.0.0.0 inapps.appsflyer.com
+0.0.0.0 inapps.appsflyersdk.com
 0.0.0.0 launches.appsflyer.com
+0.0.0.0 launches.appsflyersdk.com
 0.0.0.0 metrics.branch.io
 0.0.0.0 origin-analytics.branch.io
+0.0.0.0 pia.appsflyersdk.com
 0.0.0.0 pixel.branch.io
-0.0.0.0 qbrere.cdn-settings.appsflyersdk.com
-0.0.0.0 reqhfg-cdn-settings.appsflyersdk.com
-0.0.0.0 reqhfg-launches.appsflyersdk.com
+0.0.0.0 privacy-sandbox.appsflyersdk.com
 0.0.0.0 skadpostbacks.appsflyer.com
+0.0.0.0 skadsdk.appsflyersdk.com
+0.0.0.0 skadsdkless.appsflyersdk.com
 0.0.0.0 stats.appsflyer.com
 0.0.0.0 t.appsflyer.com
+0.0.0.0 t.appsflyersdk.com
 0.0.0.0 track.appsflyer.com
+0.0.0.0 track.appsflyersdk.com
 0.0.0.0 track.branch.io
 0.0.0.0 tracking.appsflyer.com
+0.0.0.0 validate-and-log.appsflyersdk.com
+0.0.0.0 validate.appsflyersdk.com
+0.0.0.0 viap.appsflyersdk.com

@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11524
+# Total domains: 11543
 # Generated: 2026-12-03 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -42,7 +42,6 @@
 ||7345023508.fxm9485766783.com^
 ||7345023508.fxmconnect.com^
 ||8e4c275e-fc8d-fde9-9c58-37dbf0125b6c-rum.cdnvideo.ru^
-||9m71lc.cdn-settings.appsflyersdk.com^
 ||9vad.com^
 ||a-ams-new.1rx.io^
 ||a-iad3.1rx.io^
@@ -2693,6 +2692,7 @@
 ||app.adprofex.com^
 ||app.analytics.coinbase.com^
 ||app.analytics.t-mobile.com^
+||app.appsflyersdk.com^
 ||app.bugsplat.com^
 ||app.clicksfly.com^
 ||app.coinis.com^
@@ -2752,6 +2752,7 @@
 ||appservice-analytics-prod.ethos11-prod-or1.ethos.adobe.net^
 ||appsflyer-events.vimeo.com^
 ||appsflyer.flo.health^
+||appsflyersdk.com^
 ||appsignal-endpoint.net^
 ||appsignal.com^
 ||appstat.stat.mi.com^
@@ -2767,6 +2768,7 @@
 ||arcade-analytics.apple.com^
 ||argenteutilities.com^
 ||array-bid.applovin.com^
+||ars.appsflyersdk.com^
 ||artaunt.com^
 ||artilleryads.com^
 ||as.telemetry.h5.wildrift.leagueoflegends.com^
@@ -2850,6 +2852,7 @@
 ||atominik.com^
 ||ats.eccmp.com^
 ||attr.appsflyer.com^
+||attr.appsflyersdk.com^
 ||attribution.adikteev.com^
 ||attribution.branch.io^
 ||attribution.remerge.io^
@@ -3303,6 +3306,7 @@
 ||cdn-origin-error-logging.bunny.net^
 ||cdn-origin-logging.bunny.net^
 ||cdn-sa.pagesense.io^
+||cdn-settings.appsflyersdk.com^
 ||cdn-sg.pagesense.io^
 ||cdn-spotify-experiments.conductrics.com^
 ||cdn-telemetry.netflix.com^
@@ -3879,6 +3883,7 @@
 ||conversion.remerge.io^
 ||conversion.zetaglobal.com^
 ||conversions.appsflyer.com^
+||conversions.appsflyersdk.com^
 ||convertexperiments.com^
 ||conveump.taboola.com^
 ||convhkmp.taboola.com^
@@ -4336,6 +4341,7 @@
 ||dls-ddc.dqa.samsung.com^
 ||dls-udc.dqa.samsung.com^
 ||dls.di.runestone.samsung.com^
+||dlsdk.appsflyersdk.com^
 ||dm-event.net^
 ||dm.bytedance.com^
 ||dm.bytedance.net^
@@ -4466,6 +4472,8 @@
 ||dxi.decibelinsight.net^
 ||dyinglinks.com^
 ||dynadmic.com^
+||dynamic-config-api.appsflyersdk.com^
+||dynamic-report-api.appsflyersdk.com^
 ||dynamic.3lift.com^
 ||dynamic.adikteev.com^
 ||dynamic.criteo.com^
@@ -5159,6 +5167,8 @@
 ||gb-rdx2-lgtvsdp-com.aws-prd.net^
 ||gb.info.lgsmartad.com^
 ||gbidnep.admaster.cc^
+||gcd.appsflyersdk.com^
+||gcdsdk.appsflyersdk.com^
 ||gdanstum.net^
 ||gdown.baidu.com^
 ||gecko-pangle-sg.byteoversea.com^
@@ -5634,6 +5644,7 @@
 ||impchkdsp.com^
 ||impression.adikteev.com^
 ||impression.appsflyer.com^
+||impression.appsflyersdk.com^
 ||impression.link^
 ||impression.remerge.io^
 ||impression.trafficguard.ai^
@@ -5689,6 +5700,7 @@
 ||in.telemetry.zoomconnector.com^
 ||inad.trafficguard.ai^
 ||inapps.appsflyer.com^
+||inapps.appsflyersdk.com^
 ||inboxdollars.com^
 ||inboxpounds.co.uk^
 ||incoming.telemetry.mozilla.org^
@@ -5962,6 +5974,7 @@
 ||lasthashsol.com^
 ||launch.apple.com^
 ||launches.appsflyer.com^
+||launches.appsflyersdk.com^
 ||lavasoft.com^
 ||lax1-ib.adnxs-simple.com^
 ||lax1-ib.adnxs.com^
@@ -7805,6 +7818,7 @@
 ||pi.ias.xiaomi.com^
 ||pi.reddit.com^
 ||pi.subsplash.com^
+||pia.appsflyersdk.com^
 ||piano.io^
 ||pico.logs.roku.com^
 ||picocurl.com^
@@ -8028,6 +8042,7 @@
 ||preview.crm.sms.miui.com^
 ||preview.e-planning.net^
 ||primis.tech^
+||privacy-sandbox.appsflyersdk.com^
 ||privacyreviver.com^
 ||private.dianomi.com^
 ||prlfee.com^
@@ -8136,7 +8151,6 @@
 ||q.clarity.ms^
 ||q.gs^
 ||q.stripe.com^
-||qbrere.cdn-settings.appsflyersdk.com^
 ||qksrv.net^
 ||qksz.net^
 ||qlik.analytics.weather.com^
@@ -8299,8 +8313,6 @@
 ||reporting.playdigo.com^
 ||reports-api.yellowblue.io^
 ||reports.tunein.com^
-||reqhfg-cdn-settings.appsflyersdk.com^
-||reqhfg-launches.appsflyersdk.com^
 ||reqstat.api.mega.co.nz^
 ||res.adx.opera.com^
 ||res1-streaming.applovin.com^
@@ -9103,6 +9115,8 @@
 ||sjs.bizographics.com^
 ||skadnetwork.iad-apple.com.akadns.net^
 ||skadpostbacks.appsflyer.com^
+||skadsdk.appsflyersdk.com^
+||skadsdkless.appsflyersdk.com^
 ||skamaker.com^
 ||skamason.com^
 ||skyads.com.vn^
@@ -9660,6 +9674,7 @@
 ||t.adx.opera.com^
 ||t.applovin.com^
 ||t.appsflyer.com^
+||t.appsflyersdk.com^
 ||t.cfjump.com^
 ||t.clarity.ms^
 ||t.collect.sutterhealth.org^
@@ -10179,6 +10194,7 @@
 ||track.aniview.com^
 ||track.anzu.io^
 ||track.appsflyer.com^
+||track.appsflyersdk.com^
 ||track.bagelcode.com^
 ||track.baseball.cbssports.com^
 ||track.basketball.cbssports.com^
@@ -10945,6 +10961,8 @@
 ||vaali-mcs.byteoversea.com^
 ||vad-bid.adsrvr.org^
 ||vae-bid.adsrvr.org^
+||validate-and-log.appsflyersdk.com^
+||validate.appsflyersdk.com^
 ||vam-bid.adsrvr.org^
 ||various.com^
 ||variousinc.com^
@@ -10984,6 +11002,7 @@
 ||vi.lijit.com^
 ||viahold.com^
 ||viantinc.com^
+||viap.appsflyersdk.com^
 ||victoria.logs.roku.com^
 ||victoriametrics-europe-west1.f.pci.ravelin.com^
 ||victoriametrics-europe-west1.live.pci.ravelin.com^
