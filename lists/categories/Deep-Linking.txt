@@ -11,6 +11,7 @@ attribution.branch.io
 track.branch.io
 pixel.branch.io
 metrics.branch.io
+impression.link
 
 # AppsFlyer
 t.appsflyer.com
