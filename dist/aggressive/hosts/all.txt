@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11517
+# Total domains: 11520
 # Generated: 2026-12-03 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -7182,6 +7182,7 @@
 0.0.0.0 mountain.com
 0.0.0.0 mouseflow.com
 0.0.0.0 movincle.com
+0.0.0.0 mp3bars.com
 0.0.0.0 mp3musicplaycc.win
 0.0.0.0 mpouse.com
 0.0.0.0 mqs-log.miui.com
@@ -11488,6 +11489,8 @@
 0.0.0.0 zcamera.lzt.goforandroid.com
 0.0.0.0 zee.gl
 0.0.0.0 zeep.ly
+0.0.0.0 zefr.com
+0.0.0.0 zefrdata.com
 0.0.0.0 zemanta.com
 0.0.0.0 zemanta.outbrain.com
 0.0.0.0 zemomedia.com

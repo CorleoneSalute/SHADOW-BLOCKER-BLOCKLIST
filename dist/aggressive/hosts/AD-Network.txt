@@ -1,6 +1,6 @@
 # ============================================================
 # AD NETWORK BLOCKLIST - AGGRESSIVE
-# Total domains: 2561
+# Total domains: 2564
 # Generated: 2026-12-03 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1557,6 +1557,7 @@
 0.0.0.0 momentscience.com
 0.0.0.0 motornk.com
 0.0.0.0 mountain.com
+0.0.0.0 mp3bars.com
 0.0.0.0 ms.applovin.com
 0.0.0.0 ms4.applovin.com
 0.0.0.0 msgdc.admaster.cc
@@ -2559,6 +2560,8 @@
 0.0.0.0 youappi.com
 0.0.0.0 yoyi.com.cn
 0.0.0.0 yuppieads.com
+0.0.0.0 zefr.com
+0.0.0.0 zefrdata.com
 0.0.0.0 zemanta.com
 0.0.0.0 zemanta.outbrain.com
 0.0.0.0 zergnet.com

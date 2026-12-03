@@ -1,6 +1,6 @@
 # ============================================================
 # AD NETWORK BLOCKLIST - BASIC
-# Total domains: 2551
+# Total domains: 2554
 # Generated: 2026-12-03 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1551,6 +1551,7 @@
 ||momentscience.com^
 ||motornk.com^
 ||mountain.com^
+||mp3bars.com^
 ||ms.applovin.com^
 ||ms4.applovin.com^
 ||msgdc.admaster.cc^
@@ -2549,6 +2550,8 @@
 ||youappi.com^
 ||yoyi.com.cn^
 ||yuppieads.com^
+||zefr.com^
+||zefrdata.com^
 ||zemanta.com^
 ||zemanta.outbrain.com^
 ||zergnet.com^

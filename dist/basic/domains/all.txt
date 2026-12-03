@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11017
+# Total domains: 11020
 # Generated: 2026-12-03 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -6897,6 +6897,7 @@ motriael.com
 mountain.com
 mouseflow.com
 movincle.com
+mp3bars.com
 mp3musicplaycc.win
 mpouse.com
 mqs-log.miui.com
@@ -10991,6 +10992,8 @@ zasc-stsdk.vivoglobal.com
 zcamera.lzt.goforandroid.com
 zee.gl
 zeep.ly
+zefr.com
+zefrdata.com
 zemanta.com
 zemanta.outbrain.com
 zemomedia.com
