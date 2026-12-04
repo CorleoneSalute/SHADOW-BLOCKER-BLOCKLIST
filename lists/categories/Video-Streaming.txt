@@ -569,6 +569,10 @@ logs.freeview.fntvchannel.com
 fs-logging.recommend.fod.fujitv.co.jp !
 logging.recommend.fod.fujitv.co.jp !
 
+# Sweet-drama
+
+log.sweet-drama.com
+
 # ============================================================
 # SPORT STREAMING
 # ============================================================
