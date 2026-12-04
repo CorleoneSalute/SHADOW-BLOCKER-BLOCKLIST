@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11551
+# Total domains: 11553
 # Generated: 2026-12-04 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -5124,6 +5124,7 @@
 ||frontier4-pp-lq.amemv.com^
 ||frontier4-pp.amemv.com^
 ||frtyb.com^
+||fs-logging.recommend.fod.fujitv.co.jp^
 ||ft-sentry-a.hetangsmart.com^
 ||ft-sentry-i.hetangsmart.com^
 ||ft-sentry.hetangsmart.com^
@@ -6345,6 +6346,7 @@
 ||logging.livescorebet.com^
 ||logging.netflix.com^
 ||logging.rarible.com^
+||logging.recommend.fod.fujitv.co.jp^
 ||logging.reddit.com^
 ||logging.virginbet.com^
 ||logicpro-events.apple.com^

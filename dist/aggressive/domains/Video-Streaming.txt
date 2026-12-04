@@ -1,6 +1,6 @@
 # ============================================================
 # VIDEO STREAMING BLOCKLIST - AGGRESSIVE
-# Total domains: 505
+# Total domains: 507
 # Generated: 2026-12-04 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -237,6 +237,7 @@ experiments.hulu.com
 experiments.netflix.com
 fluid-player-analytics.sky.it
 fp-analytics.hotstar.com
+fs-logging.recommend.fod.fujitv.co.jp
 gallery-metrics.api.brightcove.com
 games.analytics.netflix.net
 geo.justwatch.com
@@ -286,6 +287,7 @@ log.usrdata.uums.cibn.cc
 logger.stardrama.tv
 logging.bamgrid.com
 logging.netflix.com
+logging.recommend.fod.fujitv.co.jp
 logs.freeview.fntvchannel.com
 logs.hulu.com
 logs.netflix.com
