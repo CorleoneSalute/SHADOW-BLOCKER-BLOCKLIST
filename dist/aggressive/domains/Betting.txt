@@ -1,6 +1,6 @@
 # ============================================================
 # BETTING BLOCKLIST - AGGRESSIVE
-# Total domains: 324
+# Total domains: 325
 # Generated: 2026-12-04 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -278,6 +278,7 @@ track.maxbet.ro
 track.mayhem.cbssports.com
 track.plotx.io
 track.poker.zynga.com
+track.sunbet.it
 track.vbet.com
 track.victorybet.ro
 track.vip.5bet.com

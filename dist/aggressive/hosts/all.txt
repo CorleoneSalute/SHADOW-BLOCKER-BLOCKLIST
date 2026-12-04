@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11554
+# Total domains: 11555
 # Generated: 2026-12-04 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -10334,6 +10334,7 @@
 0.0.0.0 track.start.io
 0.0.0.0 track.stories.moovit.com
 0.0.0.0 track.stubhub.com
+0.0.0.0 track.sunbet.it
 0.0.0.0 track.te.eu.panasonic.com
 0.0.0.0 track.tiara.daum.net
 0.0.0.0 track.tidio.com

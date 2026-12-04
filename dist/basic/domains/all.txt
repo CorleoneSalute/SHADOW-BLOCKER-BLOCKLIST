@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11051
+# Total domains: 11052
 # Generated: 2026-12-04 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -9883,6 +9883,7 @@ track.sr.roku.com
 track.start.io
 track.stories.moovit.com
 track.stubhub.com
+track.sunbet.it
 track.te.eu.panasonic.com
 track.tiara.daum.net
 track.tidio.com
