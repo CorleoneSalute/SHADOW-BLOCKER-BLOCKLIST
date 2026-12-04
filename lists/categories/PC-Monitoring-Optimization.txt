@@ -7,8 +7,11 @@
 # SCAREWARE / PUP / MALWARE
 
 #### IOLO / RealDefense — System Mechanic, MyCleanPC, SUPERAntiSpyware, STOPzilla… (26 domain)
+
 # Deceptive billing / Dark pattern PUP · Pasadena CA · All this companys owned by IOLO LLC.
-"# ⚠️ Verification Note: System Mechanic has been a legitimate PC optimizer since 1998 — not scareware. However, during the RealDefense period (2021+), hundreds of BBB complaints documented deceptive billing practices including adding monthly charges without user knowledge, re-billing after cancellation, and pressure for remote access. Privacy policy permits data sharing with third parties. Affiliated brands like MyCleanPC, myhackedemail.com are more aggressive."
+
+# ⚠️ Verification Note: System Mechanic has been a legitimate PC optimizer since 1998 — not scareware. However, during the RealDefense period (2021+), hundreds of BBB complaints documented deceptive billing practices including adding monthly charges without user knowledge, re-billing after cancellation, and pressure for remote access. Privacy policy permits data sharing with third parties. Affiliated brands like MyCleanPC, myhackedemail.com are more aggressive.
+
 iolo.com
 system-mechanic.com
 cdn.iolo.com
@@ -275,7 +278,9 @@ ioptimizer.com
 support.driveragent.com
 
 #### Mac — Kromtech / MacKeeper / Clario (9 domain)
+
 # ⚠️ Historical scareware (Zeobit 2010–2013, Kromtech 2013–2019) → 2019+ Clario reform
+
 Verification Note: During Zeobit/Kromtech era, AV-Comparatives detected "serious issues" on clean Mac (Brian Krebs called it scareware), 2014 class action ($2M settlement), 2015 data breach affecting 13M users. Clario (2019+) underwent radical reform: AV-TEST 18/18 perfect score (2025), Apple notarization, ISO 27001. Legacy Kromtech infrastructure domains should be blocked.
 kromtech.com
 pckeeper.com
@@ -319,7 +324,50 @@ sweeps5164.yourmonday97.live
 pcv.com
 pcvark.com
 
-### C2 MALWARE DOMAINS — BLOCK NOW
+# 260 ludashi ⚠️ malware/adware/phishing
+
+ludashi.com
+ludashi.cn
+ludashisafe.com
+monidashi.com.cn
+superlitetech.com
+dualspace.com
+superlitetech.com
+taojike.cn
+whaleclean.cn
+dllfix.cn
+pccleaner.cn
+easyclean.fun
+apkevery.com
+tjxra.com
+mcsafebox.com
+diskclean.cn
+whalecpan.cn
+bluewhalechat.com
+birdpaper.cn
+whaleprotect.cn
+whalememory.cn
+uyoungdiy.com
+tjshanhu.cn
+yintuprint.com
+didapaper.com
+shanhutech.cn
+tianjinshanhu.com
+winoptimize.cn
+pcjiami.cn
+ycerac.com
+birdpaper.com.cn
+whaleclean.cn
+tangyuan-ai.cn
+heheshield.com
+tjsptech.com
+joyfartech.com
+fileshider.com
+tjfytech.com
+22bao.com
+
+### C2 MALWARE DOMAINS
+
 # ⚠️ CPUID supply chain attack (April 9–10, 2026) C2 domains.
 
 #### CPUID Supply Chain C2
@@ -329,6 +377,7 @@ welcome.supp0v3.com
 nof1.ai.supp0v3.com
 
 # LEGITIMATE SOFTWARES
+
 # Core software functionality preserved. Only data collection subdomains are blocked.
 
 #### IOBit
