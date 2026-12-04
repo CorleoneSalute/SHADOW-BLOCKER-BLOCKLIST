@@ -1,6 +1,6 @@
 # ============================================================
 # VIDEO STREAMING BLOCKLIST - BASIC
-# Total domains: 459
+# Total domains: 460
 # Generated: 2026-12-04 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -261,6 +261,7 @@ live-streaming-metrics.amazon.com
 livestats.kaltura.com
 log.chinesedrama.com
 log.mgtv.net
+log.sweet-drama.com
 log.tving.com
 log.usrdata.uums.cibn.cc
 logger.stardrama.tv

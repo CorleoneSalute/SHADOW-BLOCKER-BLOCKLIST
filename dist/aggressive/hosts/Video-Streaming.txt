@@ -1,6 +1,6 @@
 # ============================================================
 # VIDEO STREAMING BLOCKLIST - AGGRESSIVE
-# Total domains: 507
+# Total domains: 508
 # Generated: 2026-12-04 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -282,6 +282,7 @@
 0.0.0.0 livestats.kaltura.com
 0.0.0.0 log.chinesedrama.com
 0.0.0.0 log.mgtv.net
+0.0.0.0 log.sweet-drama.com
 0.0.0.0 log.tving.com
 0.0.0.0 log.usrdata.uums.cibn.cc
 0.0.0.0 logger.stardrama.tv

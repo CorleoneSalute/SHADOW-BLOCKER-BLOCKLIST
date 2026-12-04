@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11553
+# Total domains: 11554
 # Generated: 2026-12-04 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -6214,6 +6214,7 @@
 0.0.0.0 log.stubhub.com
 0.0.0.0 log.su.baidu.com
 0.0.0.0 log.svc.screencastify.com
+0.0.0.0 log.sweet-drama.com
 0.0.0.0 log.thumbnails.opera.com
 0.0.0.0 log.tiktokv.com
 0.0.0.0 log.tiktokv.us
