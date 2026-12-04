@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11544
+# Total domains: 11546
 # Generated: 2026-12-04 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -250,6 +250,7 @@
 0.0.0.0 ad-zone.net
 0.0.0.0 ad.9tv.co.il
 0.0.0.0 ad.acast.com
+0.0.0.0 ad.adbkm.com
 0.0.0.0 ad.adition.com
 0.0.0.0 ad.admitad.com
 0.0.0.0 ad.adpump.com
@@ -5049,6 +5050,7 @@
 0.0.0.0 fp-pl.ggpoker.com
 0.0.0.0 fp-ua.ggpoker.com
 0.0.0.0 fp-ua1.ggpoker.com
+0.0.0.0 fp.adbkm.com
 0.0.0.0 fp.adultfriendfinder.com
 0.0.0.0 fp.audius.co
 0.0.0.0 fp.bankrolla.com

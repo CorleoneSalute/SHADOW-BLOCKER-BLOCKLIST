@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11043
+# Total domains: 11045
 # Generated: 2026-12-04 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -230,6 +230,7 @@
 0.0.0.0 ad-works.fr
 0.0.0.0 ad-zone.net
 0.0.0.0 ad.9tv.co.il
+0.0.0.0 ad.adbkm.com
 0.0.0.0 ad.adition.com
 0.0.0.0 ad.admitad.com
 0.0.0.0 ad.adpump.com
@@ -4861,6 +4862,7 @@
 0.0.0.0 fp-pl.ggpoker.com
 0.0.0.0 fp-ua.ggpoker.com
 0.0.0.0 fp-ua1.ggpoker.com
+0.0.0.0 fp.adbkm.com
 0.0.0.0 fp.adultfriendfinder.com
 0.0.0.0 fp.audius.co
 0.0.0.0 fp.bankrolla.com

@@ -1,11 +1,12 @@
 # ============================================================
 # ADULT CONTENT BLOCKLIST - BASIC
-# Total domains: 128
+# Total domains: 130
 # Generated: 2026-12-04 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
 0.0.0.0 a.sankakucomplex.com
+0.0.0.0 ad.adbkm.com
 0.0.0.0 ad.javmost.com
 0.0.0.0 ad.porngo.com
 0.0.0.0 ad.stripchat.ninja
@@ -103,6 +104,7 @@
 0.0.0.0 event.watchporn.to
 0.0.0.0 events.watchporn.to
 0.0.0.0 f.sankakucomplex.com
+0.0.0.0 fp.adbkm.com
 0.0.0.0 fp.camsoda.com
 0.0.0.0 fp.gfx.streamate.com
 0.0.0.0 fp.watchporn.to

@@ -1,6 +1,6 @@
 # ============================================================
 # ADULT CONTENT BLOCKLIST - AGGRESSIVE
-# Total domains: 144
+# Total domains: 146
 # Generated: 2026-12-04 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -8,6 +8,7 @@
 ||a.nel.livejasmin.com^
 ||a.sankakucomplex.com^
 ||ab.cams.com^
+||ad.adbkm.com^
 ||ad.javmost.com^
 ||ad.porngo.com^
 ||ad.stripchat.ninja^
@@ -106,6 +107,7 @@
 ||event.watchporn.to^
 ||events.watchporn.to^
 ||f.sankakucomplex.com^
+||fp.adbkm.com^
 ||fp.camsoda.com^
 ||fp.gfx.streamate.com^
 ||fp.watchporn.to^
