@@ -3656,6 +3656,7 @@ tencentadx.com
 ads.tencent.com
 e.qq.com
 ad.qq.com
+ssp.qq.com
 
 # Deliverance ADS
 
