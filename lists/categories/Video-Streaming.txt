@@ -573,6 +573,14 @@ logging.recommend.fod.fujitv.co.jp !
 
 log.sweet-drama.com
 
+# TV 2 Danmark A/S
+
+metrics.tv2.dk
+smetrics.tv2.dk
+t.campaign.adobe.tv2.dk
+t4.campaign.adobe.tv2.dk
+ads.tv2a.dk
+
 # ============================================================
 # SPORT STREAMING
 # ============================================================
