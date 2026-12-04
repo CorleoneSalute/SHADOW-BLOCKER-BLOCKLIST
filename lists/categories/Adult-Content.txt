@@ -261,3 +261,8 @@ metrics.redgifs.com
 # Adultload
 
 analytics.adultload.ws
+
+# Adbkm (ア動ブ / adoubu)
+
+ad.adbkm.com
+fp.adbkm.com
