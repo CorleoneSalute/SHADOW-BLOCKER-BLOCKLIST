@@ -1,7 +1,7 @@
 AD NETWORK BLOCKLIST 
 
 # Total domains: 2565
-# Total platforms: 438
+# Total platforms: 442
 # Last update: 2026/12/04
 # Note: trailing "!" marks a domain as aggressive-only
 
@@ -3824,3 +3824,19 @@ mp3bars.com
 
 zefr.com
 zefrdata.com
+
+# Vuthaj Ads LLC
+
+vuthaj-ads.com
+
+# intextads.me
+
+intextads.me
+
+# imc.ad
+
+imc.ad
+
+# adfusion.pl
+
+adfusion.pl
