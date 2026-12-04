@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11057
+# Total domains: 11058
 # Generated: 2026-12-04 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -5163,6 +5163,7 @@ h5tracker6.gslb.pptv.com
 h5tracker7.gslb.pptv.com
 hads.huuuge.net
 haohuo.snssdk.com
+haostat.qihoo.com
 hardcoreadv.com
 hardcoreadvertising.com
 hb-4y7w.raps.ravm.tv

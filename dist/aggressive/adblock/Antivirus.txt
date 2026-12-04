@@ -1,6 +1,6 @@
 # ============================================================
 # ANTIVIRUS BLOCKLIST - AGGRESSIVE
-# Total domains: 83
+# Total domains: 84
 # Generated: 2026-12-04 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -40,6 +40,7 @@
 ||eventlog.norton.com^
 ||faults.norton.com^
 ||faults.symantec.com^
+||haostat.qihoo.com^
 ||hist.stats.avast.com^
 ||jubaoads.360.cn^
 ||ksn-stat.kaspersky.com^

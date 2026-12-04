@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11560
+# Total domains: 11561
 # Generated: 2026-12-04 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -5397,6 +5397,7 @@
 ||hads.huuuge.net^
 ||han.gl^
 ||haohuo.snssdk.com^
+||haostat.qihoo.com^
 ||hardcoreadv.com^
 ||hardcoreadvertising.com^
 ||hb-4y7w.raps.ravm.tv^

@@ -1,6 +1,6 @@
 # ============================================================
 # ANTIVIRUS BLOCKLIST - BASIC
-# Total domains: 78
+# Total domains: 79
 # Generated: 2026-12-04 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -38,6 +38,7 @@
 ||eventlog.avg.com^
 ||eventlog.avira.com^
 ||eventlog.norton.com^
+||haostat.qihoo.com^
 ||hist.stats.avast.com^
 ||jubaoads.360.cn^
 ||ksn-stat.kaspersky.com^
