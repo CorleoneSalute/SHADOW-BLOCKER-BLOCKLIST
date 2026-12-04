@@ -564,6 +564,11 @@ sentry-back.bolshoe.tv
 segment.fntvchannel.com
 logs.freeview.fntvchannel.com
 
+# Fuji Television Network, Inc. (フジテレビ)
+
+fs-logging.recommend.fod.fujitv.co.jp !
+logging.recommend.fod.fujitv.co.jp !
+
 # ============================================================
 # SPORT STREAMING
 # ============================================================
