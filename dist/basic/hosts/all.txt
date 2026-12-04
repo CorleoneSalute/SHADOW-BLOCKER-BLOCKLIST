@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11045
+# Total domains: 11049
 # Generated: 2026-12-04 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -408,6 +408,7 @@
 0.0.0.0 adform.com
 0.0.0.0 adform.net
 0.0.0.0 adfox.yandex.com
+0.0.0.0 adfusion.pl
 0.0.0.0 adgebra.co
 0.0.0.0 adgebra.in
 0.0.0.0 adgen-cdn.connatix.com
@@ -5371,6 +5372,7 @@
 0.0.0.0 images.zergnet.com
 0.0.0.0 imagesnep.admaster.cc
 0.0.0.0 imaginganalytics.dcca.dell.com
+0.0.0.0 imc.ad
 0.0.0.0 img-adx.op-mobile.opera.com
 0.0.0.0 img.3lift.com
 0.0.0.0 img.dt00.net
@@ -5532,6 +5534,7 @@
 0.0.0.0 interactive.remerge.io
 0.0.0.0 intercom-reporting.com
 0.0.0.0 intermedia-arts.tv
+0.0.0.0 intextads.me
 0.0.0.0 intg.snapchat.com
 0.0.0.0 intranet.c3.bigdata-l7-trackservice.eup4xvxeqr.elb.xiaomi.com
 0.0.0.0 inv-nets-us.admixer.net
@@ -10622,6 +10625,7 @@
 0.0.0.0 vt7.site
 0.0.0.0 vungle-cdn.vungle.com
 0.0.0.0 vungle.com
+0.0.0.0 vuthaj-ads.com
 0.0.0.0 vuwepseo.com
 0.0.0.0 vx.liftoff.io
 0.0.0.0 vyom.co.in

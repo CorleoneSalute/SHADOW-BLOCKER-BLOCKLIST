@@ -1,6 +1,6 @@
 # ============================================================
 # AD NETWORK BLOCKLIST - BASIC
-# Total domains: 2555
+# Total domains: 2559
 # Generated: 2026-12-04 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -133,6 +133,7 @@ adfly.vn
 adfootmedia.com
 adform.com
 adform.net
+adfusion.pl
 adgebra.co
 adgebra.in
 adglobal360.com
@@ -1363,6 +1364,7 @@ images.revcontent.com
 images.taboola.com
 images.zergnet.com
 imagesnep.admaster.cc
+imc.ad
 img.3lift.com
 img.dt00.net
 img.gsspat.jp
@@ -1412,6 +1414,7 @@ integraladscience.com
 integratedadscience.com
 intelaxa.com
 interact.taboola.com
+intextads.me
 inv-nets-us.admixer.net
 inventory-dsp.hivestack.com
 iosads24.adcolony.com
@@ -2422,6 +2425,7 @@ vpdae.com
 vt.outbrain.com
 vungle-cdn.vungle.com
 vungle.com
+vuthaj-ads.com
 vuwepseo.com
 vx.liftoff.io
 vyom.co.in

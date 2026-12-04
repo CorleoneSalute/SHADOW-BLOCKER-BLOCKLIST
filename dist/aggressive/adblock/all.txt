@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11546
+# Total domains: 11550
 # Generated: 2026-12-04 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -430,6 +430,7 @@
 ||adform.com^
 ||adform.net^
 ||adfox.yandex.com^
+||adfusion.pl^
 ||adgebra.co^
 ||adgebra.in^
 ||adgen-cdn.connatix.com^
@@ -5617,6 +5618,7 @@
 ||images.zergnet.com^
 ||imagesnep.admaster.cc^
 ||imaginganalytics.dcca.dell.com^
+||imc.ad^
 ||img-adx.op-mobile.opera.com^
 ||img.3lift.com^
 ||img.dt00.net^
@@ -5783,6 +5785,7 @@
 ||intercom-reporting.com^
 ||intermedia-arts.tv^
 ||internalcheck.apple.com^
+||intextads.me^
 ||intg.snapchat.com^
 ||intranet.c3.bigdata-l7-trackservice.eup4xvxeqr.elb.xiaomi.com^
 ||inv-nets-us.admixer.net^
@@ -11107,6 +11110,7 @@
 ||vt7.site^
 ||vungle-cdn.vungle.com^
 ||vungle.com^
+||vuthaj-ads.com^
 ||vuwepseo.com^
 ||vx.liftoff.io^
 ||vyom.co.in^

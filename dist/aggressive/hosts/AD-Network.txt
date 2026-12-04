@@ -1,6 +1,6 @@
 # ============================================================
 # AD NETWORK BLOCKLIST - AGGRESSIVE
-# Total domains: 2565
+# Total domains: 2569
 # Generated: 2026-12-04 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -133,6 +133,7 @@
 0.0.0.0 adfootmedia.com
 0.0.0.0 adform.com
 0.0.0.0 adform.net
+0.0.0.0 adfusion.pl
 0.0.0.0 adgebra.co
 0.0.0.0 adgebra.in
 0.0.0.0 adglobal360.com
@@ -1368,6 +1369,7 @@
 0.0.0.0 images.taboola.com
 0.0.0.0 images.zergnet.com
 0.0.0.0 imagesnep.admaster.cc
+0.0.0.0 imc.ad
 0.0.0.0 img.3lift.com
 0.0.0.0 img.dt00.net
 0.0.0.0 img.gsspat.jp
@@ -1418,6 +1420,7 @@
 0.0.0.0 integratedadscience.com
 0.0.0.0 intelaxa.com
 0.0.0.0 interact.taboola.com
+0.0.0.0 intextads.me
 0.0.0.0 inv-nets-us.admixer.net
 0.0.0.0 inventory-dsp.hivestack.com
 0.0.0.0 iosads24.adcolony.com
@@ -2431,6 +2434,7 @@
 0.0.0.0 vt.outbrain.com
 0.0.0.0 vungle-cdn.vungle.com
 0.0.0.0 vungle.com
+0.0.0.0 vuthaj-ads.com
 0.0.0.0 vuwepseo.com
 0.0.0.0 vx.liftoff.io
 0.0.0.0 vyom.co.in
