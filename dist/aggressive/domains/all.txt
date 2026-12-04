@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11562
+# Total domains: 11599
 # Generated: 2026-12-04 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -26,6 +26,7 @@
 1password.drift.click
 1rx.io
 1ty.me
+22bao.com
 247realmedia.com
 2ad.ir
 2o7.net
@@ -2671,6 +2672,7 @@ api3.mountain.com
 apiserv.shouji.sogou.com
 apitd.net
 apiv2.userloc.location.yahoo.com
+apkevery.com
 apkrep.ff.avast.sec.miui.com
 apmebf.com
 aporasal.net
@@ -3063,6 +3065,8 @@ bigo.sg
 bingads.com
 bingads.microsoft.com
 biosagentplus.com
+birdpaper.cn
+birdpaper.com.cn
 biscience.com
 bit-guardian.com
 bit.do
@@ -3093,6 +3097,7 @@ blueadvertising.com
 bluehost.outbrain.com
 bluenik.com
 bluesprig.com
+bluewhalechat.com
 bmw.bestipip.com
 bombora.com
 books-analytics-events.apple.com
@@ -4287,6 +4292,7 @@ dianomi.co.uk
 dianomi.com
 dianomi.de
 dianomioffers.co.uk
+didapaper.com
 digdag.brave-aafb42b.v2.analytics.mng.nintendo.net
 digdag.brave-prod.v2.analytics.mng.nintendo.net
 digdag.fuji-e98be01.v2.analytics.mng.nintendo.net
@@ -4322,6 +4328,7 @@ discoverorg.com
 discovertech-alb-100966113.us-east-1.elb.amazonaws.com
 discovery.outbrain.com
 discuss-metrics.getsol.us
+diskclean.cn
 diskreviver.com
 disney.demdex.net
 disney.mobile-log.api.bamgrid.com
@@ -4341,6 +4348,7 @@ dl.brightdata.com
 dl.dev.brightdata.com
 dl.reviversoft.com
 dl.staging.brightdata.com
+dllfix.cn
 dls-account.di.atlas.samsung.com
 dls-ddc.dqa.samsung.com
 dls-udc.dqa.samsung.com
@@ -4465,6 +4473,7 @@ dtrack.wysa.io
 dts.startappservice.com
 dtu-analytics.mobile.ig.com
 du.outbyte.com
+dualspace.com
 dub-1-apex.go.sonobi.com
 ducolomal.com
 dummy.applog.bolt.eu
@@ -4503,6 +4512,7 @@ eap-log-sg.allawnos.com
 earnapp.com
 easeware.com
 easyad.360.cn
+easyclean.fun
 eb2.3lift.com
 ebonyflirt.com
 ec-app.log.mgtv.com
@@ -4985,6 +4995,7 @@ fid.ggpoker.com
 file.anyevonline.com
 filecure.com
 files.crazyegg.com
+fileshider.com
 filesigcheck.com
 fileviewpro.com
 filipinofriendfinder.com
@@ -5427,6 +5438,7 @@ hc-tracking.huuuge.net
 heartbeat.exceptionless.io
 heatmap.com
 hedinos.com
+heheshield.com
 helium-api.chartboost.com
 helium-sdk.chartboost.com
 helium.chartboost.com
@@ -5870,6 +5882,7 @@ jetluck.top
 jewishfriendfinder.com
 jilliandescribecompany.com
 jobmarcher.com
+joyfartech.com
 jp.ad.lgsmartad.com
 jp.info.lgsmartad.com
 jp.rdx2.lgtvsdp.com
@@ -6492,6 +6505,9 @@ ltv.remerge.io
 luciq.ai
 luckyorange.com
 luckyorange.net
+ludashi.cn
+ludashi.com
+ludashisafe.com
 lum-sdk.io
 luminati-china.io
 luminati-holanetworksltd.netdna-ssl.com
@@ -6609,6 +6625,7 @@ mcs.us.tiktokv.com
 mcs16-normal-no1a.tiktokw.eu
 mcs16-normal-useastred.tiktokw.eu
 mcs16-normal-ycru.tiktok.com
+mcsafebox.com
 mcstb.anyevonline.com
 mdm-sentry-win.cz.avg.com
 mdm-sentry.cz.avg.com
@@ -7188,6 +7205,7 @@ monbk.tiktokv.com
 monetization.adikteev.com
 monetize.rollerads.com
 moneysms.co
+monidashi.com.cn
 monitor-ads.huan.tv
 monitor-stsdk.vivoglobal.com
 monitor.bob.lbry.tv
@@ -7759,6 +7777,7 @@ pc-mon-va.byteoversea.com
 pc-mon.snssdk.com
 pcad.video.baidu.com
 pcc-v1.log.mgtv.net
+pccleaner.cn
 pccleaner.site
 pccleanerpro.com
 pcdrivershq.com
@@ -7767,6 +7786,7 @@ pchealthadvisor.com
 pchelpsoft.com
 pci-victoriametrics-f.ravelin.com
 pci-victoriametrics.ravelin.com
+pcjiami.cn
 pckeeper.com
 pckqac.tech
 pcoptimizerpro.com
@@ -9080,6 +9100,7 @@ sgtm.vera.bet.br
 sgw-analytics.panasonic.com
 sh.adingo.jp
 shagaholic.com
+shanhutech.cn
 share.ntv.io
 shareasale-analytics.com
 sharethrough.com
@@ -9591,6 +9612,7 @@ sumilet.com
 summerhamster.com
 sungymobile.com
 superantispyware.com
+superlitetech.com
 supersonicads.com
 superutils.co
 supp0v3.com
@@ -9747,6 +9769,8 @@ tags.sutterhealth.org
 tags.zetaglobal.com
 taklks.com
 talkback-reports.mozilla.org
+tangyuan-ai.cn
+taojike.cn
 tapad.com
 tapeadsenjoyer.com
 tapeadvertisement.com
@@ -10053,6 +10077,7 @@ thumbs.outbrain.com
 thumbs.plista.com
 thumbs.revcontent.com
 thumbs.zergnet.com
+tianjinshanhu.com
 tiktok.tps.dv.tech
 tiktokpangle.us
 tilanalytics.timesinternet.in
@@ -10070,7 +10095,11 @@ tips.shouji.sogou.com
 tiqcdn.cn
 tiqcdn.com
 titan-ads.tv
+tjfytech.com
 tjs.sjs.sinajs.cn
+tjshanhu.cn
+tjsptech.com
+tjxra.com
 tk.amazon-adsystem.com
 tk.d.mi.com
 tk.mntn.com
@@ -10947,6 +10976,7 @@ utmtrk.vimeo.com
 utt.impactcdn.com
 uxcam.com
 uxintg-iad.apple.com
+uyoungdiy.com
 v.admaster.com.cn
 v.adsrvr.org
 v.clarity.ms
@@ -11201,6 +11231,10 @@ weighted.logs.roku.com
 welcome.supp0v3.com
 wf.taboola.com
 whale-tracker.nftgo.io
+whaleclean.cn
+whalecpan.cn
+whalememory.cn
+whaleprotect.cn
 whileem.com
 whiteops.com
 whoopsie.ubuntu.com
@@ -11242,6 +11276,7 @@ windaloop.com
 windsor.logs.roku.com
 windsplay.com
 winguardian.net
+winoptimize.cn
 winriser.com
 winspeedpro.com
 winsweeper.com
@@ -11475,6 +11510,7 @@ yamicsoft.com
 yandexmetrica.com
 yaso.su
 yceml.net
+ycerac.com
 yektanet.com
 yektanet.ir
 yellowblue.io
@@ -11485,6 +11521,7 @@ yieldlab.net
 yieldmo.com
 yingliangads.cn
 yingliangads.com
+yintuprint.com
 yiweiads.cn
 yiweiads.com
 ylcomputing.com

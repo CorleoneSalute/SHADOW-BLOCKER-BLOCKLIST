@@ -1,6 +1,6 @@
 # In-File Duplicate Domain Report
 
-Generated: 2026-12-04 19:38 UTC
+Generated: 2026-12-04 19:43 UTC
 
 Domains that appear more than once within the SAME category
 file - usually a copy-paste mistake in a large file. The build
@@ -12,7 +12,7 @@ identical (same case, same trailing "!" flag). "no" means they
 differ - worth a closer look, since a mismatched "!" flag
 changes which tier the domain ends up in.
 
-10 duplicate domain(s) found across 1 file(s):
+12 duplicate domain(s) found across 2 file(s):
 
 ## AD-Network
 
@@ -28,4 +28,11 @@ changes which tier the domain ends up in.
 | adadapted.com | 3397, 3413 | yes |
 | adxxx.com | 3796, 3816 | yes |
 | adxxx.biz | 3797, 3817 | yes |
+
+## PC-Monitoring-Optimization
+
+| Domain | Lines | Exact match |
+|---|---|---|
+| superlitetech.com | 333, 335 | yes |
+| whaleclean.cn | 337, 360 | yes |
 

@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11562
+# Total domains: 11599
 # Generated: 2026-12-04 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -26,6 +26,7 @@
 0.0.0.0 1password.drift.click
 0.0.0.0 1rx.io
 0.0.0.0 1ty.me
+0.0.0.0 22bao.com
 0.0.0.0 247realmedia.com
 0.0.0.0 2ad.ir
 0.0.0.0 2o7.net
@@ -2671,6 +2672,7 @@
 0.0.0.0 apiserv.shouji.sogou.com
 0.0.0.0 apitd.net
 0.0.0.0 apiv2.userloc.location.yahoo.com
+0.0.0.0 apkevery.com
 0.0.0.0 apkrep.ff.avast.sec.miui.com
 0.0.0.0 apmebf.com
 0.0.0.0 aporasal.net
@@ -3063,6 +3065,8 @@
 0.0.0.0 bingads.com
 0.0.0.0 bingads.microsoft.com
 0.0.0.0 biosagentplus.com
+0.0.0.0 birdpaper.cn
+0.0.0.0 birdpaper.com.cn
 0.0.0.0 biscience.com
 0.0.0.0 bit-guardian.com
 0.0.0.0 bit.do
@@ -3093,6 +3097,7 @@
 0.0.0.0 bluehost.outbrain.com
 0.0.0.0 bluenik.com
 0.0.0.0 bluesprig.com
+0.0.0.0 bluewhalechat.com
 0.0.0.0 bmw.bestipip.com
 0.0.0.0 bombora.com
 0.0.0.0 books-analytics-events.apple.com
@@ -4287,6 +4292,7 @@
 0.0.0.0 dianomi.com
 0.0.0.0 dianomi.de
 0.0.0.0 dianomioffers.co.uk
+0.0.0.0 didapaper.com
 0.0.0.0 digdag.brave-aafb42b.v2.analytics.mng.nintendo.net
 0.0.0.0 digdag.brave-prod.v2.analytics.mng.nintendo.net
 0.0.0.0 digdag.fuji-e98be01.v2.analytics.mng.nintendo.net
@@ -4322,6 +4328,7 @@
 0.0.0.0 discovertech-alb-100966113.us-east-1.elb.amazonaws.com
 0.0.0.0 discovery.outbrain.com
 0.0.0.0 discuss-metrics.getsol.us
+0.0.0.0 diskclean.cn
 0.0.0.0 diskreviver.com
 0.0.0.0 disney.demdex.net
 0.0.0.0 disney.mobile-log.api.bamgrid.com
@@ -4341,6 +4348,7 @@
 0.0.0.0 dl.dev.brightdata.com
 0.0.0.0 dl.reviversoft.com
 0.0.0.0 dl.staging.brightdata.com
+0.0.0.0 dllfix.cn
 0.0.0.0 dls-account.di.atlas.samsung.com
 0.0.0.0 dls-ddc.dqa.samsung.com
 0.0.0.0 dls-udc.dqa.samsung.com
@@ -4465,6 +4473,7 @@
 0.0.0.0 dts.startappservice.com
 0.0.0.0 dtu-analytics.mobile.ig.com
 0.0.0.0 du.outbyte.com
+0.0.0.0 dualspace.com
 0.0.0.0 dub-1-apex.go.sonobi.com
 0.0.0.0 ducolomal.com
 0.0.0.0 dummy.applog.bolt.eu
@@ -4503,6 +4512,7 @@
 0.0.0.0 earnapp.com
 0.0.0.0 easeware.com
 0.0.0.0 easyad.360.cn
+0.0.0.0 easyclean.fun
 0.0.0.0 eb2.3lift.com
 0.0.0.0 ebonyflirt.com
 0.0.0.0 ec-app.log.mgtv.com
@@ -4985,6 +4995,7 @@
 0.0.0.0 file.anyevonline.com
 0.0.0.0 filecure.com
 0.0.0.0 files.crazyegg.com
+0.0.0.0 fileshider.com
 0.0.0.0 filesigcheck.com
 0.0.0.0 fileviewpro.com
 0.0.0.0 filipinofriendfinder.com
@@ -5427,6 +5438,7 @@
 0.0.0.0 heartbeat.exceptionless.io
 0.0.0.0 heatmap.com
 0.0.0.0 hedinos.com
+0.0.0.0 heheshield.com
 0.0.0.0 helium-api.chartboost.com
 0.0.0.0 helium-sdk.chartboost.com
 0.0.0.0 helium.chartboost.com
@@ -5870,6 +5882,7 @@
 0.0.0.0 jewishfriendfinder.com
 0.0.0.0 jilliandescribecompany.com
 0.0.0.0 jobmarcher.com
+0.0.0.0 joyfartech.com
 0.0.0.0 jp.ad.lgsmartad.com
 0.0.0.0 jp.info.lgsmartad.com
 0.0.0.0 jp.rdx2.lgtvsdp.com
@@ -6492,6 +6505,9 @@
 0.0.0.0 luciq.ai
 0.0.0.0 luckyorange.com
 0.0.0.0 luckyorange.net
+0.0.0.0 ludashi.cn
+0.0.0.0 ludashi.com
+0.0.0.0 ludashisafe.com
 0.0.0.0 lum-sdk.io
 0.0.0.0 luminati-china.io
 0.0.0.0 luminati-holanetworksltd.netdna-ssl.com
@@ -6609,6 +6625,7 @@
 0.0.0.0 mcs16-normal-no1a.tiktokw.eu
 0.0.0.0 mcs16-normal-useastred.tiktokw.eu
 0.0.0.0 mcs16-normal-ycru.tiktok.com
+0.0.0.0 mcsafebox.com
 0.0.0.0 mcstb.anyevonline.com
 0.0.0.0 mdm-sentry-win.cz.avg.com
 0.0.0.0 mdm-sentry.cz.avg.com
@@ -7188,6 +7205,7 @@
 0.0.0.0 monetization.adikteev.com
 0.0.0.0 monetize.rollerads.com
 0.0.0.0 moneysms.co
+0.0.0.0 monidashi.com.cn
 0.0.0.0 monitor-ads.huan.tv
 0.0.0.0 monitor-stsdk.vivoglobal.com
 0.0.0.0 monitor.bob.lbry.tv
@@ -7759,6 +7777,7 @@
 0.0.0.0 pc-mon.snssdk.com
 0.0.0.0 pcad.video.baidu.com
 0.0.0.0 pcc-v1.log.mgtv.net
+0.0.0.0 pccleaner.cn
 0.0.0.0 pccleaner.site
 0.0.0.0 pccleanerpro.com
 0.0.0.0 pcdrivershq.com
@@ -7767,6 +7786,7 @@
 0.0.0.0 pchelpsoft.com
 0.0.0.0 pci-victoriametrics-f.ravelin.com
 0.0.0.0 pci-victoriametrics.ravelin.com
+0.0.0.0 pcjiami.cn
 0.0.0.0 pckeeper.com
 0.0.0.0 pckqac.tech
 0.0.0.0 pcoptimizerpro.com
@@ -9080,6 +9100,7 @@
 0.0.0.0 sgw-analytics.panasonic.com
 0.0.0.0 sh.adingo.jp
 0.0.0.0 shagaholic.com
+0.0.0.0 shanhutech.cn
 0.0.0.0 share.ntv.io
 0.0.0.0 shareasale-analytics.com
 0.0.0.0 sharethrough.com
@@ -9591,6 +9612,7 @@
 0.0.0.0 summerhamster.com
 0.0.0.0 sungymobile.com
 0.0.0.0 superantispyware.com
+0.0.0.0 superlitetech.com
 0.0.0.0 supersonicads.com
 0.0.0.0 superutils.co
 0.0.0.0 supp0v3.com
@@ -9747,6 +9769,8 @@
 0.0.0.0 tags.zetaglobal.com
 0.0.0.0 taklks.com
 0.0.0.0 talkback-reports.mozilla.org
+0.0.0.0 tangyuan-ai.cn
+0.0.0.0 taojike.cn
 0.0.0.0 tapad.com
 0.0.0.0 tapeadsenjoyer.com
 0.0.0.0 tapeadvertisement.com
@@ -10053,6 +10077,7 @@
 0.0.0.0 thumbs.plista.com
 0.0.0.0 thumbs.revcontent.com
 0.0.0.0 thumbs.zergnet.com
+0.0.0.0 tianjinshanhu.com
 0.0.0.0 tiktok.tps.dv.tech
 0.0.0.0 tiktokpangle.us
 0.0.0.0 tilanalytics.timesinternet.in
@@ -10070,7 +10095,11 @@
 0.0.0.0 tiqcdn.cn
 0.0.0.0 tiqcdn.com
 0.0.0.0 titan-ads.tv
+0.0.0.0 tjfytech.com
 0.0.0.0 tjs.sjs.sinajs.cn
+0.0.0.0 tjshanhu.cn
+0.0.0.0 tjsptech.com
+0.0.0.0 tjxra.com
 0.0.0.0 tk.amazon-adsystem.com
 0.0.0.0 tk.d.mi.com
 0.0.0.0 tk.mntn.com
@@ -10947,6 +10976,7 @@
 0.0.0.0 utt.impactcdn.com
 0.0.0.0 uxcam.com
 0.0.0.0 uxintg-iad.apple.com
+0.0.0.0 uyoungdiy.com
 0.0.0.0 v.admaster.com.cn
 0.0.0.0 v.adsrvr.org
 0.0.0.0 v.clarity.ms
@@ -11201,6 +11231,10 @@
 0.0.0.0 welcome.supp0v3.com
 0.0.0.0 wf.taboola.com
 0.0.0.0 whale-tracker.nftgo.io
+0.0.0.0 whaleclean.cn
+0.0.0.0 whalecpan.cn
+0.0.0.0 whalememory.cn
+0.0.0.0 whaleprotect.cn
 0.0.0.0 whileem.com
 0.0.0.0 whiteops.com
 0.0.0.0 whoopsie.ubuntu.com
@@ -11242,6 +11276,7 @@
 0.0.0.0 windsor.logs.roku.com
 0.0.0.0 windsplay.com
 0.0.0.0 winguardian.net
+0.0.0.0 winoptimize.cn
 0.0.0.0 winriser.com
 0.0.0.0 winspeedpro.com
 0.0.0.0 winsweeper.com
@@ -11475,6 +11510,7 @@
 0.0.0.0 yandexmetrica.com
 0.0.0.0 yaso.su
 0.0.0.0 yceml.net
+0.0.0.0 ycerac.com
 0.0.0.0 yektanet.com
 0.0.0.0 yektanet.ir
 0.0.0.0 yellowblue.io
@@ -11485,6 +11521,7 @@
 0.0.0.0 yieldmo.com
 0.0.0.0 yingliangads.cn
 0.0.0.0 yingliangads.com
+0.0.0.0 yintuprint.com
 0.0.0.0 yiweiads.cn
 0.0.0.0 yiweiads.com
 0.0.0.0 ylcomputing.com

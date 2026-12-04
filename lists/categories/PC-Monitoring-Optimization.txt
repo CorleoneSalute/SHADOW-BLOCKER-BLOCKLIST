@@ -1,7 +1,7 @@
 # PC MONITORING & OPTIMIZATION SOFTWARES BLOCKLIST
 
-# Total domains: 286
-# Last update: 2026/11/06
+# Total domains: 323
+# Last update: 2026/12/04
 # Note: trailing "!" marks a domain as aggressive-only
 
 # SCAREWARE / PUP / MALWARE
