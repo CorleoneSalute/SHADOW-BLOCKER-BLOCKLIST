@@ -1,6 +1,6 @@
 # ============================================================
 # ANTIVIRUS BLOCKLIST - AGGRESSIVE
-# Total domains: 84
+# Total domains: 85
 # Generated: 2026-12-04 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -47,6 +47,7 @@
 0.0.0.0 lc.stats.avast.com
 0.0.0.0 lianmeng.360.cn
 0.0.0.0 logging.ai.sst.sophosapps.com
+0.0.0.0 logs.quality.360os.com
 0.0.0.0 mdm-sentry-win.cz.avg.com
 0.0.0.0 mdm-sentry.cz.avg.com
 0.0.0.0 mdm-sentry.us.avg.com

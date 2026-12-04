@@ -1,6 +1,6 @@
 # ============================================================
 # ANTIVIRUS BLOCKLIST - BASIC
-# Total domains: 79
+# Total domains: 80
 # Generated: 2026-12-04 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -45,6 +45,7 @@
 ||lc.stats.avast.com^
 ||lianmeng.360.cn^
 ||logging.ai.sst.sophosapps.com^
+||logs.quality.360os.com^
 ||mdm-sentry-win.cz.avg.com^
 ||mdm-sentry.cz.avg.com^
 ||mdm-sentry.us.avg.com^
