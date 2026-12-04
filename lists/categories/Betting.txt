@@ -1,7 +1,7 @@
 # BETTING BLOCKLIST
 
 # Total domains: 324
-# Total platforms: 111
+# Total platforms: 112
 # Last update: 2026/11/29
 # Note: trailing "!" marks a domain as aggressive-only
 
@@ -573,3 +573,7 @@ tracker-pm2.maxbet.ro
 # Laduma Bet
 
 track.ladumabet.co.za
+
+# Sunbet SRL
+
+track.sunbet.it
