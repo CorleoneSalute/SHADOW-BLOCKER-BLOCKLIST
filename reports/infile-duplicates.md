@@ -1,6 +1,6 @@
 # In-File Duplicate Domain Report
 
-Generated: 2026-12-03 18:30 UTC
+Generated: 2026-12-04 17:53 UTC
 
 Domains that appear more than once within the SAME category
 file - usually a copy-paste mistake in a large file. The build
@@ -26,6 +26,6 @@ changes which tier the domain ends up in.
 | admaster.com.cn | 2764, 3441 | yes |
 | platc-tester.com | 3159, 3161 | yes |
 | adadapted.com | 3397, 3413 | yes |
-| adxxx.com | 3795, 3815 | yes |
-| adxxx.biz | 3796, 3816 | yes |
+| adxxx.com | 3796, 3816 | yes |
+| adxxx.biz | 3797, 3817 | yes |
 

@@ -1,7 +1,7 @@
 # ============================================================
 # AD NETWORK BLOCKLIST - BASIC
-# Total domains: 2554
-# Generated: 2026-12-03 (UTC) - auto-generated, do not edit by hand
+# Total domains: 2555
+# Generated: 2026-12-04 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -2060,6 +2060,7 @@ ssp.adtelligent.com
 ssp.bfmio.com
 ssp.fluct.jp
 ssp.nexxen.com
+ssp.qq.com
 ssp.smartyads.com
 ssp.sportsthread.com
 st.n.ads1-adnow.com

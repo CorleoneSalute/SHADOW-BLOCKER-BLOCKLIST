@@ -1,7 +1,7 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11543
-# Generated: 2026-12-03 (UTC) - auto-generated, do not edit by hand
+# Total domains: 11544
+# Generated: 2026-12-04 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -9308,6 +9308,7 @@
 ||ssp.fluct.jp^
 ||ssp.galaksion.com^
 ||ssp.nexxen.com^
+||ssp.qq.com^
 ||ssp.smartyads.com^
 ||ssp.sportsthread.com^
 ||ssp.xiaomi.com^

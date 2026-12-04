@@ -1,7 +1,7 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11042
-# Generated: 2026-12-03 (UTC) - auto-generated, do not edit by hand
+# Total domains: 11043
+# Generated: 2026-12-04 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -8898,6 +8898,7 @@ ssp.coinis.com
 ssp.fluct.jp
 ssp.galaksion.com
 ssp.nexxen.com
+ssp.qq.com
 ssp.smartyads.com
 ssp.sportsthread.com
 ssp.xiaomi.com
