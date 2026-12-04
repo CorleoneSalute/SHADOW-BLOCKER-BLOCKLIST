@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11550
+# Total domains: 11551
 # Generated: 2026-12-04 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1717,6 +1717,7 @@ analytics.emastered.com
 analytics.emeals.com
 analytics.endel.io
 analytics.eng.t-mobile.com
+analytics.english5000.com
 analytics.enpass.io
 analytics.enterprise.com
 analytics.envato.com

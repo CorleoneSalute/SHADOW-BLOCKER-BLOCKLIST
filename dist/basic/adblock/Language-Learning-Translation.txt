@@ -1,6 +1,6 @@
 # ============================================================
 # LANGUAGE LEARNING TRANSLATION BLOCKLIST - BASIC
-# Total domains: 56
+# Total domains: 57
 # Generated: 2026-12-04 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -16,6 +16,7 @@
 ||analytics.clozemaster.com^
 ||analytics.deepl.com^
 ||analytics.elsaspeak.com^
+||analytics.english5000.com^
 ||analytics.forvo.com^
 ||analytics.gikken.co^
 ||analytics.glossika.com^

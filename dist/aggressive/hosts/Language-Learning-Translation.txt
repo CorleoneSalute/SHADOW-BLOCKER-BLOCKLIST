@@ -1,6 +1,6 @@
 # ============================================================
 # LANGUAGE LEARNING TRANSLATION BLOCKLIST - AGGRESSIVE
-# Total domains: 59
+# Total domains: 60
 # Generated: 2026-12-04 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -16,6 +16,7 @@
 0.0.0.0 analytics.clozemaster.com
 0.0.0.0 analytics.deepl.com
 0.0.0.0 analytics.elsaspeak.com
+0.0.0.0 analytics.english5000.com
 0.0.0.0 analytics.forvo.com
 0.0.0.0 analytics.gikken.co
 0.0.0.0 analytics.glossika.com

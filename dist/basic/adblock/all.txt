@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11049
+# Total domains: 11050
 # Generated: 2026-12-04 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1667,6 +1667,7 @@
 ||analytics.emeals.com^
 ||analytics.endel.io^
 ||analytics.eng.t-mobile.com^
+||analytics.english5000.com^
 ||analytics.enpass.io^
 ||analytics.enterprise.com^
 ||analytics.envato.com^
