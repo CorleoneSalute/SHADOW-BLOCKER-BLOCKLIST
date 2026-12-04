@@ -93,7 +93,7 @@ eptelemetry.sophosapps.com
 metrics.sophosapps.com
 logging.ai.sst.sophosapps.com
 
-# 360 TOTAL SECURITY
+# Qihoo 360 (北京奇虎科技有限公司)
 stat.360safe.com
 sysreset.stat.360safe.com
 crash.pcsafe.360safe.com
@@ -104,6 +104,7 @@ lianmeng.360.cn
 stat.lianmeng.360.cn
 ad.gamebox.360.cn
 cm.dmp.360.cn
+haostat.qihoo.com
 
 # PC MATIC
 mkt.pcpitstop.com !    
