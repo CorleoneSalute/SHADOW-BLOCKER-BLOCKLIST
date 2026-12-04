@@ -105,6 +105,7 @@ stat.lianmeng.360.cn
 ad.gamebox.360.cn
 cm.dmp.360.cn
 haostat.qihoo.com
+logs.quality.360os.com
 
 # PC MATIC
 mkt.pcpitstop.com !    
