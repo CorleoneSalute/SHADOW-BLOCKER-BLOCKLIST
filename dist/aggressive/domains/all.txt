@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11555
+# Total domains: 11560
 # Generated: 2026-12-04 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -851,6 +851,7 @@ ads.triplelift.com
 ads.truecaller.com
 ads.trutv.com
 ads.tunein.com
+ads.tv2a.dk
 ads.twitch.tv
 ads.twitter.com
 ads.txxx.com
@@ -6966,6 +6967,7 @@ metrics.trento.suse.com
 metrics.trillonario.com
 metrics.tubitv.com
 metrics.tunnelbear.com
+metrics.tv2.dk
 metrics.tving.com
 metrics.twitch.tv
 metrics.uber.com
@@ -9217,6 +9219,7 @@ smetrics.teambeachbody.com
 smetrics.three.co.uk
 smetrics.ticketmaster.de
 smetrics.totalwine.com
+smetrics.tv2.dk
 smetrics.ubi.com
 smetrics.us.playstation.com
 smetrics.v.vodafone.com
@@ -9685,6 +9688,7 @@ t.adx.opera.com
 t.applovin.com
 t.appsflyer.com
 t.appsflyersdk.com
+t.campaign.adobe.tv2.dk
 t.cfjump.com
 t.clarity.ms
 t.collect.sutterhealth.org
@@ -9703,6 +9707,7 @@ t.teads.tv
 t.track.ad.xiaomi.com
 t.update.adsrvr.org
 t2.taboola.com
+t4.campaign.adobe.tv2.dk
 t7z.cupid.ptqy.gitv.tv
 ta.enterprise.com
 ta.gd

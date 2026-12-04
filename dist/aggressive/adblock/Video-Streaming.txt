@@ -1,6 +1,6 @@
 # ============================================================
 # VIDEO STREAMING BLOCKLIST - AGGRESSIVE
-# Total domains: 508
+# Total domains: 513
 # Generated: 2026-12-04 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -59,6 +59,7 @@
 ||ads.pluto.tv^
 ||ads.tnt.tv^
 ||ads.trutv.com^
+||ads.tv2a.dk^
 ||ads.voot.com^
 ||ads.zee5.com^
 ||adserver.connatix.com^
@@ -338,6 +339,7 @@
 ||metrics.skyshowtime.com^
 ||metrics.stan.com.au^
 ||metrics.tubitv.com^
+||metrics.tv2.dk^
 ||metrics.tving.com^
 ||metrics.viaplay.com^
 ||metrics.videoland.com^
@@ -430,6 +432,7 @@
 ||smartplugin.youbora.com^
 ||smetrics.airtv.net^
 ||smetrics.help.hulu.com^
+||smetrics.tv2.dk^
 ||sp.justwatch.com^
 ||sports-analytics.paramountplus.com^
 ||sports-analytics.peacocktv.com^
@@ -448,6 +451,8 @@
 ||stats.youku.com^
 ||stg.jwpltx.com^
 ||streaming.conviva.com^
+||t.campaign.adobe.tv2.dk^
+||t4.campaign.adobe.tv2.dk^
 ||telemetrics.zattools.zattoo.com^
 ||telemetry-api.k8s.zahs.tv^
 ||telemetry.bamgrid.com^

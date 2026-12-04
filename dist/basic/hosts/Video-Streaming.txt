@@ -1,6 +1,6 @@
 # ============================================================
 # VIDEO STREAMING BLOCKLIST - BASIC
-# Total domains: 460
+# Total domains: 465
 # Generated: 2026-12-04 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -53,6 +53,7 @@
 0.0.0.0 ads.peacocktv.com
 0.0.0.0 ads.tnt.tv
 0.0.0.0 ads.trutv.com
+0.0.0.0 ads.tv2a.dk
 0.0.0.0 ads.voot.com
 0.0.0.0 ads.zee5.com
 0.0.0.0 adserver.connatix.com
@@ -316,6 +317,7 @@
 0.0.0.0 metrics.skyshowtime.com
 0.0.0.0 metrics.stan.com.au
 0.0.0.0 metrics.tubitv.com
+0.0.0.0 metrics.tv2.dk
 0.0.0.0 metrics.tving.com
 0.0.0.0 metrics.viaplay.com
 0.0.0.0 metrics.videoland.com
@@ -394,6 +396,7 @@
 0.0.0.0 smartplugin.youbora.com
 0.0.0.0 smetrics.airtv.net
 0.0.0.0 smetrics.help.hulu.com
+0.0.0.0 smetrics.tv2.dk
 0.0.0.0 sp.justwatch.com
 0.0.0.0 sports-analytics.paramountplus.com
 0.0.0.0 sports-analytics.peacocktv.com
@@ -410,6 +413,8 @@
 0.0.0.0 stats.youku.com
 0.0.0.0 stg.jwpltx.com
 0.0.0.0 streaming.conviva.com
+0.0.0.0 t.campaign.adobe.tv2.dk
+0.0.0.0 t4.campaign.adobe.tv2.dk
 0.0.0.0 telemetrics.zattools.zattoo.com
 0.0.0.0 telemetry-api.k8s.zahs.tv
 0.0.0.0 telemetry.bamgrid.com

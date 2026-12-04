@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11555
+# Total domains: 11560
 # Generated: 2026-12-04 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -851,6 +851,7 @@
 0.0.0.0 ads.truecaller.com
 0.0.0.0 ads.trutv.com
 0.0.0.0 ads.tunein.com
+0.0.0.0 ads.tv2a.dk
 0.0.0.0 ads.twitch.tv
 0.0.0.0 ads.twitter.com
 0.0.0.0 ads.txxx.com
@@ -6966,6 +6967,7 @@
 0.0.0.0 metrics.trillonario.com
 0.0.0.0 metrics.tubitv.com
 0.0.0.0 metrics.tunnelbear.com
+0.0.0.0 metrics.tv2.dk
 0.0.0.0 metrics.tving.com
 0.0.0.0 metrics.twitch.tv
 0.0.0.0 metrics.uber.com
@@ -9217,6 +9219,7 @@
 0.0.0.0 smetrics.three.co.uk
 0.0.0.0 smetrics.ticketmaster.de
 0.0.0.0 smetrics.totalwine.com
+0.0.0.0 smetrics.tv2.dk
 0.0.0.0 smetrics.ubi.com
 0.0.0.0 smetrics.us.playstation.com
 0.0.0.0 smetrics.v.vodafone.com
@@ -9685,6 +9688,7 @@
 0.0.0.0 t.applovin.com
 0.0.0.0 t.appsflyer.com
 0.0.0.0 t.appsflyersdk.com
+0.0.0.0 t.campaign.adobe.tv2.dk
 0.0.0.0 t.cfjump.com
 0.0.0.0 t.clarity.ms
 0.0.0.0 t.collect.sutterhealth.org
@@ -9703,6 +9707,7 @@
 0.0.0.0 t.track.ad.xiaomi.com
 0.0.0.0 t.update.adsrvr.org
 0.0.0.0 t2.taboola.com
+0.0.0.0 t4.campaign.adobe.tv2.dk
 0.0.0.0 t7z.cupid.ptqy.gitv.tv
 0.0.0.0 ta.enterprise.com
 0.0.0.0 ta.gd
