@@ -1,6 +1,6 @@
 # ============================================================
 # DATING BLOCKLIST - AGGRESSIVE
-# Total domains: 213
+# Total domains: 237
 # Generated: 2026-12-05 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -164,9 +164,21 @@ senzapudore.it
 setravieso.com
 sexintouch.com
 sgtm.asiandate.com
+sgtm.cambodiancupid.com
+sgtm.chinalovecupid.com
 sgtm.datemyage.com
 sgtm.dating.com
 sgtm.eurodate.com
+sgtm.filipinocupid.com
+sgtm.hongkongcupid.com
+sgtm.indiancupid.com
+sgtm.indonesiancupid.com
+sgtm.japancupid.com
+sgtm.koreancupid.com
+sgtm.malaysiancupid.com
+sgtm.singaporelovelinks.com
+sgtm.thaicupid.com
+sgtm.vietnamcupid.com
 sgtm.yourtravelmates.com
 shagaholic.com
 slutthour.com
@@ -190,8 +202,20 @@ tlsfee.com
 tlspmt.com
 tnwbill.com
 track.datemyage.com
+tracking.cambodiancupid.com
+tracking.chinalovecupid.com
 tracking.datemyage.com
 tracking.dating.com
+tracking.filipinocupid.com
+tracking.hongkongcupid.com
+tracking.indiancupid.com
+tracking.indonesiancupid.com
+tracking.japancupid.com
+tracking.koreancupid.com
+tracking.malaysiancupid.com
+tracking.singaporelovelinks.com
+tracking.thaicupid.com
+tracking.vietnamcupid.com
 tspaym.com
 tspfee.com
 ulbpay.com

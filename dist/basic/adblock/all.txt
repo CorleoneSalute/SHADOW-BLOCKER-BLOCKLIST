@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11115
+# Total domains: 11139
 # Generated: 2026-12-05 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -8690,23 +8690,35 @@
 ||sgtm.7k.bet.br^
 ||sgtm.adyen.com^
 ||sgtm.asiandate.com^
+||sgtm.cambodiancupid.com^
 ||sgtm.cassino.bet.br^
+||sgtm.chinalovecupid.com^
 ||sgtm.datemyage.com^
 ||sgtm.dating.com^
 ||sgtm.elofizetek.canalplus.com^
 ||sgtm.eurodate.com^
+||sgtm.filipinocupid.com^
+||sgtm.hongkongcupid.com^
+||sgtm.indiancupid.com^
+||sgtm.indonesiancupid.com^
 ||sgtm.indrive.com^
+||sgtm.japancupid.com^
+||sgtm.koreancupid.com^
+||sgtm.malaysiancupid.com^
 ||sgtm.nabidka.canalplus.com^
 ||sgtm.nurx.com^
 ||sgtm.planetwin365.it^
 ||sgtm.pokerstars.de^
+||sgtm.singaporelovelinks.com^
 ||sgtm.skrill.com^
 ||sgtm.sky.it^
 ||sgtm.storytel.com^
 ||sgtm.talkspace.com^
+||sgtm.thaicupid.com^
 ||sgtm.topazlabs.com^
 ||sgtm.unionbet.com^
 ||sgtm.vera.bet.br^
+||sgtm.vietnamcupid.com^
 ||sgtm.yourtravelmates.com^
 ||sgw-analytics.panasonic.com^
 ||sh.adingo.jp^
@@ -10046,12 +10058,14 @@
 ||tracking.browser.miui.com^
 ||tracking.bsplayer.com^
 ||tracking.buzzsprout.com^
+||tracking.cambodiancupid.com^
 ||tracking.captivate.fm^
 ||tracking.ccleaner.com^
 ||tracking.cently.com^
 ||tracking.chanced.com^
 ||tracking.chewy.com^
 ||tracking.china.comms.dell.com^
+||tracking.chinalovecupid.com^
 ||tracking.cognitohq.com^
 ||tracking.cohostpodcasting.com^
 ||tracking.coinout.com^
@@ -10079,6 +10093,7 @@
 ||tracking.feedpress.com^
 ||tracking.feedpress.it^
 ||tracking.fetch.com^
+||tracking.filipinocupid.com^
 ||tracking.freedownloadmanager.org^
 ||tracking.fresha.com^
 ||tracking.fun88.com^
@@ -10090,6 +10105,7 @@
 ||tracking.hbomax.com^
 ||tracking.hertz.com^
 ||tracking.honey.io^
+||tracking.hongkongcupid.com^
 ||tracking.hulu.com^
 ||tracking.ib40151.mkt.sortenabet.bet.br^
 ||tracking.ib56920.ads.betou.bet.br^
@@ -10102,17 +10118,22 @@
 ||tracking.image-line.com^
 ||tracking.impact.com^
 ||tracking.india.miui.com^
+||tracking.indiancupid.com^
+||tracking.indonesiancupid.com^
 ||tracking.info.paytm.com^
 ||tracking.internetdownloadmanager.com^
 ||tracking.intl.miui.com^
+||tracking.japancupid.com^
 ||tracking.jwplayer.com^
 ||tracking.kelkoo.com^
+||tracking.koreancupid.com^
 ||tracking.lastpass.com^
 ||tracking.launchdarkly.com^
 ||tracking.lenovo.com^
 ||tracking.lenovopartnernetwork.com^
 ||tracking.livechatinc.com^
 ||tracking.loopcloud.com^
+||tracking.malaysiancupid.com^
 ||tracking.mbmtw.garena.com^
 ||tracking.meitu.com^
 ||tracking.mg.garena.com^
@@ -10176,6 +10197,7 @@
 ||tracking.shareasale.com^
 ||tracking.shorte.st^
 ||tracking.simplycodes.com^
+||tracking.singaporelovelinks.com^
 ||tracking.smartbusiness.samsung.com^
 ||tracking.sonymobile.com^
 ||tracking.sortenabet.bet.br^
@@ -10195,6 +10217,7 @@
 ||tracking.teads.tv^
 ||tracking.teamviewer.com^
 ||tracking.tenor.com^
+||tracking.thaicupid.com^
 ||tracking.theknot.com^
 ||tracking.thirstie.com^
 ||tracking.tidio.com^
@@ -10209,6 +10232,7 @@
 ||tracking.unityads.unity3d.com^
 ||tracking.upside.com^
 ||tracking.vagaro.com^
+||tracking.vietnamcupid.com^
 ||tracking.vivino.com^
 ||tracking.vivo.com^
 ||tracking.vodafone.com^

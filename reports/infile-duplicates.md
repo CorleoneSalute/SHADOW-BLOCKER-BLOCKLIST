@@ -1,6 +1,6 @@
 # In-File Duplicate Domain Report
 
-Generated: 2026-12-05 18:44 UTC
+Generated: 2026-12-05 18:52 UTC
 
 Domains that appear more than once within the SAME category
 file - usually a copy-paste mistake in a large file. The build
@@ -33,8 +33,8 @@ changes which tier the domain ends up in.
 
 | Domain | Lines | Exact match |
 |---|---|---|
-| sgtm.dating.com | 149, 278 | yes |
-| ssgtm.dating.com | 150, 277 | yes |
+| sgtm.dating.com | 149, 302 | yes |
+| ssgtm.dating.com | 150, 301 | yes |
 
 ## PC-Monitoring-Optimization
 

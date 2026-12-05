@@ -1,6 +1,6 @@
 # ============================================================
 # DATING BLOCKLIST - AGGRESSIVE
-# Total domains: 213
+# Total domains: 237
 # Generated: 2026-12-05 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -164,9 +164,21 @@
 0.0.0.0 setravieso.com
 0.0.0.0 sexintouch.com
 0.0.0.0 sgtm.asiandate.com
+0.0.0.0 sgtm.cambodiancupid.com
+0.0.0.0 sgtm.chinalovecupid.com
 0.0.0.0 sgtm.datemyage.com
 0.0.0.0 sgtm.dating.com
 0.0.0.0 sgtm.eurodate.com
+0.0.0.0 sgtm.filipinocupid.com
+0.0.0.0 sgtm.hongkongcupid.com
+0.0.0.0 sgtm.indiancupid.com
+0.0.0.0 sgtm.indonesiancupid.com
+0.0.0.0 sgtm.japancupid.com
+0.0.0.0 sgtm.koreancupid.com
+0.0.0.0 sgtm.malaysiancupid.com
+0.0.0.0 sgtm.singaporelovelinks.com
+0.0.0.0 sgtm.thaicupid.com
+0.0.0.0 sgtm.vietnamcupid.com
 0.0.0.0 sgtm.yourtravelmates.com
 0.0.0.0 shagaholic.com
 0.0.0.0 slutthour.com
@@ -190,8 +202,20 @@
 0.0.0.0 tlspmt.com
 0.0.0.0 tnwbill.com
 0.0.0.0 track.datemyage.com
+0.0.0.0 tracking.cambodiancupid.com
+0.0.0.0 tracking.chinalovecupid.com
 0.0.0.0 tracking.datemyage.com
 0.0.0.0 tracking.dating.com
+0.0.0.0 tracking.filipinocupid.com
+0.0.0.0 tracking.hongkongcupid.com
+0.0.0.0 tracking.indiancupid.com
+0.0.0.0 tracking.indonesiancupid.com
+0.0.0.0 tracking.japancupid.com
+0.0.0.0 tracking.koreancupid.com
+0.0.0.0 tracking.malaysiancupid.com
+0.0.0.0 tracking.singaporelovelinks.com
+0.0.0.0 tracking.thaicupid.com
+0.0.0.0 tracking.vietnamcupid.com
 0.0.0.0 tspaym.com
 0.0.0.0 tspfee.com
 0.0.0.0 ulbpay.com

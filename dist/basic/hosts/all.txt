@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11115
+# Total domains: 11139
 # Generated: 2026-12-05 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -8690,23 +8690,35 @@
 0.0.0.0 sgtm.7k.bet.br
 0.0.0.0 sgtm.adyen.com
 0.0.0.0 sgtm.asiandate.com
+0.0.0.0 sgtm.cambodiancupid.com
 0.0.0.0 sgtm.cassino.bet.br
+0.0.0.0 sgtm.chinalovecupid.com
 0.0.0.0 sgtm.datemyage.com
 0.0.0.0 sgtm.dating.com
 0.0.0.0 sgtm.elofizetek.canalplus.com
 0.0.0.0 sgtm.eurodate.com
+0.0.0.0 sgtm.filipinocupid.com
+0.0.0.0 sgtm.hongkongcupid.com
+0.0.0.0 sgtm.indiancupid.com
+0.0.0.0 sgtm.indonesiancupid.com
 0.0.0.0 sgtm.indrive.com
+0.0.0.0 sgtm.japancupid.com
+0.0.0.0 sgtm.koreancupid.com
+0.0.0.0 sgtm.malaysiancupid.com
 0.0.0.0 sgtm.nabidka.canalplus.com
 0.0.0.0 sgtm.nurx.com
 0.0.0.0 sgtm.planetwin365.it
 0.0.0.0 sgtm.pokerstars.de
+0.0.0.0 sgtm.singaporelovelinks.com
 0.0.0.0 sgtm.skrill.com
 0.0.0.0 sgtm.sky.it
 0.0.0.0 sgtm.storytel.com
 0.0.0.0 sgtm.talkspace.com
+0.0.0.0 sgtm.thaicupid.com
 0.0.0.0 sgtm.topazlabs.com
 0.0.0.0 sgtm.unionbet.com
 0.0.0.0 sgtm.vera.bet.br
+0.0.0.0 sgtm.vietnamcupid.com
 0.0.0.0 sgtm.yourtravelmates.com
 0.0.0.0 sgw-analytics.panasonic.com
 0.0.0.0 sh.adingo.jp
@@ -10046,12 +10058,14 @@
 0.0.0.0 tracking.browser.miui.com
 0.0.0.0 tracking.bsplayer.com
 0.0.0.0 tracking.buzzsprout.com
+0.0.0.0 tracking.cambodiancupid.com
 0.0.0.0 tracking.captivate.fm
 0.0.0.0 tracking.ccleaner.com
 0.0.0.0 tracking.cently.com
 0.0.0.0 tracking.chanced.com
 0.0.0.0 tracking.chewy.com
 0.0.0.0 tracking.china.comms.dell.com
+0.0.0.0 tracking.chinalovecupid.com
 0.0.0.0 tracking.cognitohq.com
 0.0.0.0 tracking.cohostpodcasting.com
 0.0.0.0 tracking.coinout.com
@@ -10079,6 +10093,7 @@
 0.0.0.0 tracking.feedpress.com
 0.0.0.0 tracking.feedpress.it
 0.0.0.0 tracking.fetch.com
+0.0.0.0 tracking.filipinocupid.com
 0.0.0.0 tracking.freedownloadmanager.org
 0.0.0.0 tracking.fresha.com
 0.0.0.0 tracking.fun88.com
@@ -10090,6 +10105,7 @@
 0.0.0.0 tracking.hbomax.com
 0.0.0.0 tracking.hertz.com
 0.0.0.0 tracking.honey.io
+0.0.0.0 tracking.hongkongcupid.com
 0.0.0.0 tracking.hulu.com
 0.0.0.0 tracking.ib40151.mkt.sortenabet.bet.br
 0.0.0.0 tracking.ib56920.ads.betou.bet.br
@@ -10102,17 +10118,22 @@
 0.0.0.0 tracking.image-line.com
 0.0.0.0 tracking.impact.com
 0.0.0.0 tracking.india.miui.com
+0.0.0.0 tracking.indiancupid.com
+0.0.0.0 tracking.indonesiancupid.com
 0.0.0.0 tracking.info.paytm.com
 0.0.0.0 tracking.internetdownloadmanager.com
 0.0.0.0 tracking.intl.miui.com
+0.0.0.0 tracking.japancupid.com
 0.0.0.0 tracking.jwplayer.com
 0.0.0.0 tracking.kelkoo.com
+0.0.0.0 tracking.koreancupid.com
 0.0.0.0 tracking.lastpass.com
 0.0.0.0 tracking.launchdarkly.com
 0.0.0.0 tracking.lenovo.com
 0.0.0.0 tracking.lenovopartnernetwork.com
 0.0.0.0 tracking.livechatinc.com
 0.0.0.0 tracking.loopcloud.com
+0.0.0.0 tracking.malaysiancupid.com
 0.0.0.0 tracking.mbmtw.garena.com
 0.0.0.0 tracking.meitu.com
 0.0.0.0 tracking.mg.garena.com
@@ -10176,6 +10197,7 @@
 0.0.0.0 tracking.shareasale.com
 0.0.0.0 tracking.shorte.st
 0.0.0.0 tracking.simplycodes.com
+0.0.0.0 tracking.singaporelovelinks.com
 0.0.0.0 tracking.smartbusiness.samsung.com
 0.0.0.0 tracking.sonymobile.com
 0.0.0.0 tracking.sortenabet.bet.br
@@ -10195,6 +10217,7 @@
 0.0.0.0 tracking.teads.tv
 0.0.0.0 tracking.teamviewer.com
 0.0.0.0 tracking.tenor.com
+0.0.0.0 tracking.thaicupid.com
 0.0.0.0 tracking.theknot.com
 0.0.0.0 tracking.thirstie.com
 0.0.0.0 tracking.tidio.com
@@ -10209,6 +10232,7 @@
 0.0.0.0 tracking.unityads.unity3d.com
 0.0.0.0 tracking.upside.com
 0.0.0.0 tracking.vagaro.com
+0.0.0.0 tracking.vietnamcupid.com
 0.0.0.0 tracking.vivino.com
 0.0.0.0 tracking.vivo.com
 0.0.0.0 tracking.vodafone.com
