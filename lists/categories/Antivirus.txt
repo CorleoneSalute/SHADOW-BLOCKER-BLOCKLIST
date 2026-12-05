@@ -85,6 +85,7 @@ analytics.cms.avira.com
 # MALWAREBYTES
 telemetry.malwarebytes.com
 stats.malwarebytes.com !
+telemetry.malwarebytes.com.cdn.cloudflare.net
 
 # SOPHOS
 sftelemetry.sophos.com
