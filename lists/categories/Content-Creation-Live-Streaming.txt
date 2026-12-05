@@ -68,6 +68,7 @@ ylog3.huya.com
 # DOUYU
 
 wan.douyu.com
+sentry.douyucdn.cn
 
 # BILIBILI
 
