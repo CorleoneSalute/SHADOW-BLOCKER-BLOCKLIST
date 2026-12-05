@@ -1,6 +1,6 @@
 # ============================================================
 # SOCIAL MEDIA BLOCKLIST - BASIC
-# Total domains: 796
+# Total domains: 797
 # Generated: 2026-12-05 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -577,6 +577,7 @@
 0.0.0.0 rtlog16-platform-useast5.us.tiktokv.com
 0.0.0.0 rtlog16-tmp-normal-useast1a.tiktokv.com
 0.0.0.0 rtlog17-normal-alisg.tiktokv.com
+0.0.0.0 rtlog17-normal-alisg.tiktokv.com.www.sterenwifi.com
 0.0.0.0 rtlog17-normal-useast1a.tiktokv.com
 0.0.0.0 rtlog17-normal-useast2a.tiktokv.com
 0.0.0.0 rtlog17-normal.tiktokv.com
