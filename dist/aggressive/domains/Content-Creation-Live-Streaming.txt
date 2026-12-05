@@ -1,6 +1,6 @@
 # ============================================================
 # CONTENT CREATION LIVE STREAMING BLOCKLIST - AGGRESSIVE
-# Total domains: 76
+# Total domains: 77
 # Generated: 2026-12-05 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -66,6 +66,7 @@ rads.analytics.restream.io
 rum-obj.us-east-1.rumble.cloud
 rum-obj.us-east-2.rumble.cloud
 rum-obj.us-west-1.rumble.cloud
+sentry.douyucdn.cn
 stat.wup.huya.com
 statwup.huya.com
 statwup.nimo.tv

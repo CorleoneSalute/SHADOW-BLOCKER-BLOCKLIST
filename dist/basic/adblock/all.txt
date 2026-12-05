@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11100
+# Total domains: 11101
 # Generated: 2026-12-05 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -8572,6 +8572,7 @@
 ||sentry.clients.nowtv.it^
 ||sentry.cloudlinux.com^
 ||sentry.codeium.com^
+||sentry.douyucdn.cn^
 ||sentry.elitehrv.com^
 ||sentry.gitlab.net^
 ||sentry.highscore.com^

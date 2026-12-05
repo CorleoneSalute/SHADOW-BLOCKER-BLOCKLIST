@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11603
+# Total domains: 11604
 # Generated: 2026-12-05 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -8971,6 +8971,7 @@
 ||sentry.clients.nowtv.it^
 ||sentry.cloudlinux.com^
 ||sentry.codeium.com^
+||sentry.douyucdn.cn^
 ||sentry.elitehrv.com^
 ||sentry.gitlab.net^
 ||sentry.highscore.com^
