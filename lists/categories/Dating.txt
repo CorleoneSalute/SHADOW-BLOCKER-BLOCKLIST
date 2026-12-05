@@ -232,6 +232,7 @@ sgtm.getonce.com
 sgtmlab.getonce.com
 ssgtm.getonce.com
 kiseki.com
+tracking.muslima.com.edgekey.net
 
 # Tinder
 analytics.gotinder.com
