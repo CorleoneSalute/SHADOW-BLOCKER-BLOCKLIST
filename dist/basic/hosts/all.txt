@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11190
+# Total domains: 11191
 # Generated: 2026-12-05 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -10192,6 +10192,7 @@
 0.0.0.0 tracking.morgen.so
 0.0.0.0 tracking.movies.yango.com
 0.0.0.0 tracking.muslima.com
+0.0.0.0 tracking.muslima.com.edgekey.net
 0.0.0.0 tracking.muslimpro.com
 0.0.0.0 tracking.mxplayer.in
 0.0.0.0 tracking.myfitnesspal.com

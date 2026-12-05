@@ -1,6 +1,6 @@
 # ============================================================
 # DATING BLOCKLIST - BASIC
-# Total domains: 287
+# Total domains: 288
 # Generated: 2026-12-05 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -260,6 +260,7 @@ tracking.malaysiancupid.com
 tracking.mexicancupid.com
 tracking.militarycupid.com
 tracking.muslima.com
+tracking.muslima.com.edgekey.net
 tracking.pinkcupid.com
 tracking.singaporelovelinks.com
 tracking.southafricancupid.com

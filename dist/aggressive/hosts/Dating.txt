@@ -1,6 +1,6 @@
 # ============================================================
 # DATING BLOCKLIST - AGGRESSIVE
-# Total domains: 288
+# Total domains: 289
 # Generated: 2026-12-05 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -261,6 +261,7 @@
 0.0.0.0 tracking.mexicancupid.com
 0.0.0.0 tracking.militarycupid.com
 0.0.0.0 tracking.muslima.com
+0.0.0.0 tracking.muslima.com.edgekey.net
 0.0.0.0 tracking.pinkcupid.com
 0.0.0.0 tracking.singaporelovelinks.com
 0.0.0.0 tracking.southafricancupid.com
