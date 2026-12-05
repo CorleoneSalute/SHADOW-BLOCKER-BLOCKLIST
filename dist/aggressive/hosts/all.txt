@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11604
+# Total domains: 11605
 # Generated: 2026-12-05 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1492,6 +1492,7 @@
 0.0.0.0 analytics-exp-ttp2.tiktokw.eu
 0.0.0.0 analytics-exp.us.tiktok.com
 0.0.0.0 analytics-fe-np01-iad.8x8.com
+0.0.0.0 analytics-fe-np01-iad.8x8.com.cdn.cloudflare.net
 0.0.0.0 analytics-gateway.th.owhealth.com
 0.0.0.0 analytics-i18n.tiktok.com
 0.0.0.0 analytics-ie.tiktokw.eu
