@@ -144,6 +144,20 @@ flirtbook.online
 flirthub.net
 datingspot24.com
 
+# Social Discovery Group
+
+sgtm.dating.com
+ssgtm.dating.com
+sgtm.datemyage.com
+ssgtm.datemyage.com
+track.datemyage.com
+tracking.datemyage.com
+sgtm.asiandate.com
+ssgtm.asiandate.com
+sgtm.eurodate.com
+sgtm.yourtravelmates.com
+ssgtm.yourtravelmates.com
+
 # Tinder
 analytics.gotinder.com
 etl.tindersparks.com !
