@@ -1,7 +1,7 @@
 # Antivirus Software Blocklist
 
-# Total domains: 85
-# Last update: 2026/12/04
+# Total domains: 86
+# Last update: 2026/12/05
 # Note: trailing "!" marks a domain as aggressive-only
 
 # AVAST

@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11105
+# Total domains: 11106
 # Generated: 2026-12-05 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -9507,6 +9507,7 @@
 0.0.0.0 telemetry.luna.amazon.com
 0.0.0.0 telemetry.lyft.com
 0.0.0.0 telemetry.malwarebytes.com
+0.0.0.0 telemetry.malwarebytes.com.cdn.cloudflare.net
 0.0.0.0 telemetry.manjaro.org
 0.0.0.0 telemetry.mapbox.com
 0.0.0.0 telemetry.matchgroup.com

@@ -1,6 +1,6 @@
 # ============================================================
 # ANTIVIRUS BLOCKLIST - AGGRESSIVE
-# Total domains: 85
+# Total domains: 86
 # Generated: 2026-12-05 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -81,6 +81,7 @@
 0.0.0.0 telemetry.bitdefender.com
 0.0.0.0 telemetry.kaspersky.com
 0.0.0.0 telemetry.malwarebytes.com
+0.0.0.0 telemetry.malwarebytes.com.cdn.cloudflare.net
 0.0.0.0 telemetry.mcafee.com
 0.0.0.0 telemetry.mobile.api.mcafee.com
 0.0.0.0 telemetry.norton.com

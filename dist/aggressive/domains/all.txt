@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11608
+# Total domains: 11609
 # Generated: 2026-12-05 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -9951,6 +9951,7 @@ telemetry.logmein.com
 telemetry.luna.amazon.com
 telemetry.lyft.com
 telemetry.malwarebytes.com
+telemetry.malwarebytes.com.cdn.cloudflare.net
 telemetry.manjaro.org
 telemetry.mapbox.com
 telemetry.matchgroup.com
