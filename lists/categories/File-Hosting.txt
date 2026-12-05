@@ -1,6 +1,6 @@
 # FILE HOSTING BLOCKLIST
 
-# Total domains: 61
+# Total domains: 62
 # Last update: 2026/12/05
 # Note: trailing "!" marks a domain as aggressive-only
 

@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11605
+# Total domains: 11606
 # Generated: 2026-12-05 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -3500,6 +3500,7 @@
 0.0.0.0 cetrk.com
 0.0.0.0 cf.iadsdk.apple.com
 0.0.0.0 cf.logs.prd.media.max.com
+0.0.0.0 cf351cfe-e3d8-9e09-fcdb-3fe7ebed8a20-rum.cdnvideo.ru
 0.0.0.0 cfjump.com
 0.0.0.0 ch-info-lgsmartad-com.aws-prd.net
 0.0.0.0 ch-rdx2-lgtvsdp-com.aws-prd.net

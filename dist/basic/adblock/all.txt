@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11102
+# Total domains: 11103
 # Generated: 2026-12-05 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -3401,6 +3401,7 @@
 ||cetrk.com^
 ||cf.iadsdk.apple.com^
 ||cf.logs.prd.media.max.com^
+||cf351cfe-e3d8-9e09-fcdb-3fe7ebed8a20-rum.cdnvideo.ru^
 ||cfjump.com^
 ||ch-info-lgsmartad-com.aws-prd.net^
 ||ch-rdx2-lgtvsdp-com.aws-prd.net^
