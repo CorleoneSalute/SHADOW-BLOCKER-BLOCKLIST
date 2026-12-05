@@ -9,6 +9,7 @@ For each candidate domain not already in lists/categories/, checks
 (in priority order):
   1. Tracking keyword match - a label contains a known tracking
      keyword. Substring matching, occasional false positives happen.
+     Matches are grouped under their keyword in the report.
   2. Possibly obfuscated - core label looks algorithmically generated
      (high entropy, low vowel ratio). Heuristic only.
   3. New platform - neither of the above; core domain not covered.
@@ -80,6 +81,7 @@ TRACKING_KEYWORDS = [
     "geo", "geoip", "geoloc", "geolog", "geologger", "geologging", "geologs", "geotrack", "geotracker", "geotracking", "geotrackx",
     "tag", "tagger", "tagging", "tagx",
     "bet", "betting", "casino", "poker",
+    "tv", "stream", "streaming", "cdn",
 ]
 
 # Multi-part public suffixes where the "core domain" needs 3 labels
@@ -388,7 +390,8 @@ def check_all():
         "Each candidate falls into one of four groups, in priority order:",
         "- Tracking keyword match: a label contains a known tracking-",
         "  related keyword (track, metrics, ads, etc.) - substring",
-        "  matching, so occasional false positives happen.",
+        "  matching, so occasional false positives happen. Domains are",
+        "  grouped under the keyword they matched.",
         "- Possibly obfuscated: the domain name looks algorithmically",
         "  generated (high character randomness, few vowels).",
         "- New platform: neither of the above, core domain not covered.",
@@ -404,11 +407,20 @@ def check_all():
         block.append("")
         return block
 
-    def render_keyword_table(entries):
-        block = ["| Domain | Matched keyword |", "|---|---|"]
+    def render_keyword_groups(entries):
+        """Groups keyword matches under their keyword, domains listed
+        one under another. Keywords are shown alphabetically."""
+        groups = {}
         for domain, kw in entries:
-            block.append(f"| {domain} | {kw} |")
-        block.append("")
+            groups.setdefault(kw, []).append(domain)
+        block = []
+        for kw in sorted(groups):
+            domains = sorted(groups[kw])
+            block.append(f"**`{kw}`** ({len(domains)})")
+            block.append("")
+            for domain in domains:
+                block.append(f"- {domain}")
+            block.append("")
         return block
 
     def render_known_base_table(entries):
@@ -442,7 +454,7 @@ def check_all():
                 if keyword_matches:
                     block.append("**Tracking keyword match:**")
                     block.append("")
-                    block += render_keyword_table(keyword_matches)
+                    block += render_keyword_groups(keyword_matches)
                 if random_looking:
                     block.append("**Possibly obfuscated:**")
                     block.append("")
