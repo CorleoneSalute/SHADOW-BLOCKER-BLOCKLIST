@@ -1,7 +1,7 @@
 AD NETWORK BLOCKLIST 
 
 # Total domains: 2569
-# Total platforms: 442
+# Total platforms: 443
 # Last update: 2026/12/04
 # Note: trailing "!" marks a domain as aggressive-only
 
@@ -3840,3 +3840,8 @@ imc.ad
 # adfusion.pl
 
 adfusion.pl
+
+# Adelantee
+
+adgenta.com
+adelantee.com
