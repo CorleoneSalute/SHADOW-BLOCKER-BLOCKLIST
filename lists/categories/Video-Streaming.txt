@@ -581,6 +581,10 @@ t.campaign.adobe.tv2.dk
 t4.campaign.adobe.tv2.dk
 ads.tv2a.dk
 
+# 1Movies
+
+ad.1movies.tv
+
 # ============================================================
 # SPORT STREAMING
 # ============================================================
