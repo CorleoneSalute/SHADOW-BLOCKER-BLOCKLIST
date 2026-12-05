@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11602
+# Total domains: 11603
 # Generated: 2026-12-05 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -10598,6 +10598,7 @@
 0.0.0.0 tracking.receiptpal.com
 0.0.0.0 tracking.redcircle.com
 0.0.0.0 tracking.reddit.com
+0.0.0.0 tracking.redehost.com.br
 0.0.0.0 tracking.reservebar.com
 0.0.0.0 tracking.retailmenot.com
 0.0.0.0 tracking.ridewithvia.com

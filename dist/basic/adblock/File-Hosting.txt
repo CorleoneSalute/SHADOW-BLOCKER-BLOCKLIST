@@ -1,6 +1,6 @@
 # ============================================================
 # FILE HOSTING BLOCKLIST - BASIC
-# Total domains: 58
+# Total domains: 59
 # Generated: 2026-12-05 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -60,6 +60,7 @@
 ||tapewithadblock.org^
 ||track.fileq.net^
 ||tracker.doodstream.com^
+||tracking.redehost.com.br^
 ||videoads.filefactory.com^
 ||watchadsontape.com^
 ||www.ads-partners.wetransfer.com^

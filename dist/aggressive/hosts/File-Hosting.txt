@@ -1,6 +1,6 @@
 # ============================================================
 # FILE HOSTING BLOCKLIST - AGGRESSIVE
-# Total domains: 60
+# Total domains: 61
 # Generated: 2026-12-05 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -62,6 +62,7 @@
 0.0.0.0 tapewithadblock.org
 0.0.0.0 track.fileq.net
 0.0.0.0 tracker.doodstream.com
+0.0.0.0 tracking.redehost.com.br
 0.0.0.0 videoads.filefactory.com
 0.0.0.0 watchadsontape.com
 0.0.0.0 www.ads-partners.wetransfer.com
