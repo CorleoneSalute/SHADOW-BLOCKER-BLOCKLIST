@@ -1,7 +1,7 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11599
-# Generated: 2026-12-04 (UTC) - auto-generated, do not edit by hand
+# Total domains: 11601
+# Generated: 2026-12-05 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -416,6 +416,7 @@ addboost360.com
 addoncrop.com
 addynamo.com
 adeeply.ru
+adelantee.com
 adelement.com
 adelivery.se
 adelphic.com
@@ -436,6 +437,7 @@ adgebra.co
 adgebra.in
 adgen-cdn.connatix.com
 adgen.connatix.com
+adgenta.com
 adglobal360.com
 adgoto.com
 adgrow.pro

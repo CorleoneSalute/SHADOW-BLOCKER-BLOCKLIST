@@ -1,7 +1,7 @@
 # ============================================================
 # AD NETWORK BLOCKLIST - AGGRESSIVE
-# Total domains: 2569
-# Generated: 2026-12-04 (UTC) - auto-generated, do not edit by hand
+# Total domains: 2571
+# Generated: 2026-12-05 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -121,6 +121,7 @@
 ||addboost360.com^
 ||addynamo.com^
 ||adeeply.ru^
+||adelantee.com^
 ||adelement.com^
 ||adelivery.se^
 ||adelphic.com^
@@ -136,6 +137,7 @@
 ||adfusion.pl^
 ||adgebra.co^
 ||adgebra.in^
+||adgenta.com^
 ||adglobal360.com^
 ||adgoto.com^
 ||adgrow.pro^

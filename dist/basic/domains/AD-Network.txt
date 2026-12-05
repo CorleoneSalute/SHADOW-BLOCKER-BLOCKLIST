@@ -1,7 +1,7 @@
 # ============================================================
 # AD NETWORK BLOCKLIST - BASIC
-# Total domains: 2559
-# Generated: 2026-12-04 (UTC) - auto-generated, do not edit by hand
+# Total domains: 2561
+# Generated: 2026-12-05 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -121,6 +121,7 @@ adconnect.pl
 addboost360.com
 addynamo.com
 adeeply.ru
+adelantee.com
 adelement.com
 adelivery.se
 adelphic.com
@@ -136,6 +137,7 @@ adform.net
 adfusion.pl
 adgebra.co
 adgebra.in
+adgenta.com
 adglobal360.com
 adgoto.com
 adgrow.pro

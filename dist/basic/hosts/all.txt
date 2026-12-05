@@ -1,7 +1,7 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11096
-# Generated: 2026-12-04 (UTC) - auto-generated, do not edit by hand
+# Total domains: 11098
+# Generated: 2026-12-05 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -394,6 +394,7 @@
 0.0.0.0 addoncrop.com
 0.0.0.0 addynamo.com
 0.0.0.0 adeeply.ru
+0.0.0.0 adelantee.com
 0.0.0.0 adelement.com
 0.0.0.0 adelivery.se
 0.0.0.0 adelphic.com
@@ -414,6 +415,7 @@
 0.0.0.0 adgebra.in
 0.0.0.0 adgen-cdn.connatix.com
 0.0.0.0 adgen.connatix.com
+0.0.0.0 adgenta.com
 0.0.0.0 adglobal360.com
 0.0.0.0 adgoto.com
 0.0.0.0 adgrow.pro
