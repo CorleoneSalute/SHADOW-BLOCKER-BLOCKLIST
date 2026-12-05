@@ -740,6 +740,7 @@ applog.musical.ly.edgekey.net
 mon16-normal-useastred.tiktokv.eu.homeonair.net
 tiktok.tps.dv.tech
 rtlog17-normal-alisg.tiktokv.com.www.sterenwifi.com
+web-log-report.rtc.volcvideo.com.bytedns1.com
 ```
 
 **Monitoring** (1 domain)
