@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11606
+# Total domains: 11607
 # Generated: 2026-12-05 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -6846,6 +6846,7 @@
 ||metrics.fitbit.com^
 ||metrics.flo.health^
 ||metrics.fpjs.io^
+||metrics.fr-00alma0.g0.extusgov.infra.webex.com^
 ||metrics.freedownloadmanager.org^
 ||metrics.fresha.com^
 ||metrics.fubo.tv^

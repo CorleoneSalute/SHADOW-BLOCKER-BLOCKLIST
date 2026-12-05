@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11103
+# Total domains: 11104
 # Generated: 2026-12-05 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -6561,6 +6561,7 @@ metrics.fetch.com
 metrics.fitbit.com
 metrics.flo.health
 metrics.fpjs.io
+metrics.fr-00alma0.g0.extusgov.infra.webex.com
 metrics.freedownloadmanager.org
 metrics.fresha.com
 metrics.fubo.tv

@@ -1,6 +1,6 @@
 # ============================================================
 # VOIP VIDEO CALL BLOCKLIST - AGGRESSIVE
-# Total domains: 53
+# Total domains: 54
 # Generated: 2026-12-05 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -52,6 +52,7 @@ metrics-m.wbx2.com
 metrics-r.wbx2.com
 metrics-sbg.o.webex.com
 metrics-sbg.us-vaametp1.e60.prod.infra.webex.com
+metrics.fr-00alma0.g0.extusgov.infra.webex.com
 metrics.o.extusgov.infra.webex.com
 ringcentral.112.2o7.net
 telemetry.zoom.us
