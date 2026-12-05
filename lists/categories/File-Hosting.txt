@@ -61,10 +61,8 @@ b48eb48b-30c7-af11-54c3-2a13c2f184e5-rum.cdnvideo.ru
 stats.bunkr.ru 
 rum.bunkr.ru
 
-
 # PIXELDRAIN 
 stats.pixeldrain.com       
-
 
 # MEDIAFIRE 
 error-reporting.mediafire.com
@@ -73,11 +71,9 @@ error-reporting.mediafire.com
 analytics.filefactory.com  
 videoads.filefactory.com   
 
-
 # ULOZ.TO 
 piwik.uloz.to
 advert.uloz.to
-
 
 # WETRANSFER 
 tag.wetransfer.com !             
@@ -85,11 +81,13 @@ ox-d.wetransfer.com
 www.ads-partners.wetransfer.com
 collect.wetransfer.com
 
-
 # FILEDITCH 
 lytics.fileditch.com 
 newlytics.fileditch.com
 
-
 # FILEQ 
 track.fileq.net
+
+# RedeHost Internet Ltda.
+
+tracking.redehost.com.br
