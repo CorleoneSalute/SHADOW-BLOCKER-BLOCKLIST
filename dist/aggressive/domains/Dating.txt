@@ -1,6 +1,6 @@
 # ============================================================
 # DATING BLOCKLIST - AGGRESSIVE
-# Total domains: 204
+# Total domains: 213
 # Generated: 2026-12-05 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -163,7 +163,11 @@ seniorfriendfinder.com
 senzapudore.it
 setravieso.com
 sexintouch.com
+sgtm.asiandate.com
+sgtm.datemyage.com
 sgtm.dating.com
+sgtm.eurodate.com
+sgtm.yourtravelmates.com
 shagaholic.com
 slutthour.com
 snlstu.com
@@ -171,7 +175,10 @@ sp.gotinder.com
 sparkmeets.com
 spicydesires.com
 spicymeetings.com
+ssgtm.asiandate.com
+ssgtm.datemyage.com
 ssgtm.dating.com
+ssgtm.yourtravelmates.com
 static.adultfriendfinder.com
 stripshow.com
 t.ads.pof.com
@@ -182,6 +189,8 @@ tlospo.com
 tlsfee.com
 tlspmt.com
 tnwbill.com
+track.datemyage.com
+tracking.datemyage.com
 tracking.dating.com
 tspaym.com
 tspfee.com

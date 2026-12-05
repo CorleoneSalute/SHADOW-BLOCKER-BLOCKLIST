@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11106
+# Total domains: 11115
 # Generated: 2026-12-05 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -8689,9 +8689,12 @@
 0.0.0.0 sgsnssdk.com
 0.0.0.0 sgtm.7k.bet.br
 0.0.0.0 sgtm.adyen.com
+0.0.0.0 sgtm.asiandate.com
 0.0.0.0 sgtm.cassino.bet.br
+0.0.0.0 sgtm.datemyage.com
 0.0.0.0 sgtm.dating.com
 0.0.0.0 sgtm.elofizetek.canalplus.com
+0.0.0.0 sgtm.eurodate.com
 0.0.0.0 sgtm.indrive.com
 0.0.0.0 sgtm.nabidka.canalplus.com
 0.0.0.0 sgtm.nurx.com
@@ -8704,6 +8707,7 @@
 0.0.0.0 sgtm.topazlabs.com
 0.0.0.0 sgtm.unionbet.com
 0.0.0.0 sgtm.vera.bet.br
+0.0.0.0 sgtm.yourtravelmates.com
 0.0.0.0 sgw-analytics.panasonic.com
 0.0.0.0 sh.adingo.jp
 0.0.0.0 shagaholic.com
@@ -8921,7 +8925,10 @@
 0.0.0.0 ssbsync.smartadserver.com
 0.0.0.0 ssc.33across.com
 0.0.0.0 sse-analytics.devcycle.com
+0.0.0.0 ssgtm.asiandate.com
+0.0.0.0 ssgtm.datemyage.com
 0.0.0.0 ssgtm.dating.com
+0.0.0.0 ssgtm.yourtravelmates.com
 0.0.0.0 ssl2.cdngc.net
 0.0.0.0 sslanalytics.sixt.com
 0.0.0.0 sslcs.cdngc.net
@@ -9832,6 +9839,7 @@
 0.0.0.0 track.cpamatica.com
 0.0.0.0 track.crazyegg.com
 0.0.0.0 track.ctx.app.danharris.com
+0.0.0.0 track.datemyage.com
 0.0.0.0 track.dianomi.com
 0.0.0.0 track.ebsco.com
 0.0.0.0 track.ecomms.mdlive.com
@@ -10055,6 +10063,7 @@
 0.0.0.0 tracking.csc.flm.fujitsu.com
 0.0.0.0 tracking.current.us
 0.0.0.0 tracking.cyberghostvpn.com
+0.0.0.0 tracking.datemyage.com
 0.0.0.0 tracking.dating.com
 0.0.0.0 tracking.dowjones.com
 0.0.0.0 tracking.effiliation.com

@@ -1,6 +1,6 @@
 # DATING APPS BLOCKLIST 
-# Total domains: 204
-# Last update: 2026/11/01
+# Total domains: 213
+# Last update: 2026/12/05
 # Note: trailing "!" marks a domain as aggressive-only
 
 # Together Networks # ⚠️ scam,automic billing,bot accounts

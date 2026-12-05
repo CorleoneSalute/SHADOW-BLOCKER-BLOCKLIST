@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11106
+# Total domains: 11115
 # Generated: 2026-12-05 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -8689,9 +8689,12 @@ sgpapi.ad.intl.xiaomi.com
 sgsnssdk.com
 sgtm.7k.bet.br
 sgtm.adyen.com
+sgtm.asiandate.com
 sgtm.cassino.bet.br
+sgtm.datemyage.com
 sgtm.dating.com
 sgtm.elofizetek.canalplus.com
+sgtm.eurodate.com
 sgtm.indrive.com
 sgtm.nabidka.canalplus.com
 sgtm.nurx.com
@@ -8704,6 +8707,7 @@ sgtm.talkspace.com
 sgtm.topazlabs.com
 sgtm.unionbet.com
 sgtm.vera.bet.br
+sgtm.yourtravelmates.com
 sgw-analytics.panasonic.com
 sh.adingo.jp
 shagaholic.com
@@ -8921,7 +8925,10 @@ ssbsync-global.smartadserver.com
 ssbsync.smartadserver.com
 ssc.33across.com
 sse-analytics.devcycle.com
+ssgtm.asiandate.com
+ssgtm.datemyage.com
 ssgtm.dating.com
+ssgtm.yourtravelmates.com
 ssl2.cdngc.net
 sslanalytics.sixt.com
 sslcs.cdngc.net
@@ -9832,6 +9839,7 @@ track.corporate.wine.com
 track.cpamatica.com
 track.crazyegg.com
 track.ctx.app.danharris.com
+track.datemyage.com
 track.dianomi.com
 track.ebsco.com
 track.ecomms.mdlive.com
@@ -10055,6 +10063,7 @@ tracking.crazyegg.com
 tracking.csc.flm.fujitsu.com
 tracking.current.us
 tracking.cyberghostvpn.com
+tracking.datemyage.com
 tracking.dating.com
 tracking.dowjones.com
 tracking.effiliation.com

@@ -1,6 +1,6 @@
 # ============================================================
 # DATING BLOCKLIST - BASIC
-# Total domains: 203
+# Total domains: 212
 # Generated: 2026-12-05 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -162,7 +162,11 @@
 0.0.0.0 senzapudore.it
 0.0.0.0 setravieso.com
 0.0.0.0 sexintouch.com
+0.0.0.0 sgtm.asiandate.com
+0.0.0.0 sgtm.datemyage.com
 0.0.0.0 sgtm.dating.com
+0.0.0.0 sgtm.eurodate.com
+0.0.0.0 sgtm.yourtravelmates.com
 0.0.0.0 shagaholic.com
 0.0.0.0 slutthour.com
 0.0.0.0 snlstu.com
@@ -170,7 +174,10 @@
 0.0.0.0 sparkmeets.com
 0.0.0.0 spicydesires.com
 0.0.0.0 spicymeetings.com
+0.0.0.0 ssgtm.asiandate.com
+0.0.0.0 ssgtm.datemyage.com
 0.0.0.0 ssgtm.dating.com
+0.0.0.0 ssgtm.yourtravelmates.com
 0.0.0.0 static.adultfriendfinder.com
 0.0.0.0 stripshow.com
 0.0.0.0 t.ads.pof.com
@@ -181,6 +188,8 @@
 0.0.0.0 tlsfee.com
 0.0.0.0 tlspmt.com
 0.0.0.0 tnwbill.com
+0.0.0.0 track.datemyage.com
+0.0.0.0 tracking.datemyage.com
 0.0.0.0 tracking.dating.com
 0.0.0.0 tspaym.com
 0.0.0.0 tspfee.com
