@@ -157,6 +157,30 @@ ssgtm.asiandate.com
 sgtm.eurodate.com
 sgtm.yourtravelmates.com
 ssgtm.yourtravelmates.com
+sgtm.thaicupid.com
+tracking.thaicupid.com
+sgtm.filipinocupid.com
+tracking.filipinocupid.com
+sgtm.vietnamcupid.com
+tracking.vietnamcupid.com
+sgtm.japancupid.com
+tracking.japancupid.com
+sgtm.koreancupid.com
+tracking.koreancupid.com
+sgtm.chinalovecupid.com
+tracking.chinalovecupid.com
+sgtm.indiancupid.com
+tracking.indiancupid.com
+sgtm.indonesiancupid.com
+tracking.indonesiancupid.com
+tracking.malaysiancupid.com
+sgtm.malaysiancupid.com
+sgtm.singaporelovelinks.com
+tracking.singaporelovelinks.com
+sgtm.hongkongcupid.com
+tracking.hongkongcupid.com
+sgtm.cambodiancupid.com
+tracking.cambodiancupid.com
 
 # Tinder
 analytics.gotinder.com
