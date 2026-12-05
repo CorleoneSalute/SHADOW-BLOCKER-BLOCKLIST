@@ -82,6 +82,7 @@ TRACKING_KEYWORDS = [
     "tag", "tagger", "tagging", "tagx",
     "bet", "betting", "casino", "poker",
     "tv", "stream", "streaming", "cdn",
+    "chat", "chatting", "message", "messaging",
 ]
 
 # Multi-part public suffixes where the "core domain" needs 3 labels
