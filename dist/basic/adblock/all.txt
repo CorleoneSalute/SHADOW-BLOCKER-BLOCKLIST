@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11177
+# Total domains: 11190
 # Generated: 2026-12-05 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -5688,6 +5688,7 @@
 ||kindle-unlimited-logging.amazon.com^
 ||kinesis.us-east-1.amazonaws.com^
 ||kingshiper.com^
+||kiseki.com^
 ||kloperd.com^
 ||koreanfriendfinder.com^
 ||kpu.samsungelectronics.com^
@@ -8690,6 +8691,9 @@
 ||sgtm.7k.bet.br^
 ||sgtm.adyen.com^
 ||sgtm.afrointroductions.com^
+||sgtm.amolatina.com^
+||sgtm.anastasiadate.com^
+||sgtm.arabiandate.com^
 ||sgtm.asiandate.com^
 ||sgtm.bbwcupid.com^
 ||sgtm.blackcupid.com^
@@ -8707,7 +8711,9 @@
 ||sgtm.elofizetek.canalplus.com^
 ||sgtm.eurodate.com^
 ||sgtm.filipinocupid.com^
+||sgtm.getonce.com^
 ||sgtm.hongkongcupid.com^
+||sgtm.hotti.com^
 ||sgtm.indiancupid.com^
 ||sgtm.indonesiancupid.com^
 ||sgtm.indrive.com^
@@ -8739,6 +8745,7 @@
 ||sgtm.vera.bet.br^
 ||sgtm.vietnamcupid.com^
 ||sgtm.yourtravelmates.com^
+||sgtmlab.getonce.com^
 ||sgw-analytics.panasonic.com^
 ||sh.adingo.jp^
 ||shagaholic.com^
@@ -8956,9 +8963,13 @@
 ||ssbsync.smartadserver.com^
 ||ssc.33across.com^
 ||sse-analytics.devcycle.com^
+||ssgtm.anastasiadate.com^
+||ssgtm.arabiandate.com^
 ||ssgtm.asiandate.com^
 ||ssgtm.datemyage.com^
 ||ssgtm.dating.com^
+||ssgtm.getonce.com^
+||ssgtm.hotti.com^
 ||ssgtm.yourtravelmates.com^
 ||ssl2.cdngc.net^
 ||sslanalytics.sixt.com^
@@ -9833,6 +9844,8 @@
 ||track.afun.bet.br^
 ||track.aitype.com^
 ||track.akamai.com^
+||track.amolatina.com^
+||track.anastasiadate.com^
 ||track.aniview.com^
 ||track.anzu.io^
 ||track.appsflyer.com^

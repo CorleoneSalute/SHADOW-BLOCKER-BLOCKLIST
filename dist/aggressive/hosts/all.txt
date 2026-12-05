@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11680
+# Total domains: 11693
 # Generated: 2026-12-05 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -5949,6 +5949,7 @@
 0.0.0.0 kindle-unlimited-logging.amazon.com
 0.0.0.0 kinesis.us-east-1.amazonaws.com
 0.0.0.0 kingshiper.com
+0.0.0.0 kiseki.com
 0.0.0.0 kloperd.com
 0.0.0.0 koreanfriendfinder.com
 0.0.0.0 kpu.samsungelectronics.com
@@ -9091,6 +9092,9 @@
 0.0.0.0 sgtm.7k.bet.br
 0.0.0.0 sgtm.adyen.com
 0.0.0.0 sgtm.afrointroductions.com
+0.0.0.0 sgtm.amolatina.com
+0.0.0.0 sgtm.anastasiadate.com
+0.0.0.0 sgtm.arabiandate.com
 0.0.0.0 sgtm.asiandate.com
 0.0.0.0 sgtm.bbwcupid.com
 0.0.0.0 sgtm.blackcupid.com
@@ -9108,7 +9112,9 @@
 0.0.0.0 sgtm.elofizetek.canalplus.com
 0.0.0.0 sgtm.eurodate.com
 0.0.0.0 sgtm.filipinocupid.com
+0.0.0.0 sgtm.getonce.com
 0.0.0.0 sgtm.hongkongcupid.com
+0.0.0.0 sgtm.hotti.com
 0.0.0.0 sgtm.indiancupid.com
 0.0.0.0 sgtm.indonesiancupid.com
 0.0.0.0 sgtm.indrive.com
@@ -9140,6 +9146,7 @@
 0.0.0.0 sgtm.vera.bet.br
 0.0.0.0 sgtm.vietnamcupid.com
 0.0.0.0 sgtm.yourtravelmates.com
+0.0.0.0 sgtmlab.getonce.com
 0.0.0.0 sgw-analytics.panasonic.com
 0.0.0.0 sh.adingo.jp
 0.0.0.0 shagaholic.com
@@ -9368,9 +9375,13 @@
 0.0.0.0 ssbsync.smartadserver.com
 0.0.0.0 ssc.33across.com
 0.0.0.0 sse-analytics.devcycle.com
+0.0.0.0 ssgtm.anastasiadate.com
+0.0.0.0 ssgtm.arabiandate.com
 0.0.0.0 ssgtm.asiandate.com
 0.0.0.0 ssgtm.datemyage.com
 0.0.0.0 ssgtm.dating.com
+0.0.0.0 ssgtm.getonce.com
+0.0.0.0 ssgtm.hotti.com
 0.0.0.0 ssgtm.yourtravelmates.com
 0.0.0.0 ssl2.cdngc.net
 0.0.0.0 sslanalytics.sixt.com
@@ -10284,6 +10295,8 @@
 0.0.0.0 track.afun.bet.br
 0.0.0.0 track.aitype.com
 0.0.0.0 track.akamai.com
+0.0.0.0 track.amolatina.com
+0.0.0.0 track.anastasiadate.com
 0.0.0.0 track.aniview.com
 0.0.0.0 track.anzu.io
 0.0.0.0 track.appsflyer.com

@@ -1,6 +1,6 @@
 # ============================================================
 # DATING BLOCKLIST - BASIC
-# Total domains: 274
+# Total domains: 287
 # Generated: 2026-12-05 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -103,6 +103,7 @@
 ||jewishfriendfinder.com^
 ||justgetnaughty.com^
 ||kibanalogging.grindr.com^
+||kiseki.com^
 ||koreanfriendfinder.com^
 ||lam.benaughty.com^
 ||lesbiemates.com^
@@ -163,6 +164,9 @@
 ||setravieso.com^
 ||sexintouch.com^
 ||sgtm.afrointroductions.com^
+||sgtm.amolatina.com^
+||sgtm.anastasiadate.com^
+||sgtm.arabiandate.com^
 ||sgtm.asiandate.com^
 ||sgtm.bbwcupid.com^
 ||sgtm.blackcupid.com^
@@ -178,7 +182,9 @@
 ||sgtm.elitecupid.com^
 ||sgtm.eurodate.com^
 ||sgtm.filipinocupid.com^
+||sgtm.getonce.com^
 ||sgtm.hongkongcupid.com^
+||sgtm.hotti.com^
 ||sgtm.indiancupid.com^
 ||sgtm.indonesiancupid.com^
 ||sgtm.internationalcupid.com^
@@ -198,6 +204,7 @@
 ||sgtm.ukrainedate.com^
 ||sgtm.vietnamcupid.com^
 ||sgtm.yourtravelmates.com^
+||sgtmlab.getonce.com^
 ||shagaholic.com^
 ||slutthour.com^
 ||snlstu.com^
@@ -205,9 +212,13 @@
 ||sparkmeets.com^
 ||spicydesires.com^
 ||spicymeetings.com^
+||ssgtm.anastasiadate.com^
+||ssgtm.arabiandate.com^
 ||ssgtm.asiandate.com^
 ||ssgtm.datemyage.com^
 ||ssgtm.dating.com^
+||ssgtm.getonce.com^
+||ssgtm.hotti.com^
 ||ssgtm.yourtravelmates.com^
 ||static.adultfriendfinder.com^
 ||stripshow.com^
@@ -219,6 +230,8 @@
 ||tlsfee.com^
 ||tlspmt.com^
 ||tnwbill.com^
+||track.amolatina.com^
+||track.anastasiadate.com^
 ||track.datemyage.com^
 ||tracking.afrointroductions.com^
 ||tracking.astrocupid.com^
