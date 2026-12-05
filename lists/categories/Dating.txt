@@ -219,6 +219,19 @@ tracking.astrocupid.com
 sgtm.elitecupid.com
 tracking.elitecupid.com
 sgtm.silverlove.com
+sgtm.anastasiadate.com
+track.anastasiadate.com
+ssgtm.anastasiadate.com
+ssgtm.hotti.com
+sgtm.hotti.com
+sgtm.amolatina.com
+track.amolatina.com
+sgtm.arabiandate.com
+ssgtm.arabiandate.com
+sgtm.getonce.com
+sgtmlab.getonce.com
+ssgtm.getonce.com
+kiseki.com
 
 # Tinder
 analytics.gotinder.com
