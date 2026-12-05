@@ -275,7 +275,6 @@ live-video-log16-normal-useast2a.tiktokv.eu
 live-video-log16-normal-useast5.tiktokv.us
 live-video-log16-normal-useastred.tiktokv.eu
 live-video-log16-normal.tiktokv.com
-location-i18n.tiktok.com
 location-i18n.tiktokv.com
 location-ie.tiktokv.eu
 location-ru.tiktokv.com
@@ -810,6 +809,7 @@ rtlog16-normal.tiktokv.com
 rtlog16-platform-useast5.us.tiktokv.com
 rtlog16-tmp-normal-useast1a.tiktokv.com
 rtlog17-normal-alisg.tiktokv.com
+rtlog17-normal-alisg.tiktokv.com.www.sterenwifi.com
 rtlog17-normal-useast1a.tiktokv.com
 rtlog17-normal-useast2a.tiktokv.com
 rtlog17-normal.tiktokv.com

@@ -5276,6 +5276,7 @@ allycoop.com
 almalasers.actonservice.com
 almamedia.fi
 almondbuns.com
+almostunited.com
 alocdn.com
 alohamiles.com
 alongwindedguy.com
@@ -8239,6 +8240,7 @@ biscuitbox.net
 bisko.mall.tv
 bismetrics.experian.com
 bison.actonservice.com
+bisontanks.com
 bit.beformance.com
 bitclub.network
 bitclubnetwork.com
@@ -8358,6 +8360,7 @@ blueoceanpharma.actonservice.com
 blueoyster.click
 bluepontoons.com
 bluevinebooks.com
+bluntscalpel.com
 blushingbeast.com
 blushingbread.com
 bluvue.actonservice.com
@@ -9138,6 +9141,7 @@ canlytics.com
 cannonborough.com
 cannonchange.com
 canopylabs.com
+cantpass.com
 canvasandsocks.com
 canyonpizza.net
 caowuq.babyliss-romania.ro
@@ -9313,6 +9317,7 @@ cdn.usefathom.com
 cdn.visits.dqapis.com
 cdn1.skrill.com
 cdn7.baunetz.de
+cdnaffs.com
 cdnhst.xyz
 cdnlibjs.com
 cdnlogs.org
@@ -11384,6 +11389,7 @@ dap.hindustantimes.com
 dapperdiscussion.com
 dapxl.com
 darkartsyoga.com
+darklinear.net
 darngavel.com
 dart.onjoyri.de
 dash.getsitecontrol.com
@@ -12939,6 +12945,7 @@ dqs.actonservice.com
 dqs3.darjeeling.fr
 dqsfil.pikolinos.com
 dr6vcclmzwk74.cloudfront.net
+dragcal.com
 dragonbats.com
 dragontamer.net
 drainpaste.com
@@ -28453,7 +28460,6 @@ palramamericas.actonservice.com
 pamelarandom.com
 pampopholf.com
 panda.kasika.io
-pandect.es
 panickypancake.com
 panorama.wixapps.net
 panoramicplane.com
@@ -39971,6 +39977,7 @@ tag.goldenbees.fr
 tag.imagino.com
 tag.leadplace.fr
 tag.lexer.io
+tag.lifmo.ai
 tag.minimaid.co.jp
 tag.mtrcs.samba.tv
 tag.myplay.com
