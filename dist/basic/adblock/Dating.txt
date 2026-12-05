@@ -1,6 +1,6 @@
 # ============================================================
 # DATING BLOCKLIST - BASIC
-# Total domains: 236
+# Total domains: 274
 # Generated: 2026-12-05 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -162,21 +162,40 @@
 ||senzapudore.it^
 ||setravieso.com^
 ||sexintouch.com^
+||sgtm.afrointroductions.com^
 ||sgtm.asiandate.com^
+||sgtm.bbwcupid.com^
+||sgtm.blackcupid.com^
+||sgtm.brazilcupid.com^
 ||sgtm.cambodiancupid.com^
+||sgtm.caribbeancupid.com^
 ||sgtm.chinalovecupid.com^
+||sgtm.christiancupid.com^
+||sgtm.colombiancupid.com^
 ||sgtm.datemyage.com^
 ||sgtm.dating.com^
+||sgtm.dominicancupid.com^
+||sgtm.elitecupid.com^
 ||sgtm.eurodate.com^
 ||sgtm.filipinocupid.com^
 ||sgtm.hongkongcupid.com^
 ||sgtm.indiancupid.com^
 ||sgtm.indonesiancupid.com^
+||sgtm.internationalcupid.com^
 ||sgtm.japancupid.com^
+||sgtm.kenyancupid.com^
 ||sgtm.koreancupid.com^
+||sgtm.latinamericancupid.com^
 ||sgtm.malaysiancupid.com^
+||sgtm.mexicancupid.com^
+||sgtm.militarycupid.com^
+||sgtm.muslima.com^
+||sgtm.pinkcupid.com^
+||sgtm.silverlove.com^
 ||sgtm.singaporelovelinks.com^
+||sgtm.southafricancupid.com^
 ||sgtm.thaicupid.com^
+||sgtm.ukrainedate.com^
 ||sgtm.vietnamcupid.com^
 ||sgtm.yourtravelmates.com^
 ||shagaholic.com^
@@ -201,19 +220,38 @@
 ||tlspmt.com^
 ||tnwbill.com^
 ||track.datemyage.com^
+||tracking.afrointroductions.com^
+||tracking.astrocupid.com^
+||tracking.bbwcupid.com^
+||tracking.blackcupid.com^
+||tracking.brazilcupid.com^
 ||tracking.cambodiancupid.com^
+||tracking.caribbeancupid.com^
 ||tracking.chinalovecupid.com^
+||tracking.christiancupid.com^
+||tracking.colombiancupid.com^
 ||tracking.datemyage.com^
 ||tracking.dating.com^
+||tracking.dominicancupid.com^
+||tracking.elitecupid.com^
 ||tracking.filipinocupid.com^
 ||tracking.hongkongcupid.com^
 ||tracking.indiancupid.com^
 ||tracking.indonesiancupid.com^
+||tracking.internationalcupid.com^
 ||tracking.japancupid.com^
+||tracking.kenyancupid.com^
 ||tracking.koreancupid.com^
+||tracking.latinamericancupid.com^
 ||tracking.malaysiancupid.com^
+||tracking.mexicancupid.com^
+||tracking.militarycupid.com^
+||tracking.muslima.com^
+||tracking.pinkcupid.com^
 ||tracking.singaporelovelinks.com^
+||tracking.southafricancupid.com^
 ||tracking.thaicupid.com^
+||tracking.ukrainedate.com^
 ||tracking.vietnamcupid.com^
 ||tspaym.com^
 ||tspfee.com^

@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11139
+# Total domains: 11177
 # Generated: 2026-12-05 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -8689,12 +8689,21 @@ sgpapi.ad.intl.xiaomi.com
 sgsnssdk.com
 sgtm.7k.bet.br
 sgtm.adyen.com
+sgtm.afrointroductions.com
 sgtm.asiandate.com
+sgtm.bbwcupid.com
+sgtm.blackcupid.com
+sgtm.brazilcupid.com
 sgtm.cambodiancupid.com
+sgtm.caribbeancupid.com
 sgtm.cassino.bet.br
 sgtm.chinalovecupid.com
+sgtm.christiancupid.com
+sgtm.colombiancupid.com
 sgtm.datemyage.com
 sgtm.dating.com
+sgtm.dominicancupid.com
+sgtm.elitecupid.com
 sgtm.elofizetek.canalplus.com
 sgtm.eurodate.com
 sgtm.filipinocupid.com
@@ -8702,20 +8711,30 @@ sgtm.hongkongcupid.com
 sgtm.indiancupid.com
 sgtm.indonesiancupid.com
 sgtm.indrive.com
+sgtm.internationalcupid.com
 sgtm.japancupid.com
+sgtm.kenyancupid.com
 sgtm.koreancupid.com
+sgtm.latinamericancupid.com
 sgtm.malaysiancupid.com
+sgtm.mexicancupid.com
+sgtm.militarycupid.com
+sgtm.muslima.com
 sgtm.nabidka.canalplus.com
 sgtm.nurx.com
+sgtm.pinkcupid.com
 sgtm.planetwin365.it
 sgtm.pokerstars.de
+sgtm.silverlove.com
 sgtm.singaporelovelinks.com
 sgtm.skrill.com
 sgtm.sky.it
+sgtm.southafricancupid.com
 sgtm.storytel.com
 sgtm.talkspace.com
 sgtm.thaicupid.com
 sgtm.topazlabs.com
+sgtm.ukrainedate.com
 sgtm.unionbet.com
 sgtm.vera.bet.br
 sgtm.vietnamcupid.com
@@ -10032,6 +10051,7 @@ tracking.acast.com
 tracking.acer.com
 tracking.admitad.com
 tracking.affilae.com
+tracking.afrointroductions.com
 tracking.americas.business.samsung.com
 tracking.amwell.com
 tracking.apac.business.samsung.com
@@ -10039,6 +10059,7 @@ tracking.api-web.shadow.tech
 tracking.api.cj.com
 tracking.appmetrica.yango.com
 tracking.appsflyer.com
+tracking.astrocupid.com
 tracking.att.com
 tracking.avangate.net
 tracking.avantlink.com
@@ -10046,6 +10067,7 @@ tracking.avast.com
 tracking.avg.com
 tracking.awin.com
 tracking.bark.co
+tracking.bbwcupid.com
 tracking.befrugal.com
 tracking.bet-match.io
 tracking.bet.buzz
@@ -10053,22 +10075,27 @@ tracking.bidstack.com
 tracking.bitly.com
 tracking.bitninja.com
 tracking.bitninja.io
+tracking.blackcupid.com
 tracking.bolt.eu
 tracking.booksy.com
+tracking.brazilcupid.com
 tracking.browser.miui.com
 tracking.bsplayer.com
 tracking.buzzsprout.com
 tracking.cambodiancupid.com
 tracking.captivate.fm
+tracking.caribbeancupid.com
 tracking.ccleaner.com
 tracking.cently.com
 tracking.chanced.com
 tracking.chewy.com
 tracking.china.comms.dell.com
 tracking.chinalovecupid.com
+tracking.christiancupid.com
 tracking.cognitohq.com
 tracking.cohostpodcasting.com
 tracking.coinout.com
+tracking.colombiancupid.com
 tracking.comms.dell.com
 tracking.connexity.com
 tracking.couponcabin.com
@@ -10079,8 +10106,10 @@ tracking.current.us
 tracking.cyberghostvpn.com
 tracking.datemyage.com
 tracking.dating.com
+tracking.dominicancupid.com
 tracking.dowjones.com
 tracking.effiliation.com
+tracking.elitecupid.com
 tracking.ent.oviahealth.com
 tracking.epicgames.com
 tracking.es.orange.com
@@ -10121,13 +10150,16 @@ tracking.india.miui.com
 tracking.indiancupid.com
 tracking.indonesiancupid.com
 tracking.info.paytm.com
+tracking.internationalcupid.com
 tracking.internetdownloadmanager.com
 tracking.intl.miui.com
 tracking.japancupid.com
 tracking.jwplayer.com
 tracking.kelkoo.com
+tracking.kenyancupid.com
 tracking.koreancupid.com
 tracking.lastpass.com
+tracking.latinamericancupid.com
 tracking.launchdarkly.com
 tracking.lenovo.com
 tracking.lenovopartnernetwork.com
@@ -10136,14 +10168,17 @@ tracking.loopcloud.com
 tracking.malaysiancupid.com
 tracking.mbmtw.garena.com
 tracking.meitu.com
+tracking.mexicancupid.com
 tracking.mg.garena.com
 tracking.micron.com
+tracking.militarycupid.com
 tracking.mindbodyonline.com
 tracking.miui.com
 tracking.mkt-email.samsungsds.com
 tracking.moneysms.co
 tracking.morgen.so
 tracking.movies.yango.com
+tracking.muslima.com
 tracking.muslimpro.com
 tracking.mxplayer.in
 tracking.myfitnesspal.com
@@ -10164,6 +10199,7 @@ tracking.pepperjam.com
 tracking.perfectcorp.com
 tracking.picpay.com
 tracking.picsart.com
+tracking.pinkcupid.com
 tracking.pixlr.com
 tracking.playit.pk
 tracking.podigee.com
@@ -10201,6 +10237,7 @@ tracking.singaporelovelinks.com
 tracking.smartbusiness.samsung.com
 tracking.sonymobile.com
 tracking.sortenabet.bet.br
+tracking.southafricancupid.com
 tracking.speedbit.com
 tracking.speeddriftertw.garena.com
 tracking.sportsbet.com.au
@@ -10228,6 +10265,7 @@ tracking.tradedoubler.com
 tracking.tubitv.com
 tracking.turo.com
 tracking.turtlebeach.com
+tracking.ukrainedate.com
 tracking.unibet.com
 tracking.unityads.unity3d.com
 tracking.upside.com

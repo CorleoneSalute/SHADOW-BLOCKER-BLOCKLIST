@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11139
+# Total domains: 11177
 # Generated: 2026-12-05 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -8689,12 +8689,21 @@
 0.0.0.0 sgsnssdk.com
 0.0.0.0 sgtm.7k.bet.br
 0.0.0.0 sgtm.adyen.com
+0.0.0.0 sgtm.afrointroductions.com
 0.0.0.0 sgtm.asiandate.com
+0.0.0.0 sgtm.bbwcupid.com
+0.0.0.0 sgtm.blackcupid.com
+0.0.0.0 sgtm.brazilcupid.com
 0.0.0.0 sgtm.cambodiancupid.com
+0.0.0.0 sgtm.caribbeancupid.com
 0.0.0.0 sgtm.cassino.bet.br
 0.0.0.0 sgtm.chinalovecupid.com
+0.0.0.0 sgtm.christiancupid.com
+0.0.0.0 sgtm.colombiancupid.com
 0.0.0.0 sgtm.datemyage.com
 0.0.0.0 sgtm.dating.com
+0.0.0.0 sgtm.dominicancupid.com
+0.0.0.0 sgtm.elitecupid.com
 0.0.0.0 sgtm.elofizetek.canalplus.com
 0.0.0.0 sgtm.eurodate.com
 0.0.0.0 sgtm.filipinocupid.com
@@ -8702,20 +8711,30 @@
 0.0.0.0 sgtm.indiancupid.com
 0.0.0.0 sgtm.indonesiancupid.com
 0.0.0.0 sgtm.indrive.com
+0.0.0.0 sgtm.internationalcupid.com
 0.0.0.0 sgtm.japancupid.com
+0.0.0.0 sgtm.kenyancupid.com
 0.0.0.0 sgtm.koreancupid.com
+0.0.0.0 sgtm.latinamericancupid.com
 0.0.0.0 sgtm.malaysiancupid.com
+0.0.0.0 sgtm.mexicancupid.com
+0.0.0.0 sgtm.militarycupid.com
+0.0.0.0 sgtm.muslima.com
 0.0.0.0 sgtm.nabidka.canalplus.com
 0.0.0.0 sgtm.nurx.com
+0.0.0.0 sgtm.pinkcupid.com
 0.0.0.0 sgtm.planetwin365.it
 0.0.0.0 sgtm.pokerstars.de
+0.0.0.0 sgtm.silverlove.com
 0.0.0.0 sgtm.singaporelovelinks.com
 0.0.0.0 sgtm.skrill.com
 0.0.0.0 sgtm.sky.it
+0.0.0.0 sgtm.southafricancupid.com
 0.0.0.0 sgtm.storytel.com
 0.0.0.0 sgtm.talkspace.com
 0.0.0.0 sgtm.thaicupid.com
 0.0.0.0 sgtm.topazlabs.com
+0.0.0.0 sgtm.ukrainedate.com
 0.0.0.0 sgtm.unionbet.com
 0.0.0.0 sgtm.vera.bet.br
 0.0.0.0 sgtm.vietnamcupid.com
@@ -10032,6 +10051,7 @@
 0.0.0.0 tracking.acer.com
 0.0.0.0 tracking.admitad.com
 0.0.0.0 tracking.affilae.com
+0.0.0.0 tracking.afrointroductions.com
 0.0.0.0 tracking.americas.business.samsung.com
 0.0.0.0 tracking.amwell.com
 0.0.0.0 tracking.apac.business.samsung.com
@@ -10039,6 +10059,7 @@
 0.0.0.0 tracking.api.cj.com
 0.0.0.0 tracking.appmetrica.yango.com
 0.0.0.0 tracking.appsflyer.com
+0.0.0.0 tracking.astrocupid.com
 0.0.0.0 tracking.att.com
 0.0.0.0 tracking.avangate.net
 0.0.0.0 tracking.avantlink.com
@@ -10046,6 +10067,7 @@
 0.0.0.0 tracking.avg.com
 0.0.0.0 tracking.awin.com
 0.0.0.0 tracking.bark.co
+0.0.0.0 tracking.bbwcupid.com
 0.0.0.0 tracking.befrugal.com
 0.0.0.0 tracking.bet-match.io
 0.0.0.0 tracking.bet.buzz
@@ -10053,22 +10075,27 @@
 0.0.0.0 tracking.bitly.com
 0.0.0.0 tracking.bitninja.com
 0.0.0.0 tracking.bitninja.io
+0.0.0.0 tracking.blackcupid.com
 0.0.0.0 tracking.bolt.eu
 0.0.0.0 tracking.booksy.com
+0.0.0.0 tracking.brazilcupid.com
 0.0.0.0 tracking.browser.miui.com
 0.0.0.0 tracking.bsplayer.com
 0.0.0.0 tracking.buzzsprout.com
 0.0.0.0 tracking.cambodiancupid.com
 0.0.0.0 tracking.captivate.fm
+0.0.0.0 tracking.caribbeancupid.com
 0.0.0.0 tracking.ccleaner.com
 0.0.0.0 tracking.cently.com
 0.0.0.0 tracking.chanced.com
 0.0.0.0 tracking.chewy.com
 0.0.0.0 tracking.china.comms.dell.com
 0.0.0.0 tracking.chinalovecupid.com
+0.0.0.0 tracking.christiancupid.com
 0.0.0.0 tracking.cognitohq.com
 0.0.0.0 tracking.cohostpodcasting.com
 0.0.0.0 tracking.coinout.com
+0.0.0.0 tracking.colombiancupid.com
 0.0.0.0 tracking.comms.dell.com
 0.0.0.0 tracking.connexity.com
 0.0.0.0 tracking.couponcabin.com
@@ -10079,8 +10106,10 @@
 0.0.0.0 tracking.cyberghostvpn.com
 0.0.0.0 tracking.datemyage.com
 0.0.0.0 tracking.dating.com
+0.0.0.0 tracking.dominicancupid.com
 0.0.0.0 tracking.dowjones.com
 0.0.0.0 tracking.effiliation.com
+0.0.0.0 tracking.elitecupid.com
 0.0.0.0 tracking.ent.oviahealth.com
 0.0.0.0 tracking.epicgames.com
 0.0.0.0 tracking.es.orange.com
@@ -10121,13 +10150,16 @@
 0.0.0.0 tracking.indiancupid.com
 0.0.0.0 tracking.indonesiancupid.com
 0.0.0.0 tracking.info.paytm.com
+0.0.0.0 tracking.internationalcupid.com
 0.0.0.0 tracking.internetdownloadmanager.com
 0.0.0.0 tracking.intl.miui.com
 0.0.0.0 tracking.japancupid.com
 0.0.0.0 tracking.jwplayer.com
 0.0.0.0 tracking.kelkoo.com
+0.0.0.0 tracking.kenyancupid.com
 0.0.0.0 tracking.koreancupid.com
 0.0.0.0 tracking.lastpass.com
+0.0.0.0 tracking.latinamericancupid.com
 0.0.0.0 tracking.launchdarkly.com
 0.0.0.0 tracking.lenovo.com
 0.0.0.0 tracking.lenovopartnernetwork.com
@@ -10136,14 +10168,17 @@
 0.0.0.0 tracking.malaysiancupid.com
 0.0.0.0 tracking.mbmtw.garena.com
 0.0.0.0 tracking.meitu.com
+0.0.0.0 tracking.mexicancupid.com
 0.0.0.0 tracking.mg.garena.com
 0.0.0.0 tracking.micron.com
+0.0.0.0 tracking.militarycupid.com
 0.0.0.0 tracking.mindbodyonline.com
 0.0.0.0 tracking.miui.com
 0.0.0.0 tracking.mkt-email.samsungsds.com
 0.0.0.0 tracking.moneysms.co
 0.0.0.0 tracking.morgen.so
 0.0.0.0 tracking.movies.yango.com
+0.0.0.0 tracking.muslima.com
 0.0.0.0 tracking.muslimpro.com
 0.0.0.0 tracking.mxplayer.in
 0.0.0.0 tracking.myfitnesspal.com
@@ -10164,6 +10199,7 @@
 0.0.0.0 tracking.perfectcorp.com
 0.0.0.0 tracking.picpay.com
 0.0.0.0 tracking.picsart.com
+0.0.0.0 tracking.pinkcupid.com
 0.0.0.0 tracking.pixlr.com
 0.0.0.0 tracking.playit.pk
 0.0.0.0 tracking.podigee.com
@@ -10201,6 +10237,7 @@
 0.0.0.0 tracking.smartbusiness.samsung.com
 0.0.0.0 tracking.sonymobile.com
 0.0.0.0 tracking.sortenabet.bet.br
+0.0.0.0 tracking.southafricancupid.com
 0.0.0.0 tracking.speedbit.com
 0.0.0.0 tracking.speeddriftertw.garena.com
 0.0.0.0 tracking.sportsbet.com.au
@@ -10228,6 +10265,7 @@
 0.0.0.0 tracking.tubitv.com
 0.0.0.0 tracking.turo.com
 0.0.0.0 tracking.turtlebeach.com
+0.0.0.0 tracking.ukrainedate.com
 0.0.0.0 tracking.unibet.com
 0.0.0.0 tracking.unityads.unity3d.com
 0.0.0.0 tracking.upside.com

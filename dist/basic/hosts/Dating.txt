@@ -1,6 +1,6 @@
 # ============================================================
 # DATING BLOCKLIST - BASIC
-# Total domains: 236
+# Total domains: 274
 # Generated: 2026-12-05 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -162,21 +162,40 @@
 0.0.0.0 senzapudore.it
 0.0.0.0 setravieso.com
 0.0.0.0 sexintouch.com
+0.0.0.0 sgtm.afrointroductions.com
 0.0.0.0 sgtm.asiandate.com
+0.0.0.0 sgtm.bbwcupid.com
+0.0.0.0 sgtm.blackcupid.com
+0.0.0.0 sgtm.brazilcupid.com
 0.0.0.0 sgtm.cambodiancupid.com
+0.0.0.0 sgtm.caribbeancupid.com
 0.0.0.0 sgtm.chinalovecupid.com
+0.0.0.0 sgtm.christiancupid.com
+0.0.0.0 sgtm.colombiancupid.com
 0.0.0.0 sgtm.datemyage.com
 0.0.0.0 sgtm.dating.com
+0.0.0.0 sgtm.dominicancupid.com
+0.0.0.0 sgtm.elitecupid.com
 0.0.0.0 sgtm.eurodate.com
 0.0.0.0 sgtm.filipinocupid.com
 0.0.0.0 sgtm.hongkongcupid.com
 0.0.0.0 sgtm.indiancupid.com
 0.0.0.0 sgtm.indonesiancupid.com
+0.0.0.0 sgtm.internationalcupid.com
 0.0.0.0 sgtm.japancupid.com
+0.0.0.0 sgtm.kenyancupid.com
 0.0.0.0 sgtm.koreancupid.com
+0.0.0.0 sgtm.latinamericancupid.com
 0.0.0.0 sgtm.malaysiancupid.com
+0.0.0.0 sgtm.mexicancupid.com
+0.0.0.0 sgtm.militarycupid.com
+0.0.0.0 sgtm.muslima.com
+0.0.0.0 sgtm.pinkcupid.com
+0.0.0.0 sgtm.silverlove.com
 0.0.0.0 sgtm.singaporelovelinks.com
+0.0.0.0 sgtm.southafricancupid.com
 0.0.0.0 sgtm.thaicupid.com
+0.0.0.0 sgtm.ukrainedate.com
 0.0.0.0 sgtm.vietnamcupid.com
 0.0.0.0 sgtm.yourtravelmates.com
 0.0.0.0 shagaholic.com
@@ -201,19 +220,38 @@
 0.0.0.0 tlspmt.com
 0.0.0.0 tnwbill.com
 0.0.0.0 track.datemyage.com
+0.0.0.0 tracking.afrointroductions.com
+0.0.0.0 tracking.astrocupid.com
+0.0.0.0 tracking.bbwcupid.com
+0.0.0.0 tracking.blackcupid.com
+0.0.0.0 tracking.brazilcupid.com
 0.0.0.0 tracking.cambodiancupid.com
+0.0.0.0 tracking.caribbeancupid.com
 0.0.0.0 tracking.chinalovecupid.com
+0.0.0.0 tracking.christiancupid.com
+0.0.0.0 tracking.colombiancupid.com
 0.0.0.0 tracking.datemyage.com
 0.0.0.0 tracking.dating.com
+0.0.0.0 tracking.dominicancupid.com
+0.0.0.0 tracking.elitecupid.com
 0.0.0.0 tracking.filipinocupid.com
 0.0.0.0 tracking.hongkongcupid.com
 0.0.0.0 tracking.indiancupid.com
 0.0.0.0 tracking.indonesiancupid.com
+0.0.0.0 tracking.internationalcupid.com
 0.0.0.0 tracking.japancupid.com
+0.0.0.0 tracking.kenyancupid.com
 0.0.0.0 tracking.koreancupid.com
+0.0.0.0 tracking.latinamericancupid.com
 0.0.0.0 tracking.malaysiancupid.com
+0.0.0.0 tracking.mexicancupid.com
+0.0.0.0 tracking.militarycupid.com
+0.0.0.0 tracking.muslima.com
+0.0.0.0 tracking.pinkcupid.com
 0.0.0.0 tracking.singaporelovelinks.com
+0.0.0.0 tracking.southafricancupid.com
 0.0.0.0 tracking.thaicupid.com
+0.0.0.0 tracking.ukrainedate.com
 0.0.0.0 tracking.vietnamcupid.com
 0.0.0.0 tspaym.com
 0.0.0.0 tspfee.com
