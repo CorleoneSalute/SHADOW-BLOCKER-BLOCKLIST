@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11601
+# Total domains: 11602
 # Generated: 2026-12-05 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -249,6 +249,7 @@
 0.0.0.0 ad-volt.com
 0.0.0.0 ad-works.fr
 0.0.0.0 ad-zone.net
+0.0.0.0 ad.1movies.tv
 0.0.0.0 ad.9tv.co.il
 0.0.0.0 ad.acast.com
 0.0.0.0 ad.adbkm.com

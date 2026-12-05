@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11098
+# Total domains: 11099
 # Generated: 2026-12-05 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -230,6 +230,7 @@ ad-visedigital.com
 ad-volt.com
 ad-works.fr
 ad-zone.net
+ad.1movies.tv
 ad.9tv.co.il
 ad.adbkm.com
 ad.adition.com

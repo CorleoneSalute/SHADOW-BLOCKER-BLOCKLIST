@@ -1,6 +1,6 @@
 # ============================================================
 # VIDEO STREAMING BLOCKLIST - AGGRESSIVE
-# Total domains: 513
+# Total domains: 514
 # Generated: 2026-12-05 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -26,6 +26,7 @@
 ||ad-beacon.tubitv.com^
 ||ad-metrics.espn.com^
 ||ad-server.pluto.tv^
+||ad.1movies.tv^
 ||ad.9tv.co.il^
 ||ad.aniu.tv^
 ||ad.cp68.ott.cibntv.net^

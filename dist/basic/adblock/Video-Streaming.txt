@@ -1,6 +1,6 @@
 # ============================================================
 # VIDEO STREAMING BLOCKLIST - BASIC
-# Total domains: 465
+# Total domains: 466
 # Generated: 2026-12-05 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -23,6 +23,7 @@
 ||ad-beacon.peacocktv.com^
 ||ad-beacon.tubitv.com^
 ||ad-metrics.espn.com^
+||ad.1movies.tv^
 ||ad.9tv.co.il^
 ||ad.aniu.tv^
 ||ad.cp68.ott.cibntv.net^
