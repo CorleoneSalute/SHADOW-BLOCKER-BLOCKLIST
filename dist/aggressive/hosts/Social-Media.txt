@@ -1,6 +1,6 @@
 # ============================================================
 # SOCIAL MEDIA BLOCKLIST - AGGRESSIVE
-# Total domains: 831
+# Total domains: 832
 # Generated: 2026-12-05 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -817,6 +817,7 @@
 0.0.0.0 vaali-mcs-useast2a.byteoversea.com
 0.0.0.0 vaali-mcs.byteoversea.com
 0.0.0.0 vcl-brain.snssdk.com
+0.0.0.0 web-log-report.rtc.volcvideo.com.bytedns1.com
 0.0.0.0 web-mon-useast2a.byteoversea.com
 0.0.0.0 web-t.9gag.com
 0.0.0.0 xlog-o.byteoversea.com

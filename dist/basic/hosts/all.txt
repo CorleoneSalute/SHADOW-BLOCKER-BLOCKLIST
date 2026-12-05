@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11191
+# Total domains: 11192
 # Generated: 2026-12-05 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -10790,6 +10790,7 @@
 0.0.0.0 web-analytics.lastpass.com
 0.0.0.0 web-analytics.openaire.eu
 0.0.0.0 web-analytics.thr.consult.evisit.com
+0.0.0.0 web-log-report.rtc.volcvideo.com.bytedns1.com
 0.0.0.0 web-mon-useast2a.byteoversea.com
 0.0.0.0 web-play.faro.highscore.com
 0.0.0.0 web-play.otel.highscore.com

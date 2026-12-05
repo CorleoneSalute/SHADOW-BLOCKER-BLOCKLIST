@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11694
+# Total domains: 11695
 # Generated: 2026-12-05 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -11277,6 +11277,7 @@
 ||web-analytics.lastpass.com^
 ||web-analytics.openaire.eu^
 ||web-analytics.thr.consult.evisit.com^
+||web-log-report.rtc.volcvideo.com.bytedns1.com^
 ||web-mon-useast2a.byteoversea.com^
 ||web-play.faro.highscore.com^
 ||web-play.otel.highscore.com^

@@ -1,6 +1,6 @@
 # Social Media Blocklist
 
-# Total domains: 831
+# Total domains: 832
 # Last update: 2026/12/05
 # Note: trailing "!" marks a domain as aggressive-only
 

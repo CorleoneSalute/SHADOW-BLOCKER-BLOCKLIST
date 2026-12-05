@@ -1,6 +1,6 @@
 # ============================================================
 # SOCIAL MEDIA BLOCKLIST - BASIC
-# Total domains: 797
+# Total domains: 798
 # Generated: 2026-12-05 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -784,6 +784,7 @@
 ||vaali-mcs-useast2a.byteoversea.com^
 ||vaali-mcs.byteoversea.com^
 ||vcl-brain.snssdk.com^
+||web-log-report.rtc.volcvideo.com.bytedns1.com^
 ||web-mon-useast2a.byteoversea.com^
 ||web-t.9gag.com^
 ||xlog-o.byteoversea.com^
