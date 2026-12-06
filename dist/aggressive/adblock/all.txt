@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11740
+# Total domains: 11741
 # Generated: 2026-12-06 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -6894,6 +6894,7 @@
 ||metrics.gnosischain.com^
 ||metrics.godard.debian.org^
 ||metrics.hbomax.com^
+||metrics.healthvana.com^
 ||metrics.helloalma.com^
 ||metrics.helloclue.com^
 ||metrics.hisensetv.com^

@@ -1,6 +1,6 @@
 # ============================================================
 # TELEHEALTH DIGITAL HEALTH BLOCKLIST - BASIC
-# Total domains: 76
+# Total domains: 77
 # Generated: 2026-12-06 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -55,6 +55,7 @@
 0.0.0.0 metrics.bensnaturalhealth.com
 0.0.0.0 metrics.curaihealth.com
 0.0.0.0 metrics.cvshealth.com
+0.0.0.0 metrics.healthvana.com
 0.0.0.0 metrics.plushcare.com
 0.0.0.0 origin-metrics-east.cvshealth.com
 0.0.0.0 origin-metrics-west.cvshealth.com
