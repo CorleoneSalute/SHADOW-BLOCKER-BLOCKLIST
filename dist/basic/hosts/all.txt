@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11238
+# Total domains: 11239
 # Generated: 2026-12-06 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -10104,6 +10104,7 @@
 0.0.0.0 tracking-livestage.solvhealth.com
 0.0.0.0 tracking-retail.corsair.com
 0.0.0.0 tracking-sandbox.vodafone.com
+0.0.0.0 tracking.888africa.com
 0.0.0.0 tracking.ableton.com
 0.0.0.0 tracking.acast.com
 0.0.0.0 tracking.acer.com

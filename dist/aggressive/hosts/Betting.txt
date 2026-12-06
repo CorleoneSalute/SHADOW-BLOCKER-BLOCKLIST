@@ -1,6 +1,6 @@
 # ============================================================
 # BETTING BLOCKLIST - AGGRESSIVE
-# Total domains: 325
+# Total domains: 326
 # Generated: 2026-12-06 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -285,6 +285,7 @@
 0.0.0.0 tracker-pm2.maxbet.ro
 0.0.0.0 tracker.getsbet.ro
 0.0.0.0 tracker.williamhill.com
+0.0.0.0 tracking.888africa.com
 0.0.0.0 tracking.bet-match.io
 0.0.0.0 tracking.bet.buzz
 0.0.0.0 tracking.chanced.com
