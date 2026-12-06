@@ -1,7 +1,7 @@
 AD NETWORK BLOCKLIST 
 
 # Total domains: 2571
-# Total platforms: 443
+# Total platforms: 467
 # Last update: 2026/12/05
 # Note: trailing "!" marks a domain as aggressive-only
 
@@ -3845,3 +3845,118 @@ adfusion.pl
 
 adgenta.com
 adelantee.com
+
+# ad-3.me
+
+ad-3.me
+
+# Advanced Digital AdTech Ltd
+
+ad-vanced.media
+ad-vanced.eu
+ad-tag.eu
+
+# AdCrew LLC
+
+adcrew.us
+
+# adcrew.co
+
+adcrew.co
+
+# Ad Giants Ventures LLC
+
+adgiants.com
+modsocket.com
+
+# AdGiant.io
+
+adgiant.io
+adgiant.co
+
+# AdRelevance Sverige AB
+
+adrelevance.se
+
+# Adsera.io
+
+adseraio.com
+
+# Adster Technologies Pvt. Ltd.
+
+adster.tech
+
+# Adsync Advertising LLC
+
+adsync.in
+
+# Adsync Media
+
+adsyncmedia.com
+
+# AdSync Media
+
+adsyncmedia.in
+
+# ADX PRO
+
+adx-pro.com
+
+# AdsRx
+
+adsrx.co
+
+# Adtastic Hosting LLC
+
+adtastic.com
+adtastic.net
+adtasticinternetmarketing.com
+
+# AdsLinkers
+
+adslinkers.com
+
+# The Ads Box
+
+theadsbox.com
+
+# Adverts Network
+
+advertsnetwork.com
+
+# AtoZ Advert
+
+atozadvert.com
+
+# Captain Ads Ltd
+
+captainad.com
+
+# easyads28.mobi ⚠️ adware
+
+easyads28.mobi
+
+# Orange Advertising Oy
+
+orange.fi
+orangead.fi
+orangedigital.fi
+orangeaction.fi
+mediahotelli.fi
+orangecloud.fi
+digikampanjat.fi
+klapila.fi
+nordeadrive.fi
+orangemail.fi
+bofseasonsgreetings.fi
+heimeilmoittaudutaan.fi
+rahataitotesti.fi
+pakuverkkokauppa.fi
+
+# Setu Advertising Private Limited
+
+setuadvertising.com
+
+# Unlimited Text Ads
+
+unlimitedtextads.com
