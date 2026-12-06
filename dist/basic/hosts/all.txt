@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11244
+# Total domains: 11245
 # Generated: 2026-12-06 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -10714,6 +10714,7 @@
 0.0.0.0 verve.com
 0.0.0.0 vervegroup.com
 0.0.0.0 vervemobile.com
+0.0.0.0 vessel-metrics-ingest.g.apple.com
 0.0.0.0 vfw.amazon-adsystem.com
 0.0.0.0 vhs.wwstat.com
 0.0.0.0 vhs.wwstat.com.ctdns.cn

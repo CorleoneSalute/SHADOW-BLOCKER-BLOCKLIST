@@ -1,6 +1,6 @@
 # ============================================================
 # IOS BLOCKLIST - AGGRESSIVE
-# Total domains: 305
+# Total domains: 306
 # Generated: 2026-12-06 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -298,6 +298,7 @@
 0.0.0.0 tv-analytics.apple.com
 0.0.0.0 udm.scorecardresearch.com
 0.0.0.0 uxintg-iad.apple.com
+0.0.0.0 vessel-metrics-ingest.g.apple.com
 0.0.0.0 weather-analytics-events.apple.com
 0.0.0.0 weather-analytics-events.news.apple-dns.net
 0.0.0.0 weather-analytics-events.news.apple.com

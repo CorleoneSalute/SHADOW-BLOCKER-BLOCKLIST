@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11747
+# Total domains: 11748
 # Generated: 2026-12-06 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -11188,6 +11188,7 @@ vertamedia.com
 verve.com
 vervegroup.com
 vervemobile.com
+vessel-metrics-ingest.g.apple.com
 vfw.amazon-adsystem.com
 vhs.wwstat.com
 vhs.wwstat.com.ctdns.cn
