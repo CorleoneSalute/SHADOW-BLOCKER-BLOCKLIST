@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11748
+# Total domains: 11746
 # Generated: 2026-12-06 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -4474,7 +4474,6 @@
 ||dsp.360yield.com^
 ||dsp.adtelligent.com^
 ||dsp.brightroll.com^
-||dsp.epom.com^
 ||dsp.logly.co.jp^
 ||dsp.nexxen.com^
 ||dsp.outbrain.com^
@@ -11124,7 +11123,6 @@
 ||uxcam.com^
 ||uxintg-iad.apple.com^
 ||uyoungdiy.com^
-||v.admaster.com.cn^
 ||v.adsrvr.org^
 ||v.clarity.ms^
 ||v.plerdy.com^

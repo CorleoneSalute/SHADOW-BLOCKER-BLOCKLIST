@@ -1,6 +1,6 @@
 # ============================================================
 # AD NETWORK BLOCKLIST - AGGRESSIVE
-# Total domains: 2613
+# Total domains: 2611
 # Generated: 2026-12-06 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1116,7 +1116,6 @@
 0.0.0.0 dsp.360yield.com
 0.0.0.0 dsp.adtelligent.com
 0.0.0.0 dsp.brightroll.com
-0.0.0.0 dsp.epom.com
 0.0.0.0 dsp.logly.co.jp
 0.0.0.0 dsp.nexxen.com
 0.0.0.0 dsp.outbrain.com
@@ -2401,7 +2400,6 @@
 0.0.0.0 usw-lax.adsrvr.org
 0.0.0.0 usw.unrulymedia.com
 0.0.0.0 usync.admixer.net
-0.0.0.0 v.admaster.com.cn
 0.0.0.0 v.adsrvr.org
 0.0.0.0 v.vungle.com
 0.0.0.0 v1.oddsserve.com

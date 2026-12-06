@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11245
+# Total domains: 11243
 # Generated: 2026-12-06 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -4333,7 +4333,6 @@
 0.0.0.0 dsp.360yield.com
 0.0.0.0 dsp.adtelligent.com
 0.0.0.0 dsp.brightroll.com
-0.0.0.0 dsp.epom.com
 0.0.0.0 dsp.logly.co.jp
 0.0.0.0 dsp.nexxen.com
 0.0.0.0 dsp.outbrain.com
@@ -10654,7 +10653,6 @@
 0.0.0.0 uxcam.com
 0.0.0.0 uxintg-iad.apple.com
 0.0.0.0 uyoungdiy.com
-0.0.0.0 v.admaster.com.cn
 0.0.0.0 v.adsrvr.org
 0.0.0.0 v.clarity.ms
 0.0.0.0 v.plerdy.com

@@ -1,6 +1,6 @@
 # ============================================================
 # AD NETWORK BLOCKLIST - BASIC
-# Total domains: 2603
+# Total domains: 2601
 # Generated: 2026-12-06 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1112,7 +1112,6 @@ dsp-trk.eskimi.com
 dsp.360yield.com
 dsp.adtelligent.com
 dsp.brightroll.com
-dsp.epom.com
 dsp.logly.co.jp
 dsp.nexxen.com
 dsp.outbrain.com
@@ -2392,7 +2391,6 @@ usw-ca2.adsrvr.org
 usw-lax.adsrvr.org
 usw.unrulymedia.com
 usync.admixer.net
-v.admaster.com.cn
 v.adsrvr.org
 v.vungle.com
 v1.oddsserve.com
