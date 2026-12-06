@@ -1,6 +1,6 @@
 # ============================================================
 # SOCIAL MEDIA BLOCKLIST - BASIC
-# Total domains: 798
+# Total domains: 799
 # Generated: 2026-12-06 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -766,6 +766,7 @@
 ||tsearch.snssdk.com^
 ||ug-sg.byteoversea.com^
 ||ug.snssdk.com^
+||ulog.sg.kwai-pro.com^
 ||ulog3-ru.kwai-pro.com^
 ||ulogt3-ru.kwai-pro.com^
 ||url4077.ads-service.tiktok.com^

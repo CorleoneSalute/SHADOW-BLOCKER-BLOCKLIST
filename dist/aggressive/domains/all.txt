@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11746
+# Total domains: 11747
 # Generated: 2026-12-06 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -10965,6 +10965,7 @@ ug.snssdk.com
 ukrep.reimage.com
 ulbpay.com
 ulmfee.com
+ulog.sg.kwai-pro.com
 ulog3-ru.kwai-pro.com
 ulogt3-ru.kwai-pro.com
 ums-rum-cn.heytapimage.com
