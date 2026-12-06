@@ -173,3 +173,7 @@ metrics.bensnaturalhealth.com
 # Pure Healthy Habits
 
 track.purehealthyhabits.com
+
+# Healthvana
+
+metrics.healthvana.com
