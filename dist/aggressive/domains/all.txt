@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11744
+# Total domains: 11745
 # Generated: 2026-12-06 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -9033,6 +9033,7 @@ sentry.justwatch.com
 sentry.klippa.com
 sentry.kugou.com
 sentry.lastpass.com
+sentry.lingq.com
 sentry.logging.deutschlandgpt.de
 sentry.logging.eu-de.prod.deutschlandgpt.de
 sentry.matrix.org

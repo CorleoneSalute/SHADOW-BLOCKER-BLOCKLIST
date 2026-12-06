@@ -1,6 +1,6 @@
 # ============================================================
 # LANGUAGE LEARNING TRANSLATION BLOCKLIST - AGGRESSIVE
-# Total domains: 60
+# Total domains: 61
 # Generated: 2026-12-06 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -59,6 +59,7 @@
 0.0.0.0 marketing-tracker.babbel.com
 0.0.0.0 metrics.cambly.com
 0.0.0.0 metrics.duolingo.com
+0.0.0.0 sentry.lingq.com
 0.0.0.0 sre-logs.rosettastone.com
 0.0.0.0 telemetry.deepl.com
 0.0.0.0 tracking-api.italki.com

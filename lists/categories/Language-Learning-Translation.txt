@@ -1,7 +1,7 @@
 # Language Learning & Translation Blocklist
 
-# Total domains: 60
-# Last update: 2026/12/04
+# Total domains: 61
+# Last update: 2026/12/06
 # Note: trailing "!" marks a domain as aggressive-only
 
 # DEEPL
