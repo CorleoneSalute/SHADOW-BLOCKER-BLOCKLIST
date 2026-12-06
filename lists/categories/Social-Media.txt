@@ -952,6 +952,7 @@ ad-risk.prt.kuaishou.com
 log-sdk.gifshow.com
 v66-ad.ndcjl.com.v1.kwaiselfcdn.com
 p66-ad.adkwai.com.v1.kwaiselfcdn.com
+ulog.sg.kwai-pro.com
 
 # MySpace
 
