@@ -52,6 +52,7 @@ xp-daf.apple.com !
 xp.trbo.apple.com !
 aios-otel-collector.g.apple.com
 drupalmetrics.ppg.apple.com
+vessel-metrics-ingest.g.apple.com
 
 # --- APP ANALYTICS ---
 books-analytics-events.apple.com
