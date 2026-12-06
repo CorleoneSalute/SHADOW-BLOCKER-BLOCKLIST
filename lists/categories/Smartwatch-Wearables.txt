@@ -27,6 +27,7 @@ api-analytics-cn.huami.com
 api-analytics-us.huami.com
 clarity.zepp.com
 app-analytics-cn3.zepp.com
+sentry-ingest.zepp.com
 
 # POLAR
 analytics.polar.com
