@@ -86,6 +86,7 @@ metrics.cambly.com
 
 # LINGQ
 analytics.lingq.com
+sentry.lingq.com
 
 # YABLA
 analytics.yabla.com
