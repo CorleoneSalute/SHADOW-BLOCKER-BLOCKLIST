@@ -1,6 +1,6 @@
 # In-File Duplicate Domain Report
 
-Generated: 2026-12-05 19:19 UTC
+Generated: 2026-12-06 18:39 UTC
 
 Domains that appear more than once within the SAME category
 file - usually a copy-paste mistake in a large file. The build
@@ -12,7 +12,7 @@ identical (same case, same trailing "!" flag). "no" means they
 differ - worth a closer look, since a mismatched "!" flag
 changes which tier the domain ends up in.
 
-14 duplicate domain(s) found across 3 file(s):
+15 duplicate domain(s) found across 3 file(s):
 
 ## AD-Network
 
@@ -26,6 +26,7 @@ changes which tier the domain ends up in.
 | admaster.com.cn | 2764, 3441 | yes |
 | platc-tester.com | 3159, 3161 | yes |
 | adadapted.com | 3397, 3413 | yes |
+| adx-pro.com | 3687, 3903 | yes |
 | adxxx.com | 3796, 3816 | yes |
 | adxxx.biz | 3797, 3817 | yes |
 

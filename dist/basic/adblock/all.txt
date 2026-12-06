@@ -1,7 +1,7 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11192
-# Generated: 2026-12-05 (UTC) - auto-generated, do not edit by hand
+# Total domains: 11234
+# Generated: 2026-12-06 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -160,6 +160,7 @@
 ||acxiom.net^
 ||acxiom.uk^
 ||acxiomdigital.com^
+||ad-3.me^
 ||ad-analytics.bamgrid.com^
 ||ad-analytics.conviva.com^
 ||ad-analytics.crunchyroll.com^
@@ -222,10 +223,13 @@
 ||ad-srv.co^
 ||ad-srv.net^
 ||ad-sys.com^
+||ad-tag.eu^
 ||ad-tag.inner-active.mobi^
 ||ad-tech-windev.weather.com^
 ||ad-trace.lenovomm.com^
 ||ad-track.jp^
+||ad-vanced.eu^
+||ad-vanced.media^
 ||ad-visedigital.com^
 ||ad-volt.com^
 ||ad-works.fr^
@@ -389,6 +393,8 @@
 ||adcore.lenovomm.com^
 ||adcreative.naver.com^
 ||adcreative2.awempire.com^
+||adcrew.co^
+||adcrew.us^
 ||add-mapping-for-wrong-activity-log-classes.feature.varify.io^
 ||addata2.ads.vip.corp.yahoo.com^
 ||addboost360.com^
@@ -417,6 +423,9 @@
 ||adgen-cdn.connatix.com^
 ||adgen.connatix.com^
 ||adgenta.com^
+||adgiant.co^
+||adgiant.io^
+||adgiants.com^
 ||adglobal360.com^
 ||adgoto.com^
 ||adgrow.pro^
@@ -557,6 +566,7 @@
 ||adpump.io^
 ||adpump.net^
 ||adpx-b-cdn.net^
+||adrelevance.se^
 ||adreporter.yahoo.com^
 ||adreporting2.corp.yahoo.com^
 ||adrevenue.appsflyersdk.com^
@@ -928,6 +938,7 @@
 ||adsenhance.com^
 ||adsense.bright.md^
 ||adsensei.ai^
+||adseraio.com^
 ||adserv.reddit.com^
 ||adserve.dianomi.com^
 ||adserve.tv^
@@ -984,6 +995,7 @@
 ||adskeeper.net^
 ||adsl.watchporn.to^
 ||adsld.link^
+||adslinkers.com^
 ||adslinks.site^
 ||adsmanager.truecaller.com^
 ||adsmarket.com^
@@ -1016,10 +1028,12 @@
 ||adsrveys.com^
 ||adsrvr.exponential.com^
 ||adsrvr.org^
+||adsrx.co^
 ||adssciences.com^
 ||adssend.net^
 ||adstat.pro^
 ||adstats.ai^
+||adster.tech^
 ||adsterra.com^
 ||adstradata.com^
 ||adstrcksrv.com^
@@ -1031,7 +1045,10 @@
 ||adswizz.com^
 ||adsxpress.de^
 ||adsymptotic.com^
+||adsync.in^
 ||adsync.vodafone.com.eg^
+||adsyncmedia.com^
+||adsyncmedia.in^
 ||adt328.com^
 ||adt356.com^
 ||adt357.net^
@@ -1045,6 +1062,9 @@
 ||adt574.com^
 ||adt598.com^
 ||adtapmedia.com^
+||adtastic.com^
+||adtastic.net^
+||adtasticinternetmarketing.com^
 ||adtec.ru^
 ||adtech.de^
 ||adtelligent.com^
@@ -1121,6 +1141,7 @@
 ||advertisingcentral.yahoo.com^
 ||advertisinginsights.yahoo.com^
 ||advertserve.com^
+||advertsnetwork.com^
 ||advertstream.com^
 ||adverweb.cjenm.com^
 ||advidi.com^
@@ -2793,6 +2814,7 @@
 ||atlassolutions.com^
 ||atomcurve.com^
 ||atominik.com^
+||atozadvert.com^
 ||ats.eccmp.com^
 ||attr.appsflyer.com^
 ||attr.appsflyersdk.com^
@@ -3021,6 +3043,7 @@
 ||bluesprig.com^
 ||bluewhalechat.com^
 ||bmw.bestipip.com^
+||bofseasonsgreetings.fi^
 ||bombora.com^
 ||books-analytics-events.apple.com^
 ||books-analytics-events.news.apple-dns.net^
@@ -3176,6 +3199,7 @@
 ||caneddir.com^
 ||cantilpe.com^
 ||capi.hybrid.ai^
+||captainad.com^
 ||captify.co^
 ||captify.co.uk^
 ||capture.trackjs.com^
@@ -4180,6 +4204,7 @@
 ||digiad.in^
 ||digiad.ir^
 ||digiadsolution.com^
+||digikampanjat.fi^
 ||digital-perf-metrics.cvshealth.com^
 ||digital.medallia.com^
 ||digitaladvertising.vodacom.co.za^
@@ -4372,6 +4397,7 @@
 ||eap-log-sg.allawnos.com^
 ||easeware.com^
 ||easyad.360.cn^
+||easyads28.mobi^
 ||easyclean.fun^
 ||eb2.3lift.com^
 ||ebonyflirt.com^
@@ -5210,6 +5236,7 @@
 ||heatmap.com^
 ||hedinos.com^
 ||heheshield.com^
+||heimeilmoittaudutaan.fi^
 ||helium-api.chartboost.com^
 ||helium-sdk.chartboost.com^
 ||helium.chartboost.com^
@@ -5689,6 +5716,7 @@
 ||kinesis.us-east-1.amazonaws.com^
 ||kingshiper.com^
 ||kiseki.com^
+||klapila.fi^
 ||kloperd.com^
 ||koreanfriendfinder.com^
 ||kpu.samsungelectronics.com^
@@ -6364,6 +6392,7 @@
 ||media.gosmspro.com^
 ||media.net^
 ||media.thespike.gg^
+||mediahotelli.fi^
 ||mediards.com^
 ||mediateam.pl^
 ||mediation.adnxs.com^
@@ -6859,6 +6888,7 @@
 ||mobvista.com^
 ||mobwsa.ximalaya.com^
 ||mockup.ads.brave.com^
+||modsocket.com^
 ||mogokads.com^
 ||moloco.com^
 ||momentscience.com^
@@ -7147,6 +7177,7 @@
 ||no-rdx2-lgtvsdp-com.aws-prd.net^
 ||nodemetrics.wallarm.com^
 ||nof1.ai.supp0v3.com^
+||nordeadrive.fi^
 ||nostringsattached.com^
 ||notes-analytics-events.apple.com^
 ||notes-analytics-events.news.apple-dns.net^
@@ -7305,7 +7336,13 @@
 ||optmstr.com^
 ||orablyro.com^
 ||oracleinfinity.io^
+||orange.fi^
+||orangeaction.fi^
+||orangead.fi^
 ||orangeads.fr^
+||orangecloud.fi^
+||orangedigital.fi^
+||orangemail.fi^
 ||orbit-telemetry.ubi.com^
 ||oribi.io^
 ||origin-analytics.branch.io^
@@ -7420,6 +7457,7 @@
 ||pagesense-hb-collect.zoho.com^
 ||pagesense.io^
 ||paid.outbrain.com^
+||pakuverkkokauppa.fi^
 ||pangle.io^
 ||pangleglobal.com^
 ||pangolin-sdk-toutiao.com^
@@ -7871,6 +7909,7 @@
 ||radiumone.com^
 ||rads.analytics.eu.restream.io^
 ||rads.analytics.restream.io^
+||rahataitotesti.fi^
 ||rainonit.com^
 ||rakuten.dis.criteo.com^
 ||rakutenadvertising.com^
@@ -8662,6 +8701,7 @@
 ||setting.rayjump.com^
 ||settings-analytics.hotstar.com^
 ||settings.crashlytics.com^
+||setuadvertising.com^
 ||sexintouch.com^
 ||sf-ssp.tiktokcdn-eu.com.edgesuite.net^
 ||sf-ssp.tiktokcdn-eu.com.ttdns3.com^
@@ -9673,6 +9713,7 @@
 ||test.samsungrm.net^
 ||test0ads.anura.io^
 ||theadexp.com^
+||theadsbox.com^
 ||theadwatch.com^
 ||thecoolcompany.com^
 ||thecyberprotector.com^
@@ -10478,6 +10519,7 @@
 ||union.pangleglobal.com^
 ||unityads.unity3d.com^
 ||universal-links.adikteev.com^
+||unlimitedtextads.com^
 ||unpollute-my-mac.com^
 ||unreal.backtrace.io^
 ||unruly.co^

@@ -1,7 +1,7 @@
 # ============================================================
 # AD NETWORK BLOCKLIST - AGGRESSIVE
-# Total domains: 2571
-# Generated: 2026-12-05 (UTC) - auto-generated, do not edit by hand
+# Total domains: 2613
+# Generated: 2026-12-06 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -52,6 +52,7 @@
 0.0.0.0 actionads.ru
 0.0.0.0 acuityads.com
 0.0.0.0 acuityplatform.com
+0.0.0.0 ad-3.me
 0.0.0.0 ad-feed.com
 0.0.0.0 ad-host-backup-america.oss-us-west-1.aliyuncs.com
 0.0.0.0 ad-host-backup-asia.oss-ap-southeast-1.aliyuncs.com
@@ -66,8 +67,11 @@
 0.0.0.0 ad-srv.co
 0.0.0.0 ad-srv.net
 0.0.0.0 ad-sys.com
+0.0.0.0 ad-tag.eu
 0.0.0.0 ad-tag.inner-active.mobi
 0.0.0.0 ad-track.jp
+0.0.0.0 ad-vanced.eu
+0.0.0.0 ad-vanced.media
 0.0.0.0 ad-visedigital.com
 0.0.0.0 ad-volt.com
 0.0.0.0 ad-works.fr
@@ -118,6 +122,8 @@
 0.0.0.0 adcolony.com
 0.0.0.0 adconflux.com
 0.0.0.0 adconnect.pl
+0.0.0.0 adcrew.co
+0.0.0.0 adcrew.us
 0.0.0.0 addboost360.com
 0.0.0.0 addynamo.com
 0.0.0.0 adeeply.ru
@@ -138,6 +144,9 @@
 0.0.0.0 adgebra.co
 0.0.0.0 adgebra.in
 0.0.0.0 adgenta.com
+0.0.0.0 adgiant.co
+0.0.0.0 adgiant.io
+0.0.0.0 adgiants.com
 0.0.0.0 adglobal360.com
 0.0.0.0 adgoto.com
 0.0.0.0 adgrow.pro
@@ -225,6 +234,7 @@
 0.0.0.0 adprudence.com
 0.0.0.0 adptrck.com
 0.0.0.0 adpx-b-cdn.net
+0.0.0.0 adrelevance.se
 0.0.0.0 adrokt.com
 0.0.0.0 adroll.com
 0.0.0.0 adru.net
@@ -298,6 +308,7 @@
 0.0.0.0 adselect.net
 0.0.0.0 adsenhance.com
 0.0.0.0 adsensei.ai
+0.0.0.0 adseraio.com
 0.0.0.0 adserve.dianomi.com
 0.0.0.0 adserve.tv
 0.0.0.0 adserve.zone
@@ -327,6 +338,7 @@
 0.0.0.0 adskeeper.co.uk
 0.0.0.0 adskeeper.com
 0.0.0.0 adskeeper.net
+0.0.0.0 adslinkers.com
 0.0.0.0 adsmarket.com
 0.0.0.0 adsmarketplace.com
 0.0.0.0 adsmart.com
@@ -349,10 +361,12 @@
 0.0.0.0 adsrveys.com
 0.0.0.0 adsrvr.exponential.com
 0.0.0.0 adsrvr.org
+0.0.0.0 adsrx.co
 0.0.0.0 adssciences.com
 0.0.0.0 adssend.net
 0.0.0.0 adstat.pro
 0.0.0.0 adstats.ai
+0.0.0.0 adster.tech
 0.0.0.0 adsterra.com
 0.0.0.0 adstrcksrv.com
 0.0.0.0 adsupply.com
@@ -360,6 +374,9 @@
 0.0.0.0 adswad.com
 0.0.0.0 adswizz.com
 0.0.0.0 adsxpress.de
+0.0.0.0 adsync.in
+0.0.0.0 adsyncmedia.com
+0.0.0.0 adsyncmedia.in
 0.0.0.0 adt328.com
 0.0.0.0 adt356.com
 0.0.0.0 adt357.net
@@ -373,6 +390,9 @@
 0.0.0.0 adt574.com
 0.0.0.0 adt598.com
 0.0.0.0 adtapmedia.com
+0.0.0.0 adtastic.com
+0.0.0.0 adtastic.net
+0.0.0.0 adtasticinternetmarketing.com
 0.0.0.0 adtec.ru
 0.0.0.0 adtech.de
 0.0.0.0 adtelligent.com
@@ -397,6 +417,7 @@
 0.0.0.0 advertising.com
 0.0.0.0 advertising.yahooinc.com
 0.0.0.0 advertserve.com
+0.0.0.0 advertsnetwork.com
 0.0.0.0 advertstream.com
 0.0.0.0 adviser.se
 0.0.0.0 advoxel.com
@@ -703,6 +724,7 @@
 0.0.0.0 at-us-east.amazon-adsystem.com
 0.0.0.0 atiads.com
 0.0.0.0 atiads.tv
+0.0.0.0 atozadvert.com
 0.0.0.0 auction-load.unityads.unity3d.com
 0.0.0.0 auction.bidmachine.io
 0.0.0.0 auction.unityads.unity3d.com
@@ -766,6 +788,7 @@
 0.0.0.0 blueadss.com
 0.0.0.0 blueadvertising.com
 0.0.0.0 bluehost.outbrain.com
+0.0.0.0 bofseasonsgreetings.fi
 0.0.0.0 bot.outbrain.com
 0.0.0.0 bravads.com
 0.0.0.0 bravads.g2afse.com
@@ -833,6 +856,7 @@
 0.0.0.0 cadent.tv
 0.0.0.0 cantilpe.com
 0.0.0.0 capi.hybrid.ai
+0.0.0.0 captainad.com
 0.0.0.0 cas.criteo.com
 0.0.0.0 cast.telaria.com
 0.0.0.0 cat.us5.us.criteo.com
@@ -1057,6 +1081,7 @@
 0.0.0.0 digiad.in
 0.0.0.0 digiad.ir
 0.0.0.0 digiadsolution.com
+0.0.0.0 digikampanjat.fi
 0.0.0.0 direct.adsrvr.org
 0.0.0.0 directads-tool.ligatus.com
 0.0.0.0 dis-ssl.criteo.com
@@ -1117,6 +1142,7 @@
 0.0.0.0 e-planning.net
 0.0.0.0 e.ligatus.com
 0.0.0.0 e.qq.com
+0.0.0.0 easyads28.mobi
 0.0.0.0 eb2.3lift.com
 0.0.0.0 edc.adform.net
 0.0.0.0 edge.quantserve.com
@@ -1313,6 +1339,7 @@
 0.0.0.0 hbsdk-config.log.smaato.net
 0.0.0.0 hbsdk-event.log.smaato.net
 0.0.0.0 hedinos.com
+0.0.0.0 heimeilmoittaudutaan.fi
 0.0.0.0 helium-api.chartboost.com
 0.0.0.0 helium-sdk.chartboost.com
 0.0.0.0 helium.chartboost.com
@@ -1459,6 +1486,7 @@
 0.0.0.0 kelltanadsltd.com
 0.0.0.0 keyadapter.com
 0.0.0.0 kickoffo.site
+0.0.0.0 klapila.fi
 0.0.0.0 kloperd.com
 0.0.0.0 kubiadserv.icu
 0.0.0.0 la-match.taboola.com
@@ -1533,6 +1561,7 @@
 0.0.0.0 media.admob.com
 0.0.0.0 media.net
 0.0.0.0 media.thespike.gg
+0.0.0.0 mediahotelli.fi
 0.0.0.0 mediards.com
 0.0.0.0 mediateam.pl
 0.0.0.0 mediation.adnxs.com
@@ -1557,6 +1586,7 @@
 0.0.0.0 mobile.outbrain.com
 0.0.0.0 mobilelogs.supersonic.com
 0.0.0.0 mobvista.com
+0.0.0.0 modsocket.com
 0.0.0.0 mogokads.com
 0.0.0.0 moloco.com
 0.0.0.0 momentscience.com
@@ -1608,6 +1638,7 @@
 0.0.0.0 nextroll.com
 0.0.0.0 nexxen.com
 0.0.0.0 nichools.com
+0.0.0.0 nordeadrive.fi
 0.0.0.0 notifications-gke-sdk-bidding-a.fyber.com
 0.0.0.0 nova-ads.fun
 0.0.0.0 novaads.com.mx
@@ -1653,6 +1684,12 @@
 0.0.0.0 oppo.analytics.glance.inmobi.com
 0.0.0.0 option.deepintent.com
 0.0.0.0 optiserve.adblade.com
+0.0.0.0 orange.fi
+0.0.0.0 orangeaction.fi
+0.0.0.0 orangead.fi
+0.0.0.0 orangecloud.fi
+0.0.0.0 orangedigital.fi
+0.0.0.0 orangemail.fi
 0.0.0.0 ortb.yieldlab.net
 0.0.0.0 oskiwood.com
 0.0.0.0 oth.dt00.net
@@ -1677,6 +1714,7 @@
 0.0.0.0 pagead2.googlesyndication.com
 0.0.0.0 pagead46.l.doubleclick.net
 0.0.0.0 paid.outbrain.com
+0.0.0.0 pakuverkkokauppa.fi
 0.0.0.0 pangle.io
 0.0.0.0 pangleglobal.com
 0.0.0.0 pangolin-sdk-toutiao.com
@@ -1828,6 +1866,7 @@
 0.0.0.0 r.teads.tv
 0.0.0.0 r2ads.online
 0.0.0.0 radiumone.com
+0.0.0.0 rahataitotesti.fi
 0.0.0.0 randiul.com
 0.0.0.0 rate.outbrain.com
 0.0.0.0 rayjump.com
@@ -2001,6 +2040,7 @@
 0.0.0.0 servx.eskimi.com
 0.0.0.0 set.track.smaato.net
 0.0.0.0 setting.rayjump.com
+0.0.0.0 setuadvertising.com
 0.0.0.0 sg-display.bidder.taboola.com
 0.0.0.0 sg-mtrack.rayjump.com
 0.0.0.0 sg-sync.taboola.com
@@ -2206,6 +2246,7 @@
 0.0.0.0 tenxads.com
 0.0.0.0 test.admixer.co.kr
 0.0.0.0 theadexp.com
+0.0.0.0 theadsbox.com
 0.0.0.0 theadwatch.com
 0.0.0.0 thecoolcompany.com
 0.0.0.0 theroswaf.com
@@ -2329,6 +2370,7 @@
 0.0.0.0 unifiedbidding.ad.smaato.net
 0.0.0.0 union.pangleglobal.com
 0.0.0.0 unityads.unity3d.com
+0.0.0.0 unlimitedtextads.com
 0.0.0.0 unruly.co
 0.0.0.0 unrulymedia.com
 0.0.0.0 update.3lift.com

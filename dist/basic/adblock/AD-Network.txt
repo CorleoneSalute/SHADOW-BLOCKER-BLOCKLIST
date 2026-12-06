@@ -1,7 +1,7 @@
 # ============================================================
 # AD NETWORK BLOCKLIST - BASIC
-# Total domains: 2561
-# Generated: 2026-12-05 (UTC) - auto-generated, do not edit by hand
+# Total domains: 2603
+# Generated: 2026-12-06 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -52,6 +52,7 @@
 ||actionads.ru^
 ||acuityads.com^
 ||acuityplatform.com^
+||ad-3.me^
 ||ad-feed.com^
 ||ad-host-backup-america.oss-us-west-1.aliyuncs.com^
 ||ad-host-backup-asia.oss-ap-southeast-1.aliyuncs.com^
@@ -66,8 +67,11 @@
 ||ad-srv.co^
 ||ad-srv.net^
 ||ad-sys.com^
+||ad-tag.eu^
 ||ad-tag.inner-active.mobi^
 ||ad-track.jp^
+||ad-vanced.eu^
+||ad-vanced.media^
 ||ad-visedigital.com^
 ||ad-volt.com^
 ||ad-works.fr^
@@ -118,6 +122,8 @@
 ||adcolony.com^
 ||adconflux.com^
 ||adconnect.pl^
+||adcrew.co^
+||adcrew.us^
 ||addboost360.com^
 ||addynamo.com^
 ||adeeply.ru^
@@ -138,6 +144,9 @@
 ||adgebra.co^
 ||adgebra.in^
 ||adgenta.com^
+||adgiant.co^
+||adgiant.io^
+||adgiants.com^
 ||adglobal360.com^
 ||adgoto.com^
 ||adgrow.pro^
@@ -225,6 +234,7 @@
 ||adprudence.com^
 ||adptrck.com^
 ||adpx-b-cdn.net^
+||adrelevance.se^
 ||adrokt.com^
 ||adroll.com^
 ||adru.net^
@@ -297,6 +307,7 @@
 ||adselect.net^
 ||adsenhance.com^
 ||adsensei.ai^
+||adseraio.com^
 ||adserve.dianomi.com^
 ||adserve.tv^
 ||adserve.zone^
@@ -326,6 +337,7 @@
 ||adskeeper.co.uk^
 ||adskeeper.com^
 ||adskeeper.net^
+||adslinkers.com^
 ||adsmarket.com^
 ||adsmarketplace.com^
 ||adsmart.com^
@@ -348,10 +360,12 @@
 ||adsrveys.com^
 ||adsrvr.exponential.com^
 ||adsrvr.org^
+||adsrx.co^
 ||adssciences.com^
 ||adssend.net^
 ||adstat.pro^
 ||adstats.ai^
+||adster.tech^
 ||adsterra.com^
 ||adstrcksrv.com^
 ||adsupply.com^
@@ -359,6 +373,9 @@
 ||adswad.com^
 ||adswizz.com^
 ||adsxpress.de^
+||adsync.in^
+||adsyncmedia.com^
+||adsyncmedia.in^
 ||adt328.com^
 ||adt356.com^
 ||adt357.net^
@@ -372,6 +389,9 @@
 ||adt574.com^
 ||adt598.com^
 ||adtapmedia.com^
+||adtastic.com^
+||adtastic.net^
+||adtasticinternetmarketing.com^
 ||adtec.ru^
 ||adtech.de^
 ||adtelligent.com^
@@ -396,6 +416,7 @@
 ||advertising.com^
 ||advertising.yahooinc.com^
 ||advertserve.com^
+||advertsnetwork.com^
 ||advertstream.com^
 ||adviser.se^
 ||advoxel.com^
@@ -701,6 +722,7 @@
 ||at-us-east.amazon-adsystem.com^
 ||atiads.com^
 ||atiads.tv^
+||atozadvert.com^
 ||auction-load.unityads.unity3d.com^
 ||auction.bidmachine.io^
 ||auction.unityads.unity3d.com^
@@ -763,6 +785,7 @@
 ||blueadss.com^
 ||blueadvertising.com^
 ||bluehost.outbrain.com^
+||bofseasonsgreetings.fi^
 ||bot.outbrain.com^
 ||bravads.com^
 ||bravads.g2afse.com^
@@ -830,6 +853,7 @@
 ||cadent.tv^
 ||cantilpe.com^
 ||capi.hybrid.ai^
+||captainad.com^
 ||cas.criteo.com^
 ||cast.telaria.com^
 ||cat.us5.us.criteo.com^
@@ -1053,6 +1077,7 @@
 ||digiad.in^
 ||digiad.ir^
 ||digiadsolution.com^
+||digikampanjat.fi^
 ||direct.adsrvr.org^
 ||directads-tool.ligatus.com^
 ||dis-ssl.criteo.com^
@@ -1113,6 +1138,7 @@
 ||e-planning.net^
 ||e.ligatus.com^
 ||e.qq.com^
+||easyads28.mobi^
 ||eb2.3lift.com^
 ||edc.adform.net^
 ||edge.quantserve.com^
@@ -1308,6 +1334,7 @@
 ||hbsdk-config.log.smaato.net^
 ||hbsdk-event.log.smaato.net^
 ||hedinos.com^
+||heimeilmoittaudutaan.fi^
 ||helium-api.chartboost.com^
 ||helium-sdk.chartboost.com^
 ||helium.chartboost.com^
@@ -1453,6 +1480,7 @@
 ||kelltanadsltd.com^
 ||keyadapter.com^
 ||kickoffo.site^
+||klapila.fi^
 ||kloperd.com^
 ||kubiadserv.icu^
 ||la-match.taboola.com^
@@ -1527,6 +1555,7 @@
 ||media.admob.com^
 ||media.net^
 ||media.thespike.gg^
+||mediahotelli.fi^
 ||mediards.com^
 ||mediateam.pl^
 ||mediation.adnxs.com^
@@ -1551,6 +1580,7 @@
 ||mobile.outbrain.com^
 ||mobilelogs.supersonic.com^
 ||mobvista.com^
+||modsocket.com^
 ||mogokads.com^
 ||moloco.com^
 ||momentscience.com^
@@ -1601,6 +1631,7 @@
 ||nextmillennium.io^
 ||nextroll.com^
 ||nichools.com^
+||nordeadrive.fi^
 ||notifications-gke-sdk-bidding-a.fyber.com^
 ||nova-ads.fun^
 ||novaads.com.mx^
@@ -1646,6 +1677,12 @@
 ||oppo.analytics.glance.inmobi.com^
 ||option.deepintent.com^
 ||optiserve.adblade.com^
+||orange.fi^
+||orangeaction.fi^
+||orangead.fi^
+||orangecloud.fi^
+||orangedigital.fi^
+||orangemail.fi^
 ||ortb.yieldlab.net^
 ||oskiwood.com^
 ||oth.dt00.net^
@@ -1670,6 +1707,7 @@
 ||pagead2.googlesyndication.com^
 ||pagead46.l.doubleclick.net^
 ||paid.outbrain.com^
+||pakuverkkokauppa.fi^
 ||pangle.io^
 ||pangleglobal.com^
 ||pangolin-sdk-toutiao.com^
@@ -1821,6 +1859,7 @@
 ||r.teads.tv^
 ||r2ads.online^
 ||radiumone.com^
+||rahataitotesti.fi^
 ||randiul.com^
 ||rate.outbrain.com^
 ||rayjump.com^
@@ -1994,6 +2033,7 @@
 ||servx.eskimi.com^
 ||set.track.smaato.net^
 ||setting.rayjump.com^
+||setuadvertising.com^
 ||sg-display.bidder.taboola.com^
 ||sg-mtrack.rayjump.com^
 ||sg-sync.taboola.com^
@@ -2198,6 +2238,7 @@
 ||tenxads.com^
 ||test.admixer.co.kr^
 ||theadexp.com^
+||theadsbox.com^
 ||theadwatch.com^
 ||thecoolcompany.com^
 ||theroswaf.com^
@@ -2321,6 +2362,7 @@
 ||unifiedbidding.ad.smaato.net^
 ||union.pangleglobal.com^
 ||unityads.unity3d.com^
+||unlimitedtextads.com^
 ||unruly.co^
 ||unrulymedia.com^
 ||update.3lift.com^

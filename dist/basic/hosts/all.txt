@@ -1,7 +1,7 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11192
-# Generated: 2026-12-05 (UTC) - auto-generated, do not edit by hand
+# Total domains: 11234
+# Generated: 2026-12-06 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -160,6 +160,7 @@
 0.0.0.0 acxiom.net
 0.0.0.0 acxiom.uk
 0.0.0.0 acxiomdigital.com
+0.0.0.0 ad-3.me
 0.0.0.0 ad-analytics.bamgrid.com
 0.0.0.0 ad-analytics.conviva.com
 0.0.0.0 ad-analytics.crunchyroll.com
@@ -222,10 +223,13 @@
 0.0.0.0 ad-srv.co
 0.0.0.0 ad-srv.net
 0.0.0.0 ad-sys.com
+0.0.0.0 ad-tag.eu
 0.0.0.0 ad-tag.inner-active.mobi
 0.0.0.0 ad-tech-windev.weather.com
 0.0.0.0 ad-trace.lenovomm.com
 0.0.0.0 ad-track.jp
+0.0.0.0 ad-vanced.eu
+0.0.0.0 ad-vanced.media
 0.0.0.0 ad-visedigital.com
 0.0.0.0 ad-volt.com
 0.0.0.0 ad-works.fr
@@ -389,6 +393,8 @@
 0.0.0.0 adcore.lenovomm.com
 0.0.0.0 adcreative.naver.com
 0.0.0.0 adcreative2.awempire.com
+0.0.0.0 adcrew.co
+0.0.0.0 adcrew.us
 0.0.0.0 add-mapping-for-wrong-activity-log-classes.feature.varify.io
 0.0.0.0 addata2.ads.vip.corp.yahoo.com
 0.0.0.0 addboost360.com
@@ -417,6 +423,9 @@
 0.0.0.0 adgen-cdn.connatix.com
 0.0.0.0 adgen.connatix.com
 0.0.0.0 adgenta.com
+0.0.0.0 adgiant.co
+0.0.0.0 adgiant.io
+0.0.0.0 adgiants.com
 0.0.0.0 adglobal360.com
 0.0.0.0 adgoto.com
 0.0.0.0 adgrow.pro
@@ -557,6 +566,7 @@
 0.0.0.0 adpump.io
 0.0.0.0 adpump.net
 0.0.0.0 adpx-b-cdn.net
+0.0.0.0 adrelevance.se
 0.0.0.0 adreporter.yahoo.com
 0.0.0.0 adreporting2.corp.yahoo.com
 0.0.0.0 adrevenue.appsflyersdk.com
@@ -928,6 +938,7 @@
 0.0.0.0 adsenhance.com
 0.0.0.0 adsense.bright.md
 0.0.0.0 adsensei.ai
+0.0.0.0 adseraio.com
 0.0.0.0 adserv.reddit.com
 0.0.0.0 adserve.dianomi.com
 0.0.0.0 adserve.tv
@@ -984,6 +995,7 @@
 0.0.0.0 adskeeper.net
 0.0.0.0 adsl.watchporn.to
 0.0.0.0 adsld.link
+0.0.0.0 adslinkers.com
 0.0.0.0 adslinks.site
 0.0.0.0 adsmanager.truecaller.com
 0.0.0.0 adsmarket.com
@@ -1016,10 +1028,12 @@
 0.0.0.0 adsrveys.com
 0.0.0.0 adsrvr.exponential.com
 0.0.0.0 adsrvr.org
+0.0.0.0 adsrx.co
 0.0.0.0 adssciences.com
 0.0.0.0 adssend.net
 0.0.0.0 adstat.pro
 0.0.0.0 adstats.ai
+0.0.0.0 adster.tech
 0.0.0.0 adsterra.com
 0.0.0.0 adstradata.com
 0.0.0.0 adstrcksrv.com
@@ -1031,7 +1045,10 @@
 0.0.0.0 adswizz.com
 0.0.0.0 adsxpress.de
 0.0.0.0 adsymptotic.com
+0.0.0.0 adsync.in
 0.0.0.0 adsync.vodafone.com.eg
+0.0.0.0 adsyncmedia.com
+0.0.0.0 adsyncmedia.in
 0.0.0.0 adt328.com
 0.0.0.0 adt356.com
 0.0.0.0 adt357.net
@@ -1045,6 +1062,9 @@
 0.0.0.0 adt574.com
 0.0.0.0 adt598.com
 0.0.0.0 adtapmedia.com
+0.0.0.0 adtastic.com
+0.0.0.0 adtastic.net
+0.0.0.0 adtasticinternetmarketing.com
 0.0.0.0 adtec.ru
 0.0.0.0 adtech.de
 0.0.0.0 adtelligent.com
@@ -1121,6 +1141,7 @@
 0.0.0.0 advertisingcentral.yahoo.com
 0.0.0.0 advertisinginsights.yahoo.com
 0.0.0.0 advertserve.com
+0.0.0.0 advertsnetwork.com
 0.0.0.0 advertstream.com
 0.0.0.0 adverweb.cjenm.com
 0.0.0.0 advidi.com
@@ -2793,6 +2814,7 @@
 0.0.0.0 atlassolutions.com
 0.0.0.0 atomcurve.com
 0.0.0.0 atominik.com
+0.0.0.0 atozadvert.com
 0.0.0.0 ats.eccmp.com
 0.0.0.0 attr.appsflyer.com
 0.0.0.0 attr.appsflyersdk.com
@@ -3021,6 +3043,7 @@
 0.0.0.0 bluesprig.com
 0.0.0.0 bluewhalechat.com
 0.0.0.0 bmw.bestipip.com
+0.0.0.0 bofseasonsgreetings.fi
 0.0.0.0 bombora.com
 0.0.0.0 books-analytics-events.apple.com
 0.0.0.0 books-analytics-events.news.apple-dns.net
@@ -3176,6 +3199,7 @@
 0.0.0.0 caneddir.com
 0.0.0.0 cantilpe.com
 0.0.0.0 capi.hybrid.ai
+0.0.0.0 captainad.com
 0.0.0.0 captify.co
 0.0.0.0 captify.co.uk
 0.0.0.0 capture.trackjs.com
@@ -4180,6 +4204,7 @@
 0.0.0.0 digiad.in
 0.0.0.0 digiad.ir
 0.0.0.0 digiadsolution.com
+0.0.0.0 digikampanjat.fi
 0.0.0.0 digital-perf-metrics.cvshealth.com
 0.0.0.0 digital.medallia.com
 0.0.0.0 digitaladvertising.vodacom.co.za
@@ -4372,6 +4397,7 @@
 0.0.0.0 eap-log-sg.allawnos.com
 0.0.0.0 easeware.com
 0.0.0.0 easyad.360.cn
+0.0.0.0 easyads28.mobi
 0.0.0.0 easyclean.fun
 0.0.0.0 eb2.3lift.com
 0.0.0.0 ebonyflirt.com
@@ -5210,6 +5236,7 @@
 0.0.0.0 heatmap.com
 0.0.0.0 hedinos.com
 0.0.0.0 heheshield.com
+0.0.0.0 heimeilmoittaudutaan.fi
 0.0.0.0 helium-api.chartboost.com
 0.0.0.0 helium-sdk.chartboost.com
 0.0.0.0 helium.chartboost.com
@@ -5689,6 +5716,7 @@
 0.0.0.0 kinesis.us-east-1.amazonaws.com
 0.0.0.0 kingshiper.com
 0.0.0.0 kiseki.com
+0.0.0.0 klapila.fi
 0.0.0.0 kloperd.com
 0.0.0.0 koreanfriendfinder.com
 0.0.0.0 kpu.samsungelectronics.com
@@ -6364,6 +6392,7 @@
 0.0.0.0 media.gosmspro.com
 0.0.0.0 media.net
 0.0.0.0 media.thespike.gg
+0.0.0.0 mediahotelli.fi
 0.0.0.0 mediards.com
 0.0.0.0 mediateam.pl
 0.0.0.0 mediation.adnxs.com
@@ -6859,6 +6888,7 @@
 0.0.0.0 mobvista.com
 0.0.0.0 mobwsa.ximalaya.com
 0.0.0.0 mockup.ads.brave.com
+0.0.0.0 modsocket.com
 0.0.0.0 mogokads.com
 0.0.0.0 moloco.com
 0.0.0.0 momentscience.com
@@ -7147,6 +7177,7 @@
 0.0.0.0 no-rdx2-lgtvsdp-com.aws-prd.net
 0.0.0.0 nodemetrics.wallarm.com
 0.0.0.0 nof1.ai.supp0v3.com
+0.0.0.0 nordeadrive.fi
 0.0.0.0 nostringsattached.com
 0.0.0.0 notes-analytics-events.apple.com
 0.0.0.0 notes-analytics-events.news.apple-dns.net
@@ -7305,7 +7336,13 @@
 0.0.0.0 optmstr.com
 0.0.0.0 orablyro.com
 0.0.0.0 oracleinfinity.io
+0.0.0.0 orange.fi
+0.0.0.0 orangeaction.fi
+0.0.0.0 orangead.fi
 0.0.0.0 orangeads.fr
+0.0.0.0 orangecloud.fi
+0.0.0.0 orangedigital.fi
+0.0.0.0 orangemail.fi
 0.0.0.0 orbit-telemetry.ubi.com
 0.0.0.0 oribi.io
 0.0.0.0 origin-analytics.branch.io
@@ -7420,6 +7457,7 @@
 0.0.0.0 pagesense-hb-collect.zoho.com
 0.0.0.0 pagesense.io
 0.0.0.0 paid.outbrain.com
+0.0.0.0 pakuverkkokauppa.fi
 0.0.0.0 pangle.io
 0.0.0.0 pangleglobal.com
 0.0.0.0 pangolin-sdk-toutiao.com
@@ -7871,6 +7909,7 @@
 0.0.0.0 radiumone.com
 0.0.0.0 rads.analytics.eu.restream.io
 0.0.0.0 rads.analytics.restream.io
+0.0.0.0 rahataitotesti.fi
 0.0.0.0 rainonit.com
 0.0.0.0 rakuten.dis.criteo.com
 0.0.0.0 rakutenadvertising.com
@@ -8662,6 +8701,7 @@
 0.0.0.0 setting.rayjump.com
 0.0.0.0 settings-analytics.hotstar.com
 0.0.0.0 settings.crashlytics.com
+0.0.0.0 setuadvertising.com
 0.0.0.0 sexintouch.com
 0.0.0.0 sf-ssp.tiktokcdn-eu.com.edgesuite.net
 0.0.0.0 sf-ssp.tiktokcdn-eu.com.ttdns3.com
@@ -9673,6 +9713,7 @@
 0.0.0.0 test.samsungrm.net
 0.0.0.0 test0ads.anura.io
 0.0.0.0 theadexp.com
+0.0.0.0 theadsbox.com
 0.0.0.0 theadwatch.com
 0.0.0.0 thecoolcompany.com
 0.0.0.0 thecyberprotector.com
@@ -10478,6 +10519,7 @@
 0.0.0.0 union.pangleglobal.com
 0.0.0.0 unityads.unity3d.com
 0.0.0.0 universal-links.adikteev.com
+0.0.0.0 unlimitedtextads.com
 0.0.0.0 unpollute-my-mac.com
 0.0.0.0 unreal.backtrace.io
 0.0.0.0 unruly.co
