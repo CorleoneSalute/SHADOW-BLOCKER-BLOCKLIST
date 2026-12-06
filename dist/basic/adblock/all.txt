@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11245
+# Total domains: 11246
 # Generated: 2026-12-06 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -5620,6 +5620,7 @@
 ||irondeux.com^
 ||ironsrc.com^
 ||ironsrc.mobi^
+||irsf-tracking.orange.com^
 ||isapp.navdmp.com^
 ||isc-tracking.eventim.com^
 ||iscd.navdmp.com^

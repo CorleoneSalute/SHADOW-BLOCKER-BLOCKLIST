@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11748
+# Total domains: 11749
 # Generated: 2026-12-06 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -5880,6 +5880,7 @@
 0.0.0.0 irondeux.com
 0.0.0.0 ironsrc.com
 0.0.0.0 ironsrc.mobi
+0.0.0.0 irsf-tracking.orange.com
 0.0.0.0 isapp.navdmp.com
 0.0.0.0 isc-tracking.eventim.com
 0.0.0.0 iscd.navdmp.com

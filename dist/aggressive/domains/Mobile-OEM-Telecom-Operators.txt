@@ -1,6 +1,6 @@
 # ============================================================
 # MOBILE OEM TELECOM OPERATORS BLOCKLIST - AGGRESSIVE
-# Total domains: 1171
+# Total domains: 1172
 # Generated: 2026-12-06 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -568,6 +568,7 @@ intranet.c3.bigdata-l7-trackservice.eup4xvxeqr.elb.xiaomi.com
 iot-cn-logser.realme.com
 iot-ru-logser.realme.com
 ip-info.ff.avast.sec.miui.com
+irsf-tracking.orange.com
 juads.vmall.com
 kernellog.browser.oppomobile.com
 kernellogf.browser.oppomobile.com

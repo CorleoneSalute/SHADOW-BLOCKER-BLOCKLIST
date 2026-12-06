@@ -1,6 +1,6 @@
 # ============================================================
 # MOBILE OEM TELECOM OPERATORS BLOCKLIST - BASIC
-# Total domains: 1120
+# Total domains: 1121
 # Generated: 2026-12-06 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -531,6 +531,7 @@
 0.0.0.0 intranet.c3.bigdata-l7-trackservice.eup4xvxeqr.elb.xiaomi.com
 0.0.0.0 iot-cn-logser.realme.com
 0.0.0.0 iot-ru-logser.realme.com
+0.0.0.0 irsf-tracking.orange.com
 0.0.0.0 juads.vmall.com
 0.0.0.0 kernellog.browser.oppomobile.com
 0.0.0.0 kernellogf.browser.oppomobile.com
