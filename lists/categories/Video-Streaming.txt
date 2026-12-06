@@ -585,6 +585,12 @@ ads.tv2a.dk
 
 ad.1movies.tv
 
+# xcal.tv
+
+analytics.xcal.tv
+analytics.eu-1.xcal.tv
+analytics-useast01-01.na.cs.xcal.tv
+
 # ============================================================
 # SPORT STREAMING
 # ============================================================
