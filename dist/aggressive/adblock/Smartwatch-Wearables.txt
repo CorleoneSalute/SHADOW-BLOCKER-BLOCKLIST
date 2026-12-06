@@ -1,6 +1,6 @@
 # ============================================================
 # SMARTWATCH WEARABLES BLOCKLIST - AGGRESSIVE
-# Total domains: 30
+# Total domains: 31
 # Generated: 2026-12-06 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -27,6 +27,7 @@
 ||metrics.fitbit.com^
 ||metrics.reebok.com^
 ||samsunghealthanalytics.com^
+||sentry-ingest.zepp.com^
 ||sentry.elitehrv.com^
 ||shealth-analytics-api.samsunghealth.com^
 ||smetrics.suunto.com^

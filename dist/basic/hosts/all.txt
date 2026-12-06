@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11240
+# Total domains: 11241
 # Generated: 2026-12-06 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -8599,6 +8599,7 @@
 0.0.0.0 seniorfriendfinder.com
 0.0.0.0 sense360.com
 0.0.0.0 sentry-back.bolshoe.tv
+0.0.0.0 sentry-ingest.zepp.com
 0.0.0.0 sentry-kchat.infomaniak.com
 0.0.0.0 sentry-metrics.tools.element.io
 0.0.0.0 sentry-new.cams.run
