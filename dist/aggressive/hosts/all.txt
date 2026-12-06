@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11742
+# Total domains: 11743
 # Generated: 2026-12-06 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -10643,6 +10643,7 @@
 0.0.0.0 tracking.giphy.com
 0.0.0.0 tracking.governorofpoker.com
 0.0.0.0 tracking.hbomax.com
+0.0.0.0 tracking.hentaitv.us
 0.0.0.0 tracking.hertz.com
 0.0.0.0 tracking.honey.io
 0.0.0.0 tracking.hongkongcupid.com

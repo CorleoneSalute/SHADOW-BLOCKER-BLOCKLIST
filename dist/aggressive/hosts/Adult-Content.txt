@@ -1,6 +1,6 @@
 # ============================================================
 # ADULT CONTENT BLOCKLIST - AGGRESSIVE
-# Total domains: 146
+# Total domains: 147
 # Generated: 2026-12-06 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -144,6 +144,7 @@
 0.0.0.0 strp.chat
 0.0.0.0 track.cam4.com
 0.0.0.0 track.shemale-club.com
+0.0.0.0 tracking.hentaitv.us
 0.0.0.0 trk.account.stripchat.com
 0.0.0.0 trk.bellesa.co
 0.0.0.0 trk.notify.stripchat.com
