@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11745
+# Total domains: 11746
 # Generated: 2026-12-06 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -9178,6 +9178,7 @@
 0.0.0.0 sgtm.pinkcupid.com
 0.0.0.0 sgtm.planetwin365.it
 0.0.0.0 sgtm.pokerstars.de
+0.0.0.0 sgtm.ponuka.canalplus.com
 0.0.0.0 sgtm.silverlove.com
 0.0.0.0 sgtm.singaporelovelinks.com
 0.0.0.0 sgtm.skrill.com

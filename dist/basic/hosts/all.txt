@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11242
+# Total domains: 11243
 # Generated: 2026-12-06 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -8777,6 +8777,7 @@
 0.0.0.0 sgtm.pinkcupid.com
 0.0.0.0 sgtm.planetwin365.it
 0.0.0.0 sgtm.pokerstars.de
+0.0.0.0 sgtm.ponuka.canalplus.com
 0.0.0.0 sgtm.silverlove.com
 0.0.0.0 sgtm.singaporelovelinks.com
 0.0.0.0 sgtm.skrill.com

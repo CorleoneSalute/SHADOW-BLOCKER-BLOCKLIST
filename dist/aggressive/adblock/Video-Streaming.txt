@@ -1,6 +1,6 @@
 # ============================================================
 # VIDEO STREAMING BLOCKLIST - AGGRESSIVE
-# Total domains: 517
+# Total domains: 518
 # Generated: 2026-12-06 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -432,6 +432,7 @@
 ||settings-analytics.hotstar.com^
 ||sgtm.elofizetek.canalplus.com^
 ||sgtm.nabidka.canalplus.com^
+||sgtm.ponuka.canalplus.com^
 ||sgtm.sky.it^
 ||smartplugin.youbora.com^
 ||smetrics.airtv.net^
