@@ -1,6 +1,6 @@
 # ============================================================
 # DATING BLOCKLIST - AGGRESSIVE
-# Total domains: 289
+# Total domains: 288
 # Generated: 2026-12-06 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -245,7 +245,6 @@ tracking.chinalovecupid.com
 tracking.christiancupid.com
 tracking.colombiancupid.com
 tracking.datemyage.com
-tracking.dating.com
 tracking.dominicancupid.com
 tracking.elitecupid.com
 tracking.filipinocupid.com

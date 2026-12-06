@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11749
+# Total domains: 11748
 # Generated: 2026-12-06 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -10620,7 +10620,6 @@
 ||tracking.current.us^
 ||tracking.cyberghostvpn.com^
 ||tracking.datemyage.com^
-||tracking.dating.com^
 ||tracking.dominicancupid.com^
 ||tracking.dowjones.com^
 ||tracking.effiliation.com^

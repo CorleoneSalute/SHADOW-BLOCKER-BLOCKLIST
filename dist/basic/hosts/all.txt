@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11246
+# Total domains: 11245
 # Generated: 2026-12-06 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -10168,7 +10168,6 @@
 0.0.0.0 tracking.current.us
 0.0.0.0 tracking.cyberghostvpn.com
 0.0.0.0 tracking.datemyage.com
-0.0.0.0 tracking.dating.com
 0.0.0.0 tracking.dominicancupid.com
 0.0.0.0 tracking.dowjones.com
 0.0.0.0 tracking.effiliation.com

@@ -1,6 +1,6 @@
 # In-File Duplicate Domain Report
 
-Generated: 2026-12-06 19:43 UTC
+Generated: 2026-12-06 19:46 UTC
 
 Domains that appear more than once within the SAME category
 file - usually a copy-paste mistake in a large file. The build
@@ -12,7 +12,7 @@ identical (same case, same trailing "!" flag). "no" means they
 differ - worth a closer look, since a mismatched "!" flag
 changes which tier the domain ends up in.
 
-15 duplicate domain(s) found across 3 file(s):
+13 duplicate domain(s) found across 2 file(s):
 
 ## AD-Network
 
@@ -29,13 +29,6 @@ changes which tier the domain ends up in.
 | adx-pro.com | 3687, 3903 | yes |
 | adxxx.com | 3796, 3816 | yes |
 | adxxx.biz | 3797, 3817 | yes |
-
-## Dating
-
-| Domain | Lines | Exact match |
-|---|---|---|
-| sgtm.dating.com | 149, 354 | yes |
-| ssgtm.dating.com | 150, 353 | yes |
 
 ## PC-Monitoring-Optimization
 

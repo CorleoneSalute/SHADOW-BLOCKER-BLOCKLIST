@@ -1,6 +1,6 @@
 # ============================================================
 # DATING BLOCKLIST - BASIC
-# Total domains: 288
+# Total domains: 287
 # Generated: 2026-12-06 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -244,7 +244,6 @@ tracking.chinalovecupid.com
 tracking.christiancupid.com
 tracking.colombiancupid.com
 tracking.datemyage.com
-tracking.dating.com
 tracking.dominicancupid.com
 tracking.elitecupid.com
 tracking.filipinocupid.com
