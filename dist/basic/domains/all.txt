@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11234
+# Total domains: 11237
 # Generated: 2026-12-06 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1499,6 +1499,7 @@ analytics-stage.ff.avast.com
 analytics-test.tiktok.com
 analytics-ttp2.tiktokw.eu
 analytics-ttp2.us.tiktok.com
+analytics-useast01-01.na.cs.xcal.tv
 analytics-useast2a.tiktok.com
 analytics-v2.tensor.trade
 analytics-v2.thalesmarket.io
@@ -1701,6 +1702,7 @@ analytics.envato.com
 analytics.epicgames.com
 analytics.epicurious.com
 analytics.espn.com
+analytics.eu-1.xcal.tv
 analytics.eu-west-1.restream.io
 analytics.eu.restream.io
 analytics.evebyglow.com
@@ -2245,6 +2247,7 @@ analytics.www1-0.pad.squareup.com
 analytics.wysa.io
 analytics.x.com
 analytics.xbox-interactive.com
+analytics.xcal.tv
 analytics.xhamsterlive.info
 analytics.xplayerapp.com
 analytics.xyne.juspay.in

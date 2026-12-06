@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11737
+# Total domains: 11740
 # Generated: 2026-12-06 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1549,6 +1549,7 @@
 0.0.0.0 analytics-test.tiktok.com
 0.0.0.0 analytics-ttp2.tiktokw.eu
 0.0.0.0 analytics-ttp2.us.tiktok.com
+0.0.0.0 analytics-useast01-01.na.cs.xcal.tv
 0.0.0.0 analytics-useast2a.tiktok.com
 0.0.0.0 analytics-v2.tensor.trade
 0.0.0.0 analytics-v2.thalesmarket.io
@@ -1751,6 +1752,7 @@
 0.0.0.0 analytics.epicgames.com
 0.0.0.0 analytics.epicurious.com
 0.0.0.0 analytics.espn.com
+0.0.0.0 analytics.eu-1.xcal.tv
 0.0.0.0 analytics.eu-west-1.restream.io
 0.0.0.0 analytics.eu.restream.io
 0.0.0.0 analytics.evebyglow.com
@@ -2296,6 +2298,7 @@
 0.0.0.0 analytics.wysa.io
 0.0.0.0 analytics.x.com
 0.0.0.0 analytics.xbox-interactive.com
+0.0.0.0 analytics.xcal.tv
 0.0.0.0 analytics.xhamsterlive.info
 0.0.0.0 analytics.xplayerapp.com
 0.0.0.0 analytics.xyne.juspay.in

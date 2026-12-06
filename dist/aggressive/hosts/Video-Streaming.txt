@@ -1,6 +1,6 @@
 # ============================================================
 # VIDEO STREAMING BLOCKLIST - AGGRESSIVE
-# Total domains: 514
+# Total domains: 517
 # Generated: 2026-12-06 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -77,6 +77,7 @@
 0.0.0.0 analytics-ingress-eu.bitmovin.com
 0.0.0.0 analytics-ingress-global.bitmovin.com
 0.0.0.0 analytics-ingress-us.bitmovin.com
+0.0.0.0 analytics-useast01-01.na.cs.xcal.tv
 0.0.0.0 analytics.abema.tv
 0.0.0.0 analytics.airtv.net
 0.0.0.0 analytics.api.brightcove.com
@@ -98,6 +99,7 @@
 0.0.0.0 analytics.disneynow.com
 0.0.0.0 analytics.disneyplus.com
 0.0.0.0 analytics.espn.com
+0.0.0.0 analytics.eu-1.xcal.tv
 0.0.0.0 analytics.fandangoathome.com
 0.0.0.0 analytics.fubo.tv
 0.0.0.0 analytics.globoplay.globo.com
@@ -143,6 +145,7 @@
 0.0.0.0 analytics.voot.com
 0.0.0.0 analytics.vudu.com
 0.0.0.0 analytics.wavve.com
+0.0.0.0 analytics.xcal.tv
 0.0.0.0 analytics.youbora.com
 0.0.0.0 analytics.youku.com
 0.0.0.0 analytics.zee5.com
