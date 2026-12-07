@@ -623,6 +623,10 @@ mb002.jaguar-distributor.syslogcollector.com
 sdk.titantitanservicetitannet.io
 api.dddlink.link
 
+# Sofia Digital
+
+events.analytics.dhbbtv.fi
+
 # AGGRESSIVE LIST
 # ==================================================================
 
