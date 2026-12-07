@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11755
+# Total domains: 11757
 # Generated: 2026-12-07 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -6218,10 +6218,12 @@
 ||log.chinesedrama.com^
 ||log.cookieyes.com^
 ||log.core.cloud.vewd.com^
+||log.defra01.shadow.tech^
 ||log.dic.daum.net^
 ||log.dji.com^
 ||log.espn.com^
 ||log.facemoji.com^
+||log.frsbg01.shadow.tech^
 ||log.geniex.com^
 ||log.getdropbox.com^
 ||log.ggpoker.com^
