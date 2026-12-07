@@ -628,6 +628,10 @@ api.dddlink.link
 analytics.dhbbtv.fi
 events.analytics.dhbbtv.fi
 
+# Oregan Networks Ltd
+
+logs.oregan.tv
+
 # AGGRESSIVE LIST
 # ==================================================================
 
