@@ -1119,6 +1119,7 @@ ru-rt-stsdk.vivoglobal.com
 trace-h5sdk.vivo.com.cn
 trackercollect.ddxq.mobi
 trackerfeed.ddxq.mobi
+ad.ddxq.mobi
 tracking-adnet.vivo.com.cn
 tracking.vivo.com
 vhs.wwstat.com
