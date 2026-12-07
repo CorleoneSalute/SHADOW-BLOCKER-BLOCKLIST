@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11248
+# Total domains: 11250
 # Generated: 2026-12-07 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1893,6 +1893,7 @@
 0.0.0.0 analytics.mealime.com
 0.0.0.0 analytics.means.tv
 0.0.0.0 analytics.medic.chat
+0.0.0.0 analytics.meet5.net
 0.0.0.0 analytics.megawinslots.com
 0.0.0.0 analytics.meitu.com
 0.0.0.0 analytics.memrise.com
@@ -2455,6 +2456,7 @@
 0.0.0.0 api.airbrake.io
 0.0.0.0 api.analytics-iq.com
 0.0.0.0 api.analytics.gnosis.io
+0.0.0.0 api.analytics.meet5.net
 0.0.0.0 api.analytics.restream.io
 0.0.0.0 api.analytics.robin.markets
 0.0.0.0 api.aniview.com

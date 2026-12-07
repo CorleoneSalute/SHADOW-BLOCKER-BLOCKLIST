@@ -1,6 +1,6 @@
 # ============================================================
 # DATING BLOCKLIST - AGGRESSIVE
-# Total domains: 288
+# Total domains: 290
 # Generated: 2026-12-07 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -20,11 +20,13 @@
 0.0.0.0 analytics.hornet.com
 0.0.0.0 analytics.jackd.com
 0.0.0.0 analytics.match.com
+0.0.0.0 analytics.meet5.net
 0.0.0.0 analytics.okcupid.com
 0.0.0.0 analytics.pof.com
 0.0.0.0 analytics.scruff.com
 0.0.0.0 analytics.zoosk.com
 0.0.0.0 api.adultfriendfinder.com
+0.0.0.0 api.analytics.meet5.net
 0.0.0.0 api.friendfinderinc.com
 0.0.0.0 asiafriendfinder.com
 0.0.0.0 asianbeautygirl.com

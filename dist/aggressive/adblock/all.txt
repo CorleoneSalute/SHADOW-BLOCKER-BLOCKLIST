@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11751
+# Total domains: 11753
 # Generated: 2026-12-07 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1943,6 +1943,7 @@
 ||analytics.mealime.com^
 ||analytics.means.tv^
 ||analytics.medic.chat^
+||analytics.meet5.net^
 ||analytics.megawinslots.com^
 ||analytics.meitu.com^
 ||analytics.memrise.com^
@@ -2512,6 +2513,7 @@
 ||api.airbrake.io^
 ||api.analytics-iq.com^
 ||api.analytics.gnosis.io^
+||api.analytics.meet5.net^
 ||api.analytics.restream.io^
 ||api.analytics.robin.markets^
 ||api.aniview.com^

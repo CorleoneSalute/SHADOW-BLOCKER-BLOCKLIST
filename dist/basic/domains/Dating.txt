@@ -1,6 +1,6 @@
 # ============================================================
 # DATING BLOCKLIST - BASIC
-# Total domains: 287
+# Total domains: 289
 # Generated: 2026-12-07 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -20,11 +20,13 @@ analytics.hinge.co
 analytics.hornet.com
 analytics.jackd.com
 analytics.match.com
+analytics.meet5.net
 analytics.okcupid.com
 analytics.pof.com
 analytics.scruff.com
 analytics.zoosk.com
 api.adultfriendfinder.com
+api.analytics.meet5.net
 api.friendfinderinc.com
 asiafriendfinder.com
 asianbeautygirl.com
