@@ -294,9 +294,7 @@ analytics.badoo.com
 # ZOOSK
 analytics.zoosk.com
 
-# ⚠️ Adware,bot accounts,scam,automic billing,2016 big data leak
-
-# [ADULT FRIENDFINDER — FriendFinder Networks]
+# [ADULT FRIENDFINDER — FriendFinder Networks] ⚠️ Adware,bot accounts,scam,automic billing,2016 big data leak
 
 adultfriendfinder.com
 api.adultfriendfinder.com
@@ -347,3 +345,8 @@ asianmatchmate.com
 stripshow.com
 icams.com
 perfectmatch.com
+
+# Meet5 GmbH
+
+analytics.meet5.net
+api.analytics.meet5.net
