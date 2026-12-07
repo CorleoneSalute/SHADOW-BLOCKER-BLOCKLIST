@@ -1,6 +1,6 @@
 # ============================================================
 # SMART TV BLOCKLIST - AGGRESSIVE
-# Total domains: 580
+# Total domains: 581
 # Generated: 2026-12-07 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -252,6 +252,7 @@ es-logger.bdp.roku.com
 esp.logs.roku.com
 eu7-info-lgsmartad-com.aws-prd.net
 event-tracking.samsung.com
+events.analytics.dhbbtv.fi
 events.cid.samba.tv
 events.samsungads.com
 external.logs.roku.com

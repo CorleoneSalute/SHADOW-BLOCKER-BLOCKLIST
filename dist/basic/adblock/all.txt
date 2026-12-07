@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11246
+# Total domains: 11247
 # Generated: 2026-12-07 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -4606,6 +4606,7 @@
 ||events.adblade.com^
 ||events.adikteev.com^
 ||events.admix.in^
+||events.analytics.dhbbtv.fi^
 ||events.anzu.io^
 ||events.api.gamma.app^
 ||events.api.nvidia.com^

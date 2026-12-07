@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11749
+# Total domains: 11750
 # Generated: 2026-12-07 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -4767,6 +4767,7 @@
 ||events.adblade.com^
 ||events.adikteev.com^
 ||events.admix.in^
+||events.analytics.dhbbtv.fi^
 ||events.anzu.io^
 ||events.api.boomtrain.com^
 ||events.api.gamma.app^
