@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11758
+# Total domains: 11762
 # Generated: 2026-12-07 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -4642,6 +4642,7 @@
 ||errors.ubuntu.com^
 ||errorservice.metrics.ea.com^
 ||errorsmart.com^
+||errortracker.tixati.com^
 ||es-info-lgsmartad-com.aws-prd.net^
 ||es-logger-dns.bdp.roku.com^
 ||es-logger.bdp.roku.com^
@@ -7045,6 +7046,7 @@
 ||metrics.ubuntu.com^
 ||metrics.unpaywall.org^
 ||metrics.upside.com^
+||metrics.utorrent.net^
 ||metrics.vagaro.com^
 ||metrics.veridas.com^
 ||metrics.viaplay.com^
@@ -9060,6 +9062,7 @@
 ||sentry.scielo.org^
 ||sentry.scispace.com^
 ||sentry.sec.miui.com^
+||sentry.seedr.cc^
 ||sentry.squareup.com^
 ||sentry.sumsub.com^
 ||sentry.sync.me^
@@ -9067,6 +9070,7 @@
 ||sentry.ticketscloud.ru^
 ||sentry.tidio.co^
 ||sentry.tools.element.io^
+||sentry.tribler.org^
 ||sentry.vodafone.com.tr^
 ||sentry.voka.tv^
 ||sentry.work.ink^

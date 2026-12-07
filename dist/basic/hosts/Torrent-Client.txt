@@ -1,0 +1,11 @@
+# ============================================================
+# TORRENT CLIENT BLOCKLIST - BASIC
+# Total domains: 4
+# Generated: 2026-12-07 (UTC) - auto-generated, do not edit by hand
+# Source: lists/categories/ (canonical master files)
+# ============================================================
+
+0.0.0.0 errortracker.tixati.com
+0.0.0.0 metrics.utorrent.net
+0.0.0.0 sentry.seedr.cc
+0.0.0.0 sentry.tribler.org
