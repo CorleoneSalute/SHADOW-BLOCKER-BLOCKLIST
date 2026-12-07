@@ -1,7 +1,7 @@
 # ============================================================
 # AD NETWORK BLOCKLIST - AGGRESSIVE
-# Total domains: 2611
-# Generated: 2026-12-06 (UTC) - auto-generated, do not edit by hand
+# Total domains: 2614
+# Generated: 2026-12-07 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -122,6 +122,7 @@
 0.0.0.0 adcolony.com
 0.0.0.0 adconflux.com
 0.0.0.0 adconnect.pl
+0.0.0.0 adconnexa.com
 0.0.0.0 adcrew.co
 0.0.0.0 adcrew.us
 0.0.0.0 addboost360.com
@@ -211,6 +212,8 @@
 0.0.0.0 admob.google.com
 0.0.0.0 admob.googleapis.com
 0.0.0.0 adnatus.com
+0.0.0.0 adnet-media.net
+0.0.0.0 adnet.lt
 0.0.0.0 adnext.pl
 0.0.0.0 adnext.tv
 0.0.0.0 adnexusmarketing.com

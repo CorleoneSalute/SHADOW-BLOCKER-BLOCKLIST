@@ -1,7 +1,7 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11746
-# Generated: 2026-12-06 (UTC) - auto-generated, do not edit by hand
+# Total domains: 11749
+# Generated: 2026-12-07 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -412,6 +412,7 @@
 0.0.0.0 adcolony.com
 0.0.0.0 adconflux.com
 0.0.0.0 adconnect.pl
+0.0.0.0 adconnexa.com
 0.0.0.0 adcore.lenovomm.com
 0.0.0.0 adcreative.naver.com
 0.0.0.0 adcreative2.awempire.com
@@ -548,6 +549,8 @@
 0.0.0.0 admon.ca.acr.roku.com
 0.0.0.0 admylink.com
 0.0.0.0 adnatus.com
+0.0.0.0 adnet-media.net
+0.0.0.0 adnet.lt
 0.0.0.0 adnext.pl
 0.0.0.0 adnext.tv
 0.0.0.0 adnextmedia.com

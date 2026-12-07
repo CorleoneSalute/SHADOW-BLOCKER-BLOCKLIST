@@ -1,7 +1,7 @@
 # ============================================================
 # IOS BLOCKLIST - BASIC
 # Total domains: 238
-# Generated: 2026-12-06 (UTC) - auto-generated, do not edit by hand
+# Generated: 2026-12-07 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 

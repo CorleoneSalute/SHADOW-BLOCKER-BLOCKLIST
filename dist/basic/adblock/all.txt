@@ -1,7 +1,7 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11243
-# Generated: 2026-12-06 (UTC) - auto-generated, do not edit by hand
+# Total domains: 11246
+# Generated: 2026-12-07 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -390,6 +390,7 @@
 ||adcolony.com^
 ||adconflux.com^
 ||adconnect.pl^
+||adconnexa.com^
 ||adcore.lenovomm.com^
 ||adcreative.naver.com^
 ||adcreative2.awempire.com^
@@ -524,6 +525,8 @@
 ||admon.acr.roku.com^
 ||admon.ca.acr.roku.com^
 ||adnatus.com^
+||adnet-media.net^
+||adnet.lt^
 ||adnext.pl^
 ||adnext.tv^
 ||adnextmedia.com^
