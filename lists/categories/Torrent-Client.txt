@@ -1,0 +1,20 @@
+# Torrent Client Blocklist
+
+# Total domains: 4
+# Last update: 2026/12/7
+
+µTorrent
+
+metrics.utorrent.net
+
+Tixati
+
+errortracker.tixati.com
+
+Tribler
+
+sentry.tribler.org
+
+# Seedr
+
+sentry.seedr.cc
