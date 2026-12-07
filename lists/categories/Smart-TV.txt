@@ -625,6 +625,7 @@ api.dddlink.link
 
 # Sofia Digital
 
+analytics.dhbbtv.fi
 events.analytics.dhbbtv.fi
 
 # AGGRESSIVE LIST
