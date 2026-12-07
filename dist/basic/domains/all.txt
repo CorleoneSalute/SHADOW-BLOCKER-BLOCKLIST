@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11247
+# Total domains: 11248
 # Generated: 2026-12-07 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1673,6 +1673,7 @@ analytics.delectable.com
 analytics.dell.com
 analytics.descript.com
 analytics.devcycle.com
+analytics.dhbbtv.fi
 analytics.dialpad.com
 analytics.didichuxing.com
 analytics.didomi.io

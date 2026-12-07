@@ -1,6 +1,6 @@
 # ============================================================
 # SMART TV BLOCKLIST - AGGRESSIVE
-# Total domains: 581
+# Total domains: 582
 # Generated: 2026-12-07 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -87,6 +87,7 @@ analytic.hisensetv.com
 analytics-embedded.cloud.vewd.com
 analytics.bigdata.samsung.com
 analytics.bis.sie.sony.com
+analytics.dhbbtv.fi
 analytics.foxxum.com
 analytics.roku.com
 analytics.samsungedo.com

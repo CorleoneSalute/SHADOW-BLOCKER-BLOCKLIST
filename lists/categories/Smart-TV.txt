@@ -1,6 +1,6 @@
 # SMART TV BLOCKLIST
 
-# Total domains: 581
+# Total domains: 582
 # Last update: 2026/12/07
 # Note: trailing "!" marks a domain as aggressive-only
 
