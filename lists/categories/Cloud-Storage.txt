@@ -1,7 +1,7 @@
 # CLOUD STORAGE BLOCKLIST
 
-# Total domains: 21
-# Last update: 2026/10/10
+# Total domains: 22
+# Last update: 2026/12/07
 # Note: trailing "!" marks a domain as aggressive-only
 
 # DROPBOX

@@ -1,6 +1,6 @@
 # ============================================================
 # CLOUD STORAGE BLOCKLIST - BASIC
-# Total domains: 20
+# Total domains: 21
 # Generated: 2026-12-07 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -15,6 +15,7 @@
 ||log.getdropbox.com^
 ||log.tresorit.com^
 ||marketing.dropbox.com^
+||performance.dropbox.com^
 ||realtimeanalytics.yext.com^
 ||reqstat.api.mega.co.nz^
 ||sentry-kchat.infomaniak.com^

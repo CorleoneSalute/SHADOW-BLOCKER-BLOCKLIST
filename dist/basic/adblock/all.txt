@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11254
+# Total domains: 11255
 # Generated: 2026-12-07 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -7555,6 +7555,7 @@
 ||perf-events.cloud.unity3d.com^
 ||perfectmatch.com^
 ||performance-partners.apple.com^
+||performance.dropbox.com^
 ||performance.netflix.com^
 ||performance.revcontent.com^
 ||performance.timeone.io^

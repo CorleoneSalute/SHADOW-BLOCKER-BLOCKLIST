@@ -1,6 +1,6 @@
 # ============================================================
 # CLOUD STORAGE BLOCKLIST - AGGRESSIVE
-# Total domains: 21
+# Total domains: 22
 # Generated: 2026-12-07 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -16,6 +16,7 @@
 0.0.0.0 log.getdropbox.com
 0.0.0.0 log.tresorit.com
 0.0.0.0 marketing.dropbox.com
+0.0.0.0 performance.dropbox.com
 0.0.0.0 realtimeanalytics.yext.com
 0.0.0.0 reqstat.api.mega.co.nz
 0.0.0.0 sentry-kchat.infomaniak.com
