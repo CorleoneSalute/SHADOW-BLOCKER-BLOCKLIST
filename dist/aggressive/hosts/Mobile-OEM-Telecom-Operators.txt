@@ -1,6 +1,6 @@
 # ============================================================
 # MOBILE OEM TELECOM OPERATORS BLOCKLIST - AGGRESSIVE
-# Total domains: 1173
+# Total domains: 1174
 # Generated: 2026-12-07 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -524,6 +524,7 @@
 0.0.0.0 honorsearch-dra.hiboard.hihonorcloud.com
 0.0.0.0 honorsearch-drcn.hiboard.hihonorcloud.com
 0.0.0.0 honorsearch-dre.hiboard.hihonorcloud.com
+0.0.0.0 hu-mktg.vodafone.com
 0.0.0.0 i-in.browser.heytapmobile.com
 0.0.0.0 i-sg.browser.heytapmobile.com
 0.0.0.0 i-th.browser.heytapmobile.com

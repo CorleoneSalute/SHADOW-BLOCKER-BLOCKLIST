@@ -1,6 +1,6 @@
 # ============================================================
 # MOBILE OEM TELECOM OPERATORS BLOCKLIST - BASIC
-# Total domains: 1122
+# Total domains: 1123
 # Generated: 2026-12-07 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -489,6 +489,7 @@ hk.mibi.xiaomi.com
 honorsearch-dra.hiboard.hihonorcloud.com
 honorsearch-drcn.hiboard.hihonorcloud.com
 honorsearch-dre.hiboard.hihonorcloud.com
+hu-mktg.vodafone.com
 i-in.browser.heytapmobile.com
 i-sg.browser.heytapmobile.com
 i-th.browser.heytapmobile.com

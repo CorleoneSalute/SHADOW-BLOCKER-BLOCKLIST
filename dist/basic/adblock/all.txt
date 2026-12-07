@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11259
+# Total domains: 11260
 # Generated: 2026-12-07 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -5308,6 +5308,7 @@
 ||hptouchpointanalytics.com^
 ||hslogger-app.prezi.com^
 ||html5.adsrvr.org^
+||hu-mktg.vodafone.com^
 ||huawei-api.taboola.com^
 ||hugo.crash.opera.com^
 ||hurirk.net^
