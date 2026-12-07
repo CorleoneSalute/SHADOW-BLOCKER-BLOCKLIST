@@ -2,6 +2,7 @@
 
 # Total domains: 4
 # Last update: 2026/12/7
+# Note: trailing "!" marks a domain as aggressive-only
 
 µTorrent
 
