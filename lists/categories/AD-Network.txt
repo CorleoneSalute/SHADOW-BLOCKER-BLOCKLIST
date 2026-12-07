@@ -1,7 +1,7 @@
 AD NETWORK BLOCKLIST 
 
 # Total domains: 2611
-# Total platforms: 462
+# Total platforms: 463
 # Last update: 2026/12/06
 # Note: trailing "!" marks a domain as aggressive-only
 
@@ -3929,3 +3929,10 @@ setuadvertising.com
 # Unlimited Text Ads
 
 unlimitedtextads.com
+
+# Oxamedia Corporation
+
+adconnexa.com
+adnet-media.net
+adclick.lt
+adnet.lt
