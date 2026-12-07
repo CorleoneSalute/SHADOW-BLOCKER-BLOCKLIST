@@ -123,6 +123,8 @@ telemetry.shadow.tech
 metrics.shadow.tech
 tracking.api-web.shadow.tech
 prod.log.uswdc01.shadow.tech
+log.defra01.shadow.tech
+log.frsbg01.shadow.tech
 
 # BOOSTEROID
 analytics.boosteroid.com
