@@ -1,6 +1,6 @@
 # ============================================================
 # MOBILE OEM TELECOM OPERATORS BLOCKLIST - BASIC
-# Total domains: 1121
+# Total domains: 1122
 # Generated: 2026-12-07 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -21,6 +21,7 @@
 0.0.0.0 ad-sdk.samsungapps.com
 0.0.0.0 ad-server.samsungads.com
 0.0.0.0 ad.cdn.pandora.xiaomi.com
+0.0.0.0 ad.ddxq.mobi
 0.0.0.0 ad.eu.xiaomi.com
 0.0.0.0 ad.india.miui.com
 0.0.0.0 ad.india.xiaomi.com

@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11754
+# Total domains: 11755
 # Generated: 2026-12-07 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -280,6 +280,7 @@
 ||ad.crwdcntrl.net^
 ||ad.daum.net^
 ||ad.dco.quantcast.com^
+||ad.ddxq.mobi^
 ||ad.donefirst.com^
 ||ad.doubleclick.net^
 ||ad.equativ.com^

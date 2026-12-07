@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11251
+# Total domains: 11252
 # Generated: 2026-12-07 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -260,6 +260,7 @@
 0.0.0.0 ad.crwdcntrl.net
 0.0.0.0 ad.daum.net
 0.0.0.0 ad.dco.quantcast.com
+0.0.0.0 ad.ddxq.mobi
 0.0.0.0 ad.donefirst.com
 0.0.0.0 ad.doubleclick.net
 0.0.0.0 ad.equativ.com
