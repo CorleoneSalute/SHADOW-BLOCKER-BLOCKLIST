@@ -1,0 +1,182 @@
+Torrent Client Research List
+
+# µTorrent
+
+utorrent.com
+
+# BitTorrent
+
+bittorrent.com
+
+# qBittorrent
+
+qbittorrent.org
+qbittorrent.com
+qbittorrent.net
+qbittorrent.info
+qbittorrent.biz
+qbittorrent.us
+qbittorrent.mobi
+
+# Transmission
+
+transmissionbt.com
+transmission.github.io
+
+# Deluge
+
+deluge-torrent.org
+
+# BiglyBT
+
+biglybt.com
+
+# BitComet
+
+bitcomet.com
+
+# Tixati
+
+tixati.com
+
+# KTorrent
+
+apps.kde.org/ktorrent
+
+# Tribler
+
+tribler.org
+
+# FrostWire
+
+frostwire.com
+
+# Free Download Manager
+
+freedownloadmanager.org
+
+# Motrix
+
+motrix.app
+
+# Folx
+
+mac.eltima.com
+
+# Fragments
+
+apps.gnome.org/Fragments
+
+# PicoTorrent
+
+picotorrent.org
+
+# WebTorrent
+
+webtorrent.io
+
+# Flud
+
+delphisoftwares.com
+
+# Vuze
+
+vuze.com
+
+# tTorrent
+
+ttorrent.org
+
+# Transdroid
+
+transdroid.org
+
+# nzb360
+
+nzb360.com
+nzb360.net
+nzb360.org
+nzb360.info
+nzb360.biz
+nzb360.us
+nzb360.mobi
+zb360.com
+bzb360.com
+
+# LibreTorrent
+
+github.com/proninyaroslav/libretorrent
+
+# iTorrent
+
+github.com/XITRIX/iTorrent
+
+# rTorrent
+
+github.com/rakshasa/rtorrent
+
+# ruTorrent
+
+github.com/Novik/ruTorrent
+
+# Flood
+
+github.com/jesec/flood
+
+# aria2
+
+github.com/aria2/aria2
+
+# rqbit
+
+github.com/ikatson/rqbit
+
+# Porla
+
+github.com/porla/porla
+
+# TorrServer
+
+github.com/YouROK/TorrServer
+
+Cloud torrent / debrid services
+
+# Seedr
+
+seedr.cc
+
+# put.io
+
+put.io
+
+# TorBox
+
+torbox.app
+
+# Premiumize 
+
+premiumize.me
+
+# Offcloud
+
+offcloud.com
+
+# Webtor
+
+webtor.io
+
+# Real-Debrid
+
+real-debrid.com
+
+# AllDebrid
+
+alldebrid.com
+
+# Debrid-Link
+
+debrid-link.com
+
+# PikPak
+
+mypikpak.com
