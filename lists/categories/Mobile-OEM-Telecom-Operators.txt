@@ -1333,6 +1333,7 @@ collect.vodafone.de
 mlog.vodafone.de
 tracking.vodafone.de
 tracking-sandbox.vodafone.com
+hu-mktg.vodafone.com
 ```
 
 ### Orange (12 domain)
