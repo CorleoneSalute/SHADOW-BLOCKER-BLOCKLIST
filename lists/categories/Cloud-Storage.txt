@@ -12,6 +12,7 @@ telemetry.dropbox.com
 beacon.dropbox.com
 marketing.dropbox.com
 dropboxexperiment.com !
+performance.dropbox.com
 
 # BOX
 analytics.box.com
