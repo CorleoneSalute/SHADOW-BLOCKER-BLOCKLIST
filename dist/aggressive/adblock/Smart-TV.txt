@@ -1,6 +1,6 @@
 # ============================================================
 # SMART TV BLOCKLIST - AGGRESSIVE
-# Total domains: 582
+# Total domains: 583
 # Generated: 2026-12-07 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -367,6 +367,7 @@
 ||login.brightdata.com^
 ||logs.dev.sr.roku.com^
 ||logs.hisensetv.com^
+||logs.oregan.tv^
 ||logs.roku.com^
 ||logs.sr.roku.com^
 ||logs1409.xiti.com^

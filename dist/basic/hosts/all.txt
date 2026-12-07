@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11250
+# Total domains: 11251
 # Generated: 2026-12-07 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -6186,6 +6186,7 @@
 0.0.0.0 logs.o.webex.com
 0.0.0.0 logs.of.tv
 0.0.0.0 logs.olark.com
+0.0.0.0 logs.oregan.tv
 0.0.0.0 logs.petcube.com
 0.0.0.0 logs.quality.360os.com
 0.0.0.0 logs.reddit.com

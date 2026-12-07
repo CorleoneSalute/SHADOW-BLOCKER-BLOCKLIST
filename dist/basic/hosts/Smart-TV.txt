@@ -1,6 +1,6 @@
 # ============================================================
 # SMART TV BLOCKLIST - BASIC
-# Total domains: 540
+# Total domains: 541
 # Generated: 2026-12-07 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -347,6 +347,7 @@
 0.0.0.0 login.brightdata.com
 0.0.0.0 logs.dev.sr.roku.com
 0.0.0.0 logs.hisensetv.com
+0.0.0.0 logs.oregan.tv
 0.0.0.0 logs.roku.com
 0.0.0.0 logs.sr.roku.com
 0.0.0.0 logs1409.xiti.com
