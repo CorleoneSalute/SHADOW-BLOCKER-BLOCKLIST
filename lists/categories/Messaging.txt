@@ -48,6 +48,7 @@ sentry-uit.line-apps.com
 ad-feedback.line-apps.com
 point-ads.line-apps.com
 sentry-th.line-apps.com
+ect-analytics.line-apps.com
 logstash-deployment-tracking.linecorp.com
 a.line.me
 lineman-ads.line.me
