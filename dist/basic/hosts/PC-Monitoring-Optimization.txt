@@ -1,6 +1,6 @@
 # ============================================================
 # PC MONITORING OPTIMIZATION BLOCKLIST - BASIC
-# Total domains: 323
+# Total domains: 324
 # Generated: 2026-12-08 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -24,6 +24,7 @@
 0.0.0.0 analytics.avcdn.net
 0.0.0.0 analytics.ccleaner.com
 0.0.0.0 analytics.data.ashampoo.com
+0.0.0.0 analytics.glarysoft.com
 0.0.0.0 analytics.macpaw.com
 0.0.0.0 analytics.systweak.com
 0.0.0.0 anon-analytics.data.ashampoo.com

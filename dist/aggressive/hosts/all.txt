@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11772
+# Total domains: 11773
 # Generated: 2026-12-08 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1821,6 +1821,7 @@
 0.0.0.0 analytics.gitlab.com
 0.0.0.0 analytics.givelify.com
 0.0.0.0 analytics.glance.inmobi.com
+0.0.0.0 analytics.glarysoft.com
 0.0.0.0 analytics.globoplay.globo.com
 0.0.0.0 analytics.glossika.com
 0.0.0.0 analytics.glowing.com
