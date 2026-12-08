@@ -1,6 +1,6 @@
 # ============================================================
 # AFFILIATE NETWORK BLOCKLIST - AGGRESSIVE
-# Total domains: 176
+# Total domains: 177
 # Generated: 2026-12-08 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -26,6 +26,7 @@
 ||afcyhf.com^
 ||affilae.com^
 ||analytics.clickbank.com^
+||analytics.linksynergy.com^
 ||analytics.rakutenmarketing.com^
 ||analytics.tradedoubler.com^
 ||analytics.webgains.io^

@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11273
+# Total domains: 11274
 # Generated: 2026-12-08 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1870,6 +1870,7 @@
 0.0.0.0 analytics.linguee.com
 0.0.0.0 analytics.lingvist.com
 0.0.0.0 analytics.linkedin.com
+0.0.0.0 analytics.linksynergy.com
 0.0.0.0 analytics.livejasmin.com
 0.0.0.0 analytics.liveperson.net
 0.0.0.0 analytics.livestream.com

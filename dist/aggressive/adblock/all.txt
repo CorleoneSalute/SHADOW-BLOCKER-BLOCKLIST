@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11776
+# Total domains: 11777
 # Generated: 2026-12-08 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1920,6 +1920,7 @@
 ||analytics.linguee.com^
 ||analytics.lingvist.com^
 ||analytics.linkedin.com^
+||analytics.linksynergy.com^
 ||analytics.livejasmin.com^
 ||analytics.liveperson.net^
 ||analytics.livestream.com^
