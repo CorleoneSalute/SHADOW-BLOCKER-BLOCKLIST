@@ -1,6 +1,6 @@
 # ============================================================
 # SMART TV BLOCKLIST - AGGRESSIVE
-# Total domains: 583
+# Total domains: 584
 # Generated: 2026-12-08 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -381,6 +381,7 @@
 ||madison.logs.roku.com^
 ||market-analysis.samsungcloud.tv^
 ||marlin.logs.roku.com^
+||matomo.whaletv.com^
 ||mb002.jaguar-distributor.syslogcollector.com^
 ||mcp.tvinteractive.tv^
 ||mcstb.anyevonline.com^
