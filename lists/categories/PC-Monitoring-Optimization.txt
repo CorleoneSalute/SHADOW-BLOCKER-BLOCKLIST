@@ -391,6 +391,7 @@ analytics.avcdn.net
 
 #### Glarysoft
 metrics.glarysoft.com
+analytics.glarysoft.com
 
 #### AIDA64 (FinalWire)
 telemetry.aida64.com
