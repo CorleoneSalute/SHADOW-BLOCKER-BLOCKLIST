@@ -1,6 +1,6 @@
 # ============================================================
 # URL SHORTENER QR BLOCKLIST - AGGRESSIVE
-# Total domains: 316
+# Total domains: 317
 # Generated: 2026-12-08 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -31,6 +31,7 @@
 0.0.0.0 alturl.com
 0.0.0.0 amy.gs
 0.0.0.0 analytics.bitly.com
+0.0.0.0 analytics.lc.cx
 0.0.0.0 analytics.s.id
 0.0.0.0 analytics.short.io
 0.0.0.0 analytics.shorte.st

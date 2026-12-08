@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11272
+# Total domains: 11273
 # Generated: 2026-12-08 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1855,6 +1855,7 @@ analytics.lalal.ai
 analytics.landr.com
 analytics.languagedrops.com
 analytics.lastpass.com
+analytics.lc.cx
 analytics.learn.nvidia.com
 analytics.lenovo.com
 analytics.leonardo.ai
