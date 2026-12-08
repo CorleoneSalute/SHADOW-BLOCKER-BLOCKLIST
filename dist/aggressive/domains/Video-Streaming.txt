@@ -1,6 +1,6 @@
 # ============================================================
 # VIDEO STREAMING BLOCKLIST - AGGRESSIVE
-# Total domains: 518
+# Total domains: 519
 # Generated: 2026-12-08 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -70,6 +70,7 @@ advertising.netflix.com
 alerts.conviva.com
 alerts.youbora.com
 amagi.tv
+analytics-api-ch-prod.greenvideo.io
 analytics-api.delight-vr.com
 analytics-api.greenvideo.io
 analytics-dc.of.tv

@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11770
+# Total domains: 11771
 # Generated: 2026-12-08 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1486,6 +1486,7 @@ analytic.underarmour.com
 analytic.watchporn.to
 analytic.wysa.io
 analytics-adapter.aws.mapquest.com
+analytics-api-ch-prod.greenvideo.io
 analytics-api.analytics-cluster.smartsupp.com
 analytics-api.apple.com
 analytics-api.crowncoinscasino.com
