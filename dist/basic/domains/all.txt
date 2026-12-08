@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11275
+# Total domains: 11276
 # Generated: 2026-12-08 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -2927,6 +2927,7 @@ b1-ads.realmemobile.com
 b2banalytics.samsungknox.com
 b48eb48b-30c7-af11-54c3-2a13c2f184e5-rum.cdnvideo.ru
 babblecase.com
+backend-analytics.restream.io
 backend.asia-northeast1gcp0.pubnative.net
 backend.pubnative.net
 backtrace.io

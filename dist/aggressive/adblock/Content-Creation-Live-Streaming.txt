@@ -1,6 +1,6 @@
 # ============================================================
 # CONTENT CREATION LIVE STREAMING BLOCKLIST - AGGRESSIVE
-# Total domains: 77
+# Total domains: 78
 # Generated: 2026-12-08 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -27,6 +27,7 @@
 ||anonymized-metrics.rmbl.ws^
 ||api.analytics.restream.io^
 ||appsflyer-events.vimeo.com^
+||backend-analytics.restream.io^
 ||beacon.twitch.tv^
 ||chat.analytics.eu.restream.io^
 ||chat.analytics.restream.io^

@@ -1,6 +1,6 @@
 # ============================================================
 # CONTENT CREATION LIVE STREAMING BLOCKLIST - BASIC
-# Total domains: 75
+# Total domains: 76
 # Generated: 2026-12-08 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -27,6 +27,7 @@
 ||anonymized-metrics.rmbl.ws^
 ||api.analytics.restream.io^
 ||appsflyer-events.vimeo.com^
+||backend-analytics.restream.io^
 ||chat.analytics.eu.restream.io^
 ||chat.analytics.restream.io^
 ||client-event-reporter.twitch.tv^
