@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11277
+# Total domains: 11278
 # Generated: 2026-12-08 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -4431,6 +4431,7 @@
 ||ec.log.mgtv.com^
 ||ecleneue.com^
 ||eclick.baidu.com^
+||ect-analytics.line-apps.com^
 ||edc.adform.net^
 ||edge.fullstory.com^
 ||edge.permutive.app^
