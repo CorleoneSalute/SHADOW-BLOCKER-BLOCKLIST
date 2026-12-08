@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11777
+# Total domains: 11778
 # Generated: 2026-12-08 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -2481,6 +2481,7 @@ api-metrica.yandex.com
 api-metrics.infra.alto.com
 api-metrika.yandex.com
 api-metrika.yandex.com.tr
+api-music-analytics.deezer.com
 api-news-integration.taboola.com
 api-s2s-america-f.taboola.com
 api-s2s.taboola.com

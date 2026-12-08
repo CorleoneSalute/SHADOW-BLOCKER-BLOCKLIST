@@ -1,6 +1,6 @@
 # ============================================================
 # MUSIC STREAMING BLOCKLIST - AGGRESSIVE
-# Total domains: 65
+# Total domains: 66
 # Generated: 2026-12-08 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -26,6 +26,7 @@
 ||analytics.pandora.com^
 ||analytics.spotify.com^
 ||analytics.tidal.com^
+||api-music-analytics.deezer.com^
 ||apptracker.gaana.com^
 ||bloodhound.spotify.com^
 ||cdn-spotify-experiments.conductrics.com^
