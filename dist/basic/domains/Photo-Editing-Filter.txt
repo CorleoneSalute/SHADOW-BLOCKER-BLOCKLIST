@@ -1,6 +1,6 @@
 # ============================================================
 # PHOTO EDITING FILTER BLOCKLIST - BASIC
-# Total domains: 74
+# Total domains: 75
 # Generated: 2026-12-08 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -47,6 +47,7 @@ device-logger-us-west-2.lightricks.com
 dpm.demdex.net
 everesttech.net
 hbrt.adobe.com
+hz-telemetry-stage-next.adobe.io
 integration.analytics.lightricks.com
 l.prequel.app
 log.snow.me

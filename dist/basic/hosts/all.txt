@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11279
+# Total domains: 11280
 # Generated: 2026-12-08 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -5339,6 +5339,7 @@
 0.0.0.0 hybird.rayjump.com
 0.0.0.0 hybrid.ai
 0.0.0.0 hybrid.ru
+0.0.0.0 hz-telemetry-stage-next.adobe.io
 0.0.0.0 i-in.browser.heytapmobile.com
 0.0.0.0 i-sdk.mediation.unity3d.com
 0.0.0.0 i-sg.browser.heytapmobile.com

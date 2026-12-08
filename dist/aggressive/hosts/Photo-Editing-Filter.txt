@@ -1,6 +1,6 @@
 # ============================================================
 # PHOTO EDITING FILTER BLOCKLIST - AGGRESSIVE
-# Total domains: 86
+# Total domains: 87
 # Generated: 2026-12-08 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -54,6 +54,7 @@
 0.0.0.0 everesttech.net
 0.0.0.0 experiment-api.vsco.co
 0.0.0.0 hbrt.adobe.com
+0.0.0.0 hz-telemetry-stage-next.adobe.io
 0.0.0.0 hz-telemetry.adobe.io
 0.0.0.0 integration.analytics.lightricks.com
 0.0.0.0 js-agent.newrelic.com

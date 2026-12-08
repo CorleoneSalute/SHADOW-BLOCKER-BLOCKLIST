@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11782
+# Total domains: 11783
 # Generated: 2026-12-08 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -5579,6 +5579,7 @@
 0.0.0.0 hybird.rayjump.com
 0.0.0.0 hybrid.ai
 0.0.0.0 hybrid.ru
+0.0.0.0 hz-telemetry-stage-next.adobe.io
 0.0.0.0 hz-telemetry.adobe.io
 0.0.0.0 i-in.browser.heytapmobile.com
 0.0.0.0 i-sdk.mediation.unity3d.com
