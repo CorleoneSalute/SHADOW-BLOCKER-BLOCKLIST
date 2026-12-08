@@ -1,6 +1,6 @@
 # ============================================================
 # GAMING BLOCKLIST - AGGRESSIVE
-# Total domains: 124
+# Total domains: 125
 # Generated: 2026-12-08 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -63,6 +63,7 @@ log.defra01.shadow.tech
 log.frsbg01.shadow.tech
 logs.boosteroid.com
 logserver.garena.tw
+matomo.shadow.tech
 metrics.ea.com
 metrics.garena.tw
 metrics.geforcenow.com

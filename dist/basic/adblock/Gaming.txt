@@ -1,6 +1,6 @@
 # ============================================================
 # GAMING BLOCKLIST - BASIC
-# Total domains: 119
+# Total domains: 120
 # Generated: 2026-12-08 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -62,6 +62,7 @@
 ||log.frsbg01.shadow.tech^
 ||logs.boosteroid.com^
 ||logserver.garena.tw^
+||matomo.shadow.tech^
 ||metrics.ea.com^
 ||metrics.garena.tw^
 ||metrics.geforcenow.com^

@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11282
+# Total domains: 11283
 # Generated: 2026-12-08 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -6374,6 +6374,7 @@
 0.0.0.0 matomo.daysy.me
 0.0.0.0 matomo.garmin.com
 0.0.0.0 matomo.samsungsdibs.at
+0.0.0.0 matomo.shadow.tech
 0.0.0.0 matomo.vsgitvpn.com
 0.0.0.0 matrix.api.ad.xiaomi.com
 0.0.0.0 matterlytics.com
