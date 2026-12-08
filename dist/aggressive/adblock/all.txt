@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11787
+# Total domains: 11789
 # Generated: 2026-12-08 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1752,6 +1752,7 @@
 ||analytics.eatbetter.app^
 ||analytics.eatthismuch.com^
 ||analytics.ecrettmusic.com^
+||analytics.edgekey.net^
 ||analytics.elevenlabs.io^
 ||analytics.elsaspeak.com^
 ||analytics.elsevier.com^
@@ -6750,6 +6751,7 @@
 ||metr.yandex.com.tr^
 ||metric-jingwei.huya.com^
 ||metric.brightcove.com^
+||metric.edgekey.net^
 ||metric.huya.com^
 ||metric.luckyslots.net^
 ||metric.megawinslots.com^
