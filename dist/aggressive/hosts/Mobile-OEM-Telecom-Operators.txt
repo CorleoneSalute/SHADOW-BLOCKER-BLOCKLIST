@@ -1,6 +1,6 @@
 # ============================================================
 # MOBILE OEM TELECOM OPERATORS BLOCKLIST - AGGRESSIVE
-# Total domains: 1174
+# Total domains: 1175
 # Generated: 2026-12-08 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1117,6 +1117,7 @@
 0.0.0.0 trk.orange.pl
 0.0.0.0 trk.vodafone.com.tr
 0.0.0.0 trk.www.orange.com
+0.0.0.0 tv.weixin.pandora.xiaomi.com
 0.0.0.0 tvp-ads-log.samsungads.com
 0.0.0.0 tvp-interactive-ad.samsungads.com
 0.0.0.0 tvx.adgrx.com

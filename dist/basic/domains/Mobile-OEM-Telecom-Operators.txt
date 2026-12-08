@@ -1,6 +1,6 @@
 # ============================================================
 # MOBILE OEM TELECOM OPERATORS BLOCKLIST - BASIC
-# Total domains: 1123
+# Total domains: 1124
 # Generated: 2026-12-08 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1069,6 +1069,7 @@ trk.orange.com
 trk.orange.pl
 trk.vodafone.com.tr
 trk.www.orange.com
+tv.weixin.pandora.xiaomi.com
 tvp-ads-log.samsungads.com
 tvp-interactive-ad.samsungads.com
 tvx.adgrx.com

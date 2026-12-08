@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11793
+# Total domains: 11794
 # Generated: 2026-12-08 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -10961,6 +10961,7 @@
 ||tv-analytics.apple.com^
 ||tv-ws.shouji.sogou.com^
 ||tv.springserve.com^
+||tv.weixin.pandora.xiaomi.com^
 ||tv2k9ad.nettvservices.com^
 ||tvacr-tools.acr.roku.com^
 ||tvinteractive.tv^
