@@ -54,6 +54,7 @@ aios-otel-collector.g.apple.com
 drupalmetrics.ppg.apple.com
 vessel-metrics-ingest.g.apple.com
 events-analytics.apple.com
+piwik-bz.apple.com
 
 # --- APP ANALYTICS ---
 books-analytics-events.apple.com
