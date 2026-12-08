@@ -1,6 +1,6 @@
 # ============================================================
 # IOS BLOCKLIST - BASIC
-# Total domains: 239
+# Total domains: 240
 # Generated: 2026-12-08 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -199,6 +199,7 @@
 ||partneranalytics.apple.com^
 ||partneranalyticsportal.apple.com^
 ||performance-partners.apple.com^
+||piwik-bz.apple.com^
 ||pixelmator-events.infoapps.apple.com^
 ||podcasts-analytics.apple.com^
 ||prd-usw2-requestattribution-iad.apple.com^

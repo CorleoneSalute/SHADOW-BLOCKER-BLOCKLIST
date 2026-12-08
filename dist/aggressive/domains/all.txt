@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11790
+# Total domains: 11791
 # Generated: 2026-12-08 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -7959,6 +7959,7 @@ pinkads.org
 pintient.com
 pips.taboola.com
 pisterper.com
+piwik-bz.apple.com
 piwik.uloz.to
 pix-h.infinitepay.io
 pix.as.criteo.net

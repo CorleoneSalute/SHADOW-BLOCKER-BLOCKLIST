@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11287
+# Total domains: 11288
 # Generated: 2026-12-08 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -7628,6 +7628,7 @@
 0.0.0.0 pintient.com
 0.0.0.0 pips.taboola.com
 0.0.0.0 pisterper.com
+0.0.0.0 piwik-bz.apple.com
 0.0.0.0 piwik.uloz.to
 0.0.0.0 pix-h.infinitepay.io
 0.0.0.0 pix.as.criteo.net

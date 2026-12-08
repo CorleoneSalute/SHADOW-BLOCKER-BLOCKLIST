@@ -1,6 +1,6 @@
 # ============================================================
 # IOS BLOCKLIST - AGGRESSIVE
-# Total domains: 307
+# Total domains: 308
 # Generated: 2026-12-08 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -242,6 +242,7 @@
 ||partneranalyticsportal.apple.com^
 ||performance-partners.apple.com^
 ||phonesubmissions.apple.com^
+||piwik-bz.apple.com^
 ||pixelmator-events.infoapps.apple.com^
 ||podcasts-analytics.apple.com^
 ||prd-usw2-requestattribution-iad.apple.com^
