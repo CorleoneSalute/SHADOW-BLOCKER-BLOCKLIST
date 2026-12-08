@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11278
+# Total domains: 11279
 # Generated: 2026-12-08 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -4597,6 +4597,7 @@
 ||eventlog.norton.com^
 ||eventlogger.soundcloud.com^
 ||eventos.asus.com^
+||events-analytics.apple.com^
 ||events-analytics.apple.com.akamaized.net^
 ||events-analytics.hotstar.com^
 ||events-api.devcycle.com^

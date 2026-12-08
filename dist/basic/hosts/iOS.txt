@@ -1,6 +1,6 @@
 # ============================================================
 # IOS BLOCKLIST - BASIC
-# Total domains: 238
+# Total domains: 239
 # Generated: 2026-12-08 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -72,6 +72,7 @@
 0.0.0.0 datacollection.apple.com
 0.0.0.0 drupalmetrics.ppg.apple.com
 0.0.0.0 dz1dt3wqswdezgx4j2ryem5iad.apple.com
+0.0.0.0 events-analytics.apple.com
 0.0.0.0 events-analytics.apple.com.akamaized.net
 0.0.0.0 feedbackws-apple-cloudkit.icloud.apple-dns.net
 0.0.0.0 feedbackws-ic1.icloud.com

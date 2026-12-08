@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11781
+# Total domains: 11782
 # Generated: 2026-12-08 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -4757,6 +4757,7 @@ eventlog.avira.com
 eventlog.norton.com
 eventlogger.soundcloud.com
 eventos.asus.com
+events-analytics.apple.com
 events-analytics.apple.com.akamaized.net
 events-analytics.hotstar.com
 events-api.devcycle.com
