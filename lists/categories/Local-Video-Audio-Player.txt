@@ -59,6 +59,7 @@ log.dic.daum.net
 
 ## CYBERLINK (PowerDVD)
 crash.cyberlink.com
+analytics.cyberlink.com
 
 ## DIVX
 telemetry.divx.com
