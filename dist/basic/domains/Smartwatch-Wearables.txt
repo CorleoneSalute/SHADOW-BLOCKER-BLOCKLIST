@@ -1,6 +1,6 @@
 # ============================================================
 # SMARTWATCH WEARABLES BLOCKLIST - BASIC
-# Total domains: 31
+# Total domains: 32
 # Generated: 2026-12-08 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -36,3 +36,4 @@ telemetry.polar.com
 tracker.polar.com
 trk.gonoise.com
 web-analytics.huami.com
+web-metrics.fitbit.com
