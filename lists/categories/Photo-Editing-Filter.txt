@@ -104,6 +104,7 @@ telemetry.adobe.io
 rdc.adobe.io
 udp.adobe.io
 cc-metrics.adobe.io
+hz-telemetry-stage-next.adobe.io
 crs.cr.adobe.com
 tracker.adobe.com
 o1383653.ingest.sentry.io
