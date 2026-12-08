@@ -44,6 +44,12 @@ gosms.goforandroid.com
 analytics.textra.me
 adhoc.textra.me
 ads6.textra.me
+ads1.textra.me
+ads12.textra.me
+ads14.textra.me
+ads15.textra.me
+ads4.textra.me
+ads9.textra.me
 
 # CALLDORADO / MOOD MESSENGER
 stats.calldorado.com
