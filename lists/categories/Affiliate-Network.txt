@@ -41,6 +41,7 @@ link-share.com
 linkshare.com
 ad.linksynergy.com
 banner-cdn.linksynergy.com
+analytics.linksynergy.com
 tracking.rakutenmarketing.com
 analytics.rakutenmarketing.com
 rakutenadvertising.com
