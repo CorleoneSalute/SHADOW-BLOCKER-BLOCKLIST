@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11784
+# Total domains: 11785
 # Generated: 2026-12-08 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -6656,6 +6656,7 @@
 0.0.0.0 matomo-analytics-marketing.idnow.io
 0.0.0.0 matomo-tracking.vsgitvpn.com
 0.0.0.0 matomo.audacityteam.org
+0.0.0.0 matomo.daysy.me
 0.0.0.0 matomo.garmin.com
 0.0.0.0 matomo.samsungsdibs.at
 0.0.0.0 matomo.vsgitvpn.com

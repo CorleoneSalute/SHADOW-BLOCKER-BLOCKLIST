@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11281
+# Total domains: 11282
 # Generated: 2026-12-08 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -6371,6 +6371,7 @@ mates.com
 matomo-analytics-marketing.idnow.io
 matomo-tracking.vsgitvpn.com
 matomo.audacityteam.org
+matomo.daysy.me
 matomo.garmin.com
 matomo.samsungsdibs.at
 matomo.vsgitvpn.com

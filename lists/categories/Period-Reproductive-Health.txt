@@ -1,7 +1,7 @@
 # PERIOD & REPRODUCTIVE HEALTH BLOCKLIST 
 
-# Total domains: 63
-# Last update: 2026/11/16
+# Total domains: 64
+# Last update: 2026/12/08
 # Note: trailing "!" marks a domain as aggressive-only
 
 # Flo Health
