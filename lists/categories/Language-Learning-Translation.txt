@@ -21,6 +21,7 @@ zombie.duolingo.com !
 analytics.babbel.com
 marketing-tracker.babbel.com
 ads.babbel.com
+collect.babbel.com
 collect.babbel.io
 
 # ROSETTA STONE
