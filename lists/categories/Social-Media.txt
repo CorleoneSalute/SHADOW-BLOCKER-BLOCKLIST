@@ -987,6 +987,7 @@ ads.9gag.com
 advertising.9gag.com
 web-t.9gag.com
 rlog.9gag.com
+ads.9gag.com.cdn.cloudflare.net
 
 # Wattpad
 
