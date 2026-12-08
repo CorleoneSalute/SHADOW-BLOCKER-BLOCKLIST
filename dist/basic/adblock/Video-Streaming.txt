@@ -1,6 +1,6 @@
 # ============================================================
 # VIDEO STREAMING BLOCKLIST - BASIC
-# Total domains: 471
+# Total domains: 473
 # Generated: 2026-12-08 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -102,6 +102,7 @@
 ||analytics.hotstar.com^
 ||analytics.hulu.com^
 ||analytics.iqiyi.com^
+||analytics.jobs.netflix.net^
 ||analytics.jwplayer.com^
 ||analytics.kaltura.com^
 ||analytics.kidoodle.tv^
@@ -115,6 +116,7 @@
 ||analytics.nbcuni.com^
 ||analytics.nebula.tv^
 ||analytics.netflix.com^
+||analytics.netflix.net^
 ||analytics.nicovideo.jp^
 ||analytics.noggin.com^
 ||analytics.paramountplus.com^

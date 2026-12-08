@@ -1,6 +1,6 @@
 # ============================================================
 # VIDEO STREAMING BLOCKLIST - AGGRESSIVE
-# Total domains: 519
+# Total domains: 521
 # Generated: 2026-12-08 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -108,6 +108,7 @@
 0.0.0.0 analytics.hotstar.com
 0.0.0.0 analytics.hulu.com
 0.0.0.0 analytics.iqiyi.com
+0.0.0.0 analytics.jobs.netflix.net
 0.0.0.0 analytics.jwplayer.com
 0.0.0.0 analytics.kaltura.com
 0.0.0.0 analytics.kidoodle.tv
@@ -121,6 +122,7 @@
 0.0.0.0 analytics.nbcuni.com
 0.0.0.0 analytics.nebula.tv
 0.0.0.0 analytics.netflix.com
+0.0.0.0 analytics.netflix.net
 0.0.0.0 analytics.nicovideo.jp
 0.0.0.0 analytics.noggin.com
 0.0.0.0 analytics.paramountplus.com

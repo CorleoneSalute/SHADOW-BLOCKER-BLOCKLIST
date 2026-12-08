@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11270
+# Total domains: 11272
 # Generated: 2026-12-08 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1835,6 +1835,7 @@ analytics.itunes.apple.com
 analytics.izotope.com
 analytics.jackd.com
 analytics.jitsi.net
+analytics.jobs.netflix.net
 analytics.joinhoney.com
 analytics.joplincloud.com
 analytics.joro.tech
@@ -1941,6 +1942,7 @@ analytics.navigator-app.nvidia.com
 analytics.nbcuni.com
 analytics.nebula.tv
 analytics.netflix.com
+analytics.netflix.net
 analytics.neuro-id.com
 analytics.nextory.com
 analytics.nftgo.io
