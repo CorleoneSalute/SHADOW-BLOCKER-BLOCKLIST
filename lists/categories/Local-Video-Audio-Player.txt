@@ -1,7 +1,7 @@
 # Local Video & Audio Players Blocklist
 
-# Total domains: 44
-# Last update: 2026/12/02
+# Total domains: 45
+# Last update: 2026/12/08
 # Note: trailing "!" marks a domain as aggressive-only
 
 # VideoLAN

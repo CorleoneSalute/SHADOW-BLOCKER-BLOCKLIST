@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11268
+# Total domains: 11269
 # Generated: 2026-12-08 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1670,6 +1670,7 @@
 ||analytics.current.us^
 ||analytics.cvshealth.com^
 ||analytics.cyberghostvpn.com^
+||analytics.cyberlink.com^
 ||analytics.dailywire.com^
 ||analytics.dashlane.com^
 ||analytics.data.ashampoo.com^

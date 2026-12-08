@@ -1,6 +1,6 @@
 # ============================================================
 # LOCAL VIDEO AUDIO PLAYER BLOCKLIST - AGGRESSIVE
-# Total domains: 44
+# Total domains: 45
 # Generated: 2026-12-08 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -17,6 +17,7 @@
 0.0.0.0 adverweb.cjenm.com
 0.0.0.0 analytics.ad.daum.net
 0.0.0.0 analytics.bsplayer.com
+0.0.0.0 analytics.cyberlink.com
 0.0.0.0 analytics.gomlab.com
 0.0.0.0 analytics.mxplayer.in
 0.0.0.0 analytics.playit.pk

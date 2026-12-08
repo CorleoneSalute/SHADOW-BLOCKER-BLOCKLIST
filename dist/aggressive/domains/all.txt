@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11771
+# Total domains: 11772
 # Generated: 2026-12-08 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1720,6 +1720,7 @@ analytics.curiositystream.com
 analytics.current.us
 analytics.cvshealth.com
 analytics.cyberghostvpn.com
+analytics.cyberlink.com
 analytics.dailywire.com
 analytics.dashlane.com
 analytics.data.ashampoo.com
