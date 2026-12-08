@@ -281,6 +281,7 @@ fcanr.tracking.miui.com
 mistat.india.xiaomi.com
 mistat.intl.xiaomi.com
 mistat.rus.xiaomi.com
+tv.weixin.pandora.xiaomi.com
 mitv.tracking.india.miui.com
 mitv.tracking.intl.miui.com
 mitv.tracking.miui.com
