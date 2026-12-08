@@ -128,6 +128,7 @@ push-collector.happypointcard.com
 # Antarctic Wallet ⚠️ possible untrusted platform
 
 sentry.antarcticwallet.com
+posthog.antarcticwallet.com
 antarcticwallet.com !
 
 # PagAmerican
