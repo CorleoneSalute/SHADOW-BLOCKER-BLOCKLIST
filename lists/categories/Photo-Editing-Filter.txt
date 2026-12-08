@@ -24,6 +24,7 @@ ads.meitu.com
 ad.meitu.com
 meitudata.com
 log.xiuxiu.com
+sentry-26.meitu.com
 
 # BeautyPlus
 analytics.beautyplus.com
