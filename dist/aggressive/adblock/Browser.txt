@@ -1,6 +1,6 @@
 # ============================================================
 # BROWSER BLOCKLIST - AGGRESSIVE
-# Total domains: 395
+# Total domains: 396
 # Generated: 2026-12-08 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -255,6 +255,7 @@
 ||metrics.baidu.com^
 ||metrics.brave.com^
 ||metrics.bravesoftware.com^
+||metrics.yandex.net^
 ||metrika-api.yandex.com^
 ||metrika-api.yandex.com.tr^
 ||metrika.yandex.bymetrika.yandex.com^

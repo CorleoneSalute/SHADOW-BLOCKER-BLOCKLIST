@@ -1,6 +1,6 @@
 # ============================================================
 # BROWSER BLOCKLIST - BASIC
-# Total domains: 366
+# Total domains: 367
 # Generated: 2026-12-08 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -242,6 +242,7 @@ metrica.yandex.ru
 metrics.baidu.com
 metrics.brave.com
 metrics.bravesoftware.com
+metrics.yandex.net
 metrika-api.yandex.com
 metrika-api.yandex.com.tr
 metrika.yandex.bymetrika.yandex.com

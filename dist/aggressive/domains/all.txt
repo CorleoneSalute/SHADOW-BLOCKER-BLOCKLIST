@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11789
+# Total domains: 11790
 # Generated: 2026-12-08 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -7086,6 +7086,7 @@ metrics.voot.com
 metrics.vudu.com
 metrics.watchnebula.com
 metrics.wavve.com
+metrics.yandex.net
 metrics.youbora.com
 metrics.zappingtv.com
 metrics.zee5.com
