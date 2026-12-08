@@ -525,6 +525,7 @@ ad.aniu.tv
 # SuperNext GmbH
 
 analytics-api.greenvideo.io
+analytics-api-ch-prod.greenvideo.io
 analytics-api.delight-vr.com
 
 # Bliss Drama
