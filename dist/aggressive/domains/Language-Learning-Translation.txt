@@ -1,6 +1,6 @@
 # ============================================================
 # LANGUAGE LEARNING TRANSLATION BLOCKLIST - AGGRESSIVE
-# Total domains: 61
+# Total domains: 62
 # Generated: 2026-12-08 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -52,6 +52,7 @@ analytics.vpc.duolingo.com
 analytics.wordreference.com
 analytics.yabla.com
 applog.linguee.com
+collect.babbel.com
 collect.babbel.io
 experimentation-grpc.deepl.com
 experimentation.deepl.com

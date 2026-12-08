@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11276
+# Total domains: 11277
 # Generated: 2026-12-08 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -3653,6 +3653,7 @@
 ||collect-us-fy2021.myhomescreen.tv^
 ||collect-us-fy2022.myhomescreen.tv^
 ||collect.airbrake.io^
+||collect.babbel.com^
 ||collect.babbel.io^
 ||collect.biomedcentral.com^
 ||collect.blissdrama.tv^
