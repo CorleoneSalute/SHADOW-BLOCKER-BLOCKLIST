@@ -10,6 +10,8 @@ static.cloudflareinsights.com
 
 # AKAMAI
 track.akamai.com
+analytics.edgekey.net
+metric.edgekey.net
 
 # BUNNYCDN
 api-logging.bunnycdn.com
