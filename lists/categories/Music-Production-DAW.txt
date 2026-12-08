@@ -45,6 +45,7 @@ tracking.loopcloud.com
 # Audacity
 telemetry.audacityteam.org
 sentry.audacityteam.org
+matomo.audacityteam.org
 
 # Native Instruments
 analytics.native-instruments.com
