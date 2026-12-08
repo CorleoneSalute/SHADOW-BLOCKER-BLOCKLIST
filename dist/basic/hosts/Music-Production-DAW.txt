@@ -1,6 +1,6 @@
 # ============================================================
 # MUSIC PRODUCTION DAW BLOCKLIST - BASIC
-# Total domains: 31
+# Total domains: 32
 # Generated: 2026-12-08 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -15,6 +15,7 @@
 0.0.0.0 analytics.steinberg.net
 0.0.0.0 analytics.waves.com
 0.0.0.0 crashreport1.avid.com
+0.0.0.0 matomo.audacityteam.org
 0.0.0.0 metabase.analytics.native-instruments.com
 0.0.0.0 metrics.ableton.com
 0.0.0.0 metrics.image-line.com

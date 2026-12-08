@@ -1,7 +1,7 @@
 # MUSIC PRODUCTION & DAW BLOCKLIST
 
-# Total domains: 31
-# Last update: 2026/08/03
+# Total domains: 32
+# Last update: 2026/12/08
 # Note: trailing "!" marks a domain as aggressive-only
 
 # FL Studio

@@ -1,6 +1,6 @@
 # ============================================================
 # MUSIC PRODUCTION DAW BLOCKLIST - AGGRESSIVE
-# Total domains: 31
+# Total domains: 32
 # Generated: 2026-12-08 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -15,6 +15,7 @@ analytics.splice.com
 analytics.steinberg.net
 analytics.waves.com
 crashreport1.avid.com
+matomo.audacityteam.org
 metabase.analytics.native-instruments.com
 metrics.ableton.com
 metrics.image-line.com
