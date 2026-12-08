@@ -1,6 +1,6 @@
 # ============================================================
 # DIGITAL WALLET PAYMENT PROCESSOR BLOCKLIST - AGGRESSIVE
-# Total domains: 79
+# Total domains: 80
 # Generated: 2026-12-08 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -58,6 +58,7 @@
 0.0.0.0 pix-h.infinitepay.io
 0.0.0.0 pix.infinitepay.io
 0.0.0.0 pixel.mercadopago.com
+0.0.0.0 posthog.antarcticwallet.com
 0.0.0.0 push-collector.happypointcard.com
 0.0.0.0 q.stripe.com
 0.0.0.0 sentry.antarcticwallet.com

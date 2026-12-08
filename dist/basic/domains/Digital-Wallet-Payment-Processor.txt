@@ -1,6 +1,6 @@
 # ============================================================
 # DIGITAL WALLET PAYMENT PROCESSOR BLOCKLIST - BASIC
-# Total domains: 74
+# Total domains: 75
 # Generated: 2026-12-08 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -56,6 +56,7 @@ paypal.tt.omtrdc.net
 pix-h.infinitepay.io
 pix.infinitepay.io
 pixel.mercadopago.com
+posthog.antarcticwallet.com
 push-collector.happypointcard.com
 sentry.antarcticwallet.com
 sentry.squareup.com

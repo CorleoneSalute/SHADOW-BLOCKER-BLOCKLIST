@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11288
+# Total domains: 11289
 # Generated: 2026-12-08 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -7776,6 +7776,7 @@
 0.0.0.0 postback.remerge.io
 0.0.0.0 posthog-element-call.element.io
 0.0.0.0 posthog-metrics.element.io
+0.0.0.0 posthog.antarcticwallet.com
 0.0.0.0 posthog.element.io
 0.0.0.0 posthog.hss.element.io
 0.0.0.0 postman.fortect.com
