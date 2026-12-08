@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11261
+# Total domains: 11267
 # Generated: 2026-12-08 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -877,9 +877,13 @@ ads1-adnow.com
 ads1.huawei.com
 ads1.reddit.com
 ads1.speedbit.com
+ads1.textra.me
 ads1.vip.in.yahoo.com
 ads1.vip.ir2.yahoo.com
+ads12.textra.me
 ads129xdriver.watchporn.to
+ads14.textra.me
+ads15.textra.me
 ads16-normal-useastred.tiktokw.eu
 ads2.ads.pof.com
 ads2.anura.io
@@ -894,6 +898,7 @@ ads3.speedbit.com
 ads30.adcolony.com
 ads33.adtelligent.com
 ads4.speedbit.com
+ads4.textra.me
 ads4you.digital
 ads5.huawei.com
 ads5.speedbit.com
@@ -904,6 +909,7 @@ ads6.textra.me
 ads7.speedbit.com
 ads8.speedbit.com
 ads9.speedbit.com
+ads9.textra.me
 adsafeprotected.com
 adsailor.com
 adsalad.co.kr

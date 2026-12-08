@@ -1,12 +1,18 @@
 # ============================================================
 # SMS RCS BLOCKLIST - BASIC
-# Total domains: 26
+# Total domains: 32
 # Generated: 2026-12-08 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
 0.0.0.0 adhoc.textra.me
+0.0.0.0 ads1.textra.me
+0.0.0.0 ads12.textra.me
+0.0.0.0 ads14.textra.me
+0.0.0.0 ads15.textra.me
+0.0.0.0 ads4.textra.me
 0.0.0.0 ads6.textra.me
+0.0.0.0 ads9.textra.me
 0.0.0.0 analytics.textra.me
 0.0.0.0 api.gosmspro.com
 0.0.0.0 backup.gosmspro.com

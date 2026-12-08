@@ -1,7 +1,7 @@
 # SMS & RCS Blocklist
 
-# Total domains:26
-# Last update: 2026/09/11
+# Total domains:32
+# Last update: 2026/12/08
 # Note: trailing "!" marks a domain as aggressive-only
 
 # GO SMS PRO (DANGEROUS — Privacy Leak, Unpatched)
