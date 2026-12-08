@@ -1,7 +1,7 @@
 # ============================================================
 # SOCIAL MEDIA BLOCKLIST - AGGRESSIVE
-# Total domains: 833
-# Generated: 2026-12-07 (UTC) - auto-generated, do not edit by hand
+# Total domains: 834
+# Generated: 2026-12-08 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -54,6 +54,7 @@
 ||ads-useast2a.tiktok.com^
 ||ads-v.reddit.com^
 ||ads.9gag.com^
+||ads.9gag.com.cdn.cloudflare.net^
 ||ads.facebook.com^
 ||ads.linkedin-ei.com^
 ||ads.linkedin.cn^

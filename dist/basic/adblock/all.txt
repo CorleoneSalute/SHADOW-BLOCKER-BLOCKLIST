@@ -1,7 +1,7 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11260
-# Generated: 2026-12-07 (UTC) - auto-generated, do not edit by hand
+# Total domains: 11261
+# Generated: 2026-12-08 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -651,6 +651,7 @@
 ||ads.3xxx.gay^
 ||ads.7k.bet.br^
 ||ads.9gag.com^
+||ads.9gag.com.cdn.cloudflare.net^
 ||ads.ac.vip.bf1.yahoo.com^
 ||ads.ac.vip.ne1.yahoo.com^
 ||ads.accuweather.com^

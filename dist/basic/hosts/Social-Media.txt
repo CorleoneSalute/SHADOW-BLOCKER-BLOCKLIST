@@ -1,7 +1,7 @@
 # ============================================================
 # SOCIAL MEDIA BLOCKLIST - BASIC
-# Total domains: 799
-# Generated: 2026-12-07 (UTC) - auto-generated, do not edit by hand
+# Total domains: 800
+# Generated: 2026-12-08 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -53,6 +53,7 @@
 0.0.0.0 ads-useast2a.tiktok.com
 0.0.0.0 ads-v.reddit.com
 0.0.0.0 ads.9gag.com
+0.0.0.0 ads.9gag.com.cdn.cloudflare.net
 0.0.0.0 ads.facebook.com
 0.0.0.0 ads.linkedin-ei.com
 0.0.0.0 ads.linkedin.cn
