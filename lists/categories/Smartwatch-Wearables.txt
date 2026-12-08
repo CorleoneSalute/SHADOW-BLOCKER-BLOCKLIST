@@ -10,6 +10,7 @@ telemetry.fitbit.com
 metrics.fitbit.com
 ads.fitbit.com
 ad-analytics.fitbit.com
+web-metrics.fitbit.com
 
 # SAMSUNG GALAXY WATCH / HEALTH
 analytics.samsunghealth.com
