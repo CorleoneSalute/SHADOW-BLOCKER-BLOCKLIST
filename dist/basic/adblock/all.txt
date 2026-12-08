@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11289
+# Total domains: 11290
 # Generated: 2026-12-08 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -8642,6 +8642,7 @@
 ||send.microad.jp^
 ||seniorfriendfinder.com^
 ||sense360.com^
+||sentry-26.meitu.com^
 ||sentry-back.bolshoe.tv^
 ||sentry-ingest.zepp.com^
 ||sentry-kchat.infomaniak.com^

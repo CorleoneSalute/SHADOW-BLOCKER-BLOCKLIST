@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11792
+# Total domains: 11793
 # Generated: 2026-12-08 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -9041,6 +9041,7 @@
 0.0.0.0 send.microad.jp
 0.0.0.0 seniorfriendfinder.com
 0.0.0.0 sense360.com
+0.0.0.0 sentry-26.meitu.com
 0.0.0.0 sentry-back.bolshoe.tv
 0.0.0.0 sentry-ingest.zepp.com
 0.0.0.0 sentry-kchat.infomaniak.com

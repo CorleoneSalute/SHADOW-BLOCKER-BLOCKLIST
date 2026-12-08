@@ -1,6 +1,6 @@
 # ============================================================
 # PHOTO EDITING FILTER BLOCKLIST - BASIC
-# Total domains: 75
+# Total domains: 76
 # Generated: 2026-12-08 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -66,6 +66,7 @@
 ||pixel.vsco.co^
 ||rdc.adobe.io^
 ||sc.omtrdc.net^
+||sentry-26.meitu.com^
 ||sentry.prequel.app^
 ||sstats.adobe.com^
 ||t.picsart.com^
