@@ -1,6 +1,6 @@
 # ============================================================
 # HARDWARE VENDOR BLOCKLIST - AGGRESSIVE
-# Total domains: 162
+# Total domains: 163
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -38,6 +38,7 @@ analytics.intel.com
 analytics.killernetworking.com
 analytics.learn.nvidia.com
 analytics.lenovo.com
+analytics.monsternotebook.com.tr
 analytics.msi.com
 analytics.navigator-app.nvidia.com
 analytics.nvidiagrid.net
