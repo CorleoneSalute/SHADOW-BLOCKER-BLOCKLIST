@@ -1,7 +1,7 @@
 # BETTING BLOCKLIST
 
 # Total domains: 326
-# Total platforms: 112
+# Total platforms: 113
 # Last update: 2026/12/06
 # Note: trailing "!" marks a domain as aggressive-only
 
@@ -581,3 +581,7 @@ track.sunbet.it
 # 888AFRICA
 
 tracking.888africa.com
+
+# suprabet.io
+
+ss.suprabet.io
