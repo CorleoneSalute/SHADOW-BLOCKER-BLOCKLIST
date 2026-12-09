@@ -4281,7 +4281,6 @@ ablinksemail.wirexapp.com
 ablinksuni.a.grubhub.com
 ablinksuni.a.seamless.com
 ablsrv.com
-ablyft.com
 abmail.info.amaro.com
 abmail.peak.net
 abmail.test.iheart.com
@@ -9619,6 +9618,7 @@ click.glamsquad.com
 click.instacartemail.com
 click.kataweb.it
 click.lenovo.com
+click.linkadx.com
 click.lmbcustomersupport.com
 click.mail.carousell.com
 click.mail.thecarousell.com
@@ -15199,6 +15199,7 @@ firstscreenshot.com
 firurx.invia.hu
 fishersfinds.com
 fishing.daigostudio.com
+fishingheart.com
 fishingrodsgalore.com
 fishingtoolsbox.com
 fishspies.com
@@ -17602,6 +17603,7 @@ hotjar.io
 hotlog.ru
 hotrank.com.tw
 hottraffic.nl
+houseahoy.com
 housewheels.com
 houston-content.cresa.com
 houston.advgo.net
@@ -17913,6 +17915,7 @@ ignite.liftigniter.com
 igorsgtest.branch.rocks
 igpr.actonservice.com
 igrid.org
+iguanaowners.com
 iguazu.doordash.com
 igxqyi.iese.edu
 igyswj.sixt.it
@@ -20878,6 +20881,7 @@ lets.instantify.it
 lets.playzingus.com
 lets.useflash.app
 lets.watcho.com
+letsruminate.com
 letterboxtrail.com
 level.badlandgame.com
 levementum.actonservice.com
@@ -20937,6 +20941,7 @@ lifestyle.tradeshow.globalsources.com
 lift.acquia.com
 liftedknowledge.com
 lifterpopup.com
+lighteatery.com
 lightenafterthought.com
 lighterthinnerstronger.fiber-line.com
 lightminer.co
@@ -21967,6 +21972,7 @@ log-lb.skyperfectv.co.jp
 log-pq.shopfully.cloud
 log-upload-os.hoyolab.com
 log-upload-os.hoyoverse.com
+log.ablyft.com
 log.adplex.co.kr
 log.aimtell.com
 log.aliyuncs.com
@@ -22694,6 +22700,7 @@ mapp.jysk.dk
 mapp.jysk.nl
 mapp.peacocks.co.uk
 mapp.yesstyle.com
+maptensor.com
 marblediscussion.com
 marbleseeds.com
 marceline.wantsext.me
@@ -30493,6 +30500,7 @@ researchnow.com
 resetdigital.co
 resetpassword.surepetcare.io
 reshin.de
+resjscdn.com
 resolution.taxdefensenetwork.com
 resolver.msg.global.xiaomi.net.iberostar.com
 resonantbrush.com
@@ -32728,6 +32736,7 @@ serv1swork.com
 servcliente.marathon-sports-ec.com
 servebom.com
 serveipqs.com
+server.fuse.analytics-engine.com
 server.japanbyrivercruise.com
 server.olliehorn.com
 server2.www1.dr.goldenserviceawards.net.jumia.co.ke
