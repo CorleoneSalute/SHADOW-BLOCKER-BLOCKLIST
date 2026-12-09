@@ -623,6 +623,10 @@ analytics.animekill.com
 
 analytics.animeparadise.moe
 
+# ArgonTV
+
+analytics.argontv.nl
+
 # ============================================================
 # SPORT STREAMING
 # ============================================================
