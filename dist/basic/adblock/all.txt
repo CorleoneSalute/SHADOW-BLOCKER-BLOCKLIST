@@ -1,7 +1,7 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11292
-# Generated: 2026-12-08 (UTC) - auto-generated, do not edit by hand
+# Total domains: 11294
+# Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -7925,6 +7925,7 @@
 ||qksz.net^
 ||qlik.analytics.weather.com^
 ||qmds-dev-samsung.com^
+||qpidaffiliate.com^
 ||qrco.de^
 ||qstanalytics.lenovo.com^
 ||qt2-ngfts.lge.com^
@@ -8784,6 +8785,7 @@
 ||sgtm.7k.bet.br^
 ||sgtm.adyen.com^
 ||sgtm.afrointroductions.com^
+||sgtm.alonadate.com^
 ||sgtm.amolatina.com^
 ||sgtm.anastasiadate.com^
 ||sgtm.arabiandate.com^

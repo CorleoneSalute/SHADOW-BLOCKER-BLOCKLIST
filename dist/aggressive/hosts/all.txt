@@ -1,7 +1,7 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11795
-# Generated: 2026-12-08 (UTC) - auto-generated, do not edit by hand
+# Total domains: 11797
+# Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -8281,6 +8281,7 @@
 0.0.0.0 qksz.net
 0.0.0.0 qlik.analytics.weather.com
 0.0.0.0 qmds-dev-samsung.com
+0.0.0.0 qpidaffiliate.com
 0.0.0.0 qrco.de
 0.0.0.0 qstanalytics.lenovo.com
 0.0.0.0 qt2-ngfts.lge.com
@@ -9185,6 +9186,7 @@
 0.0.0.0 sgtm.7k.bet.br
 0.0.0.0 sgtm.adyen.com
 0.0.0.0 sgtm.afrointroductions.com
+0.0.0.0 sgtm.alonadate.com
 0.0.0.0 sgtm.amolatina.com
 0.0.0.0 sgtm.anastasiadate.com
 0.0.0.0 sgtm.arabiandate.com

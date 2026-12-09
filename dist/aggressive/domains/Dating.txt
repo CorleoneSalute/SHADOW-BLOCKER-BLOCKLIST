@@ -1,7 +1,7 @@
 # ============================================================
 # DATING BLOCKLIST - AGGRESSIVE
-# Total domains: 290
-# Generated: 2026-12-08 (UTC) - auto-generated, do not edit by hand
+# Total domains: 292
+# Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -160,6 +160,7 @@ plfpmt.com
 plofnd.com
 prlfee.com
 prlovr.com
+qpidaffiliate.com
 quickflirt.com
 secure.adultfriendfinder.com
 seniorfriendfinder.com
@@ -167,6 +168,7 @@ senzapudore.it
 setravieso.com
 sexintouch.com
 sgtm.afrointroductions.com
+sgtm.alonadate.com
 sgtm.amolatina.com
 sgtm.anastasiadate.com
 sgtm.arabiandate.com
