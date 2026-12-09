@@ -1,6 +1,6 @@
 # ============================================================
 # BETTING BLOCKLIST - BASIC
-# Total domains: 349
+# Total domains: 403
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -65,6 +65,25 @@ analytics.888casino.com
 analytics.888casino.it
 analytics.888poker.com
 analytics.888poker.de
+analytics.api.22solobet.com
+analytics.api.236zlot.com
+analytics.api.29solobet.com
+analytics.api.336zlot.com
+analytics.api.337zlot.com
+analytics.api.378baywin.com
+analytics.api.536baywin.com
+analytics.api.558baywin.com
+analytics.api.566baywin.com
+analytics.api.613betorspin.com
+analytics.api.616betorspin.com
+analytics.api.622betorspin.com
+analytics.api.631betorspin.com
+analytics.api.632betorspin.com
+analytics.api.bycasino613.com
+analytics.api.jasino16.com
+analytics.api.jasino27.com
+analytics.api.slotime108.com
+analytics.api.solobet.com
 analytics.api.starzbet.com
 analytics.aristocrat.com
 analytics.bagelcode.com
@@ -232,7 +251,24 @@ rover.bash-analytics.gsngames.com
 rtb.stats.zynga.com
 rtrack.lonestarcasino.com
 scopely.io
+sentry.api.236zlot.com
+sentry.api.29solobet.com
+sentry.api.336zlot.com
+sentry.api.337zlot.com
+sentry.api.378baywin.com
+sentry.api.536baywin.com
+sentry.api.558baywin.com
+sentry.api.566baywin.com
+sentry.api.613betorspin.com
+sentry.api.616betorspin.com
+sentry.api.622betorspin.com
+sentry.api.631betorspin.com
+sentry.api.632betorspin.com
+sentry.api.bycasino613.com
+sentry.api.jasino16.com
+sentry.api.slotime108.com
 sentry.api.starzbet.com
+sentry.api.starzbet570.com
 sentry.predict.fun
 sgtm.7k.bet.br
 sgtm.cassino.bet.br
@@ -240,7 +276,25 @@ sgtm.planetwin365.it
 sgtm.pokerstars.de
 sgtm.unionbet.com
 sgtm.vera.bet.br
+site-analytics.api.236zlot.com
+site-analytics.api.29solobet.com
+site-analytics.api.336zlot.com
+site-analytics.api.337zlot.com
+site-analytics.api.378baywin.com
+site-analytics.api.536baywin.com
+site-analytics.api.558baywin.com
+site-analytics.api.566baywin.com
+site-analytics.api.613betorspin.com
+site-analytics.api.616betorspin.com
+site-analytics.api.631betorspin.com
+site-analytics.api.632betorspin.com
+site-analytics.api.bycasino613.com
+site-analytics.api.jasino16.com
+site-analytics.api.jasino27.com
+site-analytics.api.slotime108.com
+site-analytics.api.solobet.com
 site-analytics.api.starzbet.com
+site-analytics.api.starzbet570.com
 skybetcasino.fr
 smetrics.blackjack.com
 smetrics.casino.org

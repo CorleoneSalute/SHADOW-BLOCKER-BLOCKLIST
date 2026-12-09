@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11366
+# Total domains: 11420
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1571,9 +1571,28 @@
 0.0.0.0 analytics.anydesk.com
 0.0.0.0 analytics.anylist.com
 0.0.0.0 analytics.anzu.io
+0.0.0.0 analytics.api.22solobet.com
+0.0.0.0 analytics.api.236zlot.com
+0.0.0.0 analytics.api.29solobet.com
+0.0.0.0 analytics.api.336zlot.com
+0.0.0.0 analytics.api.337zlot.com
+0.0.0.0 analytics.api.378baywin.com
+0.0.0.0 analytics.api.536baywin.com
+0.0.0.0 analytics.api.558baywin.com
+0.0.0.0 analytics.api.566baywin.com
+0.0.0.0 analytics.api.613betorspin.com
+0.0.0.0 analytics.api.616betorspin.com
+0.0.0.0 analytics.api.622betorspin.com
+0.0.0.0 analytics.api.631betorspin.com
+0.0.0.0 analytics.api.632betorspin.com
 0.0.0.0 analytics.api.brightcove.com
 0.0.0.0 analytics.api.brightside.com
+0.0.0.0 analytics.api.bycasino613.com
+0.0.0.0 analytics.api.jasino16.com
+0.0.0.0 analytics.api.jasino27.com
 0.0.0.0 analytics.api.services.leonardo.ai
+0.0.0.0 analytics.api.slotime108.com
+0.0.0.0 analytics.api.solobet.com
 0.0.0.0 analytics.api.starzbet.com
 0.0.0.0 analytics.apple.com
 0.0.0.0 analytics.applovin.com
@@ -8715,7 +8734,24 @@
 0.0.0.0 sentry-ws.infomaniak.com
 0.0.0.0 sentry.adelielinux.org
 0.0.0.0 sentry.antarcticwallet.com
+0.0.0.0 sentry.api.236zlot.com
+0.0.0.0 sentry.api.29solobet.com
+0.0.0.0 sentry.api.336zlot.com
+0.0.0.0 sentry.api.337zlot.com
+0.0.0.0 sentry.api.378baywin.com
+0.0.0.0 sentry.api.536baywin.com
+0.0.0.0 sentry.api.558baywin.com
+0.0.0.0 sentry.api.566baywin.com
+0.0.0.0 sentry.api.613betorspin.com
+0.0.0.0 sentry.api.616betorspin.com
+0.0.0.0 sentry.api.622betorspin.com
+0.0.0.0 sentry.api.631betorspin.com
+0.0.0.0 sentry.api.632betorspin.com
+0.0.0.0 sentry.api.bycasino613.com
+0.0.0.0 sentry.api.jasino16.com
+0.0.0.0 sentry.api.slotime108.com
 0.0.0.0 sentry.api.starzbet.com
+0.0.0.0 sentry.api.starzbet570.com
 0.0.0.0 sentry.api.stronglifts.com
 0.0.0.0 sentry.audacityteam.org
 0.0.0.0 sentry.bolshoe.tv
@@ -8942,7 +8978,25 @@
 0.0.0.0 simpli.fi
 0.0.0.0 sin3-ib.adnxs.com
 0.0.0.0 sinmufar.com
+0.0.0.0 site-analytics.api.236zlot.com
+0.0.0.0 site-analytics.api.29solobet.com
+0.0.0.0 site-analytics.api.336zlot.com
+0.0.0.0 site-analytics.api.337zlot.com
+0.0.0.0 site-analytics.api.378baywin.com
+0.0.0.0 site-analytics.api.536baywin.com
+0.0.0.0 site-analytics.api.558baywin.com
+0.0.0.0 site-analytics.api.566baywin.com
+0.0.0.0 site-analytics.api.613betorspin.com
+0.0.0.0 site-analytics.api.616betorspin.com
+0.0.0.0 site-analytics.api.631betorspin.com
+0.0.0.0 site-analytics.api.632betorspin.com
+0.0.0.0 site-analytics.api.bycasino613.com
+0.0.0.0 site-analytics.api.jasino16.com
+0.0.0.0 site-analytics.api.jasino27.com
+0.0.0.0 site-analytics.api.slotime108.com
+0.0.0.0 site-analytics.api.solobet.com
 0.0.0.0 site-analytics.api.starzbet.com
+0.0.0.0 site-analytics.api.starzbet570.com
 0.0.0.0 sjs.bizographics.com
 0.0.0.0 skadnetwork.iad-apple.com.akadns.net
 0.0.0.0 skadpostbacks.appsflyer.com

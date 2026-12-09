@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11870
+# Total domains: 11924
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1622,9 +1622,28 @@ analytics.any.do
 analytics.anydesk.com
 analytics.anylist.com
 analytics.anzu.io
+analytics.api.22solobet.com
+analytics.api.236zlot.com
+analytics.api.29solobet.com
+analytics.api.336zlot.com
+analytics.api.337zlot.com
+analytics.api.378baywin.com
+analytics.api.536baywin.com
+analytics.api.558baywin.com
+analytics.api.566baywin.com
+analytics.api.613betorspin.com
+analytics.api.616betorspin.com
+analytics.api.622betorspin.com
+analytics.api.631betorspin.com
+analytics.api.632betorspin.com
 analytics.api.brightcove.com
 analytics.api.brightside.com
+analytics.api.bycasino613.com
+analytics.api.jasino16.com
+analytics.api.jasino27.com
 analytics.api.services.leonardo.ai
+analytics.api.slotime108.com
+analytics.api.solobet.com
 analytics.api.starzbet.com
 analytics.apple.com
 analytics.applovin.com
@@ -9115,7 +9134,24 @@ sentry-uit.line-apps.com
 sentry-ws.infomaniak.com
 sentry.adelielinux.org
 sentry.antarcticwallet.com
+sentry.api.236zlot.com
+sentry.api.29solobet.com
+sentry.api.336zlot.com
+sentry.api.337zlot.com
+sentry.api.378baywin.com
+sentry.api.536baywin.com
+sentry.api.558baywin.com
+sentry.api.566baywin.com
+sentry.api.613betorspin.com
+sentry.api.616betorspin.com
+sentry.api.622betorspin.com
+sentry.api.631betorspin.com
+sentry.api.632betorspin.com
+sentry.api.bycasino613.com
+sentry.api.jasino16.com
+sentry.api.slotime108.com
 sentry.api.starzbet.com
+sentry.api.starzbet570.com
 sentry.api.stronglifts.com
 sentry.audacityteam.org
 sentry.bolshoe.tv
@@ -9349,7 +9385,25 @@ simplepcoptimizer.com
 simpli.fi
 sin3-ib.adnxs.com
 sinmufar.com
+site-analytics.api.236zlot.com
+site-analytics.api.29solobet.com
+site-analytics.api.336zlot.com
+site-analytics.api.337zlot.com
+site-analytics.api.378baywin.com
+site-analytics.api.536baywin.com
+site-analytics.api.558baywin.com
+site-analytics.api.566baywin.com
+site-analytics.api.613betorspin.com
+site-analytics.api.616betorspin.com
+site-analytics.api.631betorspin.com
+site-analytics.api.632betorspin.com
+site-analytics.api.bycasino613.com
+site-analytics.api.jasino16.com
+site-analytics.api.jasino27.com
+site-analytics.api.slotime108.com
+site-analytics.api.solobet.com
 site-analytics.api.starzbet.com
+site-analytics.api.starzbet570.com
 sjs.bizographics.com
 skadnetwork.iad-apple.com.akadns.net
 skadpostbacks.appsflyer.com
