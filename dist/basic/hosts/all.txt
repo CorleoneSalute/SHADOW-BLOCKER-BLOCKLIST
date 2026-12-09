@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11430
+# Total domains: 11432
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1623,6 +1623,7 @@
 0.0.0.0 analytics.babbel.com
 0.0.0.0 analytics.badoo.com
 0.0.0.0 analytics.bagelcode.com
+0.0.0.0 analytics.bask.health
 0.0.0.0 analytics.bear.app
 0.0.0.0 analytics.beatoven.ai
 0.0.0.0 analytics.beautyplus.com
@@ -7494,6 +7495,7 @@
 0.0.0.0 otel-collector.xenithpay.com
 0.0.0.0 otel-http.khealth.com
 0.0.0.0 otel.atmeta.com
+0.0.0.0 otel.bask.health
 0.0.0.0 otel.next.xcloudphone.com
 0.0.0.0 otel.observability.app.launchdarkly.com
 0.0.0.0 otel.xcloudphone.net

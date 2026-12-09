@@ -1,6 +1,6 @@
 # ============================================================
 # TELEHEALTH DIGITAL HEALTH BLOCKLIST - AGGRESSIVE
-# Total domains: 81
+# Total domains: 83
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -13,6 +13,7 @@
 ||aip-rcc-analytics-api.prod.cvshealth.com^
 ||analytics-api.felixforyou.ca^
 ||analytics.async.mdlive.com^
+||analytics.bask.health^
 ||analytics.ca.visitnow.org^
 ||analytics.carbonhealth.com^
 ||analytics.cvshealth.com^
@@ -65,6 +66,7 @@
 ||origin-sit-metrics-west.cvshealth.com^
 ||otel-collector.hub.bright.md^
 ||otel-http.khealth.com^
+||otel.bask.health^
 ||pixel.americanwell.com^
 ||preview.analytics.medic.chat^
 ||sentry.infra.alto.com^
