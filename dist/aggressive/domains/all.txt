@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11861
+# Total domains: 11862
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1606,6 +1606,7 @@ analytics.admix.in
 analytics.adobe.com
 analytics.adultload.ws
 analytics.aerial.is
+analytics.aiostreams.org
 analytics.airtv.net
 analytics.aiva.ai
 analytics.allrecipes.com

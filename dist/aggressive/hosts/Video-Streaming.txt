@@ -1,6 +1,6 @@
 # ============================================================
 # VIDEO STREAMING BLOCKLIST - AGGRESSIVE
-# Total domains: 529
+# Total domains: 530
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -87,6 +87,7 @@
 0.0.0.0 analytics-ingress-us.bitmovin.com
 0.0.0.0 analytics-useast01-01.na.cs.xcal.tv
 0.0.0.0 analytics.abema.tv
+0.0.0.0 analytics.aiostreams.org
 0.0.0.0 analytics.airtv.net
 0.0.0.0 analytics.api.brightcove.com
 0.0.0.0 analytics.bilibili.com

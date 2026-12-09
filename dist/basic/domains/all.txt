@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11357
+# Total domains: 11358
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1555,6 +1555,7 @@ analytics.admix.in
 analytics.adobe.com
 analytics.adultload.ws
 analytics.aerial.is
+analytics.aiostreams.org
 analytics.airtv.net
 analytics.aiva.ai
 analytics.allrecipes.com

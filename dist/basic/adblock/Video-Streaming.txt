@@ -1,6 +1,6 @@
 # ============================================================
 # VIDEO STREAMING BLOCKLIST - BASIC
-# Total domains: 481
+# Total domains: 482
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -81,6 +81,7 @@
 ||analytics-ingress-us.bitmovin.com^
 ||analytics-useast01-01.na.cs.xcal.tv^
 ||analytics.abema.tv^
+||analytics.aiostreams.org^
 ||analytics.airtv.net^
 ||analytics.api.brightcove.com^
 ||analytics.bilibili.com^
