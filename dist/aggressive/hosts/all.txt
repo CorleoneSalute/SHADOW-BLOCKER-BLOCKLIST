@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11944
+# Total domains: 11946
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1895,6 +1895,7 @@
 0.0.0.0 analytics.happn.com
 0.0.0.0 analytics.hardrock.com
 0.0.0.0 analytics.hbomax.com
+0.0.0.0 analytics.healthifyme.com
 0.0.0.0 analytics.helloalma.com
 0.0.0.0 analytics.hellochinese.cc
 0.0.0.0 analytics.helloclue.com
@@ -4415,6 +4416,7 @@
 0.0.0.0 diagmon-policy.samsungdm.com
 0.0.0.0 diagmon-serviceapi.samsungdm.com
 0.0.0.0 diagnosis.ad.xiaomi.com
+0.0.0.0 diagnostic.healthifyme.com
 0.0.0.0 diagnostics.apple.com
 0.0.0.0 diagnostics.apple.com.akadns.net
 0.0.0.0 diagnostics.telaria.com

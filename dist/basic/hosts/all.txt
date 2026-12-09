@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11440
+# Total domains: 11441
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1844,6 +1844,7 @@
 0.0.0.0 analytics.happn.com
 0.0.0.0 analytics.hardrock.com
 0.0.0.0 analytics.hbomax.com
+0.0.0.0 analytics.healthifyme.com
 0.0.0.0 analytics.helloalma.com
 0.0.0.0 analytics.hellochinese.cc
 0.0.0.0 analytics.helloclue.com

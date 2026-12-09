@@ -1,6 +1,6 @@
 # ============================================================
 # TELEHEALTH DIGITAL HEALTH BLOCKLIST - BASIC
-# Total domains: 81
+# Total domains: 82
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -20,6 +20,7 @@
 ||analytics.doctorbox.de^
 ||analytics.felixforyou.ca^
 ||analytics.grandrounds.com^
+||analytics.healthifyme.com^
 ||analytics.intouchhealth.com^
 ||analytics.medic.chat^
 ||analytics.pharmacychecker.com^
