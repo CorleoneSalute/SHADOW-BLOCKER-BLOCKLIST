@@ -1,7 +1,7 @@
 AD NETWORK BLOCKLIST 
 
 # Total domains: 2614
-# Total platforms: 463
+# Total platforms: 464
 # Last update: 2026/12/07
 # Note: trailing "!" marks a domain as aggressive-only
 
@@ -3935,3 +3935,23 @@ unlimitedtextads.com
 adconnexa.com
 adnet-media.net
 adnet.lt
+
+# uprot.net ⚠️ adware network
+
+uprot.net
+maxstream.video
+maxs19.fun
+maxmon23.online
+fmax13.lol
+sumax43.autos
+samax63.lol
+maxv.lol
+maxsa648.website
+maxthu741.site
+maxsa648.website
+maxthu741.site
+maxsun435.online
+maxf221.website
+maxwe241.site
+viidznbd.com
+ay267.com
