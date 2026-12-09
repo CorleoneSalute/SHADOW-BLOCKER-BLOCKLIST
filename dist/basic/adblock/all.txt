@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11358
+# Total domains: 11359
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1561,6 +1561,7 @@
 ||analytics.allrecipes.com^
 ||analytics.altered.ai^
 ||analytics.amadeuscode.com^
+||analytics.amateurfetishist.com^
 ||analytics.any.do^
 ||analytics.anydesk.com^
 ||analytics.anylist.com^

@@ -1,6 +1,6 @@
 # ============================================================
 # ADULT CONTENT BLOCKLIST - AGGRESSIVE
-# Total domains: 149
+# Total domains: 150
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -38,6 +38,7 @@
 0.0.0.0 analytics-collect.striptube.site
 0.0.0.0 analytics-sandbox.sxyprn.co
 0.0.0.0 analytics.adultload.ws
+0.0.0.0 analytics.amateurfetishist.com
 0.0.0.0 analytics.boyfriend.show
 0.0.0.0 analytics.cambaddies.com
 0.0.0.0 analytics.fikfapcams.com

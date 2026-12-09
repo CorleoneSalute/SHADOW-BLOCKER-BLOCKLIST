@@ -1,6 +1,6 @@
 # ============================================================
 # ADULT CONTENT BLOCKLIST - BASIC
-# Total domains: 133
+# Total domains: 134
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -36,6 +36,7 @@ analytic.watchporn.to
 analytics-collect.striptube.site
 analytics-sandbox.sxyprn.co
 analytics.adultload.ws
+analytics.amateurfetishist.com
 analytics.boyfriend.show
 analytics.cambaddies.com
 analytics.fikfapcams.com
