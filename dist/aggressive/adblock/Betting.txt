@@ -1,6 +1,6 @@
 # ============================================================
 # BETTING BLOCKLIST - AGGRESSIVE
-# Total domains: 422
+# Total domains: 425
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -29,6 +29,7 @@
 ||ads.betfair.com.au^
 ||ads.betou.bet.br^
 ||ads.bing.vera.bet.br^
+||ads.casinofriday.com^
 ||ads.mrgreen.com^
 ||ads.oddschecker.com^
 ||ads.planetwin365affiliate.com^
@@ -94,6 +95,7 @@
 ||analytics.bigfishgames.com^
 ||analytics.bilyoner.com^
 ||analytics.bwin.com^
+||analytics.casinofriday.com^
 ||analytics.comply.gig.com^
 ||analytics.drift.trade^
 ||analytics.gnosis.io^
@@ -256,6 +258,7 @@
 ||pixel.jackpotgo.com^
 ||pixel.sorceryreels.com^
 ||poker.track.zynga.com^
+||preview-analytics.casinofriday.com^
 ||pxl.sweepnext.com^
 ||r.ads.zynga.com^
 ||ramble.bash-analytics.gsngames.com^

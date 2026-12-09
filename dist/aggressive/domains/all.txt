@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11939
+# Total domains: 11942
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -726,6 +726,7 @@ ads.brightroll.com
 ads.bsplayer.com
 ads.cams.com
 ads.careem.com
+ads.casinofriday.com
 ads.cdn.live
 ads.cdn.viber.com
 ads.cdn1.atp.vtv.vodafone.com
@@ -1730,6 +1731,7 @@ analytics.captivate.fm
 analytics.capture.app
 analytics.carbonhealth.com
 analytics.careem.com
+analytics.casinofriday.com
 analytics.cba.kaspersky.com
 analytics.cbsaavideo.com
 analytics.ccleaner.com
@@ -8249,6 +8251,7 @@ premium.dianomi.com
 preprocessor.heatmap.com
 prereheus.com
 presentationtracking.netflix.com
+preview-analytics.casinofriday.com
 preview.analytics.medic.chat
 preview.crm.sms.miui.com
 preview.e-planning.net

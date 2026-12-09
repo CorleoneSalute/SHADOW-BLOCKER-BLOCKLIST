@@ -1,6 +1,6 @@
 # ============================================================
 # BETTING BLOCKLIST - BASIC
-# Total domains: 413
+# Total domains: 416
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -28,6 +28,7 @@
 0.0.0.0 ads.betfair.com.au
 0.0.0.0 ads.betou.bet.br
 0.0.0.0 ads.bing.vera.bet.br
+0.0.0.0 ads.casinofriday.com
 0.0.0.0 ads.mrgreen.com
 0.0.0.0 ads.oddschecker.com
 0.0.0.0 ads.planetwin365affiliate.com
@@ -93,6 +94,7 @@
 0.0.0.0 analytics.bigfishgames.com
 0.0.0.0 analytics.bilyoner.com
 0.0.0.0 analytics.bwin.com
+0.0.0.0 analytics.casinofriday.com
 0.0.0.0 analytics.comply.gig.com
 0.0.0.0 analytics.drift.trade
 0.0.0.0 analytics.gnosis.io
@@ -247,6 +249,7 @@
 0.0.0.0 pixel.jackpotgo.com
 0.0.0.0 pixel.sorceryreels.com
 0.0.0.0 poker.track.zynga.com
+0.0.0.0 preview-analytics.casinofriday.com
 0.0.0.0 pxl.sweepnext.com
 0.0.0.0 r.ads.zynga.com
 0.0.0.0 ramble.bash-analytics.gsngames.com

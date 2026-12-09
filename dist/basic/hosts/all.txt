@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11435
+# Total domains: 11438
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -698,6 +698,7 @@
 0.0.0.0 ads.bsplayer.com
 0.0.0.0 ads.cams.com
 0.0.0.0 ads.careem.com
+0.0.0.0 ads.casinofriday.com
 0.0.0.0 ads.cdn.live
 0.0.0.0 ads.cdn.viber.com
 0.0.0.0 ads.cdnvideo.ru
@@ -1679,6 +1680,7 @@
 0.0.0.0 analytics.capture.app
 0.0.0.0 analytics.carbonhealth.com
 0.0.0.0 analytics.careem.com
+0.0.0.0 analytics.casinofriday.com
 0.0.0.0 analytics.cba.kaspersky.com
 0.0.0.0 analytics.cbsaavideo.com
 0.0.0.0 analytics.ccleaner.com
@@ -7905,6 +7907,7 @@
 0.0.0.0 preprocessor.heatmap.com
 0.0.0.0 prereheus.com
 0.0.0.0 presentationtracking.netflix.com
+0.0.0.0 preview-analytics.casinofriday.com
 0.0.0.0 preview.analytics.medic.chat
 0.0.0.0 preview.crm.sms.miui.com
 0.0.0.0 preview.e-planning.net
