@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11942
+# Total domains: 11944
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1865,6 +1865,7 @@ analytics.fyber.com
 analytics.gaana.com
 analytics.gamban.com
 analytics.gamstop.co.uk
+analytics.gebeliktakibim.com
 analytics.geforcenow.com
 analytics.genie.retailmenot.com
 analytics.getaround.com
@@ -8501,6 +8502,7 @@ reimageplus.com
 reindaks.com
 reinderk.com
 reingod.com
+reklam.gebeliktakibim.com
 reklam.yandex.com.tr
 reklama.yandex.com
 reklammobi.com

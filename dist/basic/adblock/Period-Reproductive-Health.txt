@@ -1,6 +1,6 @@
 # ============================================================
 # PERIOD REPRODUCTIVE HEALTH BLOCKLIST - BASIC
-# Total domains: 64
+# Total domains: 66
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -17,6 +17,7 @@
 ||analytics.femia.health^
 ||analytics.fertilityfriend.com^
 ||analytics.flo.health^
+||analytics.gebeliktakibim.com^
 ||analytics.glowing.com^
 ||analytics.gpapps.com^
 ||analytics.helloclue.com^
@@ -48,6 +49,7 @@
 ||metrics.naturalcycles.com^
 ||metrics.oviahealth.com^
 ||metrics.period-tracker.com^
+||reklam.gebeliktakibim.com^
 ||relay.flo.health^
 ||security-metrics.infra.owhealth.com^
 ||sentry2.daysy.me^
