@@ -199,3 +199,7 @@ telemetry.killernetworking.com
 
 # Audio Enhancement (Nahimic)
 telemetry.nahimic.com
+
+# Monster Notebook
+
+analytics.monsternotebook.com.tr
