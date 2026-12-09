@@ -1,6 +1,6 @@
 # ============================================================
 # BETTING BLOCKLIST - AGGRESSIVE
-# Total domains: 412
+# Total domains: 421
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -81,7 +81,10 @@ analytics.api.622betorspin.com
 analytics.api.631betorspin.com
 analytics.api.632betorspin.com
 analytics.api.bycasino613.com
+analytics.api.jasino14.com
 analytics.api.jasino16.com
+analytics.api.jasino19.com
+analytics.api.jasino20.com
 analytics.api.jasino27.com
 analytics.api.slotime108.com
 analytics.api.solobet.com
@@ -274,7 +277,10 @@ sentry.api.622betorspin.com
 sentry.api.631betorspin.com
 sentry.api.632betorspin.com
 sentry.api.bycasino613.com
+sentry.api.jasino14.com
 sentry.api.jasino16.com
+sentry.api.jasino19.com
+sentry.api.jasino20.com
 sentry.api.slotime108.com
 sentry.api.starzbet.com
 sentry.api.starzbet570.com
@@ -298,7 +304,10 @@ site-analytics.api.616betorspin.com
 site-analytics.api.631betorspin.com
 site-analytics.api.632betorspin.com
 site-analytics.api.bycasino613.com
+site-analytics.api.jasino14.com
 site-analytics.api.jasino16.com
+site-analytics.api.jasino19.com
+site-analytics.api.jasino20.com
 site-analytics.api.jasino27.com
 site-analytics.api.slotime108.com
 site-analytics.api.solobet.com

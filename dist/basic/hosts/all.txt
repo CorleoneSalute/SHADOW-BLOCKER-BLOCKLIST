@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11420
+# Total domains: 11429
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1588,7 +1588,10 @@
 0.0.0.0 analytics.api.brightcove.com
 0.0.0.0 analytics.api.brightside.com
 0.0.0.0 analytics.api.bycasino613.com
+0.0.0.0 analytics.api.jasino14.com
 0.0.0.0 analytics.api.jasino16.com
+0.0.0.0 analytics.api.jasino19.com
+0.0.0.0 analytics.api.jasino20.com
 0.0.0.0 analytics.api.jasino27.com
 0.0.0.0 analytics.api.services.leonardo.ai
 0.0.0.0 analytics.api.slotime108.com
@@ -8748,7 +8751,10 @@
 0.0.0.0 sentry.api.631betorspin.com
 0.0.0.0 sentry.api.632betorspin.com
 0.0.0.0 sentry.api.bycasino613.com
+0.0.0.0 sentry.api.jasino14.com
 0.0.0.0 sentry.api.jasino16.com
+0.0.0.0 sentry.api.jasino19.com
+0.0.0.0 sentry.api.jasino20.com
 0.0.0.0 sentry.api.slotime108.com
 0.0.0.0 sentry.api.starzbet.com
 0.0.0.0 sentry.api.starzbet570.com
@@ -8991,7 +8997,10 @@
 0.0.0.0 site-analytics.api.631betorspin.com
 0.0.0.0 site-analytics.api.632betorspin.com
 0.0.0.0 site-analytics.api.bycasino613.com
+0.0.0.0 site-analytics.api.jasino14.com
 0.0.0.0 site-analytics.api.jasino16.com
+0.0.0.0 site-analytics.api.jasino19.com
+0.0.0.0 site-analytics.api.jasino20.com
 0.0.0.0 site-analytics.api.jasino27.com
 0.0.0.0 site-analytics.api.slotime108.com
 0.0.0.0 site-analytics.api.solobet.com
