@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11824
+# Total domains: 11825
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -759,6 +759,7 @@
 ||ads.fitbit.com^
 ||ads.fix.orange.ro^
 ||ads.flaviar.com^
+||ads.freevpn.us^
 ||ads.fubo.tv^
 ||ads.gaana.com^
 ||ads.gcp.roku.com^

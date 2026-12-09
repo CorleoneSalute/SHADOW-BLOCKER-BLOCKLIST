@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11321
+# Total domains: 11322
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -729,6 +729,7 @@ ads.fappic.com
 ads.fitbit.com
 ads.fix.orange.ro
 ads.flaviar.com
+ads.freevpn.us
 ads.fubo.tv
 ads.gaana.com
 ads.gcp.roku.com
