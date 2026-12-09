@@ -1,6 +1,6 @@
 # ============================================================
 # ADULT CONTENT BLOCKLIST - BASIC
-# Total domains: 134
+# Total domains: 135
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -39,6 +39,7 @@
 ||analytics.amateurfetishist.com^
 ||analytics.boyfriend.show^
 ||analytics.cambaddies.com^
+||analytics.fetishfemdom.adult^
 ||analytics.fikfapcams.com^
 ||analytics.livejasmin.com^
 ||analytics.mycamtv.com^

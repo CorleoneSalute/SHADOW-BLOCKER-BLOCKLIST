@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11434
+# Total domains: 11435
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1787,6 +1787,7 @@
 0.0.0.0 analytics.femia.health
 0.0.0.0 analytics.fertilityfriend.com
 0.0.0.0 analytics.fetch.com
+0.0.0.0 analytics.fetishfemdom.adult
 0.0.0.0 analytics.ff.avast.sec.miui.com
 0.0.0.0 analytics.ff.awast.com
 0.0.0.0 analytics.fikfapcams.com

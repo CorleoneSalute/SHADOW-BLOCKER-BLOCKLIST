@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11938
+# Total domains: 11939
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1838,6 +1838,7 @@ analytics.felixforyou.ca
 analytics.femia.health
 analytics.fertilityfriend.com
 analytics.fetch.com
+analytics.fetishfemdom.adult
 analytics.ff.avast.sec.miui.com
 analytics.ff.awast.com
 analytics.fikfapcams.com
