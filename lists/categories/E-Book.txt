@@ -61,3 +61,7 @@ log.inkitt.com
 # Ubook Editora S.A.
 
 metrics.ubook.com
+
+# Yupmanga
+
+ads.yupmanga.com
