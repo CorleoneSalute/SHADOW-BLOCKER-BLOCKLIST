@@ -126,3 +126,7 @@ analytics.voltboostproxy.com
 
 ad.volna-vpn.sbs
 trk2.volna-vpn.sbs
+
+# Freevpn.us ⚠️ possible untrusted service
+
+ads.freevpn.us
