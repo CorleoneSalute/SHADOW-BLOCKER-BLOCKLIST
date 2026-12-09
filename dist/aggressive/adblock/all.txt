@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11844
+# Total domains: 11849
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1003,6 +1003,7 @@
 ||adserver-scripts.myspace.com^
 ||adserver.adikteev.com^
 ||adserver.connatix.com^
+||adserver.conspyre.tv^
 ||adserver.gslb.pandora.com^
 ||adserver.jwplayer.com^
 ||adserver.kikdirty.chaturbate.com^
@@ -1015,8 +1016,12 @@
 ||adserver.theknot.com^
 ||adserver.unityads.unity3d.com^
 ||adserver.watchporn.to^
+||adserver2.conspyre.tv^
 ||adserver2.reddit.com^
+||adserver3.conspyre.tv^
+||adserver9.conspyre.tv^
 ||adserverhd.com^
+||adserverlong.conspyre.tv^
 ||adserverplugins.com^
 ||adservers.com.br^
 ||adservice.kugou.com^

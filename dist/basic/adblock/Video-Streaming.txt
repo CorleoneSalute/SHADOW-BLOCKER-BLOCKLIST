@@ -1,6 +1,6 @@
 # ============================================================
 # VIDEO STREAMING BLOCKLIST - BASIC
-# Total domains: 476
+# Total domains: 481
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -60,7 +60,12 @@
 ||ads.voot.com^
 ||ads.zee5.com^
 ||adserver.connatix.com^
+||adserver.conspyre.tv^
 ||adserver.jwplayer.com^
+||adserver2.conspyre.tv^
+||adserver3.conspyre.tv^
+||adserver9.conspyre.tv^
+||adserverlong.conspyre.tv^
 ||adtrack.hulu.com^
 ||advertising.netflix.com^
 ||alerts.conviva.com^

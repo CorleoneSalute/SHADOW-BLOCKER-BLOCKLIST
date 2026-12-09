@@ -1,6 +1,6 @@
 # ============================================================
 # VIDEO STREAMING BLOCKLIST - AGGRESSIVE
-# Total domains: 524
+# Total domains: 529
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -66,7 +66,12 @@
 0.0.0.0 ads.voot.com
 0.0.0.0 ads.zee5.com
 0.0.0.0 adserver.connatix.com
+0.0.0.0 adserver.conspyre.tv
 0.0.0.0 adserver.jwplayer.com
+0.0.0.0 adserver2.conspyre.tv
+0.0.0.0 adserver3.conspyre.tv
+0.0.0.0 adserver9.conspyre.tv
+0.0.0.0 adserverlong.conspyre.tv
 0.0.0.0 adtrack.hulu.com
 0.0.0.0 advertising.netflix.com
 0.0.0.0 alerts.conviva.com
