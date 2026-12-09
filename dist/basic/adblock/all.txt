@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11297
+# Total domains: 11320
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -3901,17 +3901,30 @@
 ||crash.data.v2.mgtv.com^
 ||crash.dji.com^
 ||crash.elementary.io^
+||crash.fantasticbet.com^
+||crash.fashiontvplay.com^
 ||crash.grindr.com^
 ||crash.mapbox.com^
 ||crash.motorola.com^
 ||crash.nothing.tech^
 ||crash.oneplus.net^
 ||crash.opera.com^
+||crash.osocasino.com^
 ||crash.pcsafe.360safe.com^
 ||crash.shazam.com^
 ||crash.sonymobile.com^
 ||crash.soundhound.com^
+||crash.vbet.am^
+||crash.vbet.co.uk^
+||crash.vbet.de^
+||crash.vbet.fr^
+||crash.vbet.kg^
+||crash.vbet.lat^
+||crash.vbet.net^
 ||crash.vbet.ro^
+||crash.vbet.ua^
+||crash.vbetaffiliates.com^
+||crash.vbettr.com^
 ||crash.vivaldi.com^
 ||crashdump.spotify.com^
 ||crashes.1password.com^
@@ -8995,6 +9008,7 @@
 ||sms-sg.ads.heytapmobile.com^
 ||sms.ads.heytapmobi.com^
 ||sms.ads.oppomobile.com^
+||smtracking.vbet.am^
 ||smtracking.vbet.com^
 ||snap.licdn.com^
 ||snapads.com^
@@ -9135,6 +9149,7 @@
 ||stat.tiara.g.daum.net^
 ||stat.tiara.kakao.com^
 ||stat.v.baidu.com^
+||stat.vbet.ua^
 ||stat.wup.huya.com^
 ||stat.xiaomi.com^
 ||stat.youpin.mi.com^
@@ -10091,7 +10106,14 @@
 ||track.underarmour.com^
 ||track.useepay.com^
 ||track.vanceai.com^
+||track.vbet.am^
+||track.vbet.co.uk^
 ||track.vbet.com^
+||track.vbet.de^
+||track.vbet.fr^
+||track.vbet.lat^
+||track.vbet.ua^
+||track.vbettr.com^
 ||track.victorybet.ro^
 ||track.vip.5bet.com^
 ||track.vodafone.com.au^
@@ -10534,6 +10556,7 @@
 ||ua.ggpoker.com^
 ||ua.intelligence.bigfishgames.com^
 ||ua.kakao.com^
+||ua.vbet.com^
 ||ua1.ggpoker.com^
 ||ua10.ggpoker.com^
 ||ua2.ggpoker.com^

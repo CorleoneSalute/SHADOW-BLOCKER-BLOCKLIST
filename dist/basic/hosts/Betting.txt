@@ -1,6 +1,6 @@
 # ============================================================
 # BETTING BLOCKLIST - BASIC
-# Total domains: 319
+# Total domains: 342
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -114,7 +114,20 @@
 0.0.0.0 collector1-eu-west.pokerist.com
 0.0.0.0 collector1-us-east.pokerist.com
 0.0.0.0 collector1-us-west.pokerist.com
+0.0.0.0 crash.fantasticbet.com
+0.0.0.0 crash.fashiontvplay.com
+0.0.0.0 crash.osocasino.com
+0.0.0.0 crash.vbet.am
+0.0.0.0 crash.vbet.co.uk
+0.0.0.0 crash.vbet.de
+0.0.0.0 crash.vbet.fr
+0.0.0.0 crash.vbet.kg
+0.0.0.0 crash.vbet.lat
+0.0.0.0 crash.vbet.net
 0.0.0.0 crash.vbet.ro
+0.0.0.0 crash.vbet.ua
+0.0.0.0 crash.vbetaffiliates.com
+0.0.0.0 crash.vbettr.com
 0.0.0.0 ct.zynga.com
 0.0.0.0 data.a.fanatics.com
 0.0.0.0 data.adobe.fanatics.com
@@ -229,6 +242,7 @@
 0.0.0.0 smetrics.tab.com.au
 0.0.0.0 smetrics.williamhill.com
 0.0.0.0 smetrics2.williamhill.com
+0.0.0.0 smtracking.vbet.am
 0.0.0.0 smtracking.vbet.com
 0.0.0.0 snow-track.playtika.com
 0.0.0.0 sp-track.fliptheswitch.com
@@ -241,6 +255,7 @@
 0.0.0.0 sstat.spreadex.com
 0.0.0.0 stake.com
 0.0.0.0 stake.us
+0.0.0.0 stat.vbet.ua
 0.0.0.0 stats.megawinslots.com
 0.0.0.0 stats.metawin.us
 0.0.0.0 stats.pokerist.com
@@ -272,7 +287,14 @@
 0.0.0.0 track.plotx.io
 0.0.0.0 track.poker.zynga.com
 0.0.0.0 track.sunbet.it
+0.0.0.0 track.vbet.am
+0.0.0.0 track.vbet.co.uk
 0.0.0.0 track.vbet.com
+0.0.0.0 track.vbet.de
+0.0.0.0 track.vbet.fr
+0.0.0.0 track.vbet.lat
+0.0.0.0 track.vbet.ua
+0.0.0.0 track.vbettr.com
 0.0.0.0 track.victorybet.ro
 0.0.0.0 track.vip.5bet.com
 0.0.0.0 tracker-pm2.maxbet.ro
@@ -309,6 +331,7 @@
 0.0.0.0 trk.vera.bet.br
 0.0.0.0 ua.ggpoker.com
 0.0.0.0 ua.intelligence.bigfishgames.com
+0.0.0.0 ua.vbet.com
 0.0.0.0 ua1.ggpoker.com
 0.0.0.0 ua10.ggpoker.com
 0.0.0.0 ua2.ggpoker.com

@@ -1,6 +1,6 @@
 # ============================================================
 # BETTING BLOCKLIST - BASIC
-# Total domains: 319
+# Total domains: 342
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -114,7 +114,20 @@ collector1-eu-central.pokerist.com
 collector1-eu-west.pokerist.com
 collector1-us-east.pokerist.com
 collector1-us-west.pokerist.com
+crash.fantasticbet.com
+crash.fashiontvplay.com
+crash.osocasino.com
+crash.vbet.am
+crash.vbet.co.uk
+crash.vbet.de
+crash.vbet.fr
+crash.vbet.kg
+crash.vbet.lat
+crash.vbet.net
 crash.vbet.ro
+crash.vbet.ua
+crash.vbetaffiliates.com
+crash.vbettr.com
 ct.zynga.com
 data.a.fanatics.com
 data.adobe.fanatics.com
@@ -229,6 +242,7 @@ smetrics.sportsbet.com.au
 smetrics.tab.com.au
 smetrics.williamhill.com
 smetrics2.williamhill.com
+smtracking.vbet.am
 smtracking.vbet.com
 snow-track.playtika.com
 sp-track.fliptheswitch.com
@@ -241,6 +255,7 @@ ssp.betou.bet.br
 sstat.spreadex.com
 stake.com
 stake.us
+stat.vbet.ua
 stats.megawinslots.com
 stats.metawin.us
 stats.pokerist.com
@@ -272,7 +287,14 @@ track.mayhem.cbssports.com
 track.plotx.io
 track.poker.zynga.com
 track.sunbet.it
+track.vbet.am
+track.vbet.co.uk
 track.vbet.com
+track.vbet.de
+track.vbet.fr
+track.vbet.lat
+track.vbet.ua
+track.vbettr.com
 track.victorybet.ro
 track.vip.5bet.com
 tracker-pm2.maxbet.ro
@@ -309,6 +331,7 @@ trk.pinnacle.com
 trk.vera.bet.br
 ua.ggpoker.com
 ua.intelligence.bigfishgames.com
+ua.vbet.com
 ua1.ggpoker.com
 ua10.ggpoker.com
 ua2.ggpoker.com

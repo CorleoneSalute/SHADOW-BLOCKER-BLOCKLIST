@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11800
+# Total domains: 11823
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -4010,17 +4010,30 @@
 0.0.0.0 crash.data.v2.mgtv.com
 0.0.0.0 crash.dji.com
 0.0.0.0 crash.elementary.io
+0.0.0.0 crash.fantasticbet.com
+0.0.0.0 crash.fashiontvplay.com
 0.0.0.0 crash.grindr.com
 0.0.0.0 crash.mapbox.com
 0.0.0.0 crash.motorola.com
 0.0.0.0 crash.nothing.tech
 0.0.0.0 crash.oneplus.net
 0.0.0.0 crash.opera.com
+0.0.0.0 crash.osocasino.com
 0.0.0.0 crash.pcsafe.360safe.com
 0.0.0.0 crash.shazam.com
 0.0.0.0 crash.sonymobile.com
 0.0.0.0 crash.soundhound.com
+0.0.0.0 crash.vbet.am
+0.0.0.0 crash.vbet.co.uk
+0.0.0.0 crash.vbet.de
+0.0.0.0 crash.vbet.fr
+0.0.0.0 crash.vbet.kg
+0.0.0.0 crash.vbet.lat
+0.0.0.0 crash.vbet.net
 0.0.0.0 crash.vbet.ro
+0.0.0.0 crash.vbet.ua
+0.0.0.0 crash.vbetaffiliates.com
+0.0.0.0 crash.vbettr.com
 0.0.0.0 crash.vivaldi.com
 0.0.0.0 crashdump.spotify.com
 0.0.0.0 crashes.1password.com
@@ -9403,6 +9416,7 @@
 0.0.0.0 sms-sg.ads.heytapmobile.com
 0.0.0.0 sms.ads.heytapmobi.com
 0.0.0.0 sms.ads.oppomobile.com
+0.0.0.0 smtracking.vbet.am
 0.0.0.0 smtracking.vbet.com
 0.0.0.0 snap.licdn.com
 0.0.0.0 snapads.com
@@ -9550,6 +9564,7 @@
 0.0.0.0 stat.tiara.kakao.com
 0.0.0.0 stat.tiara.kakaopay.com
 0.0.0.0 stat.v.baidu.com
+0.0.0.0 stat.vbet.ua
 0.0.0.0 stat.wup.huya.com
 0.0.0.0 stat.xiaomi.com
 0.0.0.0 stat.youpin.mi.com
@@ -10542,7 +10557,14 @@
 0.0.0.0 track.underarmour.com
 0.0.0.0 track.useepay.com
 0.0.0.0 track.vanceai.com
+0.0.0.0 track.vbet.am
+0.0.0.0 track.vbet.co.uk
 0.0.0.0 track.vbet.com
+0.0.0.0 track.vbet.de
+0.0.0.0 track.vbet.fr
+0.0.0.0 track.vbet.lat
+0.0.0.0 track.vbet.ua
+0.0.0.0 track.vbettr.com
 0.0.0.0 track.victorybet.ro
 0.0.0.0 track.vip.5bet.com
 0.0.0.0 track.vodafone.com.au
@@ -10991,6 +11013,7 @@
 0.0.0.0 ua.ggpoker.com
 0.0.0.0 ua.intelligence.bigfishgames.com
 0.0.0.0 ua.kakao.com
+0.0.0.0 ua.vbet.com
 0.0.0.0 ua1.ggpoker.com
 0.0.0.0 ua10.ggpoker.com
 0.0.0.0 ua2.ggpoker.com
