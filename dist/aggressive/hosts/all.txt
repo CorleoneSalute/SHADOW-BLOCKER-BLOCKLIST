@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11825
+# Total domains: 11840
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -2972,6 +2972,7 @@
 0.0.0.0 axon.ai
 0.0.0.0 ay.gy
 0.0.0.0 ay.live
+0.0.0.0 ay267.com
 0.0.0.0 aylink.co
 0.0.0.0 az.appstore.vivo.com.cn
 0.0.0.0 azad.adsrvr.org
@@ -5121,6 +5122,7 @@
 0.0.0.0 fluid-player-analytics.sky.it
 0.0.0.0 flurry.com
 0.0.0.0 flyserve.co
+0.0.0.0 fmax13.lol
 0.0.0.0 fmetrics.fetish.com
 0.0.0.0 fmtrack1.fractal.id
 0.0.0.0 fn.us.metricscdn2.eu.veri-das.com
@@ -6683,7 +6685,16 @@
 0.0.0.0 mavinads.com
 0.0.0.0 max.ad.xiaomi.com
 0.0.0.0 maxbounty.com
+0.0.0.0 maxf221.website
 0.0.0.0 maxfinishseveral.com
+0.0.0.0 maxmon23.online
+0.0.0.0 maxs19.fun
+0.0.0.0 maxsa648.website
+0.0.0.0 maxstream.video
+0.0.0.0 maxsun435.online
+0.0.0.0 maxthu741.site
+0.0.0.0 maxv.lol
+0.0.0.0 maxwe241.site
 0.0.0.0 mazu.sec.miui.com
 0.0.0.0 mb002.jaguar-distributor.syslogcollector.com
 0.0.0.0 mb01.com
@@ -8800,6 +8811,7 @@
 0.0.0.0 safedk.com
 0.0.0.0 safegraph.com
 0.0.0.0 safegraph.io
+0.0.0.0 samax63.lol
 0.0.0.0 samba.tv
 0.0.0.0 samples.voice.cti.roku.com
 0.0.0.0 samplesandsavings.com
@@ -9780,6 +9792,7 @@
 0.0.0.0 submit.backtrace.io
 0.0.0.0 successwe.site
 0.0.0.0 sugarland.logs.roku.com
+0.0.0.0 sumax43.autos
 0.0.0.0 sumilet.com
 0.0.0.0 summerhamster.com
 0.0.0.0 sungymobile.com
@@ -11085,6 +11098,7 @@
 0.0.0.0 uplevelrewards.com
 0.0.0.0 upload.uxcam.com
 0.0.0.0 uppyads.com
+0.0.0.0 uprot.net
 0.0.0.0 upstream.tv
 0.0.0.0 upu.samsungelectronics.com
 0.0.0.0 urban-vpn.com
@@ -11342,6 +11356,7 @@
 0.0.0.0 view.adsrvr.org
 0.0.0.0 view.navdmp.com
 0.0.0.0 viewability.criteo.com
+0.0.0.0 viidznbd.com
 0.0.0.0 vindicosuite.com
 0.0.0.0 virusfix.com
 0.0.0.0 vis.outbrain.com

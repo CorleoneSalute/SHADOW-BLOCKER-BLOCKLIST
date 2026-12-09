@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11322
+# Total domains: 11337
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -2901,6 +2901,7 @@ awxibrm.com
 axon.ai
 ay.gy
 ay.live
+ay267.com
 az.appstore.vivo.com.cn
 azad.adsrvr.org
 azenduser.adsrvr.org
@@ -4936,6 +4937,7 @@ fluct.jp
 fluid-player-analytics.sky.it
 flurry.com
 flyserve.co
+fmax13.lol
 fmetrics.fetish.com
 fmtrack1.fractal.id
 fn.us.metricscdn2.eu.veri-das.com
@@ -6398,7 +6400,16 @@ matterlytics.com
 mavinads.com
 max.ad.xiaomi.com
 maxbounty.com
+maxf221.website
 maxfinishseveral.com
+maxmon23.online
+maxs19.fun
+maxsa648.website
+maxstream.video
+maxsun435.online
+maxthu741.site
+maxv.lol
+maxwe241.site
 mazu.sec.miui.com
 mb002.jaguar-distributor.syslogcollector.com
 mb01.com
@@ -8409,6 +8420,7 @@ sa-east-1-1.telemetry.insights.video.a2z.com
 sa.coder.com
 sa.tuisong.baidu.com
 safedk.com
+samax63.lol
 samba.tv
 samples.voice.cti.roku.com
 samplesandsavings.com
@@ -9350,6 +9362,7 @@ sublimeskinz.com
 submit.backtrace.io
 successwe.site
 sugarland.logs.roku.com
+sumax43.autos
 sumilet.com
 summerhamster.com
 sungymobile.com
@@ -10627,6 +10640,7 @@ upiads.com
 uplevelrewards.com
 upload.uxcam.com
 uppyads.com
+uprot.net
 upu.samsungelectronics.com
 urban-vpn.com
 urbanshield.com
@@ -10859,6 +10873,7 @@ vie1-nova.connectad.io
 view.adsrvr.org
 view.navdmp.com
 viewability.criteo.com
+viidznbd.com
 vindicosuite.com
 virusfix.com
 vis.outbrain.com

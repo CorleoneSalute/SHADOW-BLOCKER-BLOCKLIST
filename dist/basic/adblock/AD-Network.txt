@@ -1,6 +1,6 @@
 # ============================================================
 # AD NETWORK BLOCKLIST - BASIC
-# Total domains: 2604
+# Total domains: 2619
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -737,6 +737,7 @@
 ||avads.net^
 ||awmads.com^
 ||axon.ai^
+||ay267.com^
 ||azad.adsrvr.org^
 ||azenduser.adsrvr.org^
 ||azerion.com^
@@ -1249,6 +1250,7 @@
 ||fls-na.amazon-adsystem.com^
 ||fluct.jp^
 ||flurry.com^
+||fmax13.lol^
 ||forest.fyber.com^
 ||fp.btloader.com^
 ||fra1-ib.adnxs-simple.com^
@@ -1553,6 +1555,15 @@
 ||match.sharethrough.com^
 ||match.taboola.com^
 ||mavinads.com^
+||maxf221.website^
+||maxmon23.online^
+||maxs19.fun^
+||maxsa648.website^
+||maxstream.video^
+||maxsun435.online^
+||maxthu741.site^
+||maxv.lol^
+||maxwe241.site^
 ||measurement-api.criteo.com^
 ||media.admob.com^
 ||media.net^
@@ -1971,6 +1982,7 @@
 ||s2517.com^
 ||s2s.yellowblue.io^
 ||safedk.com^
+||samax63.lol^
 ||sandbox.yieldmo.com^
 ||sandboxplatform.admaster.cc^
 ||sandelf.com^
@@ -2154,6 +2166,7 @@
 ||sublime.xyz^
 ||sublimeskinz.com^
 ||successwe.site^
+||sumax43.autos^
 ||sumilet.com^
 ||supersonicads.com^
 ||supply.fyber.com^
@@ -2371,6 +2384,7 @@
 ||update.adsrvr.org^
 ||upiads.com^
 ||uppyads.com^
+||uprot.net^
 ||urc.taboolasyndication.com^
 ||urlmetryka.pl^
 ||us-east-eb2.3lift.com^
@@ -2456,6 +2470,7 @@
 ||vidutils.taboola.com^
 ||vie1-nova.connectad.io^
 ||view.adsrvr.org^
+||viidznbd.com^
 ||vis.outbrain.com^
 ||visit.plista.com^
 ||visitor-waardex.omnitagjs.com^

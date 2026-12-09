@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11825
+# Total domains: 11840
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -2972,6 +2972,7 @@
 ||axon.ai^
 ||ay.gy^
 ||ay.live^
+||ay267.com^
 ||aylink.co^
 ||az.appstore.vivo.com.cn^
 ||azad.adsrvr.org^
@@ -5121,6 +5122,7 @@
 ||fluid-player-analytics.sky.it^
 ||flurry.com^
 ||flyserve.co^
+||fmax13.lol^
 ||fmetrics.fetish.com^
 ||fmtrack1.fractal.id^
 ||fn.us.metricscdn2.eu.veri-das.com^
@@ -6683,7 +6685,16 @@
 ||mavinads.com^
 ||max.ad.xiaomi.com^
 ||maxbounty.com^
+||maxf221.website^
 ||maxfinishseveral.com^
+||maxmon23.online^
+||maxs19.fun^
+||maxsa648.website^
+||maxstream.video^
+||maxsun435.online^
+||maxthu741.site^
+||maxv.lol^
+||maxwe241.site^
 ||mazu.sec.miui.com^
 ||mb002.jaguar-distributor.syslogcollector.com^
 ||mb01.com^
@@ -8800,6 +8811,7 @@
 ||safedk.com^
 ||safegraph.com^
 ||safegraph.io^
+||samax63.lol^
 ||samba.tv^
 ||samples.voice.cti.roku.com^
 ||samplesandsavings.com^
@@ -9780,6 +9792,7 @@
 ||submit.backtrace.io^
 ||successwe.site^
 ||sugarland.logs.roku.com^
+||sumax43.autos^
 ||sumilet.com^
 ||summerhamster.com^
 ||sungymobile.com^
@@ -11085,6 +11098,7 @@
 ||uplevelrewards.com^
 ||upload.uxcam.com^
 ||uppyads.com^
+||uprot.net^
 ||upstream.tv^
 ||upu.samsungelectronics.com^
 ||urban-vpn.com^
@@ -11342,6 +11356,7 @@
 ||view.adsrvr.org^
 ||view.navdmp.com^
 ||viewability.criteo.com^
+||viidznbd.com^
 ||vindicosuite.com^
 ||virusfix.com^
 ||vis.outbrain.com^

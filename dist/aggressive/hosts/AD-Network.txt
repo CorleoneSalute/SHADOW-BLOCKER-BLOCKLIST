@@ -1,6 +1,6 @@
 # ============================================================
 # AD NETWORK BLOCKLIST - AGGRESSIVE
-# Total domains: 2614
+# Total domains: 2629
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -739,6 +739,7 @@
 0.0.0.0 avads.net
 0.0.0.0 awmads.com
 0.0.0.0 axon.ai
+0.0.0.0 ay267.com
 0.0.0.0 azad.adsrvr.org
 0.0.0.0 azenduser.adsrvr.org
 0.0.0.0 azerion.com
@@ -1253,6 +1254,7 @@
 0.0.0.0 fls-na.amazon-adsystem.com
 0.0.0.0 fluct.jp
 0.0.0.0 flurry.com
+0.0.0.0 fmax13.lol
 0.0.0.0 forest.fyber.com
 0.0.0.0 fp.btloader.com
 0.0.0.0 fra1-ib.adnxs-simple.com
@@ -1559,6 +1561,15 @@
 0.0.0.0 match.sharethrough.com
 0.0.0.0 match.taboola.com
 0.0.0.0 mavinads.com
+0.0.0.0 maxf221.website
+0.0.0.0 maxmon23.online
+0.0.0.0 maxs19.fun
+0.0.0.0 maxsa648.website
+0.0.0.0 maxstream.video
+0.0.0.0 maxsun435.online
+0.0.0.0 maxthu741.site
+0.0.0.0 maxv.lol
+0.0.0.0 maxwe241.site
 0.0.0.0 measurement-api.criteo.com
 0.0.0.0 media.admob.com
 0.0.0.0 media.net
@@ -1978,6 +1989,7 @@
 0.0.0.0 s2517.com
 0.0.0.0 s2s.yellowblue.io
 0.0.0.0 safedk.com
+0.0.0.0 samax63.lol
 0.0.0.0 sandbox.yieldmo.com
 0.0.0.0 sandboxplatform.admaster.cc
 0.0.0.0 sandelf.com
@@ -2161,6 +2173,7 @@
 0.0.0.0 sublime.xyz
 0.0.0.0 sublimeskinz.com
 0.0.0.0 successwe.site
+0.0.0.0 sumax43.autos
 0.0.0.0 sumilet.com
 0.0.0.0 supersonicads.com
 0.0.0.0 supply.fyber.com
@@ -2379,6 +2392,7 @@
 0.0.0.0 update.adsrvr.org
 0.0.0.0 upiads.com
 0.0.0.0 uppyads.com
+0.0.0.0 uprot.net
 0.0.0.0 upstream.tv
 0.0.0.0 urc.taboolasyndication.com
 0.0.0.0 urlmetryka.pl
@@ -2465,6 +2479,7 @@
 0.0.0.0 vidutils.taboola.com
 0.0.0.0 vie1-nova.connectad.io
 0.0.0.0 view.adsrvr.org
+0.0.0.0 viidznbd.com
 0.0.0.0 vis.outbrain.com
 0.0.0.0 visit.plista.com
 0.0.0.0 visitor-waardex.omnitagjs.com
