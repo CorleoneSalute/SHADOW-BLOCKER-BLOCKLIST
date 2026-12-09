@@ -1,6 +1,6 @@
 # ============================================================
 # BETTING BLOCKLIST - BASIC
-# Total domains: 412
+# Total domains: 413
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -91,6 +91,7 @@
 0.0.0.0 analytics.aristocrat.com
 0.0.0.0 analytics.bagelcode.com
 0.0.0.0 analytics.bigfishgames.com
+0.0.0.0 analytics.bilyoner.com
 0.0.0.0 analytics.bwin.com
 0.0.0.0 analytics.comply.gig.com
 0.0.0.0 analytics.drift.trade

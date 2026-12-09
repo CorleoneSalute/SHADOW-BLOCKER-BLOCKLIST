@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11432
+# Total domains: 11433
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1636,6 +1636,7 @@
 0.0.0.0 analytics.bigfishgames.com
 0.0.0.0 analytics.bigoven.com
 0.0.0.0 analytics.bilibili.com
+0.0.0.0 analytics.bilyoner.com
 0.0.0.0 analytics.binge.com.au
 0.0.0.0 analytics.bird.co
 0.0.0.0 analytics.bis.sie.sony.com

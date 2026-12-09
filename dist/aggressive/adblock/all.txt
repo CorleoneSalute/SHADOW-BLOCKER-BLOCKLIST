@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11936
+# Total domains: 11937
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1687,6 +1687,7 @@
 ||analytics.bigfishgames.com^
 ||analytics.bigoven.com^
 ||analytics.bilibili.com^
+||analytics.bilyoner.com^
 ||analytics.binge.com.au^
 ||analytics.bird.co^
 ||analytics.bis.sie.sony.com^
