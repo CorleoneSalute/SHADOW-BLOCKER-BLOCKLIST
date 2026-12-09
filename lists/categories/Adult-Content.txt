@@ -279,3 +279,7 @@ analytics-collect.striptube.site
 # AmateurFetishist.com
 
 analytics.amateurfetishist.com
+
+# FetishFemdom.adult
+
+analytics.fetishfemdom.adult
