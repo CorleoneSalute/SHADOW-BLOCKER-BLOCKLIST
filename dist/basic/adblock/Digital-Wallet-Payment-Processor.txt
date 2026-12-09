@@ -1,6 +1,6 @@
 # ============================================================
 # DIGITAL WALLET PAYMENT PROCESSOR BLOCKLIST - BASIC
-# Total domains: 75
+# Total domains: 80
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -12,6 +12,9 @@
 ||ads.phonepe.com^
 ||ai-analytics.adyen.com^
 ||alipaylog.com^
+||an.alpay.io^
+||analytic.alpay.io^
+||analytics.alpay.io^
 ||analytics.mpay.samsung.com^
 ||analytics.payoneer.com^
 ||analytics.paytm.com^
@@ -21,6 +24,8 @@
 ||analytics.wise.com^
 ||analytics.www1-0.pad.squareup.com^
 ||analytics.xyne.juspay.in^
+||analyticsapi.alpay.io^
+||analyticsdash.alpay.io^
 ||apples-analytics.pad.squareup.com^
 ||blog.ads.paytm.com^
 ||collect.skrill.com^

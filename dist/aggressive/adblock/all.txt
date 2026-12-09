@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11863
+# Total domains: 11868
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1478,6 +1478,7 @@
 ||ams1-ib.adnxs.com^
 ||amy.gs^
 ||an.adingo.jp^
+||an.alpay.io^
 ||an.avast.com^
 ||an.facebook.com^
 ||an.yandex.com^
@@ -1492,6 +1493,7 @@
 ||analysis1.ligatus.com^
 ||analysis2.ligatus.com^
 ||analystday.playtika.com^
+||analytic.alpay.io^
 ||analytic.hisensetv.com^
 ||analytic.tiktok.com^
 ||analytic.underarmour.com^
@@ -1610,6 +1612,7 @@
 ||analytics.airtv.net^
 ||analytics.aiva.ai^
 ||analytics.allrecipes.com^
+||analytics.alpay.io^
 ||analytics.altered.ai^
 ||analytics.amadeuscode.com^
 ||analytics.amateurfetishist.com^
@@ -2419,6 +2422,8 @@
 ||analytics67.techsmith.com^
 ||analytics68.techsmith.com^
 ||analyticsapi.aiva.ai^
+||analyticsapi.alpay.io^
+||analyticsdash.alpay.io^
 ||analyticsdr.otsuka-us.com^
 ||analyticshub.services.swiftkey.com^
 ||analyticshub.swiftkey.com^

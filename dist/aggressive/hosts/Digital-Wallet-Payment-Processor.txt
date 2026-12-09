@@ -1,6 +1,6 @@
 # ============================================================
 # DIGITAL WALLET PAYMENT PROCESSOR BLOCKLIST - AGGRESSIVE
-# Total domains: 80
+# Total domains: 85
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -12,6 +12,9 @@
 0.0.0.0 ads.phonepe.com
 0.0.0.0 ai-analytics.adyen.com
 0.0.0.0 alipaylog.com
+0.0.0.0 an.alpay.io
+0.0.0.0 analytic.alpay.io
+0.0.0.0 analytics.alpay.io
 0.0.0.0 analytics.mpay.samsung.com
 0.0.0.0 analytics.payoneer.com
 0.0.0.0 analytics.paytm.com
@@ -21,6 +24,8 @@
 0.0.0.0 analytics.wise.com
 0.0.0.0 analytics.www1-0.pad.squareup.com
 0.0.0.0 analytics.xyne.juspay.in
+0.0.0.0 analyticsapi.alpay.io
+0.0.0.0 analyticsdash.alpay.io
 0.0.0.0 antarcticwallet.com
 0.0.0.0 apples-analytics.pad.squareup.com
 0.0.0.0 blog.ads.paytm.com

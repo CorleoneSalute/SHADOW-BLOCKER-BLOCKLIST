@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11359
+# Total domains: 11364
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1427,6 +1427,7 @@
 0.0.0.0 ams1-ib.adnxs.com
 0.0.0.0 amy.gs
 0.0.0.0 an.adingo.jp
+0.0.0.0 an.alpay.io
 0.0.0.0 an.avast.com
 0.0.0.0 an.facebook.com
 0.0.0.0 an.yandex.com
@@ -1441,6 +1442,7 @@
 0.0.0.0 analysis1.ligatus.com
 0.0.0.0 analysis2.ligatus.com
 0.0.0.0 analystday.playtika.com
+0.0.0.0 analytic.alpay.io
 0.0.0.0 analytic.hisensetv.com
 0.0.0.0 analytic.tiktok.com
 0.0.0.0 analytic.underarmour.com
@@ -1559,6 +1561,7 @@
 0.0.0.0 analytics.airtv.net
 0.0.0.0 analytics.aiva.ai
 0.0.0.0 analytics.allrecipes.com
+0.0.0.0 analytics.alpay.io
 0.0.0.0 analytics.altered.ai
 0.0.0.0 analytics.amadeuscode.com
 0.0.0.0 analytics.amateurfetishist.com
@@ -2367,6 +2370,8 @@
 0.0.0.0 analytics67.techsmith.com
 0.0.0.0 analytics68.techsmith.com
 0.0.0.0 analyticsapi.aiva.ai
+0.0.0.0 analyticsapi.alpay.io
+0.0.0.0 analyticsdash.alpay.io
 0.0.0.0 analyticsdr.otsuka-us.com
 0.0.0.0 analyticshub.services.swiftkey.com
 0.0.0.0 analyticshub.swiftkey.com
