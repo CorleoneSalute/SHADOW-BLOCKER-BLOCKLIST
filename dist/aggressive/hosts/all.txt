@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11849
+# Total domains: 11851
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1524,6 +1524,7 @@
 0.0.0.0 analytics-bridge01.pokerist.com
 0.0.0.0 analytics-cdn.obefitness.com
 0.0.0.0 analytics-cfe.webex.com
+0.0.0.0 analytics-collect.striptube.site
 0.0.0.0 analytics-conomi.line.me
 0.0.0.0 analytics-dc.of.tv
 0.0.0.0 analytics-embedded.cloud.vewd.com
@@ -2212,6 +2213,7 @@
 0.0.0.0 analytics.stripchat.direct
 0.0.0.0 analytics.stripchat.ooo
 0.0.0.0 analytics.stripchats.global
+0.0.0.0 analytics.striptube.site
 0.0.0.0 analytics.stronglifts.com
 0.0.0.0 analytics.strp.chat
 0.0.0.0 analytics.styleseat.com

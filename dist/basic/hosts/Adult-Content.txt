@@ -1,6 +1,6 @@
 # ============================================================
 # ADULT CONTENT BLOCKLIST - BASIC
-# Total domains: 131
+# Total domains: 133
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -33,6 +33,7 @@
 0.0.0.0 adson.awempire.com
 0.0.0.0 advertising.watchporn.to
 0.0.0.0 analytic.watchporn.to
+0.0.0.0 analytics-collect.striptube.site
 0.0.0.0 analytics-sandbox.sxyprn.co
 0.0.0.0 analytics.adultload.ws
 0.0.0.0 analytics.boyfriend.show
@@ -47,6 +48,7 @@
 0.0.0.0 analytics.stripchat.direct
 0.0.0.0 analytics.stripchat.ooo
 0.0.0.0 analytics.stripchats.global
+0.0.0.0 analytics.striptube.site
 0.0.0.0 analytics.strp.chat
 0.0.0.0 analytics.sxyprn.coevent.sxyprn.co
 0.0.0.0 analytics.watchporn.to

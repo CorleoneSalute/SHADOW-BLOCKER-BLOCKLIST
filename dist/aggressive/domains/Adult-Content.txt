@@ -1,6 +1,6 @@
 # ============================================================
 # ADULT CONTENT BLOCKLIST - AGGRESSIVE
-# Total domains: 147
+# Total domains: 149
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -35,6 +35,7 @@ adsl.watchporn.to
 adson.awempire.com
 advertising.watchporn.to
 analytic.watchporn.to
+analytics-collect.striptube.site
 analytics-sandbox.sxyprn.co
 analytics.adultload.ws
 analytics.boyfriend.show
@@ -49,6 +50,7 @@ analytics.spankbanglive.com
 analytics.stripchat.direct
 analytics.stripchat.ooo
 analytics.stripchats.global
+analytics.striptube.site
 analytics.strp.chat
 analytics.sxyprn.coevent.sxyprn.co
 analytics.watchporn.to
