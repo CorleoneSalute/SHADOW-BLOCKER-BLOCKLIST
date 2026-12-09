@@ -42,3 +42,7 @@ analytics.rover.com
 
 # Bark
 tracking.bark.co
+
+# Dogfy Diet
+
+analytics.dogfydiet.com
