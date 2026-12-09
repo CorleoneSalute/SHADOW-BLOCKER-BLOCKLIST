@@ -1,7 +1,7 @@
 # BETTING BLOCKLIST
 
 # Total domains: 422
-# Total platforms: 121
+# Total platforms: 123
 # Last update: 2026/12/09
 # Note: trailing "!" marks a domain as aggressive-only
 
@@ -706,3 +706,9 @@ site-analytics.api.slotime108.com
 # Bilyoner
 
 analytics.bilyoner.com
+
+# Casino Friday
+
+ads.casinofriday.com
+analytics.casinofriday.com
+preview-analytics.casinofriday.com
