@@ -1,6 +1,6 @@
 # ============================================================
 # BETTING BLOCKLIST - AGGRESSIVE
-# Total domains: 350
+# Total domains: 358
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -8,6 +8,7 @@
 0.0.0.0 1fhc-event.fhcasino.com
 0.0.0.0 1fhc-event2.fhcasino.com
 0.0.0.0 1mgas-log.fhcasino.com
+0.0.0.0 abtesting-unleash.williamhill.com
 0.0.0.0 abtmetric.espn.go.com
 0.0.0.0 ad.betcity.ru
 0.0.0.0 ad.betou.bet.br
@@ -56,8 +57,13 @@
 0.0.0.0 analytics-pub.pokerist.com
 0.0.0.0 analytics-v2.thalesmarket.io
 0.0.0.0 analytics-worker.robin.markets
+0.0.0.0 analytics.777.com
 0.0.0.0 analytics.888.com
+0.0.0.0 analytics.888.dk
+0.0.0.0 analytics.888.es
+0.0.0.0 analytics.888.pt
 0.0.0.0 analytics.888casino.com
+0.0.0.0 analytics.888casino.it
 0.0.0.0 analytics.888poker.com
 0.0.0.0 analytics.888poker.de
 0.0.0.0 analytics.api.starzbet.com
@@ -86,6 +92,8 @@
 0.0.0.0 analytics.thalesmarket.io
 0.0.0.0 analytics.zynga.com
 0.0.0.0 analyticsmaxbet.maxbet.ro
+0.0.0.0 analyticspoker.888.pt
+0.0.0.0 analyticspt.888.pt
 0.0.0.0 api.analytics.gnosis.io
 0.0.0.0 api.analytics.robin.markets
 0.0.0.0 app.analytics.coinbase.com

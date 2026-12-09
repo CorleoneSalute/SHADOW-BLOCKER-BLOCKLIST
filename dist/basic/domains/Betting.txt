@@ -1,6 +1,6 @@
 # ============================================================
 # BETTING BLOCKLIST - BASIC
-# Total domains: 342
+# Total domains: 349
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -56,8 +56,13 @@ analytics-bridge01.pokerist.com
 analytics-pub.pokerist.com
 analytics-v2.thalesmarket.io
 analytics-worker.robin.markets
+analytics.777.com
 analytics.888.com
+analytics.888.dk
+analytics.888.es
+analytics.888.pt
 analytics.888casino.com
+analytics.888casino.it
 analytics.888poker.com
 analytics.888poker.de
 analytics.api.starzbet.com
@@ -86,6 +91,8 @@ analytics.scientificgames.com
 analytics.thalesmarket.io
 analytics.zynga.com
 analyticsmaxbet.maxbet.ro
+analyticspoker.888.pt
+analyticspt.888.pt
 api.analytics.gnosis.io
 api.analytics.robin.markets
 app.analytics.coinbase.com

@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11350
+# Total domains: 11357
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1532,8 +1532,13 @@
 ||analytics.1password.com^
 ||analytics.3dmark.com^
 ||analytics.4kdownload.com^
+||analytics.777.com^
 ||analytics.888.com^
+||analytics.888.dk^
+||analytics.888.es^
+||analytics.888.pt^
 ||analytics.888casino.com^
+||analytics.888casino.it^
 ||analytics.888poker.com^
 ||analytics.888poker.de^
 ||analytics.8x8.com^
@@ -2364,6 +2369,8 @@
 ||analyticshub.services.swiftkey.com^
 ||analyticshub.swiftkey.com^
 ||analyticsmaxbet.maxbet.ro^
+||analyticspoker.888.pt^
+||analyticspt.888.pt^
 ||analyze.watchporn.to^
 ||andata.ist.apple.com^
 ||andhrajyothy.com^
