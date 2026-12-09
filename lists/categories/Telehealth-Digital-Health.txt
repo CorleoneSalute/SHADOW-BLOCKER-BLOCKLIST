@@ -185,3 +185,8 @@ track.joinsprouthealth.com
 Wellness Osteo
 
 metrics.wellnessosteo.com.au
+
+# Bask Health
+
+analytics.bask.health
+otel.bask.health
