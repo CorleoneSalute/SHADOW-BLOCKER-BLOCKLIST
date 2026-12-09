@@ -682,6 +682,15 @@ sentry.api.jasino16.com
 site-analytics.api.jasino16.com
 analytics.api.jasino27.com
 site-analytics.api.jasino27.com
+analytics.api.jasino14.com
+sentry.api.jasino14.com
+site-analytics.api.jasino14.com
+analytics.api.jasino19.com
+sentry.api.jasino19.com
+site-analytics.api.jasino19.com
+analytics.api.jasino20.com
+sentry.api.jasino20.com
+site-analytics.api.jasino20.com
 
 # Starzbet
 
