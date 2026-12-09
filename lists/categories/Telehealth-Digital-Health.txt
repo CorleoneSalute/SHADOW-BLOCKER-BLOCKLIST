@@ -177,3 +177,7 @@ track.purehealthyhabits.com
 # Healthvana
 
 metrics.healthvana.com
+
+# Sprout Health
+
+track.joinsprouthealth.com
