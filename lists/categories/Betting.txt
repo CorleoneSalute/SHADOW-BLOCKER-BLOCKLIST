@@ -1,7 +1,7 @@
 # BETTING BLOCKLIST
 
 # Total domains: 358
-# Total platforms: 113
+# Total platforms: 121
 # Last update: 2026/12/09
 # Note: trailing "!" marks a domain as aggressive-only
 
@@ -615,3 +615,81 @@ tracking.888africa.com
 # suprabet.io
 
 ss.suprabet.io
+
+# SoloBet
+
+analytics.api.solobet.com
+site-analytics.api.solobet.com
+analytics.api.22solobet.com
+analytics.api.29solobet.com
+sentry.api.29solobet.com
+site-analytics.api.29solobet.com
+
+# Zlot
+
+analytics.api.236zlot.com
+sentry.api.236zlot.com
+site-analytics.api.236zlot.com
+analytics.api.336zlot.com
+sentry.api.336zlot.com
+site-analytics.api.336zlot.com
+analytics.api.337zlot.com
+sentry.api.337zlot.com
+site-analytics.api.337zlot.com
+
+# Baywin
+
+sentry.api.378baywin.com
+analytics.api.378baywin.com
+site-analytics.api.378baywin.com
+analytics.api.536baywin.com
+sentry.api.536baywin.com
+site-analytics.api.536baywin.com
+analytics.api.558baywin.com
+sentry.api.558baywin.com
+site-analytics.api.558baywin.com
+analytics.api.566baywin.com
+site-analytics.api.566baywin.com
+sentry.api.566baywin.com
+
+# Betorspin
+
+analytics.api.613betorspin.com
+sentry.api.613betorspin.com
+site-analytics.api.613betorspin.com
+analytics.api.616betorspin.com
+sentry.api.616betorspin.com
+site-analytics.api.616betorspin.com
+analytics.api.622betorspin.com
+sentry.api.622betorspin.com
+analytics.api.631betorspin.com
+sentry.api.631betorspin.com
+site-analytics.api.631betorspin.com
+analytics.api.632betorspin.com
+site-analytics.api.632betorspin.com
+sentry.api.632betorspin.com
+
+# Bycasino
+
+analytics.api.bycasino613.com
+sentry.api.bycasino613.com
+site-analytics.api.bycasino613.com
+
+# Jasino
+
+analytics.api.jasino16.com
+sentry.api.jasino16.com
+site-analytics.api.jasino16.com
+analytics.api.jasino27.com
+site-analytics.api.jasino27.com
+
+# Starzbet
+
+sentry.api.starzbet570.com
+site-analytics.api.starzbet570.com
+
+# Slot108
+
+analytics.api.slotime108.com
+sentry.api.slotime108.com
+site-analytics.api.slotime108.com
