@@ -603,6 +603,14 @@ ads.namava.tv
 
 ads.pockitdrama.app
 
+# Rightway LLC
+
+adserver.conspyre.tv
+adserver2.conspyre.tv
+adserver3.conspyre.tv
+adserver9.conspyre.tv
+adserverlong.conspyre.tv
+
 # ============================================================
 # SPORT STREAMING
 # ============================================================
