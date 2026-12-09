@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11295
+# Total domains: 11296
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -10012,6 +10012,7 @@ track.hellofresh.com
 track.heyrecipe.com
 track.hockey.cbssports.com
 track.infomaniak.com
+track.joinsprouthealth.com
 track.joturl.com
 track.kajabi.com
 track.kakao.com

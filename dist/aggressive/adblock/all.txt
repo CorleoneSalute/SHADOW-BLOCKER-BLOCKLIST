@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11798
+# Total domains: 11799
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -10463,6 +10463,7 @@
 ||track.heyrecipe.com^
 ||track.hockey.cbssports.com^
 ||track.infomaniak.com^
+||track.joinsprouthealth.com^
 ||track.joturl.com^
 ||track.kajabi.com^
 ||track.kakao.com^

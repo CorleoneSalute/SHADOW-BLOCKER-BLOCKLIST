@@ -1,6 +1,6 @@
 # ============================================================
 # TELEHEALTH DIGITAL HEALTH BLOCKLIST - BASIC
-# Total domains: 77
+# Total domains: 78
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -76,6 +76,7 @@
 ||tc-ai-metrics.transcarent.com^
 ||track.ecomms.mdlive.com^
 ||track.ecomms.mdlivetechnology.com^
+||track.joinsprouthealth.com^
 ||track.purehealthyhabits.com^
 ||track.solvhealth.com^
 ||tracking-livestage.solvhealth.com^
