@@ -109,3 +109,8 @@ matomo.daysy.me
 
 # Sympto
 analytics.sympto.org
+
+# GebelikTakibim
+
+analytics.gebeliktakibim.com
+reklam.gebeliktakibim.com
