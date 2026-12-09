@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11429
+# Total domains: 11430
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1600,6 +1600,7 @@ analytics.api.starzbet.com
 analytics.apple.com
 analytics.applovin.com
 analytics.appsflyer.com
+analytics.argontv.nl
 analytics.aristocrat.com
 analytics.art19.com
 analytics.astrill.com

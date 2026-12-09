@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11429
+# Total domains: 11430
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1600,6 +1600,7 @@
 0.0.0.0 analytics.apple.com
 0.0.0.0 analytics.applovin.com
 0.0.0.0 analytics.appsflyer.com
+0.0.0.0 analytics.argontv.nl
 0.0.0.0 analytics.aristocrat.com
 0.0.0.0 analytics.art19.com
 0.0.0.0 analytics.astrill.com
