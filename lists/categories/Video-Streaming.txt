@@ -615,6 +615,14 @@ adserverlong.conspyre.tv
 
 analytics.aiostreams.org
 
+# AnimeKill
+
+analytics.animekill.com
+
+# AnimeParadise
+
+analytics.animeparadise.moe
+
 # ============================================================
 # SPORT STREAMING
 # ============================================================
