@@ -1,6 +1,6 @@
 # ============================================================
 # VIDEO STREAMING BLOCKLIST - AGGRESSIVE
-# Total domains: 530
+# Total domains: 532
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -89,6 +89,8 @@
 ||analytics.abema.tv^
 ||analytics.aiostreams.org^
 ||analytics.airtv.net^
+||analytics.animekill.com^
+||analytics.animeparadise.moe^
 ||analytics.api.brightcove.com^
 ||analytics.bilibili.com^
 ||analytics.binge.com.au^

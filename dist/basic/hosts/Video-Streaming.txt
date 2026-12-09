@@ -1,6 +1,6 @@
 # ============================================================
 # VIDEO STREAMING BLOCKLIST - BASIC
-# Total domains: 482
+# Total domains: 484
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -83,6 +83,8 @@
 0.0.0.0 analytics.abema.tv
 0.0.0.0 analytics.aiostreams.org
 0.0.0.0 analytics.airtv.net
+0.0.0.0 analytics.animekill.com
+0.0.0.0 analytics.animeparadise.moe
 0.0.0.0 analytics.api.brightcove.com
 0.0.0.0 analytics.bilibili.com
 0.0.0.0 analytics.binge.com.au

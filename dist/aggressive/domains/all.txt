@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11868
+# Total domains: 11870
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1616,6 +1616,8 @@ analytics.alpay.io
 analytics.altered.ai
 analytics.amadeuscode.com
 analytics.amateurfetishist.com
+analytics.animekill.com
+analytics.animeparadise.moe
 analytics.any.do
 analytics.anydesk.com
 analytics.anylist.com
