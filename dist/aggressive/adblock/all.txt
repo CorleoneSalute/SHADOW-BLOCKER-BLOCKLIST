@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11797
+# Total domains: 11798
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -9466,6 +9466,7 @@
 ||ss-analytics.ee.co.uk^
 ||ss.phncdn.com^
 ||ss.pulszcasino.com^
+||ss.suprabet.io^
 ||ssai.brightcove.com^
 ||ssbsync-global.smartadserver.com^
 ||ssbsync.smartadserver.com^

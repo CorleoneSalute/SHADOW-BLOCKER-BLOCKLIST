@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11294
+# Total domains: 11295
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -9054,6 +9054,7 @@
 ||srvtrck.com^
 ||ss-analytics.ee.co.uk^
 ||ss.pulszcasino.com^
+||ss.suprabet.io^
 ||ssai.brightcove.com^
 ||ssbsync-global.smartadserver.com^
 ||ssbsync.smartadserver.com^

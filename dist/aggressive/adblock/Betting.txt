@@ -1,6 +1,6 @@
 # ============================================================
 # BETTING BLOCKLIST - AGGRESSIVE
-# Total domains: 326
+# Total domains: 327
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -244,6 +244,7 @@
 ||sptracking.bigfishcasino.com^
 ||sptracking.jackpotmagicslots.com^
 ||ss.pulszcasino.com^
+||ss.suprabet.io^
 ||ssp.betou.bet.br^
 ||sstat.spreadex.com^
 ||stake.com^
