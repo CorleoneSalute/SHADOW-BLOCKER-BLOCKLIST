@@ -147,3 +147,11 @@ pix-h.infinitepay.io
 
 log.paybyrd.com
 track.paybyrd.com
+
+# ALPAY
+
+an.alpay.io
+analytic.alpay.io
+analytics.alpay.io
+analyticsapi.alpay.io
+analyticsdash.alpay.io
