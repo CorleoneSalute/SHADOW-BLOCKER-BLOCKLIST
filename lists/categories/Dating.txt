@@ -355,3 +355,7 @@ api.analytics.meet5.net
 
 sgtm.alonadate.com
 qpidaffiliate.com
+
+# Fetish.com
+
+fmetrics.fetish.com
