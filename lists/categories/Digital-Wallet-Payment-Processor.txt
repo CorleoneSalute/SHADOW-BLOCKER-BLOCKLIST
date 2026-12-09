@@ -155,3 +155,11 @@ analytic.alpay.io
 analytics.alpay.io
 analyticsapi.alpay.io
 analyticsdash.alpay.io
+
+# Digipay
+
+analytics.mydigipay.com
+
+# Paysafecard
+
+analytics.partners.paysafecard.com
