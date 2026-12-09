@@ -1,11 +1,12 @@
 # ============================================================
 # E BOOK BLOCKLIST - AGGRESSIVE
-# Total domains: 28
+# Total domains: 29
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
 0.0.0.0 adbox.nextory.com
+0.0.0.0 ads.yupmanga.com
 0.0.0.0 analytics.bluefirereader.com
 0.0.0.0 analytics.nextory.com
 0.0.0.0 analytics.overdrive.com

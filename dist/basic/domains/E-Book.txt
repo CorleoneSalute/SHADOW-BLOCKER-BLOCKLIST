@@ -1,11 +1,12 @@
 # ============================================================
 # E BOOK BLOCKLIST - BASIC
-# Total domains: 27
+# Total domains: 28
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
 adbox.nextory.com
+ads.yupmanga.com
 analytics.bluefirereader.com
 analytics.nextory.com
 analytics.overdrive.com

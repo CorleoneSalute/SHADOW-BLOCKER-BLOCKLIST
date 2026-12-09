@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11843
+# Total domains: 11844
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -909,6 +909,7 @@
 ||ads.yieldmo.com^
 ||ads.yimg.com^
 ||ads.youtube.com^
+||ads.yupmanga.com^
 ||ads.zee5.com^
 ||ads.zombodroid.com^
 ||ads.zynga.com^

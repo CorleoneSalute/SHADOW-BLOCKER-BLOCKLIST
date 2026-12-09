@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11340
+# Total domains: 11341
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -873,6 +873,7 @@
 ||ads.yieldmo.com^
 ||ads.yimg.com^
 ||ads.youtube.com^
+||ads.yupmanga.com^
 ||ads.zee5.com^
 ||ads.zombodroid.com^
 ||ads.zynga.com^
