@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11296
+# Total domains: 11297
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -6801,6 +6801,7 @@ metrics.voot.com
 metrics.vudu.com
 metrics.watchnebula.com
 metrics.wavve.com
+metrics.wellnessosteo.com.au
 metrics.yandex.net
 metrics.youbora.com
 metrics.zappingtv.com

@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11799
+# Total domains: 11800
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -7086,6 +7086,7 @@
 ||metrics.vudu.com^
 ||metrics.watchnebula.com^
 ||metrics.wavve.com^
+||metrics.wellnessosteo.com.au^
 ||metrics.yandex.net^
 ||metrics.youbora.com^
 ||metrics.zappingtv.com^

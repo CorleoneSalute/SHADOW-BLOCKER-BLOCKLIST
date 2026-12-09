@@ -1,6 +1,6 @@
 # ============================================================
 # TELEHEALTH DIGITAL HEALTH BLOCKLIST - AGGRESSIVE
-# Total domains: 80
+# Total domains: 81
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -57,6 +57,7 @@
 0.0.0.0 metrics.cvshealth.com
 0.0.0.0 metrics.healthvana.com
 0.0.0.0 metrics.plushcare.com
+0.0.0.0 metrics.wellnessosteo.com.au
 0.0.0.0 origin-metrics-east.cvshealth.com
 0.0.0.0 origin-metrics-west.cvshealth.com
 0.0.0.0 origin-pt-metrics-east.cvshealth.com
