@@ -611,6 +611,10 @@ adserver3.conspyre.tv
 adserver9.conspyre.tv
 adserverlong.conspyre.tv
 
+# AIOStreams
+
+analytics.aiostreams.org
+
 # ============================================================
 # SPORT STREAMING
 # ============================================================
