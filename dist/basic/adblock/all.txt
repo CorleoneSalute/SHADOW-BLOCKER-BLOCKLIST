@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11337
+# Total domains: 11340
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -776,6 +776,7 @@
 ||ads.mrgreen.com^
 ||ads.mxplayer.in^
 ||ads.myfitnesspal.com^
+||ads.namava.tv^
 ||ads.naver.com^
 ||ads.nrg30.com^
 ||ads.oddschecker.com^
@@ -791,6 +792,7 @@
 ||ads.phonepe.com^
 ||ads.pinterest.com^
 ||ads.planetwin365affiliate.com^
+||ads.pockitdrama.app^
 ||ads.pokerist.com^
 ||ads.realnetworks.com^
 ||ads.rebrandly.com^
@@ -2977,6 +2979,7 @@
 ||beacon.deutschlandgpt.de^
 ||beacon.dropbox.com^
 ||beacon.fantasysports.yahoo.com^
+||beacon.namava.tv^
 ||beacon.netflix.com^
 ||beacon.ntv.io^
 ||beacon.orange.com^

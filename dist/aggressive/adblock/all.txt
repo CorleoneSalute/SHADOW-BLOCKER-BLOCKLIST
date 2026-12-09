@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11840
+# Total domains: 11843
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -808,6 +808,7 @@
 ||ads.mrgreen.com^
 ||ads.mxplayer.in^
 ||ads.myfitnesspal.com^
+||ads.namava.tv^
 ||ads.naver.com^
 ||ads.nrg30.com^
 ||ads.oddschecker.com^
@@ -825,6 +826,7 @@
 ||ads.pinterest.com^
 ||ads.planetwin365affiliate.com^
 ||ads.pluto.tv^
+||ads.pockitdrama.app^
 ||ads.podbean.com^
 ||ads.pokerist.com^
 ||ads.realnetworks.com^
@@ -3053,6 +3055,7 @@
 ||beacon.deutschlandgpt.de^
 ||beacon.dropbox.com^
 ||beacon.fantasysports.yahoo.com^
+||beacon.namava.tv^
 ||beacon.netflix.com^
 ||beacon.ntv.io^
 ||beacon.orange.com^

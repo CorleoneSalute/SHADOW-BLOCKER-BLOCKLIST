@@ -1,6 +1,6 @@
 # ============================================================
 # VIDEO STREAMING BLOCKLIST - BASIC
-# Total domains: 473
+# Total domains: 476
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -50,8 +50,10 @@
 ||ads.huan.tv^
 ||ads.hulu.com^
 ||ads.jwplayer.com^
+||ads.namava.tv^
 ||ads.paramountplus.com^
 ||ads.peacocktv.com^
+||ads.pockitdrama.app^
 ||ads.tnt.tv^
 ||ads.trutv.com^
 ||ads.tv2a.dk^
@@ -156,6 +158,7 @@
 ||api.youbora.com^
 ||apperr.log.mgtv.com^
 ||audience.api.brightcove.com^
+||beacon.namava.tv^
 ||beacon.netflix.com^
 ||beacon.pluto.tv^
 ||beacons.hulu.com^

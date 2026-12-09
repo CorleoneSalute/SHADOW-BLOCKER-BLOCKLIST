@@ -1,6 +1,6 @@
 # ============================================================
 # VIDEO STREAMING BLOCKLIST - AGGRESSIVE
-# Total domains: 521
+# Total domains: 524
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -55,9 +55,11 @@ ads.hulu.com
 ads.iqiyi.com
 ads.jwplayer.com
 ads.mxplayer.in
+ads.namava.tv
 ads.paramountplus.com
 ads.peacocktv.com
 ads.pluto.tv
+ads.pockitdrama.app
 ads.tnt.tv
 ads.trutv.com
 ads.tv2a.dk
@@ -162,6 +164,7 @@ api.conviva.com
 api.youbora.com
 apperr.log.mgtv.com
 audience.api.brightcove.com
+beacon.namava.tv
 beacon.netflix.com
 beacon.pluto.tv
 beacons.hulu.com
