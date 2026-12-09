@@ -190,3 +190,8 @@ metrics.wellnessosteo.com.au
 
 analytics.bask.health
 otel.bask.health
+
+# Healthify
+
+analytics.healthifyme.com
+diagnostic.healthifyme.com !
