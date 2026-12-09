@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11937
+# Total domains: 11938
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1795,6 +1795,7 @@ analytics.disneynow.com
 analytics.disneyplus.com
 analytics.distilnetworks.com
 analytics.doctorbox.de
+analytics.dogfydiet.com
 analytics.dowjones.com
 analytics.drift.com
 analytics.drift.trade

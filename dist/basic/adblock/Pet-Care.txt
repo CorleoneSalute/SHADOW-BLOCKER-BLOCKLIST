@@ -1,6 +1,6 @@
 # ============================================================
 # PET CARE BLOCKLIST - BASIC
-# Total domains: 19
+# Total domains: 20
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -8,6 +8,7 @@
 ||ads.chewy.com^
 ||advertiser.petcube.com^
 ||analytics.chewy.com^
+||analytics.dogfydiet.com^
 ||analytics.fitbark.com^
 ||analytics.furbo.com^
 ||analytics.petco.com^

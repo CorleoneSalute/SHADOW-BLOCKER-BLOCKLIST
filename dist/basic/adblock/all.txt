@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11433
+# Total domains: 11434
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1744,6 +1744,7 @@
 ||analytics.disneyplus.com^
 ||analytics.distilnetworks.com^
 ||analytics.doctorbox.de^
+||analytics.dogfydiet.com^
 ||analytics.dowjones.com^
 ||analytics.drift.com^
 ||analytics.drift.trade^
