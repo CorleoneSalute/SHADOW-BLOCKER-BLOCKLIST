@@ -270,3 +270,8 @@ fp.adbkm.com
 # HentaiTV
 
 tracking.hentaitv.us
+
+# Striptube
+
+analytics.striptube.site
+analytics-collect.striptube.site
