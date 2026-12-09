@@ -275,3 +275,7 @@ tracking.hentaitv.us
 
 analytics.striptube.site
 analytics-collect.striptube.site
+
+# AmateurFetishist.com
+
+analytics.amateurfetishist.com
