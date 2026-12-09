@@ -350,3 +350,8 @@ perfectmatch.com
 
 analytics.meet5.net
 api.analytics.meet5.net
+
+# QPID Network
+
+sgtm.alonadate.com
+qpidaffiliate.com
