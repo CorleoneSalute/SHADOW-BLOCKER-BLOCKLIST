@@ -1,6 +1,6 @@
 # ============================================================
 # AD NETWORK BLOCKLIST - AGGRESSIVE
-# Total domains: 2629
+# Total domains: 2630
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1382,6 +1382,7 @@
 0.0.0.0 ifda.net
 0.0.0.0 igoal-ads.com.br
 0.0.0.0 igoal.com.br
+0.0.0.0 ihealthspot.com
 0.0.0.0 il-api-news-integration.taboola.com
 0.0.0.0 il-thumbs-gw.taboola.com
 0.0.0.0 il-vid-gw.taboola.com

@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11946
+# Total domains: 11947
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -5756,6 +5756,7 @@
 0.0.0.0 iflow-vn.browser.heytapmobile.com
 0.0.0.0 igoal-ads.com.br
 0.0.0.0 igoal.com.br
+0.0.0.0 ihealthspot.com
 0.0.0.0 il-api-news-integration.taboola.com
 0.0.0.0 il-thumbs-gw.taboola.com
 0.0.0.0 il-vid-gw.taboola.com
