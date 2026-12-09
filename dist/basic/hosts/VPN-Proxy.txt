@@ -1,10 +1,12 @@
 # ============================================================
 # VPN PROXY BLOCKLIST - BASIC
-# Total domains: 69
+# Total domains: 71
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
+0.0.0.0 1clickvpn.com
+0.0.0.0 1clickvpn.net
 0.0.0.0 ad.volna-vpn.sbs
 0.0.0.0 adclarity.com
 0.0.0.0 adjustevents.purevpn.com

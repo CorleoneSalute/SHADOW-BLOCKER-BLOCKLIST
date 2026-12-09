@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11348
+# Total domains: 11350
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -18,6 +18,8 @@
 0.0.0.0 17admob.com
 0.0.0.0 192a9047-bf6e-0f35-22ef-116bf5b5b669-rum.cdnvideo.ru
 0.0.0.0 1ckpad.adrevenue.appsflyersdk.com
+0.0.0.0 1clickvpn.com
+0.0.0.0 1clickvpn.net
 0.0.0.0 1fhc-event.fhcasino.com
 0.0.0.0 1fhc-event2.fhcasino.com
 0.0.0.0 1mgas-log.fhcasino.com
