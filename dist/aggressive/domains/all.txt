@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11823
+# Total domains: 11824
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -5120,6 +5120,7 @@ fluct.jp
 fluid-player-analytics.sky.it
 flurry.com
 flyserve.co
+fmetrics.fetish.com
 fmtrack1.fractal.id
 fn.us.metricscdn2.eu.veri-das.com
 footprints.intel.com

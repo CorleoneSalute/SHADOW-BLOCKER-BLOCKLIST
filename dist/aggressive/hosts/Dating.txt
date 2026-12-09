@@ -1,6 +1,6 @@
 # ============================================================
 # DATING BLOCKLIST - AGGRESSIVE
-# Total domains: 292
+# Total domains: 293
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -70,6 +70,7 @@
 0.0.0.0 flirthub.net
 0.0.0.0 flirtycougars.com
 0.0.0.0 flirtymature.com
+0.0.0.0 fmetrics.fetish.com
 0.0.0.0 foreigngirlfriend.com
 0.0.0.0 fp.adultfriendfinder.com
 0.0.0.0 fp.passion.com

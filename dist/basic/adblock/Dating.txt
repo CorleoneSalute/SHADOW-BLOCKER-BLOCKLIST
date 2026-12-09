@@ -1,6 +1,6 @@
 # ============================================================
 # DATING BLOCKLIST - BASIC
-# Total domains: 291
+# Total domains: 292
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -69,6 +69,7 @@
 ||flirthub.net^
 ||flirtycougars.com^
 ||flirtymature.com^
+||fmetrics.fetish.com^
 ||foreigngirlfriend.com^
 ||fp.adultfriendfinder.com^
 ||fp.passion.com^
