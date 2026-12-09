@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11948
+# Total domains: 11950
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -2043,6 +2043,7 @@
 0.0.0.0 analytics.mxplayer.in
 0.0.0.0 analytics.my.jdownloader.org
 0.0.0.0 analytics.mycamtv.com
+0.0.0.0 analytics.mydigipay.com
 0.0.0.0 analytics.myfitnesspal.com
 0.0.0.0 analytics.myflotracker.com
 0.0.0.0 analytics.native-instruments.com
@@ -2099,6 +2100,7 @@
 0.0.0.0 analytics.paramountplus.com
 0.0.0.0 analytics.parrot.sh
 0.0.0.0 analytics.parsely.com
+0.0.0.0 analytics.partners.paysafecard.com
 0.0.0.0 analytics.partycasino.com
 0.0.0.0 analytics.pawprint.eco
 0.0.0.0 analytics.payoneer.com

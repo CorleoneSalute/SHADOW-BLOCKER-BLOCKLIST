@@ -1,6 +1,6 @@
 # ============================================================
 # DIGITAL WALLET PAYMENT PROCESSOR BLOCKLIST - AGGRESSIVE
-# Total domains: 85
+# Total domains: 87
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -16,6 +16,8 @@ an.alpay.io
 analytic.alpay.io
 analytics.alpay.io
 analytics.mpay.samsung.com
+analytics.mydigipay.com
+analytics.partners.paysafecard.com
 analytics.payoneer.com
 analytics.paytm.com
 analytics.revolut.com

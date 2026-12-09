@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11443
+# Total domains: 11445
 # Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1992,6 +1992,7 @@ analytics.mux.com
 analytics.mxplayer.in
 analytics.my.jdownloader.org
 analytics.mycamtv.com
+analytics.mydigipay.com
 analytics.myfitnesspal.com
 analytics.myflotracker.com
 analytics.native-instruments.com
@@ -2048,6 +2049,7 @@ analytics.paprikaapp.com
 analytics.paramountplus.com
 analytics.parrot.sh
 analytics.parsely.com
+analytics.partners.paysafecard.com
 analytics.partycasino.com
 analytics.pawprint.eco
 analytics.payoneer.com
