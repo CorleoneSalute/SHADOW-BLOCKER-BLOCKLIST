@@ -92,3 +92,7 @@ track.fileq.net
 # RedeHost Internet Ltda.
 
 tracking.redehost.com.br
+
+# Vidzflow
+
+analytics2.vidzflow.com
