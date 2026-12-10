@@ -291,3 +291,7 @@ analytics.pornify.cc
 # Pornrip
 
 analytics.pornrip.cc
+
+# Trash.porn
+
+analytics.trash.porn
