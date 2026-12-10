@@ -8445,6 +8445,7 @@ bonuscomplex.com
 bonuscounter.de
 book.londonsoundacademy.com
 bookbeef.com
+bookbless.com
 booking.getwaitnot.com
 bookroadtest.com
 boomboomcloud.com
@@ -11054,6 +11055,7 @@ customize.titanfactorydirect.com
 customizejackets.com
 cutecalculator.com
 cutechin.com
+cutopals.com
 cutsmarter.net
 cux.io
 cv-match.sharebase.jp
@@ -12097,6 +12099,7 @@ dd.seloger-bureaux-commerces.com
 dd.seloger.com
 dd.selogerneuf.com
 dd.viator.com
+dd.vinted.lt
 dd6zx4ibq538k.cloudfront.net
 ddioce.wolverine.com
 ddl.alma.iltalehti.fi
@@ -15000,6 +15003,7 @@ fastenermkt.averydennison.com
 fastenfather.com
 fasterfineart.com
 fasterjson.com
+fastertrain.com
 fastfinch.co
 fastgull.io
 fastly-analytics.com
@@ -20257,6 +20261,7 @@ k.voyageursdumonde.ch
 k.voyageursdumonde.fr
 k50.rtl2.de
 k5app.byjus.com
+k7v3q2.vinted.com
 kaacsi.belvilla.nl
 kabokc.webuy.com
 kaden.netoff.co.jp
@@ -20783,6 +20788,7 @@ leadintel.io
 leadintelligence.co.uk
 leadium.com
 leadlab.click
+leadlatte.com
 leadmanagement.leads360.com
 leadmanagement.velocify.com
 leadmanagerfx.com
@@ -20958,6 +20964,7 @@ limecodesign.com
 limepeal.com
 limitowl.com
 limone.iltrovatore.it
+limotrolley.com
 lincoln-financial.lfd.com
 lincolnfinancialgroup.lfg.com
 line-scdn.net
@@ -22085,6 +22092,7 @@ logrocket.com
 logrocket.io
 logs-api.shoprunner.com
 logs-ingester.prod.zuddl.com
+logs-ingress.svc.vinted.com
 logs-partners.coupang.com
 logs.51cto.com
 logs.adplay.ru
@@ -24785,6 +24793,7 @@ metrics-broker.prod.p.tf1.fr
 metrics-dra.dt.hicloud.com
 metrics-go.experian.com
 metrics-ieeexplore.ieee.org
+metrics-ingress-web.svc.vinted.com
 metrics-logger.spot.im
 metrics-now.experian.com
 metrics-target.siriusxm.com
@@ -26058,6 +26067,7 @@ metrics.viasat.com
 metrics.viceroyhotelsandresorts.com
 metrics.viega.de
 metrics.vikingline.ee
+metrics.vinted.lt
 metrics.virginatlantic.com
 metrics.virginaustralia.com
 metrics.virginmedia.com
@@ -27291,6 +27301,7 @@ notiks.io
 notiksio.com
 notix.io
 notmining.org
+notoneline.com
 notrealcat.com
 noundictionary.com
 noushe.zevvle.com
@@ -28215,6 +28226,7 @@ ourblogthing.com
 ournet-analytics.com
 oursprivacy.com
 ourstats.de
+oursustainable.com
 out.information.maileva.com
 out.velpa.pl
 outal.origo.hu
