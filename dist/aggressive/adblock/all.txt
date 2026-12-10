@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11958
+# Total domains: 11959
 # Generated: 2026-12-10 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -2338,6 +2338,7 @@
 ||analytics.us-east-1.restream.io^
 ||analytics.us.tiktok.com^
 ||analytics.usercentrics.com^
+||analytics.uvpn.me^
 ||analytics.vagaro.com^
 ||analytics.vanceai.com^
 ||analytics.verbling.com^

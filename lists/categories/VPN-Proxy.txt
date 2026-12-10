@@ -1,6 +1,6 @@
 # VPN & Proxy Blocklist
 
-# Total domains: 72
+# Total domains: 73
 # Last update: 2026/12/10
 # Note: trailing "!" marks a domain as aggressive-only
 

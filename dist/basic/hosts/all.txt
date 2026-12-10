@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11453
+# Total domains: 11454
 # Generated: 2026-12-10 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -2286,6 +2286,7 @@
 0.0.0.0 analytics.us-east-1.restream.io
 0.0.0.0 analytics.us.tiktok.com
 0.0.0.0 analytics.usercentrics.com
+0.0.0.0 analytics.uvpn.me
 0.0.0.0 analytics.vagaro.com
 0.0.0.0 analytics.vanceai.com
 0.0.0.0 analytics.verbling.com

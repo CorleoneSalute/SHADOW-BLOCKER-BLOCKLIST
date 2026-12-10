@@ -1,6 +1,6 @@
 # ============================================================
 # VPN PROXY BLOCKLIST - BASIC
-# Total domains: 72
+# Total domains: 73
 # Generated: 2026-12-10 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -23,6 +23,7 @@ analytics.purevpn.com
 analytics.surfshark.com
 analytics.torguard.net
 analytics.tunnelbear.com
+analytics.uvpn.me
 analytics.voltboostproxy.com
 analytics.vyprvpn.com
 analytics.windscribe.com
