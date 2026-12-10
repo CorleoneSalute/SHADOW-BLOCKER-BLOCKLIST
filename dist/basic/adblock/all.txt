@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11457
+# Total domains: 11458
 # Generated: 2026-12-10 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -2381,6 +2381,7 @@
 ||analytics16-normal-useastred.tiktokw.eu^
 ||analytics16-normal.tiktok.com^
 ||analytics19.techsmith.com^
+||analytics2.vidzflow.com^
 ||analytics21.techsmith.com^
 ||analytics23.techsmith.com^
 ||analytics25.techsmith.com^

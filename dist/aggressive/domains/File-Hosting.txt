@@ -1,6 +1,6 @@
 # ============================================================
 # FILE HOSTING BLOCKLIST - AGGRESSIVE
-# Total domains: 62
+# Total domains: 63
 # Generated: 2026-12-10 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -20,6 +20,7 @@ analytics.filefactory.com
 analytics.joxi.ru
 analytics.oogly.io
 analytics.webhotpix.com
+analytics2.vidzflow.com
 b48eb48b-30c7-af11-54c3-2a13c2f184e5-rum.cdnvideo.ru
 c9c0eaba-1cf5-3ce7-da8b-3d4650a56ba8-rum.cdnvideo.ru
 cf351cfe-e3d8-9e09-fcdb-3fe7ebed8a20-rum.cdnvideo.ru

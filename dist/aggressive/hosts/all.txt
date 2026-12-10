@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11963
+# Total domains: 11964
 # Generated: 2026-12-10 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -2433,6 +2433,7 @@
 0.0.0.0 analytics16-normal-useastred.tiktokw.eu
 0.0.0.0 analytics16-normal.tiktok.com
 0.0.0.0 analytics19.techsmith.com
+0.0.0.0 analytics2.vidzflow.com
 0.0.0.0 analytics21.techsmith.com
 0.0.0.0 analytics23.techsmith.com
 0.0.0.0 analytics25.techsmith.com
