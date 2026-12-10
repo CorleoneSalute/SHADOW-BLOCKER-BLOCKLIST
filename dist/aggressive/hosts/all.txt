@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11972
+# Total domains: 12049
 # Generated: 2026-12-10 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -31,6 +31,7 @@
 0.0.0.0 22bao.com
 0.0.0.0 247realmedia.com
 0.0.0.0 2ad.ir
+0.0.0.0 2fa-analytics.medianova.com
 0.0.0.0 2o7.net
 0.0.0.0 2s.ms
 0.0.0.0 33across.com
@@ -466,6 +467,7 @@
 0.0.0.0 adhoc.textra.me
 0.0.0.0 adiant.com
 0.0.0.0 adikteev.com
+0.0.0.0 adilisik-analytics.medianova.com
 0.0.0.0 adimages.gns.go.com
 0.0.0.0 adimages.go.com
 0.0.0.0 adimg.afreecatv.com
@@ -1443,6 +1445,7 @@
 0.0.0.0 alphaadsgroup.com
 0.0.0.0 alphonso.tv
 0.0.0.0 alt.com
+0.0.0.0 altinbas-analytics.medianova.com
 0.0.0.0 alturl.com
 0.0.0.0 alx.apac.rtb.linkedin.com
 0.0.0.0 alx.applovin.com
@@ -1486,6 +1489,8 @@
 0.0.0.0 an.yandex.com
 0.0.0.0 an.yandex.ru
 0.0.0.0 an1435adserv.online
+0.0.0.0 anadolu-ajansi-analytics.medianova.com
+0.0.0.0 anadoluajansi-analytics.medianova.com
 0.0.0.0 analyitcs.pinterest.com
 0.0.0.0 analysis-output.telemetry.mozilla.org
 0.0.0.0 analysis-rog-content-platform.asus.com
@@ -1558,6 +1563,8 @@
 0.0.0.0 analytics-lingo4g.dimensions.ai
 0.0.0.0 analytics-login.avg.com
 0.0.0.0 analytics-login.norton.com
+0.0.0.0 analytics-multicdn-demo-analytics.medianova.com
+0.0.0.0 analytics-new.medianova.com
 0.0.0.0 analytics-nk.itunes.apple.com
 0.0.0.0 analytics-old.openaire.eu
 0.0.0.0 analytics-origin.cod.ed.gov
@@ -2016,6 +2023,7 @@
 0.0.0.0 analytics.mcp.bitmovin.com
 0.0.0.0 analytics.mealime.com
 0.0.0.0 analytics.means.tv
+0.0.0.0 analytics.medianova.com
 0.0.0.0 analytics.medic.chat
 0.0.0.0 analytics.meet5.net
 0.0.0.0 analytics.megawinslots.com
@@ -2899,6 +2907,7 @@
 0.0.0.0 aqua-adserver.com
 0.0.0.0 aquaplatform.com
 0.0.0.0 aquaplatform.net
+0.0.0.0 arabamcom-analytics.medianova.com
 0.0.0.0 arabyads.com
 0.0.0.0 arc-metrics.corp.codeium.com
 0.0.0.0 arcade-analytics.apple.com
@@ -2909,6 +2918,7 @@
 0.0.0.0 artilleryads.com
 0.0.0.0 as.telemetry.h5.wildrift.leagueoflegends.com
 0.0.0.0 asapp.navdmp.com
+0.0.0.0 asdasfamanas-analytics.medianova.com
 0.0.0.0 asia-abeacdataonrt-stsdk.vivoglobal.com
 0.0.0.0 asia-abeacdataort-stsdk.vivoglobal.com
 0.0.0.0 asia-ad-mkt-vivofs.vivoglobal.com
@@ -3018,6 +3028,7 @@
 0.0.0.0 auth.callstats.io
 0.0.0.0 auth.connectad.io
 0.0.0.0 auth.ff.avast.sec.miui.com
+0.0.0.0 automation-analytics.medianova.com
 0.0.0.0 avads.ai
 0.0.0.0 avads.net
 0.0.0.0 avantmetrics.com
@@ -3080,6 +3091,7 @@
 0.0.0.0 b.us5.us.criteo.com
 0.0.0.0 b1-ads.realmemobile.com
 0.0.0.0 b2banalytics.samsungknox.com
+0.0.0.0 b2metric-analytics.medianova.com
 0.0.0.0 b48eb48b-30c7-af11-54c3-2a13c2f184e5-rum.cdnvideo.ru
 0.0.0.0 babblecase.com
 0.0.0.0 backend-analytics.restream.io
@@ -3213,8 +3225,11 @@
 0.0.0.0 bj1052.online
 0.0.0.0 bjdata-ads.realmemobile.com
 0.0.0.0 bjdata.ads.oppomobile.com
+0.0.0.0 bkm-analytics.medianova.com
 0.0.0.0 bkrtx.com
+0.0.0.0 bkt-analytics.medianova.com
 0.0.0.0 bl-server.alphonso.tv
+0.0.0.0 bl4430-dnswait-analytics.medianova.com
 0.0.0.0 blaleela.com
 0.0.0.0 bldr.mkt.samsung.com
 0.0.0.0 blobs.omnitagjs.com
@@ -3245,6 +3260,7 @@
 0.0.0.0 bot.outbrain.com
 0.0.0.0 botemoda.com
 0.0.0.0 bounce.zetaglobal.com
+0.0.0.0 boyner-analytics.medianova.com
 0.0.0.0 bpgslb.com
 0.0.0.0 bpu.samsungelectronics.com
 0.0.0.0 br-info-lgsmartad-com.aws-prd.net
@@ -3395,6 +3411,7 @@
 0.0.0.0 cams.com
 0.0.0.0 caneddir.com
 0.0.0.0 cantilpe.com
+0.0.0.0 canyayinlari-analytics.medianova.com
 0.0.0.0 capi.hybrid.ai
 0.0.0.0 captainad.com
 0.0.0.0 captify.co
@@ -3630,10 +3647,12 @@
 0.0.0.0 certification-searchads.apple.com
 0.0.0.0 cesinthi.com
 0.0.0.0 cetrk.com
+0.0.0.0 cf-stats-check-analytics.medianova.com
 0.0.0.0 cf.iadsdk.apple.com
 0.0.0.0 cf.logs.prd.media.max.com
 0.0.0.0 cf351cfe-e3d8-9e09-fcdb-3fe7ebed8a20-rum.cdnvideo.ru
 0.0.0.0 cfjump.com
+0.0.0.0 cftest34-analytics.medianova.com
 0.0.0.0 ch-info-lgsmartad-com.aws-prd.net
 0.0.0.0 ch-rdx2-lgtvsdp-com.aws-prd.net
 0.0.0.0 chameleon.ad
@@ -3647,6 +3666,7 @@
 0.0.0.0 chartbeat.com
 0.0.0.0 chartbeat.net
 0.0.0.0 chartboost.com
+0.0.0.0 charter-analytics.medianova.com
 0.0.0.0 chat-metrics.ord.myfreecams.com
 0.0.0.0 chat.analytics.eu.restream.io
 0.0.0.0 chat.analytics.restream.io
@@ -4251,6 +4271,7 @@
 0.0.0.0 d9.flashtalking.com
 0.0.0.0 dailyrewards.com
 0.0.0.0 daisy.ubuntu.com
+0.0.0.0 dani-analytics.medianova.com
 0.0.0.0 dao.ad
 0.0.0.0 daopush-api.info
 0.0.0.0 daopush.com
@@ -4551,6 +4572,7 @@
 0.0.0.0 dpu.samsungelectronics.com
 0.0.0.0 dqa-auth.di.atlas.samsung.com
 0.0.0.0 dqa.samsung.com
+0.0.0.0 dqwdqwdwqdqwq-analytics.medianova.com
 0.0.0.0 dragate-br.dc.oppomobile.com
 0.0.0.0 dragate-cn.dc.heytapmobi.com
 0.0.0.0 dragate-in-dc.heytapmobile.com
@@ -4632,6 +4654,7 @@
 0.0.0.0 dummy.applog.bolt.eu
 0.0.0.0 duplicatefilesfixer.com
 0.0.0.0 duplicatephotofixer.com
+0.0.0.0 dv-01-analytics.medianova.com
 0.0.0.0 dvaitas.lt
 0.0.0.0 dwin1.com
 0.0.0.0 dwin2.com
@@ -4668,6 +4691,8 @@
 0.0.0.0 easyads28.mobi
 0.0.0.0 easyclean.fun
 0.0.0.0 eb2.3lift.com
+0.0.0.0 eba-analytics.medianova.com
+0.0.0.0 ebebek-analytics.medianova.com
 0.0.0.0 ebonyflirt.com
 0.0.0.0 ec-app.log.mgtv.com
 0.0.0.0 ec.log.mgtv.com
@@ -4712,6 +4737,7 @@
 0.0.0.0 emi-cube.ad.xiaomi.com
 0.0.0.0 emjcd.com
 0.0.0.0 emmtree.com
+0.0.0.0 emre-analytics.medianova.com
 0.0.0.0 emslogs.asus.com
 0.0.0.0 emxdgt.com
 0.0.0.0 emxdigital.com
@@ -4737,6 +4763,18 @@
 0.0.0.0 eqikeji.com
 0.0.0.0 equativ.com
 0.0.0.0 er2d2.criteo.com
+0.0.0.0 ermandlocal1-analytics.medianova.com
+0.0.0.0 ermandotesto-analytics.medianova.com
+0.0.0.0 ermandtest-analytics.medianova.com
+0.0.0.0 ermandtest-cf-analytics.medianova.com
+0.0.0.0 ermandtest-cf9092-analytics.medianova.com
+0.0.0.0 ermandtest-cf9095-analytics.medianova.com
+0.0.0.0 ermandtest-cfowner-analytics.medianova.com
+0.0.0.0 ermandtest-cfpanel-analytics.medianova.com
+0.0.0.0 ermandtest-cfprod2-analytics.medianova.com
+0.0.0.0 ermandtest-cfprod3-analytics.medianova.com
+0.0.0.0 ermandtest-cfprod5-analytics.medianova.com
+0.0.0.0 ermandtest-gr5-analytics.medianova.com
 0.0.0.0 erohub.com
 0.0.0.0 err-up.vivoglobal.com
 0.0.0.0 err.up.vivoglobal.com
@@ -5011,6 +5049,7 @@
 0.0.0.0 experiments.disneyplus.com
 0.0.0.0 experiments.hulu.com
 0.0.0.0 experiments.netflix.com
+0.0.0.0 exponential-analytics.medianova.com
 0.0.0.0 exponential.com
 0.0.0.0 extension-telemetry.internetdownloadmanager.com
 0.0.0.0 external-ads-platform-gw.plet.yandex.net
@@ -5145,6 +5184,7 @@
 0.0.0.0 fi-info-lgsmartad-com.aws-prd.net
 0.0.0.0 fi-rdx2-lgtvsdp-com.aws-prd.net
 0.0.0.0 fiaharam.net
+0.0.0.0 fibabank-web-analytics.medianova.com
 0.0.0.0 fid-br.ggpoker.com
 0.0.0.0 fid-pl.ggpoker.com
 0.0.0.0 fid-ua.ggpoker.com
@@ -5384,6 +5424,7 @@
 0.0.0.0 getadplify.in
 0.0.0.0 getads.ru
 0.0.0.0 getingeprod.planning-analytics.ibmcloud.com
+0.0.0.0 getir-finans-analytics.medianova.com
 0.0.0.0 getiton.com
 0.0.0.0 getlvm.com
 0.0.0.0 getmiles.com
@@ -5711,6 +5752,7 @@
 0.0.0.0 iadsdk.apple.com.edgekey.net
 0.0.0.0 iadworkbench-shield.apple.com
 0.0.0.0 iadworkbench.apple.com
+0.0.0.0 iammerino-analytics.medianova.com
 0.0.0.0 iap.adikteev.com
 0.0.0.0 iap.remerge.io
 0.0.0.0 iasds01.com
@@ -5776,6 +5818,7 @@
 0.0.0.0 igoal-ads.com.br
 0.0.0.0 igoal.com.br
 0.0.0.0 ihealthspot.com
+0.0.0.0 ikea-analytics.medianova.com
 0.0.0.0 il-api-news-integration.taboola.com
 0.0.0.0 il-thumbs-gw.taboola.com
 0.0.0.0 il-vid-gw.taboola.com
@@ -5908,6 +5951,7 @@
 0.0.0.0 ingest-lr.com
 0.0.0.0 ingest.fullstory.com
 0.0.0.0 ingest.logrocket.io
+0.0.0.0 ingest.logz.medianova.com
 0.0.0.0 ingest.openreplay.com
 0.0.0.0 ingest.sessionstack.com
 0.0.0.0 ingest.telemetry.plus.yango.com
@@ -5970,6 +6014,7 @@
 0.0.0.0 intranet.c3.bigdata-l7-trackservice.eup4xvxeqr.elb.xiaomi.com
 0.0.0.0 inv-nets-us.admixer.net
 0.0.0.0 inventory-dsp.hivestack.com
+0.0.0.0 inveon-analytics.medianova.com
 0.0.0.0 iolo.com
 0.0.0.0 iolosystem.com
 0.0.0.0 iolovpn.com
@@ -6112,7 +6157,9 @@
 0.0.0.0 kiseki.com
 0.0.0.0 klapila.fi
 0.0.0.0 kloperd.com
+0.0.0.0 koctas-analytics.medianova.com
 0.0.0.0 koreanfriendfinder.com
+0.0.0.0 koton-analytics.medianova.com
 0.0.0.0 kpu.samsungelectronics.com
 0.0.0.0 kqzyfj.com
 0.0.0.0 kr.info.lgsmartad.com
@@ -6121,6 +6168,7 @@
 0.0.0.0 kubiadserv.icu
 0.0.0.0 kudoflow.com
 0.0.0.0 kutt.it
+0.0.0.0 kuveytturk-analytics.medianova.com
 0.0.0.0 kwai-pro.com
 0.0.0.0 kwai.com
 0.0.0.0 kwai.net
@@ -6669,6 +6717,7 @@
 0.0.0.0 ls.dtu-analytics.mobile.ig.com
 0.0.0.0 lstat.youku.com
 0.0.0.0 lt.logs.roku.com
+0.0.0.0 ltana1o4-analytics.medianova.com
 0.0.0.0 ltmsphrcl.net
 0.0.0.0 ltv.adikteev.com
 0.0.0.0 ltv.remerge.io
@@ -6827,6 +6876,7 @@
 0.0.0.0 media.net
 0.0.0.0 media.thespike.gg
 0.0.0.0 mediahotelli.fi
+0.0.0.0 medianova-analytics.medianova.com
 0.0.0.0 mediards.com
 0.0.0.0 mediateam.pl
 0.0.0.0 mediation.adnxs.com
@@ -7276,6 +7326,7 @@
 0.0.0.0 mixer.cupid.ptqy.gitv.tv
 0.0.0.0 mixpanel.cdn.viber.com
 0.0.0.0 mixpanel.untappd.com
+0.0.0.0 mkk-monitoring.medianova.com
 0.0.0.0 mkt.pcpitstop.com
 0.0.0.0 mkt.vodafone.pt
 0.0.0.0 mkt1.photobucket.com
@@ -7291,6 +7342,8 @@
 0.0.0.0 mnapmt.com
 0.0.0.0 mntn.com
 0.0.0.0 mnwfee.com
+0.0.0.0 mnwp2-analytics.medianova.com
+0.0.0.0 mnwp5-analytics.medianova.com
 0.0.0.0 moa-upload-eu.allawnos.com
 0.0.0.0 moa-upload-in.allawnos.com
 0.0.0.0 moa-upload-online-in.coloros.com
@@ -7541,6 +7594,8 @@
 0.0.0.0 n100adserv.com
 0.0.0.0 n101adserv.com
 0.0.0.0 n102adserv.com
+0.0.0.0 n11-cdn-analytics.medianova.com
+0.0.0.0 n11poc-analytics.medianova.com
 0.0.0.0 n291adserv.com
 0.0.0.0 n777.adshostnet.com
 0.0.0.0 na-data.kameleoon.eu
@@ -7570,6 +7625,7 @@
 0.0.0.0 nemo.logs.roku.com
 0.0.0.0 neonlove.net
 0.0.0.0 nerloop.com
+0.0.0.0 nesine-analytics.medianova.com
 0.0.0.0 neswery.com
 0.0.0.0 net.rayjump.com
 0.0.0.0 netaffiliation.com
@@ -7872,6 +7928,7 @@
 0.0.0.0 overseauspider.yuanshen.com
 0.0.0.0 owl.opera.com
 0.0.0.0 ox-d.wetransfer.com
+0.0.0.0 ozdilek-analytics.medianova.com
 0.0.0.0 p.ads.roku.com
 0.0.0.0 p.adsymptotic.com
 0.0.0.0 p.clarity.ms
@@ -7966,6 +8023,7 @@
 0.0.0.0 payuml.com
 0.0.0.0 paywrl.com
 0.0.0.0 paywul.com
+0.0.0.0 pazarama-analytics.medianova.com
 0.0.0.0 pb.bi.gitv.tv
 0.0.0.0 pbs.360yield.com
 0.0.0.0 pbs.getpublica.com
@@ -8013,6 +8071,7 @@
 0.0.0.0 pdrivedsp.com
 0.0.0.0 pdt.netaffiliation.com
 0.0.0.0 pegasun.com
+0.0.0.0 penti-analytics.medianova.com
 0.0.0.0 pepperjam.com
 0.0.0.0 perf-events.cloud.unity3d.com
 0.0.0.0 perfectmatch.com
@@ -8313,7 +8372,9 @@
 0.0.0.0 production.ads.cj.com
 0.0.0.0 profilebroker.apple.com
 0.0.0.0 profiling.sentry.io
+0.0.0.0 proj-e-analytics.medianova.com
 0.0.0.0 promotionalads.yahoo.co.jp
+0.0.0.0 pronet-analytics.medianova.com
 0.0.0.0 protected.media
 0.0.0.0 protonurl.ch
 0.0.0.0 prov-lg.alphonso.tv
@@ -8405,6 +8466,8 @@
 0.0.0.0 quantummetric.com
 0.0.0.0 quickflirt.com
 0.0.0.0 qwapi.com
+0.0.0.0 qwdqdqwd-analytics.medianova.com
+0.0.0.0 qwdqwdqwd-analytics.medianova.com
 0.0.0.0 r-o.pro
 0.0.0.0 r.ads.zynga.com
 0.0.0.0 r.applovin.com
@@ -8610,6 +8673,7 @@
 0.0.0.0 rmp-cdn.moloco.com
 0.0.0.0 rmp.gsspat.jp
 0.0.0.0 rms-behavior-collect-drcn.hihonorcdn.com
+0.0.0.0 rnd-analytics.medianova.com
 0.0.0.0 rnsfpw.net
 0.0.0.0 ro-info-lgsmartad-com.aws-prd.net
 0.0.0.0 ro-up.vivoglobal.com
@@ -9108,6 +9172,7 @@
 0.0.0.0 searchads.apple.com.edgesuite.net
 0.0.0.0 searchads.lb-apple.com.akadns.net
 0.0.0.0 searchmarketing.yahoo.com
+0.0.0.0 sebit-analytics.medianova.com
 0.0.0.0 secure-eu.imrworldwide.com
 0.0.0.0 secure-system-services.com
 0.0.0.0 secure.33across.com
@@ -9571,6 +9636,7 @@
 0.0.0.0 snlstu.com
 0.0.0.0 snow-track.playtika.com
 0.0.0.0 snssdk.com
+0.0.0.0 socar-analytics.medianova.com
 0.0.0.0 softuna.com
 0.0.0.0 solomath.com
 0.0.0.0 soloway.ru
@@ -9664,6 +9730,8 @@
 0.0.0.0 ssp.zeasn.tv
 0.0.0.0 ssp.zetaglobal.com
 0.0.0.0 sspapi-prd.samsungrs.com
+0.0.0.0 ssport-analytics.medianova.com
+0.0.0.0 ssport-security-analytics.medianova.com
 0.0.0.0 sstat.spreadex.com
 0.0.0.0 sstats.adobe.com
 0.0.0.0 sstats.adultswim.com
@@ -9688,6 +9756,7 @@
 0.0.0.0 startappexchange.com
 0.0.0.0 startappservice.com
 0.0.0.0 startup.mobile.yandex.net
+0.0.0.0 starz-analytics.medianova.com
 0.0.0.0 stat.360safe.com
 0.0.0.0 stat.api.xiaomi.com
 0.0.0.0 stat.avira.com
@@ -9923,6 +9992,7 @@
 0.0.0.0 submit.backtrace.io
 0.0.0.0 successwe.site
 0.0.0.0 sugarland.logs.roku.com
+0.0.0.0 sugartech-analytics.medianova.com
 0.0.0.0 sumax43.autos
 0.0.0.0 sumilet.com
 0.0.0.0 summerhamster.com
@@ -10126,8 +10196,10 @@
 0.0.0.0 tealiumiq.com
 0.0.0.0 techsupport.paretologic.com
 0.0.0.0 techyutils.com
+0.0.0.0 teka-analytics.medianova.com
 0.0.0.0 tekma-dmp.ai
 0.0.0.0 tekma.io
+0.0.0.0 teknosa-analytics.medianova.com
 0.0.0.0 telaria.com
 0.0.0.0 telemetrics-collector.01.org
 0.0.0.0 telemetrics.zattools.zattoo.com
@@ -10404,6 +10476,7 @@
 0.0.0.0 timeone.io
 0.0.0.0 timeonegroup.com
 0.0.0.0 timeonegroup.fr
+0.0.0.0 timezone2-analytics.medianova.com
 0.0.0.0 tiny.one
 0.0.0.0 tinyarro.ws
 0.0.0.0 tinyical.com
@@ -11065,6 +11138,8 @@
 0.0.0.0 tremorhub.com
 0.0.0.0 tremormedia.com
 0.0.0.0 trends.revcontent.com
+0.0.0.0 trendyol-analytics.medianova.com
+0.0.0.0 trendyol-go-analytics.medianova.com
 0.0.0.0 tribalfusion.com
 0.0.0.0 trino-analytics-ext.data.bird.co
 0.0.0.0 triplelift.com
@@ -11882,12 +11957,14 @@
 0.0.0.0 yamicsoft.com
 0.0.0.0 yandexmetrica.com
 0.0.0.0 yaso.su
+0.0.0.0 yatas-analytics.medianova.com
 0.0.0.0 yceml.net
 0.0.0.0 ycerac.com
 0.0.0.0 yektanet.com
 0.0.0.0 yektanet.ir
 0.0.0.0 yellowblue.io
 0.0.0.0 yengo.com
+0.0.0.0 yenisafak-analytics.medianova.com
 0.0.0.0 yetislook.com
 0.0.0.0 yieldlab.de
 0.0.0.0 yieldlab.net
