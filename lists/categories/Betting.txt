@@ -724,3 +724,8 @@ site-analytics.api.536baywin.com
 analytics.api.538baywin.com
 site-analytics.api.538baywin.com
 sentry.api.538baywin.com
+
+# Holland Casino N.V.
+
+adserver.hollandcasino.nl
+sgtm.hollandcasino.nl
