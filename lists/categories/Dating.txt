@@ -359,3 +359,7 @@ qpidaffiliate.com
 # Fetish.com
 
 fmetrics.fetish.com
+
+# DaTech ApS
+
+analytics.sugardaters.com
