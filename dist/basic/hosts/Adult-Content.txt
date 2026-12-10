@@ -1,6 +1,6 @@
 # ============================================================
 # ADULT CONTENT BLOCKLIST - BASIC
-# Total domains: 137
+# Total domains: 138
 # Generated: 2026-12-10 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -55,6 +55,7 @@
 0.0.0.0 analytics.striptube.site
 0.0.0.0 analytics.strp.chat
 0.0.0.0 analytics.sxyprn.coevent.sxyprn.co
+0.0.0.0 analytics.trash.porn
 0.0.0.0 analytics.watchporn.to
 0.0.0.0 analytics.xhamsterlive.info
 0.0.0.0 analyze.watchporn.to

@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11451
+# Total domains: 11452
 # Generated: 2026-12-10 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -2267,6 +2267,7 @@
 0.0.0.0 analytics.transistor.fm
 0.0.0.0 analytics.transparent.com
 0.0.0.0 analytics.transsion.com
+0.0.0.0 analytics.trash.porn
 0.0.0.0 analytics.triplelift.com
 0.0.0.0 analytics.tubitv.com
 0.0.0.0 analytics.tunnelbear.com

@@ -1,6 +1,6 @@
 # ============================================================
 # ADULT CONTENT BLOCKLIST - AGGRESSIVE
-# Total domains: 153
+# Total domains: 154
 # Generated: 2026-12-10 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -57,6 +57,7 @@
 ||analytics.striptube.site^
 ||analytics.strp.chat^
 ||analytics.sxyprn.coevent.sxyprn.co^
+||analytics.trash.porn^
 ||analytics.watchporn.to^
 ||analytics.xhamsterlive.info^
 ||analyze.watchporn.to^
