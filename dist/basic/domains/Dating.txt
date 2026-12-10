@@ -1,6 +1,6 @@
 # ============================================================
 # DATING BLOCKLIST - BASIC
-# Total domains: 292
+# Total domains: 293
 # Generated: 2026-12-10 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -24,6 +24,7 @@ analytics.meet5.net
 analytics.okcupid.com
 analytics.pof.com
 analytics.scruff.com
+analytics.sugardaters.com
 analytics.zoosk.com
 api.adultfriendfinder.com
 api.analytics.meet5.net

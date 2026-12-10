@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11953
+# Total domains: 11954
 # Generated: 2026-12-10 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -2270,6 +2270,7 @@
 0.0.0.0 analytics.strp.chat
 0.0.0.0 analytics.styleseat.com
 0.0.0.0 analytics.subsplash.com
+0.0.0.0 analytics.sugardaters.com
 0.0.0.0 analytics.sunbasket.com
 0.0.0.0 analytics.suno.ai
 0.0.0.0 analytics.superrare.com

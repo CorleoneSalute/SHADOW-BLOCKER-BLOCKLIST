@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11448
+# Total domains: 11449
 # Generated: 2026-12-10 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -2218,6 +2218,7 @@ analytics.stronglifts.com
 analytics.strp.chat
 analytics.styleseat.com
 analytics.subsplash.com
+analytics.sugardaters.com
 analytics.sunbasket.com
 analytics.suno.ai
 analytics.superrare.com
