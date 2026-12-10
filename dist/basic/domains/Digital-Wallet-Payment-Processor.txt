@@ -1,6 +1,6 @@
 # ============================================================
 # DIGITAL WALLET PAYMENT PROCESSOR BLOCKLIST - BASIC
-# Total domains: 82
+# Total domains: 83
 # Generated: 2026-12-10 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -23,6 +23,7 @@ analytics.paytm.com
 analytics.revolut.com
 analytics.samsungpay.com
 analytics.squareup.com
+analytics.tpay.com
 analytics.wise.com
 analytics.www1-0.pad.squareup.com
 analytics.xyne.juspay.in

@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11955
+# Total domains: 11956
 # Generated: 2026-12-10 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -2313,6 +2313,7 @@
 0.0.0.0 analytics.topgchat.com
 0.0.0.0 analytics.torguard.net
 0.0.0.0 analytics.tovala.com
+0.0.0.0 analytics.tpay.com
 0.0.0.0 analytics.tractive.com
 0.0.0.0 analytics.tradedoubler.com
 0.0.0.0 analytics.transistor.fm
