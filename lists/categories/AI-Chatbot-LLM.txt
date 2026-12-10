@@ -85,4 +85,8 @@ beacon.deutschlandgpt.de
 
 # YesChat
 
- tracker.yeschat.ai
+tracker.yeschat.ai
+
+# Topgchat
+
+analytics.topgchat.com
