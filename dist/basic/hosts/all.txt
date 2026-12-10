@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11464
+# Total domains: 11466
 # Generated: 2026-12-10 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -970,6 +970,7 @@
 0.0.0.0 adserver.connatix.com
 0.0.0.0 adserver.conspyre.tv
 0.0.0.0 adserver.gslb.pandora.com
+0.0.0.0 adserver.hollandcasino.nl
 0.0.0.0 adserver.jwplayer.com
 0.0.0.0 adserver.kikdirty.chaturbate.com
 0.0.0.0 adserver.mxplayer.in
@@ -8939,6 +8940,7 @@
 0.0.0.0 sgtm.eurodate.com
 0.0.0.0 sgtm.filipinocupid.com
 0.0.0.0 sgtm.getonce.com
+0.0.0.0 sgtm.hollandcasino.nl
 0.0.0.0 sgtm.hongkongcupid.com
 0.0.0.0 sgtm.hotti.com
 0.0.0.0 sgtm.indiancupid.com

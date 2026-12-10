@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11970
+# Total domains: 11972
 # Generated: 2026-12-10 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1009,6 +1009,7 @@ adserver.adikteev.com
 adserver.connatix.com
 adserver.conspyre.tv
 adserver.gslb.pandora.com
+adserver.hollandcasino.nl
 adserver.jwplayer.com
 adserver.kikdirty.chaturbate.com
 adserver.mxplayer.in
@@ -9342,6 +9343,7 @@ sgtm.elofizetek.canalplus.com
 sgtm.eurodate.com
 sgtm.filipinocupid.com
 sgtm.getonce.com
+sgtm.hollandcasino.nl
 sgtm.hongkongcupid.com
 sgtm.hotti.com
 sgtm.indiancupid.com

@@ -1,6 +1,6 @@
 # ============================================================
 # BETTING BLOCKLIST - BASIC
-# Total domains: 422
+# Total domains: 424
 # Generated: 2026-12-10 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -38,6 +38,7 @@
 ||ads.suprnation.com^
 ||ads.vera.bet.br^
 ||ads.zynga.com^
+||adserver.hollandcasino.nl^
 ||adserving-tmp.unibet.com^
 ||adserving.unibet.com^
 ||aff.stake.com^
@@ -286,6 +287,7 @@
 ||sentry.predict.fun^
 ||sgtm.7k.bet.br^
 ||sgtm.cassino.bet.br^
+||sgtm.hollandcasino.nl^
 ||sgtm.planetwin365.it^
 ||sgtm.pokerstars.de^
 ||sgtm.unionbet.com^

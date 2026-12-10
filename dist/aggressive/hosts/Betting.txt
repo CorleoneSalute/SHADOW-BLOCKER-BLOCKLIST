@@ -1,6 +1,6 @@
 # ============================================================
 # BETTING BLOCKLIST - AGGRESSIVE
-# Total domains: 431
+# Total domains: 433
 # Generated: 2026-12-10 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -39,6 +39,7 @@
 0.0.0.0 ads.suprnation.com
 0.0.0.0 ads.vera.bet.br
 0.0.0.0 ads.zynga.com
+0.0.0.0 adserver.hollandcasino.nl
 0.0.0.0 adserving-tmp.unibet.com
 0.0.0.0 adserving.unibet.com
 0.0.0.0 aff.stake.com
@@ -295,6 +296,7 @@
 0.0.0.0 sentry.predict.fun
 0.0.0.0 sgtm.7k.bet.br
 0.0.0.0 sgtm.cassino.bet.br
+0.0.0.0 sgtm.hollandcasino.nl
 0.0.0.0 sgtm.planetwin365.it
 0.0.0.0 sgtm.pokerstars.de
 0.0.0.0 sgtm.unionbet.com
