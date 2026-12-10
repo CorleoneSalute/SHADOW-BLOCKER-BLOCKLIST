@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11458
+# Total domains: 11464
 # Generated: 2026-12-10 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1579,6 +1579,7 @@
 ||analytics.api.337zlot.com^
 ||analytics.api.378baywin.com^
 ||analytics.api.536baywin.com^
+||analytics.api.538baywin.com^
 ||analytics.api.558baywin.com^
 ||analytics.api.566baywin.com^
 ||analytics.api.613betorspin.com^
@@ -1586,6 +1587,7 @@
 ||analytics.api.622betorspin.com^
 ||analytics.api.631betorspin.com^
 ||analytics.api.632betorspin.com^
+||analytics.api.baywin.com^
 ||analytics.api.brightcove.com^
 ||analytics.api.brightside.com^
 ||analytics.api.bycasino613.com^
@@ -8772,6 +8774,7 @@
 ||sentry.api.337zlot.com^
 ||sentry.api.378baywin.com^
 ||sentry.api.536baywin.com^
+||sentry.api.538baywin.com^
 ||sentry.api.558baywin.com^
 ||sentry.api.566baywin.com^
 ||sentry.api.613betorspin.com^
@@ -8779,6 +8782,7 @@
 ||sentry.api.622betorspin.com^
 ||sentry.api.631betorspin.com^
 ||sentry.api.632betorspin.com^
+||sentry.api.baywin.com^
 ||sentry.api.bycasino613.com^
 ||sentry.api.jasino14.com^
 ||sentry.api.jasino16.com^
@@ -9019,12 +9023,14 @@
 ||site-analytics.api.337zlot.com^
 ||site-analytics.api.378baywin.com^
 ||site-analytics.api.536baywin.com^
+||site-analytics.api.538baywin.com^
 ||site-analytics.api.558baywin.com^
 ||site-analytics.api.566baywin.com^
 ||site-analytics.api.613betorspin.com^
 ||site-analytics.api.616betorspin.com^
 ||site-analytics.api.631betorspin.com^
 ||site-analytics.api.632betorspin.com^
+||site-analytics.api.baywin.com^
 ||site-analytics.api.bycasino613.com^
 ||site-analytics.api.jasino14.com^
 ||site-analytics.api.jasino16.com^

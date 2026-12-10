@@ -1,6 +1,6 @@
 # ============================================================
 # BETTING BLOCKLIST - AGGRESSIVE
-# Total domains: 425
+# Total domains: 431
 # Generated: 2026-12-10 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -74,6 +74,7 @@
 0.0.0.0 analytics.api.337zlot.com
 0.0.0.0 analytics.api.378baywin.com
 0.0.0.0 analytics.api.536baywin.com
+0.0.0.0 analytics.api.538baywin.com
 0.0.0.0 analytics.api.558baywin.com
 0.0.0.0 analytics.api.566baywin.com
 0.0.0.0 analytics.api.613betorspin.com
@@ -81,6 +82,7 @@
 0.0.0.0 analytics.api.622betorspin.com
 0.0.0.0 analytics.api.631betorspin.com
 0.0.0.0 analytics.api.632betorspin.com
+0.0.0.0 analytics.api.baywin.com
 0.0.0.0 analytics.api.bycasino613.com
 0.0.0.0 analytics.api.jasino14.com
 0.0.0.0 analytics.api.jasino16.com
@@ -273,6 +275,7 @@
 0.0.0.0 sentry.api.337zlot.com
 0.0.0.0 sentry.api.378baywin.com
 0.0.0.0 sentry.api.536baywin.com
+0.0.0.0 sentry.api.538baywin.com
 0.0.0.0 sentry.api.558baywin.com
 0.0.0.0 sentry.api.566baywin.com
 0.0.0.0 sentry.api.613betorspin.com
@@ -280,6 +283,7 @@
 0.0.0.0 sentry.api.622betorspin.com
 0.0.0.0 sentry.api.631betorspin.com
 0.0.0.0 sentry.api.632betorspin.com
+0.0.0.0 sentry.api.baywin.com
 0.0.0.0 sentry.api.bycasino613.com
 0.0.0.0 sentry.api.jasino14.com
 0.0.0.0 sentry.api.jasino16.com
@@ -301,12 +305,14 @@
 0.0.0.0 site-analytics.api.337zlot.com
 0.0.0.0 site-analytics.api.378baywin.com
 0.0.0.0 site-analytics.api.536baywin.com
+0.0.0.0 site-analytics.api.538baywin.com
 0.0.0.0 site-analytics.api.558baywin.com
 0.0.0.0 site-analytics.api.566baywin.com
 0.0.0.0 site-analytics.api.613betorspin.com
 0.0.0.0 site-analytics.api.616betorspin.com
 0.0.0.0 site-analytics.api.631betorspin.com
 0.0.0.0 site-analytics.api.632betorspin.com
+0.0.0.0 site-analytics.api.baywin.com
 0.0.0.0 site-analytics.api.bycasino613.com
 0.0.0.0 site-analytics.api.jasino14.com
 0.0.0.0 site-analytics.api.jasino16.com
