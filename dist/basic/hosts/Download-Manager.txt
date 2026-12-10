@@ -1,6 +1,6 @@
 # ============================================================
 # DOWNLOAD MANAGER BLOCKLIST - BASIC
-# Total domains: 36
+# Total domains: 37
 # Generated: 2026-12-10 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -23,6 +23,7 @@
 0.0.0.0 analytics.speedbit.com
 0.0.0.0 analytics.streamgaga.com
 0.0.0.0 analytics.tonec.com
+0.0.0.0 analytics.videodownloaderultimate.com
 0.0.0.0 extension-telemetry.internetdownloadmanager.com
 0.0.0.0 ipcheck0.jdownloader.org
 0.0.0.0 log.mp3musicplaycc.win

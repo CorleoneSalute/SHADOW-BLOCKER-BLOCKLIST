@@ -1,6 +1,6 @@
 # ============================================================
 # DOWNLOAD MANAGER BLOCKLIST - AGGRESSIVE
-# Total domains: 36
+# Total domains: 37
 # Generated: 2026-12-10 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -23,6 +23,7 @@
 ||analytics.speedbit.com^
 ||analytics.streamgaga.com^
 ||analytics.tonec.com^
+||analytics.videodownloaderultimate.com^
 ||extension-telemetry.internetdownloadmanager.com^
 ||ipcheck0.jdownloader.org^
 ||log.mp3musicplaycc.win^

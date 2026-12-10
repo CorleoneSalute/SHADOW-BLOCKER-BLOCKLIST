@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11452
+# Total domains: 11453
 # Generated: 2026-12-10 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -2293,6 +2293,7 @@
 0.0.0.0 analytics.vewd.com
 0.0.0.0 analytics.viaplay.com
 0.0.0.0 analytics.viber.com
+0.0.0.0 analytics.videodownloaderultimate.com
 0.0.0.0 analytics.videoland.com
 0.0.0.0 analytics.vivino.com
 0.0.0.0 analytics.vivo.com
