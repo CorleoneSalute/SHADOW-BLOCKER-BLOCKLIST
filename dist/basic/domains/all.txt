@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11449
+# Total domains: 11450
 # Generated: 2026-12-10 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -2258,6 +2258,7 @@ analytics.tolunastart.com
 analytics.tonal.com
 analytics.tonec.com
 analytics.topazlabs.com
+analytics.topgchat.com
 analytics.torguard.net
 analytics.tovala.com
 analytics.tractive.com

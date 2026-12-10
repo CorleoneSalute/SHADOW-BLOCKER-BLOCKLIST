@@ -1,6 +1,6 @@
 # ============================================================
 # AI CHATBOT LLM BLOCKLIST - BASIC
-# Total domains: 45
+# Total domains: 46
 # Generated: 2026-12-10 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -10,6 +10,7 @@
 ||analytics.codeium.com^
 ||analytics.openai.com^
 ||analytics.replika.ai^
+||analytics.topgchat.com^
 ||arc-metrics.corp.codeium.com^
 ||bard-telemetry.google.com^
 ||beacon.deutschlandgpt.de^

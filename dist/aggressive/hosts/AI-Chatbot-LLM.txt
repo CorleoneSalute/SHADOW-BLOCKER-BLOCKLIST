@@ -1,6 +1,6 @@
 # ============================================================
 # AI CHATBOT LLM BLOCKLIST - AGGRESSIVE
-# Total domains: 47
+# Total domains: 48
 # Generated: 2026-12-10 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -10,6 +10,7 @@
 0.0.0.0 analytics.codeium.com
 0.0.0.0 analytics.openai.com
 0.0.0.0 analytics.replika.ai
+0.0.0.0 analytics.topgchat.com
 0.0.0.0 arc-metrics.corp.codeium.com
 0.0.0.0 bard-telemetry.google.com
 0.0.0.0 beacon.deutschlandgpt.de

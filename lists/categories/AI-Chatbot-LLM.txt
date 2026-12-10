@@ -1,7 +1,7 @@
 # AI chatbots & LLM Blocklist
 
-# Total domains: 47
-# Last update: 2026/12/01
+# Total domains: 48
+# Last update: 2026/12/10
 # Note: trailing "!" marks a domain as aggressive-only
 
 # Companion AI
