@@ -283,3 +283,11 @@ analytics.amateurfetishist.com
 # FetishFemdom.adult
 
 analytics.fetishfemdom.adult
+
+# Pornify
+
+analytics.pornify.cc
+
+# Pornrip
+
+analytics.pornrip.cc
