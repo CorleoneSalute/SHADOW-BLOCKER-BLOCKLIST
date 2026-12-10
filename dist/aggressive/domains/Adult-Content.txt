@@ -1,7 +1,7 @@
 # ============================================================
 # ADULT CONTENT BLOCKLIST - AGGRESSIVE
-# Total domains: 151
-# Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
+# Total domains: 153
+# Generated: 2026-12-10 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -47,6 +47,8 @@ analytics.livejasmin.com
 analytics.mycamtv.com
 analytics.omg.adult
 analytics.porndudecams.com
+analytics.pornify.cc
+analytics.pornrip.cc
 analytics.shemale.show
 analytics.spankbanglive.com
 analytics.stripchat.direct

@@ -1,7 +1,7 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11445
-# Generated: 2026-12-09 (UTC) - auto-generated, do not edit by hand
+# Total domains: 11447
+# Generated: 2026-12-10 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -2091,6 +2091,8 @@
 0.0.0.0 analytics.pointdrive.linkedin.com
 0.0.0.0 analytics.polar.com
 0.0.0.0 analytics.porndudecams.com
+0.0.0.0 analytics.pornify.cc
+0.0.0.0 analytics.pornrip.cc
 0.0.0.0 analytics.powervision.me
 0.0.0.0 analytics.prageru.com
 0.0.0.0 analytics.prembly.com
