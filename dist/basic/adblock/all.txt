@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11447
+# Total domains: 11448
 # Generated: 2026-12-10 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -2105,6 +2105,7 @@
 ||analytics.prizepicks.com^
 ||analytics.prizerebel.com^
 ||analytics.protected.media^
+||analytics.proxynet.io^
 ||analytics.purevpn.com^
 ||analytics.purplecarrot.com^
 ||analytics.quartethealth.com^

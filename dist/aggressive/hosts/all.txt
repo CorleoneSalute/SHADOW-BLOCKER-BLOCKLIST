@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11952
+# Total domains: 11953
 # Generated: 2026-12-10 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -2157,6 +2157,7 @@
 0.0.0.0 analytics.prizepicks.com
 0.0.0.0 analytics.prizerebel.com
 0.0.0.0 analytics.protected.media
+0.0.0.0 analytics.proxynet.io
 0.0.0.0 analytics.purevpn.com
 0.0.0.0 analytics.purplecarrot.com
 0.0.0.0 analytics.quartethealth.com
