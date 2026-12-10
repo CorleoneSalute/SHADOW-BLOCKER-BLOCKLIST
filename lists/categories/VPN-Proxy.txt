@@ -136,3 +136,7 @@ ads.freevpn.us
 # Proxynet
 
 analytics.proxynet.io
+
+# uVPN
+
+analytics.uvpn.me
