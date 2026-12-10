@@ -132,3 +132,7 @@ trk2.volna-vpn.sbs
 # Freevpn.us ⚠️ possible untrusted service
 
 ads.freevpn.us
+
+# Proxynet
+
+analytics.proxynet.io
