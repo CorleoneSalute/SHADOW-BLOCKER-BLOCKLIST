@@ -58,3 +58,7 @@ analytics.streamgaga.com
 
 mp3musicplaycc.win
 log.mp3musicplaycc.win
+
+# Link64 GmbH
+
+analytics.videodownloaderultimate.com
