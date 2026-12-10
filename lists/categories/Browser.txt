@@ -429,6 +429,11 @@ ws-keyboard.shouji.sogou.com
 acelauncher.com
 analytics.acelauncher.com
 
+# VPN Browser ⚠️ Users are complaining about excessive ads and high data usage
+
+analytics.vpn-browser.com
+vpn-browser.com !
+
 # HOLA BROWSER
 
 # Infinix XOS browser bloatware
