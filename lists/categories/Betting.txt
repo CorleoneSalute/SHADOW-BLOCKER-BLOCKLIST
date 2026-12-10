@@ -594,7 +594,7 @@ sgtm.unionbet.com
 
 tracking.bet-match.io
 
-# MaxBet
+# Flutter Entertainment
 
 analyticsmaxbet.maxbet.ro
 track.maxbet.ro
@@ -712,3 +712,15 @@ analytics.bilyoner.com
 ads.casinofriday.com
 analytics.casinofriday.com
 preview-analytics.casinofriday.com
+
+# Baywin
+
+analytics.api.baywin.com
+sentry.api.baywin.com
+site-analytics.api.baywin.com
+analytics.api.536baywin.com
+sentry.api.536baywin.com
+site-analytics.api.536baywin.com
+analytics.api.538baywin.com
+site-analytics.api.538baywin.com
+sentry.api.538baywin.com
