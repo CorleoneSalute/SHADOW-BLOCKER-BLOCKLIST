@@ -163,3 +163,7 @@ analytics.mydigipay.com
 # Paysafecard
 
 analytics.partners.paysafecard.com
+
+# Tpay
+
+analytics.tpay.com
