@@ -1,6 +1,6 @@
 # ============================================================
 # VIDEO STREAMING BLOCKLIST - AGGRESSIVE
-# Total domains: 533
+# Total domains: 534
 # Generated: 2026-12-10 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -159,6 +159,7 @@ analytics.videoland.com
 analytics.voot.com
 analytics.vudu.com
 analytics.wavve.com
+analytics.withlove.tv
 analytics.xcal.tv
 analytics.youbora.com
 analytics.youku.com

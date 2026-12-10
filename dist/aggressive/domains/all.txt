@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11961
+# Total domains: 11962
 # Generated: 2026-12-10 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -2380,6 +2380,7 @@ analytics.wiley.com
 analytics.windscribe.com
 analytics.wise.com
 analytics.withjoy.com
+analytics.withlove.tv
 analytics.woebothealth.com
 analytics.womanlog.com
 analytics.wondershare.cc

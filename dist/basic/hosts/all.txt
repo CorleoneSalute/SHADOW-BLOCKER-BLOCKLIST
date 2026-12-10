@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11455
+# Total domains: 11456
 # Generated: 2026-12-10 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -2328,6 +2328,7 @@
 0.0.0.0 analytics.windscribe.com
 0.0.0.0 analytics.wise.com
 0.0.0.0 analytics.withjoy.com
+0.0.0.0 analytics.withlove.tv
 0.0.0.0 analytics.woebothealth.com
 0.0.0.0 analytics.womanlog.com
 0.0.0.0 analytics.wondershare.cc

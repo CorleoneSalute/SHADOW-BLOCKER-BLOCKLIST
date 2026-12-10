@@ -1,6 +1,6 @@
 # ============================================================
 # VIDEO STREAMING BLOCKLIST - BASIC
-# Total domains: 485
+# Total domains: 486
 # Generated: 2026-12-10 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -153,6 +153,7 @@
 0.0.0.0 analytics.voot.com
 0.0.0.0 analytics.vudu.com
 0.0.0.0 analytics.wavve.com
+0.0.0.0 analytics.withlove.tv
 0.0.0.0 analytics.xcal.tv
 0.0.0.0 analytics.youbora.com
 0.0.0.0 analytics.youku.com
