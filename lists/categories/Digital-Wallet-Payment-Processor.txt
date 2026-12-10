@@ -167,3 +167,7 @@ analytics.partners.paysafecard.com
 # Tpay
 
 analytics.tpay.com
+
+# Payever
+
+checkout-analytics-backend.payever.org
