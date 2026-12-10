@@ -1,6 +1,6 @@
 # ============================================================
 # BROWSER BLOCKLIST - BASIC
-# Total domains: 367
+# Total domains: 368
 # Generated: 2026-12-10 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -84,6 +84,7 @@ analytics.brave.software
 analytics.bravesoftware.com
 analytics.help.yahoo.com
 analytics.query.yahoo.com
+analytics.vpn-browser.com
 analytics.yahoo.com
 analytics.yandex.com
 analytics.yandex.com.tr

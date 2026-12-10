@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 11959
+# Total domains: 11961
 # Generated: 2026-12-10 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -2361,6 +2361,7 @@ analytics.voltboostproxy.com
 analytics.voot.com
 analytics.voxy.com
 analytics.vpc.duolingo.com
+analytics.vpn-browser.com
 analytics.vrchat.cloud
 analytics.vsco.co
 analytics.vsee.net
@@ -11505,6 +11506,7 @@ vpaid.adikteev.com
 vpaid.remerge.io
 vpdae.com
 vplink.in
+vpn-browser.com
 vrvm.com
 vt.outbrain.com
 vt7.site

@@ -1,6 +1,6 @@
 # ============================================================
 # BROWSER BLOCKLIST - AGGRESSIVE
-# Total domains: 396
+# Total domains: 398
 # Generated: 2026-12-10 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -86,6 +86,7 @@
 ||analytics.bravesoftware.com^
 ||analytics.help.yahoo.com^
 ||analytics.query.yahoo.com^
+||analytics.vpn-browser.com^
 ||analytics.yahoo.com^
 ||analytics.yandex.com^
 ||analytics.yandex.com.tr^
@@ -393,6 +394,7 @@
 ||usage-ping.brave.software^
 ||usage-ping.bravesoftware.com^
 ||userloc.location.yahoo.com^
+||vpn-browser.com^
 ||wkctj.baidu.com^
 ||workflow.telemetry.mozilla.org^
 ||ws-ios.shouji.sogou.com^

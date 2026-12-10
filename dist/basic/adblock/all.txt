@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11454
+# Total domains: 11455
 # Generated: 2026-12-10 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -2309,6 +2309,7 @@
 ||analytics.voot.com^
 ||analytics.voxy.com^
 ||analytics.vpc.duolingo.com^
+||analytics.vpn-browser.com^
 ||analytics.vrchat.cloud^
 ||analytics.vsco.co^
 ||analytics.vsee.net^
