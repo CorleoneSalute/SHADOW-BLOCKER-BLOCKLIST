@@ -627,6 +627,10 @@ analytics.animeparadise.moe
 
 analytics.argontv.nl
 
+# Withlove
+
+analytics.withlove.tv
+
 # ============================================================
 # SPORT STREAMING
 # ============================================================
