@@ -1,6 +1,6 @@
 # ============================================================
 # DIGITAL WALLET PAYMENT PROCESSOR BLOCKLIST - BASIC
-# Total domains: 83
+# Total domains: 84
 # Generated: 2026-12-10 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -31,6 +31,7 @@
 ||analyticsdash.alpay.io^
 ||apples-analytics.pad.squareup.com^
 ||blog.ads.paytm.com^
+||checkout-analytics-backend.payever.org^
 ||collect.skrill.com^
 ||feedback-analytics.services.production.infinitepay.io^
 ||fp.infinitepay.io^

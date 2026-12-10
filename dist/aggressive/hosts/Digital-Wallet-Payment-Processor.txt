@@ -1,6 +1,6 @@
 # ============================================================
 # DIGITAL WALLET PAYMENT PROCESSOR BLOCKLIST - AGGRESSIVE
-# Total domains: 88
+# Total domains: 89
 # Generated: 2026-12-10 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -32,6 +32,7 @@
 0.0.0.0 antarcticwallet.com
 0.0.0.0 apples-analytics.pad.squareup.com
 0.0.0.0 blog.ads.paytm.com
+0.0.0.0 checkout-analytics-backend.payever.org
 0.0.0.0 collect.skrill.com
 0.0.0.0 errors.stripe.com
 0.0.0.0 feedback-analytics.services.production.infinitepay.io
