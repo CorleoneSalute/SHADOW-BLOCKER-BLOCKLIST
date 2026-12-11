@@ -19,6 +19,7 @@ ads.rebrandly.com
 shortcm.li !
 shortcm.xyz !
 analytics.short.io
+sentry-relay.short.io
 
 # --- RUSSIA --- (1 domain)
 ezstat.ru
