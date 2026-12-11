@@ -1,6 +1,6 @@
 # ============================================================
 # DIGITAL WALLET PAYMENT PROCESSOR BLOCKLIST - BASIC
-# Total domains: 84
+# Total domains: 86
 # Generated: 2026-12-11 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -67,6 +67,7 @@
 ||pixel.mercadopago.com^
 ||posthog.antarcticwallet.com^
 ||push-collector.happypointcard.com^
+||sentry-int.paytmpayments.com^
 ||sentry.antarcticwallet.com^
 ||sentry.squareup.com^
 ||sgtm.adyen.com^
@@ -83,6 +84,7 @@
 ||tracking.ib58193.marketing.picpay.com^
 ||tracking.ib82990.comunicacao.picpay.com^
 ||tracking.info.paytm.com^
+||tracking.info.paytmpayments.com^
 ||tracking.payoneer.com^
 ||tracking.paytm.com^
 ||tracking.picpay.com^

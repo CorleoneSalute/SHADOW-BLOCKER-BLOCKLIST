@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11556
+# Total domains: 11558
 # Generated: 2026-12-11 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -8835,6 +8835,7 @@
 ||sentry-26.meitu.com^
 ||sentry-back.bolshoe.tv^
 ||sentry-ingest.zepp.com^
+||sentry-int.paytmpayments.com^
 ||sentry-kchat.infomaniak.com^
 ||sentry-metrics.tools.element.io^
 ||sentry-new.cams.run^
@@ -10516,6 +10517,7 @@
 ||tracking.indiancupid.com^
 ||tracking.indonesiancupid.com^
 ||tracking.info.paytm.com^
+||tracking.info.paytmpayments.com^
 ||tracking.internationalcupid.com^
 ||tracking.internetdownloadmanager.com^
 ||tracking.intl.miui.com^

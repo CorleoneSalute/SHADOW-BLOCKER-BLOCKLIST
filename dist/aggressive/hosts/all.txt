@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12063
+# Total domains: 12065
 # Generated: 2026-12-11 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -9237,6 +9237,7 @@
 0.0.0.0 sentry-26.meitu.com
 0.0.0.0 sentry-back.bolshoe.tv
 0.0.0.0 sentry-ingest.zepp.com
+0.0.0.0 sentry-int.paytmpayments.com
 0.0.0.0 sentry-kchat.infomaniak.com
 0.0.0.0 sentry-metrics.tools.element.io
 0.0.0.0 sentry-new.cams.run
@@ -10971,6 +10972,7 @@
 0.0.0.0 tracking.indiancupid.com
 0.0.0.0 tracking.indonesiancupid.com
 0.0.0.0 tracking.info.paytm.com
+0.0.0.0 tracking.info.paytmpayments.com
 0.0.0.0 tracking.internationalcupid.com
 0.0.0.0 tracking.internetdownloadmanager.com
 0.0.0.0 tracking.intl.miui.com
