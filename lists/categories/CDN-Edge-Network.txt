@@ -24,6 +24,7 @@ cdn-origin-logging.bunny.net !
 logging-report-api.bunny.net
 logging-report.bunny.net
 rum-metrics.bunny.net
+adverster.b-cdn.net
 
 # cdn.live
 
