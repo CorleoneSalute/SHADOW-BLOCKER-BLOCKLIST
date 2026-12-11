@@ -1,6 +1,6 @@
 # ============================================================
 # CONTENT CREATION LIVE STREAMING BLOCKLIST - AGGRESSIVE
-# Total domains: 79
+# Total domains: 81
 # Generated: 2026-12-11 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -42,6 +42,7 @@ dm-event.net
 dmads.dailymotion.com
 dmxleo.dailymotion.com
 e-ad-monitor.huya.com
+fp.w.tv
 fr.advertising.dailymotion.com
 geoip2.restream.io
 impressions-explorer.data.dailymotion.com
@@ -73,6 +74,7 @@ stat.wup.huya.com
 statwup.huya.com
 statwup.nimo.tv
 telemetry.dailymotion.com
+telemetry.w.tv
 trk.mg.vimeo.com
 trk.trx.vimeo.com
 utmtrk.vimeo.com

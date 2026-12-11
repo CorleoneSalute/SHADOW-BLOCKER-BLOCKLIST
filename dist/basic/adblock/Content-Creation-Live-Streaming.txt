@@ -1,6 +1,6 @@
 # ============================================================
 # CONTENT CREATION LIVE STREAMING BLOCKLIST - BASIC
-# Total domains: 76
+# Total domains: 78
 # Generated: 2026-12-11 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -41,6 +41,7 @@
 ||dmads.dailymotion.com^
 ||dmxleo.dailymotion.com^
 ||e-ad-monitor.huya.com^
+||fp.w.tv^
 ||fr.advertising.dailymotion.com^
 ||impressions-explorer.data.dailymotion.com^
 ||line2.adscore.api.biligame.net^
@@ -71,6 +72,7 @@
 ||statwup.huya.com^
 ||statwup.nimo.tv^
 ||telemetry.dailymotion.com^
+||telemetry.w.tv^
 ||trk.mg.vimeo.com^
 ||trk.trx.vimeo.com^
 ||utmtrk.vimeo.com^

@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11576
+# Total domains: 11578
 # Generated: 2026-12-11 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -5111,6 +5111,7 @@ fp.prophaze.com
 fp.pulsz.com
 fp.underdogfantasy.com
 fp.virginbet.com
+fp.w.tv
 fp.watchporn.to
 fp.web.tulotero.com
 fp.web.tulotero.es
@@ -10004,6 +10005,7 @@ telemetry.vivino.com
 telemetry.vocaloid.com
 telemetry.vodafone.com
 telemetry.vyprvpn.com
+telemetry.w.tv
 telemetry.waves.com
 telemetry.windscribe.com
 telemetry.yamaha.com
