@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12077
+# Total domains: 12079
 # Generated: 2026-12-11 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -4884,6 +4884,7 @@
 ||event.appsflyer.com^
 ||event.asrock.com^
 ||event.asus.com^
+||event.bestfreecdn.com^
 ||event.bidmachine.io^
 ||event.c.mi.com^
 ||event.cn.msi.com^
@@ -9854,6 +9855,7 @@
 ||static.zetaglobal.com^
 ||statistics.vivo.com^
 ||stats-and-reports.booksy.com^
+||stats-go.bestfreecdn.com^
 ||stats.adultswim.com^
 ||stats.apps.allenai.org^
 ||stats.appsflyer.com^

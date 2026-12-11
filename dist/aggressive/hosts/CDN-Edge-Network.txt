@@ -1,6 +1,6 @@
 # ============================================================
 # CDN EDGE NETWORK BLOCKLIST - AGGRESSIVE
-# Total domains: 95
+# Total domains: 97
 # Generated: 2026-12-11 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -51,6 +51,7 @@
 0.0.0.0 ermandtest-cfprod3-analytics.medianova.com
 0.0.0.0 ermandtest-cfprod5-analytics.medianova.com
 0.0.0.0 ermandtest-gr5-analytics.medianova.com
+0.0.0.0 event.bestfreecdn.com
 0.0.0.0 exponential-analytics.medianova.com
 0.0.0.0 fibabank-web-analytics.medianova.com
 0.0.0.0 getir-finans-analytics.medianova.com
@@ -88,6 +89,7 @@
 0.0.0.0 ssport-security-analytics.medianova.com
 0.0.0.0 starz-analytics.medianova.com
 0.0.0.0 static.cloudflareinsights.com
+0.0.0.0 stats-go.bestfreecdn.com
 0.0.0.0 sugartech-analytics.medianova.com
 0.0.0.0 teka-analytics.medianova.com
 0.0.0.0 teknosa-analytics.medianova.com

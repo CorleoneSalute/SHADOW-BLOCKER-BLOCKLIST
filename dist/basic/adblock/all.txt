@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11570
+# Total domains: 11572
 # Generated: 2026-12-11 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -4722,6 +4722,7 @@
 ||event-api.realme.com^
 ||event-tracking.samsung.com^
 ||event.appsflyer.com^
+||event.bestfreecdn.com^
 ||event.bidmachine.io^
 ||event.c.mi.com^
 ||event.cn.msi.com^
@@ -9436,6 +9437,7 @@
 ||static.zetaglobal.com^
 ||statistics.vivo.com^
 ||stats-and-reports.booksy.com^
+||stats-go.bestfreecdn.com^
 ||stats.adultswim.com^
 ||stats.apps.allenai.org^
 ||stats.appsflyer.com^
