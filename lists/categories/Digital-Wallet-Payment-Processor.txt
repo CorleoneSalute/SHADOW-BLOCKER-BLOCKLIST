@@ -176,3 +176,15 @@ Paytm Payments Services Limited (PPSL)
 
 tracking.info.paytmpayments.com
 sentry-int.paytmpayments.com
+
+# Topper
+
+telemetry.sandbox.topperpay.com
+
+# Maree Sea Limited
+
+tracker.iv.shopeepay.com.br
+
+# PT. Airpay International Indonesia
+
+tracker.iv.airpay.co.id
