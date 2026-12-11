@@ -90,3 +90,7 @@ tracker.yeschat.ai
 # Topgchat
 
 analytics.topgchat.com
+
+# Trychatgpt.ru ⚠️ not official OpenAI app
+
+posthog.trychatgpt.ru
