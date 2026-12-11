@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11558
+# Total domains: 11561
 # Generated: 2026-12-11 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -9950,6 +9950,7 @@
 0.0.0.0 telemetry.roccat.com
 0.0.0.0 telemetry.rockstargames.com
 0.0.0.0 telemetry.roku.com
+0.0.0.0 telemetry.sandbox.topperpay.com
 0.0.0.0 telemetry.shadow.tech
 0.0.0.0 telemetry.shazam.com
 0.0.0.0 telemetry.sonymobile.com
@@ -10380,8 +10381,10 @@
 0.0.0.0 tracker.getsbet.ro
 0.0.0.0 tracker.gnome.org
 0.0.0.0 tracker.gymshark.com
+0.0.0.0 tracker.iv.airpay.co.id
 0.0.0.0 tracker.iv.airpay.com.my
 0.0.0.0 tracker.iv.airpay.com.ph
+0.0.0.0 tracker.iv.shopeepay.com.br
 0.0.0.0 tracker.kali.org
 0.0.0.0 tracker.lyrahealth.com
 0.0.0.0 tracker.mobidea.com

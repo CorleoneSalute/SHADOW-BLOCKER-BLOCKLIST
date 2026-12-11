@@ -1,6 +1,6 @@
 # Digital Wallet & Payment Processor Blocklist
 
-# Total domains: 91
+# Total domains: 94
 # Last update: 2026/12/11
 # Note: trailing "!" marks a domain as aggressive-only
 

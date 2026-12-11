@@ -1,6 +1,6 @@
 # ============================================================
 # DIGITAL WALLET PAYMENT PROCESSOR BLOCKLIST - AGGRESSIVE
-# Total domains: 91
+# Total domains: 94
 # Generated: 2026-12-11 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -77,13 +77,16 @@
 0.0.0.0 sgtm.skrill.com
 0.0.0.0 stat.tiara.kakaopay.com
 0.0.0.0 stats.paypal.com
+0.0.0.0 telemetry.sandbox.topperpay.com
 0.0.0.0 track-marketing.coins.ph
 0.0.0.0 track.paybyrd.com
 0.0.0.0 track.paytm.com
 0.0.0.0 track.paytm.com.edgekey.net
 0.0.0.0 track.useepay.com
+0.0.0.0 tracker.iv.airpay.co.id
 0.0.0.0 tracker.iv.airpay.com.my
 0.0.0.0 tracker.iv.airpay.com.ph
+0.0.0.0 tracker.iv.shopeepay.com.br
 0.0.0.0 tracker.pagamerican.app
 0.0.0.0 tracking.avangate.net
 0.0.0.0 tracking.ib58193.marketing.picpay.com

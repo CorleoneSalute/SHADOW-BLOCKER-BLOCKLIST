@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12065
+# Total domains: 12068
 # Generated: 2026-12-11 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -10397,6 +10397,7 @@
 0.0.0.0 telemetry.roccat.com
 0.0.0.0 telemetry.rockstargames.com
 0.0.0.0 telemetry.roku.com
+0.0.0.0 telemetry.sandbox.topperpay.com
 0.0.0.0 telemetry.shadow.tech
 0.0.0.0 telemetry.shazam.com
 0.0.0.0 telemetry.sonymobile.com
@@ -10834,8 +10835,10 @@
 0.0.0.0 tracker.getsbet.ro
 0.0.0.0 tracker.gnome.org
 0.0.0.0 tracker.gymshark.com
+0.0.0.0 tracker.iv.airpay.co.id
 0.0.0.0 tracker.iv.airpay.com.my
 0.0.0.0 tracker.iv.airpay.com.ph
+0.0.0.0 tracker.iv.shopeepay.com.br
 0.0.0.0 tracker.kali.org
 0.0.0.0 tracker.lyrahealth.com
 0.0.0.0 tracker.mobidea.com

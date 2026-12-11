@@ -1,6 +1,6 @@
 # ============================================================
 # DIGITAL WALLET PAYMENT PROCESSOR BLOCKLIST - BASIC
-# Total domains: 86
+# Total domains: 89
 # Generated: 2026-12-11 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -72,13 +72,16 @@ sentry.antarcticwallet.com
 sentry.squareup.com
 sgtm.adyen.com
 sgtm.skrill.com
+telemetry.sandbox.topperpay.com
 track-marketing.coins.ph
 track.paybyrd.com
 track.paytm.com
 track.paytm.com.edgekey.net
 track.useepay.com
+tracker.iv.airpay.co.id
 tracker.iv.airpay.com.my
 tracker.iv.airpay.com.ph
+tracker.iv.shopeepay.com.br
 tracker.pagamerican.app
 tracking.avangate.net
 tracking.ib58193.marketing.picpay.com
