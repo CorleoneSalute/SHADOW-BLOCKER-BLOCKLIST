@@ -1,7 +1,7 @@
 # BETTING BLOCKLIST
 
 # Total domains: 435
-# Total platforms: 124
+# Total platforms: 125
 # Last update: 2026/12/11
 # Note: trailing "!" marks a domain as aggressive-only
 
@@ -734,3 +734,8 @@ sgtm.hollandcasino.nl
 
 stat.moneymoon.casino
 stat.moneymoon539.casino
+
+# NV Casino (Nixxe B.V., Curaçao)
+
+stat.nv.casino
+stat.nv136.casino
