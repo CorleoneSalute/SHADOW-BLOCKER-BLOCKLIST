@@ -1,7 +1,7 @@
 # BETTING BLOCKLIST
 
 # Total domains: 433
-# Total platforms: 123
+# Total platforms: 124
 # Last update: 2026/12/10
 # Note: trailing "!" marks a domain as aggressive-only
 
@@ -729,3 +729,8 @@ sentry.api.538baywin.com
 
 adserver.hollandcasino.nl
 sgtm.hollandcasino.nl
+
+# MoneyMoon Casino
+
+stat.moneymoon.casino
+stat.moneymoon539.casino
