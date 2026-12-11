@@ -113,3 +113,8 @@ yatas-analytics.medianova.com
 # bxcdn.net ⚠️ adware,phishing
 
 bxcdn.net
+
+# Bestfreecdn
+
+event.bestfreecdn.com
+stats-go.bestfreecdn.com
