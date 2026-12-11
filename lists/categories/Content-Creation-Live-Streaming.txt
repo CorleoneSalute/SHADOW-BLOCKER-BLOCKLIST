@@ -126,3 +126,8 @@ monitor.odysee.com
 monitor.bob.lbry.tv
 monitor.lbry.tv
 monitor.scalable.lbry.tv
+
+# WTV Streaming Solutions Ltd
+
+telemetry.w.tv
+fp.w.tv
