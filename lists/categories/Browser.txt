@@ -64,6 +64,7 @@ partnerads.ysm.yahoo.net
 sgtm-poc.news.yahoo.net !
 ads.yimg.com
 ads.yahoo.co.jp
+ads-promo.yahoo.co.jp
 promotionalads.yahoo.co.jp
 openlog.yahoo.co.jp
 gamelog-games.yahoo.co.jp !
