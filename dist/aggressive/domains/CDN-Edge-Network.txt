@@ -1,6 +1,6 @@
 # ============================================================
 # CDN EDGE NETWORK BLOCKLIST - AGGRESSIVE
-# Total domains: 94
+# Total domains: 95
 # Generated: 2026-12-11 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -25,6 +25,7 @@ bkm-analytics.medianova.com
 bkt-analytics.medianova.com
 bl4430-dnswait-analytics.medianova.com
 boyner-analytics.medianova.com
+bxcdn.net
 canyayinlari-analytics.medianova.com
 cdn-origin-error-logging.bunny.net
 cdn-origin-logging.bunny.net

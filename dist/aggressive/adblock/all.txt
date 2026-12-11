@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12076
+# Total domains: 12077
 # Generated: 2026-12-11 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -3329,6 +3329,7 @@
 ||bugtracker.akiflow.com^
 ||build-metrics.getsol.us^
 ||burn.link^
+||bxcdn.net^
 ||by-info-lgsmartad-com.aws-prd.net^
 ||by-rdx2-lgtvsdp-com.aws-prd.net^
 ||byads.co^

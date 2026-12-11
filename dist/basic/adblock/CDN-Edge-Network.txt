@@ -1,6 +1,6 @@
 # ============================================================
 # CDN EDGE NETWORK BLOCKLIST - BASIC
-# Total domains: 92
+# Total domains: 93
 # Generated: 2026-12-11 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -25,6 +25,7 @@
 ||bkt-analytics.medianova.com^
 ||bl4430-dnswait-analytics.medianova.com^
 ||boyner-analytics.medianova.com^
+||bxcdn.net^
 ||canyayinlari-analytics.medianova.com^
 ||cf-stats-check-analytics.medianova.com^
 ||cftest34-analytics.medianova.com^

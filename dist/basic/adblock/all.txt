@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11569
+# Total domains: 11570
 # Generated: 2026-12-11 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -3240,6 +3240,7 @@
 ||bugsplat.com^
 ||bugtracker.akiflow.com^
 ||build-metrics.getsol.us^
+||bxcdn.net^
 ||by-info-lgsmartad-com.aws-prd.net^
 ||by-rdx2-lgtvsdp-com.aws-prd.net^
 ||byads.co^
