@@ -1,6 +1,6 @@
 # ============================================================
 # BETTING BLOCKLIST - AGGRESSIVE
-# Total domains: 433
+# Total domains: 435
 # Generated: 2026-12-11 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -346,6 +346,8 @@
 0.0.0.0 sstat.spreadex.com
 0.0.0.0 stake.com
 0.0.0.0 stake.us
+0.0.0.0 stat.moneymoon.casino
+0.0.0.0 stat.moneymoon539.casino
 0.0.0.0 stat.vbet.ua
 0.0.0.0 stats.megawinslots.com
 0.0.0.0 stats.metawin.us

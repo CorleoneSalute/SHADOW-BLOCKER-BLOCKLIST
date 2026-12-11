@@ -1,6 +1,6 @@
 # ============================================================
 # BETTING BLOCKLIST - BASIC
-# Total domains: 424
+# Total domains: 426
 # Generated: 2026-12-11 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -337,6 +337,8 @@ ssp.betou.bet.br
 sstat.spreadex.com
 stake.com
 stake.us
+stat.moneymoon.casino
+stat.moneymoon539.casino
 stat.vbet.ua
 stats.megawinslots.com
 stats.metawin.us
