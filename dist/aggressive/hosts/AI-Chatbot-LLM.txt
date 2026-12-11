@@ -1,6 +1,6 @@
 # ============================================================
 # AI CHATBOT LLM BLOCKLIST - AGGRESSIVE
-# Total domains: 48
+# Total domains: 49
 # Generated: 2026-12-11 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -33,6 +33,7 @@
 0.0.0.0 o1158394.ingest.us.sentry.io
 0.0.0.0 o207216.ingest.sentry.io
 0.0.0.0 o33249.ingest.sentry.io
+0.0.0.0 posthog.trychatgpt.ru
 0.0.0.0 prod.log.shortbread.aws.dev
 0.0.0.0 proxy-traffic-usage-check.cursorapi.com
 0.0.0.0 sa.coder.com

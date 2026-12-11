@@ -1,6 +1,6 @@
 # ============================================================
 # AI CHATBOT LLM BLOCKLIST - BASIC
-# Total domains: 46
+# Total domains: 47
 # Generated: 2026-12-11 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -33,6 +33,7 @@ o.openai.com
 o1158394.ingest.us.sentry.io
 o207216.ingest.sentry.io
 o33249.ingest.sentry.io
+posthog.trychatgpt.ru
 prod.log.shortbread.aws.dev
 sa.coder.com
 sentry.codeium.com
