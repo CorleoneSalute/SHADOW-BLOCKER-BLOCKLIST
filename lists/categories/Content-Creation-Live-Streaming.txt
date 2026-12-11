@@ -114,6 +114,7 @@ chat.analytics.restream.io
 rads.analytics.eu.restream.io
 rads.analytics.restream.io
 backend-analytics.restream.io
+geoip2.restream.io !
 
 # Freetube (YouTube Client)
 
