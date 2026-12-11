@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11562
+# Total domains: 11563
 # Generated: 2026-12-11 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -6966,6 +6966,7 @@ metrics.vidmoly.to
 metrics.vive.com
 metrics.vmall.com
 metrics.vodafone.com.eg
+metrics.vodafone.es
 metrics.voot.com
 metrics.vudu.com
 metrics.watchnebula.com

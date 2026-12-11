@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12069
+# Total domains: 12070
 # Generated: 2026-12-11 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -7254,6 +7254,7 @@
 ||metrics.vive.com^
 ||metrics.vmall.com^
 ||metrics.vodafone.com.eg^
+||metrics.vodafone.es^
 ||metrics.voot.com^
 ||metrics.vudu.com^
 ||metrics.watchnebula.com^
