@@ -1,6 +1,6 @@
 # ============================================================
 # BROWSER BLOCKLIST - AGGRESSIVE
-# Total domains: 398
+# Total domains: 399
 # Generated: 2026-12-11 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -33,6 +33,7 @@
 0.0.0.0 ads-config.op-mobile.opera.com
 0.0.0.0 ads-help.brave.com
 0.0.0.0 ads-img.mozilla.org
+0.0.0.0 ads-promo.yahoo.co.jp
 0.0.0.0 ads-serve.brave.com
 0.0.0.0 ads-serve.bravesoftware.com
 0.0.0.0 ads-static.brave.com

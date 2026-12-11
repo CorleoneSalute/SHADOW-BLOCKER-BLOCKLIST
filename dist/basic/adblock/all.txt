@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11544
+# Total domains: 11545
 # Generated: 2026-12-11 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -629,6 +629,7 @@
 ||ads-partners.roku.com^
 ||ads-portal-api-gateway.optisigns.com^
 ||ads-preview.linkvertise.com^
+||ads-promo.yahoo.co.jp^
 ||ads-rebrand.prz.sbz.apple.com^
 ||ads-rebrand.rno.sbz.apple.com^
 ||ads-resources.waze.com^

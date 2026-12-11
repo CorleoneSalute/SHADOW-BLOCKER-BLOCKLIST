@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12050
+# Total domains: 12051
 # Generated: 2026-12-11 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -655,6 +655,7 @@
 0.0.0.0 ads-partners.roku.com
 0.0.0.0 ads-portal-api-gateway.optisigns.com
 0.0.0.0 ads-preview.linkvertise.com
+0.0.0.0 ads-promo.yahoo.co.jp
 0.0.0.0 ads-rebrand.prz.sbz.apple.com
 0.0.0.0 ads-rebrand.rno.sbz.apple.com
 0.0.0.0 ads-resources.waze.com
