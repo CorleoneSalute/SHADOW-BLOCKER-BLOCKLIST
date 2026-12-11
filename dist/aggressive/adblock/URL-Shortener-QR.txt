@@ -1,6 +1,6 @@
 # ============================================================
 # URL SHORTENER QR BLOCKLIST - AGGRESSIVE
-# Total domains: 317
+# Total domains: 318
 # Generated: 2026-12-11 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -246,6 +246,7 @@
 ||s1-adfly.com^
 ||scapognel.com^
 ||scuseami.net^
+||sentry-relay.short.io^
 ||sentry.work.ink^
 ||shink.in^
 ||short.gy^

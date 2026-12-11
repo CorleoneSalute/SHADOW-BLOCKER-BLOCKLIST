@@ -1,6 +1,6 @@
 # ============================================================
 # URL SHORTENER QR BLOCKLIST - BASIC
-# Total domains: 280
+# Total domains: 281
 # Generated: 2026-12-11 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -218,6 +218,7 @@ rplg.co
 s1-adfly.com
 scapognel.com
 scuseami.net
+sentry-relay.short.io
 sentry.work.ink
 shink.in
 short.gy

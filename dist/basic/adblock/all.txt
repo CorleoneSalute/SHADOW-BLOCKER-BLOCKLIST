@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11565
+# Total domains: 11566
 # Generated: 2026-12-11 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -8845,6 +8845,7 @@
 ||sentry-new.cams.run^
 ||sentry-new.tidio.co^
 ||sentry-read.svc.overdrive.com^
+||sentry-relay.short.io^
 ||sentry-reporter.ente.io^
 ||sentry-sre360-relay.yandex.net^
 ||sentry-th.line-apps.com^
