@@ -1,6 +1,6 @@
 # ============================================================
 # CONTENT CREATION LIVE STREAMING BLOCKLIST - AGGRESSIVE
-# Total domains: 78
+# Total domains: 79
 # Generated: 2026-12-11 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -43,6 +43,7 @@
 ||dmxleo.dailymotion.com^
 ||e-ad-monitor.huya.com^
 ||fr.advertising.dailymotion.com^
+||geoip2.restream.io^
 ||impressions-explorer.data.dailymotion.com^
 ||line2.adscore.api.biligame.net^
 ||logger.dailymotion.com^

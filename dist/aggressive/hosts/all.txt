@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12052
+# Total domains: 12053
 # Generated: 2026-12-11 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -5416,6 +5416,7 @@
 0.0.0.0 geo.justwatch.com
 0.0.0.0 geoedge.com
 0.0.0.0 geoip.cactusglobal.com
+0.0.0.0 geoip2.restream.io
 0.0.0.0 geologgera1.geodell.dell.com
 0.0.0.0 geologgeran.us.dell.com
 0.0.0.0 geologgerbn.us.dell.com
