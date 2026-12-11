@@ -1336,6 +1336,7 @@ mlog.vodafone.de
 tracking.vodafone.de
 tracking-sandbox.vodafone.com
 hu-mktg.vodafone.com
+metrics.vodafone.es
 ```
 
 ### Orange (12 domain)
