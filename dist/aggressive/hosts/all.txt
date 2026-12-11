@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12071
+# Total domains: 12072
 # Generated: 2026-12-11 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -293,6 +293,7 @@
 0.0.0.0 ad.gamebox.360.cn
 0.0.0.0 ad.geniee.co.jp
 0.0.0.0 ad.go.com
+0.0.0.0 ad.grindr.com
 0.0.0.0 ad.holalauncher.com
 0.0.0.0 ad.huya.com
 0.0.0.0 ad.india.miui.com

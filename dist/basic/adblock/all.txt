@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11564
+# Total domains: 11565
 # Generated: 2026-12-11 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -272,6 +272,7 @@
 ||ad.gamebox.360.cn^
 ||ad.geniee.co.jp^
 ||ad.go.com^
+||ad.grindr.com^
 ||ad.holalauncher.com^
 ||ad.huya.com^
 ||ad.india.miui.com^

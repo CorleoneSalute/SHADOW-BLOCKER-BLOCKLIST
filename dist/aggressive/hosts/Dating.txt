@@ -1,10 +1,11 @@
 # ============================================================
 # DATING BLOCKLIST - AGGRESSIVE
-# Total domains: 294
+# Total domains: 295
 # Generated: 2026-12-11 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
+0.0.0.0 ad.grindr.com
 0.0.0.0 ads2.ads.pof.com
 0.0.0.0 adultfriendfinder.com
 0.0.0.0 advertising.web.grindr.com

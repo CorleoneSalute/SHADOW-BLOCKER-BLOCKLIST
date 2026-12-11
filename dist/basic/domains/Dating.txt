@@ -1,10 +1,11 @@
 # ============================================================
 # DATING BLOCKLIST - BASIC
-# Total domains: 293
+# Total domains: 294
 # Generated: 2026-12-11 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
+ad.grindr.com
 ads2.ads.pof.com
 adultfriendfinder.com
 advertising.web.grindr.com
