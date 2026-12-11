@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12081
+# Total domains: 12083
 # Generated: 2026-12-11 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -9797,6 +9797,8 @@
 ||stat.miui.com^
 ||stat.moneymoon.casino^
 ||stat.moneymoon539.casino^
+||stat.nv.casino^
+||stat.nv136.casino^
 ||stat.pandora.xiaomi.com^
 ||stat.pay.xiaomi.com^
 ||stat.reddit.com^

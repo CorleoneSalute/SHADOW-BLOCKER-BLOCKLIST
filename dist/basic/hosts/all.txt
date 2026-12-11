@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11574
+# Total domains: 11576
 # Generated: 2026-12-11 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -9380,6 +9380,8 @@
 0.0.0.0 stat.miui.com
 0.0.0.0 stat.moneymoon.casino
 0.0.0.0 stat.moneymoon539.casino
+0.0.0.0 stat.nv.casino
+0.0.0.0 stat.nv136.casino
 0.0.0.0 stat.pandora.xiaomi.com
 0.0.0.0 stat.pay.xiaomi.com
 0.0.0.0 stat.reddit.com
