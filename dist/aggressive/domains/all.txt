@@ -1,7 +1,7 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12049
-# Generated: 2026-12-10 (UTC) - auto-generated, do not edit by hand
+# Total domains: 12050
+# Generated: 2026-12-11 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -1966,6 +1966,7 @@ analytics.killernetworking.com
 analytics.kindara.com
 analytics.kitchenstories.com
 analytics.klima.com
+analytics.klipy.com
 analytics.komoot.com
 analytics.ksa.callsign.com
 analytics.lalal.ai

@@ -1,7 +1,7 @@
 # ============================================================
 # BETTING BLOCKLIST - BASIC
 # Total domains: 424
-# Generated: 2026-12-10 (UTC) - auto-generated, do not edit by hand
+# Generated: 2026-12-11 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 

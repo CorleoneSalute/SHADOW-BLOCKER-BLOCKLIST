@@ -1,7 +1,7 @@
 # ============================================================
 # GIF MEME GENERATOR BLOCKLIST - BASIC
-# Total domains: 18
-# Generated: 2026-12-10 (UTC) - auto-generated, do not edit by hand
+# Total domains: 19
+# Generated: 2026-12-11 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -12,6 +12,7 @@ ads.tenor.com
 ads.zombodroid.com
 analytics.giphy.com
 analytics.imgflip.com
+analytics.klipy.com
 analytics.pinatafarm.com
 analytics.zombodroid.com
 giphy-analytics.giphy.com
