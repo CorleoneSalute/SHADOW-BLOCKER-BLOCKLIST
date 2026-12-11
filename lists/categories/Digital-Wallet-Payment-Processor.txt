@@ -171,3 +171,8 @@ analytics.tpay.com
 # Payever
 
 checkout-analytics-backend.payever.org
+
+Paytm Payments Services Limited (PPSL)
+
+tracking.info.paytmpayments.com
+sentry-int.paytmpayments.com
