@@ -121,3 +121,8 @@ tracking.adbarker.com !
 # VOXNEST (iHeartMedia-acquired) — Spreaker/iHeart Ad Analytics
 voxnest.com !
 www.voxnest.com !
+
+# AF STREAM LLC
+
+ads91.radioonlinehd.com
+ads92.radioonlinehd.com
