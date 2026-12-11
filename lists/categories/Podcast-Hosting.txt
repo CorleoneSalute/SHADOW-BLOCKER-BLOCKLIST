@@ -1,7 +1,7 @@
 # PODCAST HOSTING BLOCKLIST 
 
-# Total domains: 61
-# Last update: 2026/10/30
+# Total domains: 63
+# Last update: 2026/12/11
 # Note: trailing "!" marks a domain as aggressive-only
 
 # BUZZSPROUT

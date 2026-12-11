@@ -1,6 +1,6 @@
 # ============================================================
 # PODCAST HOSTING BLOCKLIST - AGGRESSIVE
-# Total domains: 61
+# Total domains: 63
 # Generated: 2026-12-11 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -10,6 +10,8 @@
 0.0.0.0 ads.acast.com
 0.0.0.0 ads.iono.fm
 0.0.0.0 ads.podbean.com
+0.0.0.0 ads91.radioonlinehd.com
+0.0.0.0 ads92.radioonlinehd.com
 0.0.0.0 adse.ximalaya.com
 0.0.0.0 adsehera.ximalaya.com
 0.0.0.0 adserver.podbean.com
