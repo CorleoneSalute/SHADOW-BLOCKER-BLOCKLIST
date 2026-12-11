@@ -362,6 +362,7 @@ extranet.ap-south-1.miui-l7-feedback.gualne84bg.elb.xiaomi.com
 extranet.ap-south-1.miui-l7-feedback.y5qvxdjy6g.elb.xiaomi.com
 f1.g.mi.com
 tk.d.mi.com
+events.c.mi.com
 stat.youpin.mi.com
 fe02.lg.xiaomi.com
 fe05.lg.xiaomi.com
