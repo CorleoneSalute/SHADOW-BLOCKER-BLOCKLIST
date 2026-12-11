@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11578
+# Total domains: 11580
 # Generated: 2026-12-11 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -9014,6 +9014,7 @@
 ||sgtm.arabiandate.com^
 ||sgtm.asiandate.com^
 ||sgtm.bbwcupid.com^
+||sgtm.bediet.pl^
 ||sgtm.blackcupid.com^
 ||sgtm.brazilcupid.com^
 ||sgtm.cambodiancupid.com^
@@ -10455,6 +10456,7 @@
 ||tracking.awin.com^
 ||tracking.bark.co^
 ||tracking.bbwcupid.com^
+||tracking.bediet.pl^
 ||tracking.befrugal.com^
 ||tracking.bet-match.io^
 ||tracking.bet.buzz^

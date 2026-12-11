@@ -1,6 +1,6 @@
 # ============================================================
 # FITNESS BLOCKLIST - AGGRESSIVE
-# Total domains: 39
+# Total domains: 41
 # Generated: 2026-12-11 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -29,6 +29,7 @@
 0.0.0.0 omt.garmin.com
 0.0.0.0 pixel.limeade.com
 0.0.0.0 sentry.api.stronglifts.com
+0.0.0.0 sgtm.bediet.pl
 0.0.0.0 sl-tracking.fitonhealth.com
 0.0.0.0 smetrics.teambeachbody.com
 0.0.0.0 stats.stronglifts.com
@@ -37,6 +38,7 @@
 0.0.0.0 track.underarmour.com
 0.0.0.0 track.wahoo.wahoofitness.com
 0.0.0.0 tracker.gymshark.com
+0.0.0.0 tracking.bediet.pl
 0.0.0.0 tracking.myfitnesspal.com
 0.0.0.0 tracking.november-project.com
 0.0.0.0 tracknooks.abcfitness.com
