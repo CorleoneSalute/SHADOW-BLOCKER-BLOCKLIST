@@ -86,3 +86,8 @@ analytics.eatbetter.app
 
 track.wahoo.wahoofitness.com
 analytics.supersapiens.com
+
+# Bediet
+
+sgtm.bediet.pl
+tracking.bediet.pl
