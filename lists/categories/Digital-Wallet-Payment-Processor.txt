@@ -91,6 +91,7 @@ track-marketing.coins.ph
 # UseePay Limited
 
 track.useepay.com
+sentry.useepay.com
 
 # AIRPAY TECHNOLOGIES PHILIPPINES INC.
 
