@@ -1,7 +1,7 @@
 AD NETWORK BLOCKLIST 
 
 # Total domains: 2630
-# Total platforms: 465
+# Total platforms: 472
 # Last update: 2026/12/09
 # Note: trailing "!" marks a domain as aggressive-only
 
@@ -3959,3 +3959,34 @@ ay267.com
 # iHealthSpot
 
 ihealthspot.com
+
+# Adgentek ⚠️ Serving personalization ADS in AI chatbots
+
+adgentek.ai
+adsmcp.ai
+
+# Oasis Ads Media
+
+oasisads.com
+
+# ASOADS
+
+asoads.com
+
+# Klopatra C2 domains
+
+adsservices.uk
+adsservice2.org
+guncel-tv-player-lnat.com
+
+# BP Advertising
+
+bpadvertisinggh.com
+
+# BPD Advertising
+
+bpdadvertising.co.za
+
+#  B&P Advertising
+
+bpadlv.com
