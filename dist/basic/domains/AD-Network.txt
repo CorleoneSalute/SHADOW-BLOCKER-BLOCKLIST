@@ -1,6 +1,6 @@
 # ============================================================
 # AD NETWORK BLOCKLIST - BASIC
-# Total domains: 2620
+# Total domains: 2630
 # Generated: 2026-12-11 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -145,6 +145,7 @@ adfusion.pl
 adgebra.co
 adgebra.in
 adgenta.com
+adgentek.ai
 adgiant.co
 adgiant.io
 adgiants.com
@@ -347,6 +348,7 @@ adsmart.com
 adsmart.com.tr
 adsmartfromsky.co.uk
 adsmartfromsky.ie
+adsmcp.ai
 adsmedia.ro
 adsmetadata.startappservice.com
 adsn.adtelligent.com
@@ -366,6 +368,8 @@ adsrvr.org
 adsrx.co
 adssciences.com
 adssend.net
+adsservice2.org
+adsservices.uk
 adstat.pro
 adstats.ai
 adster.tech
@@ -708,6 +712,7 @@ artaunt.com
 artilleryads.com
 asia.adform.net
 askwithads.com
+asoads.com
 asrv.dalecta.com
 assets-cdn.outbrain.com
 assets.adinmo.com
@@ -791,6 +796,9 @@ blueadvertising.com
 bluehost.outbrain.com
 bofseasonsgreetings.fi
 bot.outbrain.com
+bpadlv.com
+bpadvertisinggh.com
+bpdadvertising.co.za
 bravads.com
 bravads.g2afse.com
 bravads.go2affise.com
@@ -1322,6 +1330,7 @@ gum.us.criteo.com
 gumgum.com
 gumgum.net
 gumi.criteo.com
+guncel-tv-player-lnat.com
 gw-is.iads.unity3d.com
 gw-rv.iads.unity3d.com
 gw.mediation.unity3d.com
@@ -1671,6 +1680,7 @@ o.applovin.com
 o.iads.unity3d.com
 o.ligatus.com
 oas-c18.adnxs.com
+oasisads.com
 oath.com
 ob-retarget.com
 oblookup.com

@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12053
+# Total domains: 12063
 # Generated: 2026-12-11 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -451,6 +451,7 @@
 ||adgen-cdn.connatix.com^
 ||adgen.connatix.com^
 ||adgenta.com^
+||adgentek.ai^
 ||adgiant.co^
 ||adgiant.io^
 ||adgiants.com^
@@ -1072,6 +1073,7 @@
 ||adsmart.com.tr^
 ||adsmartfromsky.co.uk^
 ||adsmartfromsky.ie^
+||adsmcp.ai^
 ||adsmeasurement.com^
 ||adsmedia.ro^
 ||adsmetadata.startappservice.com^
@@ -1100,6 +1102,8 @@
 ||adsrx.co^
 ||adssciences.com^
 ||adssend.net^
+||adsservice2.org^
+||adsservices.uk^
 ||adstat.pro^
 ||adstats.ai^
 ||adster.tech^
@@ -2956,6 +2960,7 @@
 ||ask.hotjar.com^
 ||askme4date.com^
 ||askwithads.com^
+||asoads.com^
 ||aspedrom.com^
 ||aspenlogs.apple.com^
 ||asrv.dalecta.com^
@@ -3263,6 +3268,9 @@
 ||botemoda.com^
 ||bounce.zetaglobal.com^
 ||boyner-analytics.medianova.com^
+||bpadlv.com^
+||bpadvertisinggh.com^
+||bpdadvertising.co.za^
 ||bpgslb.com^
 ||bpu.samsungelectronics.com^
 ||br-info-lgsmartad-com.aws-prd.net^
@@ -5596,6 +5604,7 @@
 ||gumgum.com^
 ||gumgum.net^
 ||gumi.criteo.com^
+||guncel-tv-player-lnat.com^
 ||gusimp.net^
 ||gw-is.iads.unity3d.com^
 ||gw-rv.iads.unity3d.com^
@@ -7752,6 +7761,7 @@
 ||o33249.ingest.sentry.io^
 ||o64374.ingest.sentry.io^
 ||oas-c18.adnxs.com^
+||oasisads.com^
 ||oath.com^
 ||ob-retarget.com^
 ||oblookup.com^

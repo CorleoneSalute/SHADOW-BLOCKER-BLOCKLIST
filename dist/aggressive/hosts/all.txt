@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12053
+# Total domains: 12063
 # Generated: 2026-12-11 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -451,6 +451,7 @@
 0.0.0.0 adgen-cdn.connatix.com
 0.0.0.0 adgen.connatix.com
 0.0.0.0 adgenta.com
+0.0.0.0 adgentek.ai
 0.0.0.0 adgiant.co
 0.0.0.0 adgiant.io
 0.0.0.0 adgiants.com
@@ -1072,6 +1073,7 @@
 0.0.0.0 adsmart.com.tr
 0.0.0.0 adsmartfromsky.co.uk
 0.0.0.0 adsmartfromsky.ie
+0.0.0.0 adsmcp.ai
 0.0.0.0 adsmeasurement.com
 0.0.0.0 adsmedia.ro
 0.0.0.0 adsmetadata.startappservice.com
@@ -1100,6 +1102,8 @@
 0.0.0.0 adsrx.co
 0.0.0.0 adssciences.com
 0.0.0.0 adssend.net
+0.0.0.0 adsservice2.org
+0.0.0.0 adsservices.uk
 0.0.0.0 adstat.pro
 0.0.0.0 adstats.ai
 0.0.0.0 adster.tech
@@ -2956,6 +2960,7 @@
 0.0.0.0 ask.hotjar.com
 0.0.0.0 askme4date.com
 0.0.0.0 askwithads.com
+0.0.0.0 asoads.com
 0.0.0.0 aspedrom.com
 0.0.0.0 aspenlogs.apple.com
 0.0.0.0 asrv.dalecta.com
@@ -3263,6 +3268,9 @@
 0.0.0.0 botemoda.com
 0.0.0.0 bounce.zetaglobal.com
 0.0.0.0 boyner-analytics.medianova.com
+0.0.0.0 bpadlv.com
+0.0.0.0 bpadvertisinggh.com
+0.0.0.0 bpdadvertising.co.za
 0.0.0.0 bpgslb.com
 0.0.0.0 bpu.samsungelectronics.com
 0.0.0.0 br-info-lgsmartad-com.aws-prd.net
@@ -5596,6 +5604,7 @@
 0.0.0.0 gumgum.com
 0.0.0.0 gumgum.net
 0.0.0.0 gumi.criteo.com
+0.0.0.0 guncel-tv-player-lnat.com
 0.0.0.0 gusimp.net
 0.0.0.0 gw-is.iads.unity3d.com
 0.0.0.0 gw-rv.iads.unity3d.com
@@ -7752,6 +7761,7 @@
 0.0.0.0 o33249.ingest.sentry.io
 0.0.0.0 o64374.ingest.sentry.io
 0.0.0.0 oas-c18.adnxs.com
+0.0.0.0 oasisads.com
 0.0.0.0 oath.com
 0.0.0.0 ob-retarget.com
 0.0.0.0 oblookup.com
