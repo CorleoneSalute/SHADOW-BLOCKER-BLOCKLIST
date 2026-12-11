@@ -1,6 +1,6 @@
 # ============================================================
 # MOBILE OEM TELECOM OPERATORS BLOCKLIST - AGGRESSIVE
-# Total domains: 1175
+# Total domains: 1176
 # Generated: 2026-12-11 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -420,6 +420,7 @@
 ||events-dre-op-hicloud-com-dre.appacc.dbankedge.cn^
 ||events-dre.op.dbankcloud.com^
 ||events-dre.op.hicloud.com^
+||events.c.mi.com^
 ||events.samsungads.com^
 ||events.sp.vodafone.com^
 ||events01.huawei.com^

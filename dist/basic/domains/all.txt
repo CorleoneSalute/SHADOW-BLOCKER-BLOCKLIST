@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11545
+# Total domains: 11546
 # Generated: 2026-12-11 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -4773,6 +4773,7 @@ events.applovin.com
 events.betterhelp.com
 events.bidstack.com
 events.bsky.app
+events.c.mi.com
 events.character.ai
 events.cheq.ai
 events.cid.samba.tv
