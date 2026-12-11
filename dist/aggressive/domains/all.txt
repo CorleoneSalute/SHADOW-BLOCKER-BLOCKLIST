@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12073
+# Total domains: 12074
 # Generated: 2026-12-11 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -9323,6 +9323,7 @@ sentry.ticketscloud.ru
 sentry.tidio.co
 sentry.tools.element.io
 sentry.tribler.org
+sentry.useepay.com
 sentry.vodafone.com.tr
 sentry.voka.tv
 sentry.work.ink

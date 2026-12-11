@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11566
+# Total domains: 11567
 # Generated: 2026-12-11 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -8921,6 +8921,7 @@
 ||sentry.tidio.co^
 ||sentry.tools.element.io^
 ||sentry.tribler.org^
+||sentry.useepay.com^
 ||sentry.vodafone.com.tr^
 ||sentry.voka.tv^
 ||sentry.work.ink^
