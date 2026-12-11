@@ -1,6 +1,6 @@
 # ============================================================
 # ADULT CONTENT BLOCKLIST - BASIC
-# Total domains: 138
+# Total domains: 139
 # Generated: 2026-12-11 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -16,6 +16,7 @@
 0.0.0.0 adcreative2.awempire.com
 0.0.0.0 adimg.watchporn.to
 0.0.0.0 ads.3xxx.gay
+0.0.0.0 ads.brazzers.com
 0.0.0.0 ads.cams.com
 0.0.0.0 ads.chaturbate.com
 0.0.0.0 ads.javmost.com

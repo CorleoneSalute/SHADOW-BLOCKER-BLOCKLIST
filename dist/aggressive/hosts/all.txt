@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12068
+# Total domains: 12069
 # Generated: 2026-12-11 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -725,6 +725,7 @@
 0.0.0.0 ads.bizo.com
 0.0.0.0 ads.brave.com
 0.0.0.0 ads.bravesoftware.com
+0.0.0.0 ads.brazzers.com
 0.0.0.0 ads.brightcove.com
 0.0.0.0 ads.brightroll.com
 0.0.0.0 ads.bsplayer.com

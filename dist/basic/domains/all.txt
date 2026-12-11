@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11561
+# Total domains: 11562
 # Generated: 2026-12-11 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -697,6 +697,7 @@ ads.bitmovin.com
 ads.bizo.com
 ads.brave.com
 ads.bravesoftware.com
+ads.brazzers.com
 ads.brightcove.com
 ads.brightroll.com
 ads.bsplayer.com
