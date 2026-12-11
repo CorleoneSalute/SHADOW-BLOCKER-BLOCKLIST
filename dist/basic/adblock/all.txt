@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11563
+# Total domains: 11564
 # Generated: 2026-12-11 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1135,6 +1135,7 @@
 ||advancedsystemoptimizer.com^
 ||advancemactools.live^
 ||advartiso.com^
+||adverster.b-cdn.net^
 ||advert.uloz.to^
 ||advertape.net^
 ||advertice.in^

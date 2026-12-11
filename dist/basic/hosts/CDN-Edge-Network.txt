@@ -1,6 +1,6 @@
 # ============================================================
 # CDN EDGE NETWORK BLOCKLIST - BASIC
-# Total domains: 91
+# Total domains: 92
 # Generated: 2026-12-11 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -8,6 +8,7 @@
 0.0.0.0 2fa-analytics.medianova.com
 0.0.0.0 adilisik-analytics.medianova.com
 0.0.0.0 ads.cdn.live
+0.0.0.0 adverster.b-cdn.net
 0.0.0.0 altinbas-analytics.medianova.com
 0.0.0.0 anadolu-ajansi-analytics.medianova.com
 0.0.0.0 anadoluajansi-analytics.medianova.com
