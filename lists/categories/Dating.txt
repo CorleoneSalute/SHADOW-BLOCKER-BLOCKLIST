@@ -274,6 +274,7 @@ crash.grindr.com
 kibanalogging.grindr.com
 www.kibanalogging.grindr.com
 advertising.web.grindr.com
+ad.grindr.com
 
 # PERRY STREET — Scruff / Jack'd
 analytics.scruff.com
