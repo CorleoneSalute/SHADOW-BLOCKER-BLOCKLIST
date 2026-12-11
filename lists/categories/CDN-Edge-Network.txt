@@ -109,3 +109,7 @@ trendyol-analytics.medianova.com
 trendyol-go-analytics.medianova.com
 yenisafak-analytics.medianova.com
 yatas-analytics.medianova.com
+
+# bxcdn.net ⚠️ adware,phishing
+
+bxcdn.net
