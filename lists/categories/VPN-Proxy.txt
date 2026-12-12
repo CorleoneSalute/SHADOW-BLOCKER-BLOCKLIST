@@ -140,3 +140,9 @@ analytics.proxynet.io
 # uVPN
 
 analytics.uvpn.me
+
+# Toggle Inc.
+
+click.togglevpn.net
+click.togglevpn.org
+togglevpn.app # ⚠️ ad-fraud / trademark squatting
