@@ -1,6 +1,6 @@
 # ============================================================
 # ADULT CONTENT BLOCKLIST - BASIC
-# Total domains: 139
+# Total domains: 142
 # Generated: 2026-12-12 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -70,6 +70,7 @@
 ||cdnads.cam4.com^
 ||chat-metrics.ord.myfreecams.com^
 ||choto.click^
+||collector.auth.xhamster1.desi^
 ||collector.auth.xhamster3.com^
 ||collector.fap.house^
 ||collector.faphouse.com^
@@ -81,6 +82,7 @@
 ||collector.hamxsecure.world^
 ||collector.xhamster.com^
 ||collector.xhamster.desi^
+||collector.xhamster1.pw^
 ||collector.xhamster19.com^
 ||collector.xhamster2.com^
 ||collector.xhamster8.com^
@@ -89,6 +91,7 @@
 ||collector.xhit.live^
 ||collector.xhlife.today^
 ||collector.xhstream.digital^
+||collector.xhtotal.com^
 ||collector.xhvid.com^
 ||collector.xhwebsite4.com^
 ||collector1.xhamster.com^
