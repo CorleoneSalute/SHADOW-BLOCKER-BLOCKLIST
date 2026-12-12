@@ -1,6 +1,6 @@
 # ============================================================
 # SOCIAL MEDIA BLOCKLIST - BASIC
-# Total domains: 800
+# Total domains: 808
 # Generated: 2026-12-12 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -47,11 +47,18 @@
 0.0.0.0 ads-ie.tiktokw.eu
 0.0.0.0 ads-interfaces.sc-cdn.net
 0.0.0.0 ads-service.tiktok.com
+0.0.0.0 ads-splash-i1.xhscdn.com
+0.0.0.0 ads-splash-i2.xhscdn.com
+0.0.0.0 ads-splash-v1.xhscdn.com
+0.0.0.0 ads-splash-v2.xhscdn.com
 0.0.0.0 ads-ttp2.tiktokw.eu
 0.0.0.0 ads-ttp2.us.tiktok.com
 0.0.0.0 ads-twitter.com
 0.0.0.0 ads-useast2a.tiktok.com
 0.0.0.0 ads-v.reddit.com
+0.0.0.0 ads-video-al.xhscdn.com
+0.0.0.0 ads-video-p1.xhscdn.com
+0.0.0.0 ads-video-qc.xhscdn.com
 0.0.0.0 ads.9gag.com
 0.0.0.0 ads.9gag.com.cdn.cloudflare.net
 0.0.0.0 ads.facebook.com
@@ -61,6 +68,7 @@
 0.0.0.0 ads.ok.ru
 0.0.0.0 ads.pinterest.com
 0.0.0.0 ads.reddit.com
+0.0.0.0 ads.rednote.com
 0.0.0.0 ads.snap.com
 0.0.0.0 ads.snapchat.com
 0.0.0.0 ads.tiktok.com

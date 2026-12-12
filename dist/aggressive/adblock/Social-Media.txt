@@ -1,6 +1,6 @@
 # ============================================================
 # SOCIAL MEDIA BLOCKLIST - AGGRESSIVE
-# Total domains: 834
+# Total domains: 842
 # Generated: 2026-12-12 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -48,11 +48,18 @@
 ||ads-ie.tiktokw.eu^
 ||ads-interfaces.sc-cdn.net^
 ||ads-service.tiktok.com^
+||ads-splash-i1.xhscdn.com^
+||ads-splash-i2.xhscdn.com^
+||ads-splash-v1.xhscdn.com^
+||ads-splash-v2.xhscdn.com^
 ||ads-ttp2.tiktokw.eu^
 ||ads-ttp2.us.tiktok.com^
 ||ads-twitter.com^
 ||ads-useast2a.tiktok.com^
 ||ads-v.reddit.com^
+||ads-video-al.xhscdn.com^
+||ads-video-p1.xhscdn.com^
+||ads-video-qc.xhscdn.com^
 ||ads.9gag.com^
 ||ads.9gag.com.cdn.cloudflare.net^
 ||ads.facebook.com^
@@ -62,6 +69,7 @@
 ||ads.ok.ru^
 ||ads.pinterest.com^
 ||ads.reddit.com^
+||ads.rednote.com^
 ||ads.snap.com^
 ||ads.snapchat.com^
 ||ads.tiktok.com^

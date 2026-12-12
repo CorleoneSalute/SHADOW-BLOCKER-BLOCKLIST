@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11634
+# Total domains: 11642
 # Generated: 2026-12-12 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -643,6 +643,10 @@
 ||ads-serve.brave.com^
 ||ads-serve.bravesoftware.com^
 ||ads-service.tiktok.com^
+||ads-splash-i1.xhscdn.com^
+||ads-splash-i2.xhscdn.com^
+||ads-splash-v1.xhscdn.com^
+||ads-splash-v2.xhscdn.com^
 ||ads-static.brave.com^
 ||ads-static.bravesoftware.com^
 ||ads-ttp2.tiktokw.eu^
@@ -657,6 +661,9 @@
 ||ads-ut.api.leiniao.com^
 ||ads-v-darwin.hulu.com^
 ||ads-v.reddit.com^
+||ads-video-al.xhscdn.com^
+||ads-video-p1.xhscdn.com^
+||ads-video-qc.xhscdn.com^
 ||ads-vp5-xhscdn.tliveapp.com^
 ||ads.1muslimapp.com^
 ||ads.3xxx.gay^
@@ -810,6 +817,7 @@
 ||ads.realnetworks.com^
 ||ads.rebrandly.com^
 ||ads.reddit.com^
+||ads.rednote.com^
 ||ads.remerge.io^
 ||ads.retargeter.com^
 ||ads.rfihub.com^
