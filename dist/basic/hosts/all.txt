@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11588
+# Total domains: 11590
 # Generated: 2026-12-12 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -656,6 +656,7 @@
 0.0.0.0 ads-ut.api.leiniao.com
 0.0.0.0 ads-v-darwin.hulu.com
 0.0.0.0 ads-v.reddit.com
+0.0.0.0 ads-vp5-xhscdn.tliveapp.com
 0.0.0.0 ads.1muslimapp.com
 0.0.0.0 ads.3xxx.gay
 0.0.0.0 ads.7k.bet.br
@@ -6712,6 +6713,7 @@
 0.0.0.0 metrics-ic4.icloud.com.cn
 0.0.0.0 metrics-icperf.icloud.com
 0.0.0.0 metrics-k.wbx2.com
+0.0.0.0 metrics-lebwebrtcsdk.myqcloud.com
 0.0.0.0 metrics-m.wbx2.com
 0.0.0.0 metrics-mtls.icloud.com
 0.0.0.0 metrics-old.drift.trade

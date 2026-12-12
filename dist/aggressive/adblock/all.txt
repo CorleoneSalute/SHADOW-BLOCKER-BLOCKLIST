@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12095
+# Total domains: 12097
 # Generated: 2026-12-12 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -682,6 +682,7 @@
 ||ads-ut.api.leiniao.com^
 ||ads-v-darwin.hulu.com^
 ||ads-v.reddit.com^
+||ads-vp5-xhscdn.tliveapp.com^
 ||ads.1muslimapp.com^
 ||ads.3xxx.gay^
 ||ads.7k.bet.br^
@@ -7000,6 +7001,7 @@
 ||metrics-ic4.icloud.com.cn^
 ||metrics-icperf.icloud.com^
 ||metrics-k.wbx2.com^
+||metrics-lebwebrtcsdk.myqcloud.com^
 ||metrics-m.wbx2.com^
 ||metrics-mtls.icloud.com^
 ||metrics-old.drift.trade^

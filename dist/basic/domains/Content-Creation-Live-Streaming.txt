@@ -1,6 +1,6 @@
 # ============================================================
 # CONTENT CREATION LIVE STREAMING BLOCKLIST - BASIC
-# Total domains: 78
+# Total domains: 80
 # Generated: 2026-12-12 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -11,6 +11,7 @@ ad.api.biligame.net
 ad.huya.com
 adimg.afreecatv.com
 adjustyourtracking.vhx.tv
+ads-vp5-xhscdn.tliveapp.com
 ads.rmbl.ws
 ads.rumble.com
 ads.twitch.tv
@@ -50,6 +51,7 @@ logger.streamyard.com
 metric-jingwei.huya.com
 metric.huya.com
 metric.nimo.tv
+metrics-lebwebrtcsdk.myqcloud.com
 metrics.dailymotion.com
 metrics.donations.livestream.com
 metrics.twitch.tv
