@@ -1,6 +1,6 @@
 # ============================================================
 # MUSIC STREAMING BLOCKLIST - BASIC
-# Total domains: 58
+# Total domains: 59
 # Generated: 2026-12-12 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -44,6 +44,7 @@ logger.streamguys1.com
 logs.gaana.com
 logsnew.gaana.com
 metrics-target.siriusxm.com
+microfrontend-analytics-cdn.spotifycdn.com
 mvads.kugou.com
 nbcollect.kugou.com
 pixel-static.spotify.com

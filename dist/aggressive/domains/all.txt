@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12153
+# Total domains: 12154
 # Generated: 2026-12-12 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -7363,6 +7363,7 @@ mibi.api.xiaomi.com
 mibi.xiaomi.com
 microad.co.jp
 microad.jp
+microfrontend-analytics-cdn.spotifycdn.com
 microify.com
 midland.logs.roku.com
 migrate-adfly.linkvertise.com

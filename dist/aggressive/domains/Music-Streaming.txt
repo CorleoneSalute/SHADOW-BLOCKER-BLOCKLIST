@@ -1,6 +1,6 @@
 # ============================================================
 # MUSIC STREAMING BLOCKLIST - AGGRESSIVE
-# Total domains: 66
+# Total domains: 67
 # Generated: 2026-12-12 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -50,6 +50,7 @@ logger.streamguys1.com
 logs.gaana.com
 logsnew.gaana.com
 metrics-target.siriusxm.com
+microfrontend-analytics-cdn.spotifycdn.com
 mvads.kugou.com
 nbcollect.kugou.com
 pcstat.kugou.com

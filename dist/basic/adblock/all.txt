@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11645
+# Total domains: 11646
 # Generated: 2026-12-12 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -7075,6 +7075,7 @@
 ||mibi.xiaomi.com^
 ||microad.co.jp^
 ||microad.jp^
+||microfrontend-analytics-cdn.spotifycdn.com^
 ||microify.com^
 ||midland.logs.roku.com^
 ||migrate-adfly.linkvertise.com^
