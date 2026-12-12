@@ -16,8 +16,6 @@ analytics.bigdata.samsung.com
 analytics.mpay.samsung.com
 analytics.samsungedo.com
 analytics.samsungknox.com
-api-analytics-qa.samsungknox.com
-api-samsung.swypeconnect.com
 api.runestone.samsung.com
 apu.samsungelectronics.com
 b2banalytics.samsungknox.com
@@ -56,13 +54,11 @@ images.partnersupport.samsung.com
 images.ssbusiness.samsung.com
 invitation.samsungiotcloud.com
 kpu.samsungelectronics.com
-lbs-samsung.swypeconnect.com
 lp.americas.business.samsung.com
 lp.apac.business.samsung.com
 lp.mkt-email.samsungsds.com
 lp.smartbusiness.samsung.com
 matomo.samsungsdibs.at
-metric.account-samsung.com
 moai-dev-samsung.com
 nmetrics.samsung.com
 nmetrics.samsungmobile.com
@@ -97,7 +93,6 @@ samsungads.adsmeasurement.com
 samsungads.com
 samsungafrica.demdex.net
 samsungafrica.tt.omtrdc.net
-samsungallstore.com
 samsungau.api.useinsider.com
 samsungau.demdex.net
 samsungbenelux.tt.omtrdc.net

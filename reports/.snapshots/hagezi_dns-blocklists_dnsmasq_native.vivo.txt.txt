@@ -183,7 +183,6 @@ kz-timesync.vivoglobal.com
 kz-vcode-api.vivoglobal.com
 kz-vcode-od.vivoglobal.com
 kz-vcode-or.vivoglobal.com
-monitor-stsdk.vivoglobal.com
 mx-album-api.vivoglobal.com
 mx-api-stsdk.vivoglobal.com
 mx-cota.vivoglobal.com
@@ -201,8 +200,6 @@ mx-timesync.vivoglobal.com
 mx-vcode-api.vivoglobal.com
 mx-vcode-od.vivoglobal.com
 mx-vcode-or.vivoglobal.com
-onrt-stsdk.vivoglobal.com
-ort-stsdk.vivoglobal.com
 pe-api-stsdk.vivoglobal.com
 pe-err-up.vivoglobal.com
 pe-monitor-stsdk.vivoglobal.com
@@ -212,8 +209,6 @@ pe-pnrt-stsdk.vivoglobal.com
 pe-prt-stsdk.vivoglobal.com
 pe-st-sl.vivoglobal.com
 pe-stsdk.vivoglobal.com
-pnrt-stsdk.vivoglobal.com
-prt-stsdk.vivoglobal.com
 ro-up.vivoglobal.com
 ru-album-api.vivoglobal.com
 ru-analyzer-appstore.vivoglobal.com
@@ -285,7 +280,6 @@ uk-nrt-stsdk.vivoglobal.com
 uk-prt-stsdk.vivoglobal.com
 uk-timesync.vivoglobal.com
 vhs.wwstat.com
-vhs.wwstat.com.ctdns.cn
 vhs.wwstat.com.eo.dnse0.com
 vhs.wwstat.com.eo.unicomcdn.com.cn
 xn-ex-adreq-asa-c5b.vivoglobal.com
