@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11642
+# Total domains: 11644
 # Generated: 2026-12-12 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -2281,8 +2281,10 @@
 ||analytics.theknot.com^
 ||analytics.thirstie.com^
 ||analytics.ticketmaster.co.nz^
+||analytics.ticketmaster.dk^
 ||analytics.ticketmaster.es^
 ||analytics.ticketmaster.ie^
+||analytics.ticketmaster.pl^
 ||analytics.tidal.com^
 ||analytics.tiktok.com^
 ||analytics.tiktokv.com^

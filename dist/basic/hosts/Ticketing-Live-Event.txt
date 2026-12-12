@@ -1,14 +1,16 @@
 # ============================================================
 # TICKETING LIVE EVENT BLOCKLIST - BASIC
-# Total domains: 23
+# Total domains: 25
 # Generated: 2026-12-12 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
 0.0.0.0 analytics.eventim.com
 0.0.0.0 analytics.ticketmaster.co.nz
+0.0.0.0 analytics.ticketmaster.dk
 0.0.0.0 analytics.ticketmaster.es
 0.0.0.0 analytics.ticketmaster.ie
+0.0.0.0 analytics.ticketmaster.pl
 0.0.0.0 analytics10.ticketmaster.com
 0.0.0.0 fr-metrics.seetickets.com
 0.0.0.0 fwtrack.ticketnetwork.com
