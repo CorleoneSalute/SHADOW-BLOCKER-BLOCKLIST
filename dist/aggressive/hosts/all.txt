@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12159
+# Total domains: 12160
 # Generated: 2026-12-12 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -3724,6 +3724,7 @@
 0.0.0.0 checkout-analytics-backend.payever.org
 0.0.0.0 checkout51.com
 0.0.0.0 cheekylovers.com
+0.0.0.0 chendo-sentry.b-cdn.net
 0.0.0.0 cheq.ai
 0.0.0.0 cheqzone.com
 0.0.0.0 chi2only.outbrain.com
