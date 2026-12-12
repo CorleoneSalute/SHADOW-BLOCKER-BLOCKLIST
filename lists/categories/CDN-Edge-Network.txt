@@ -118,3 +118,9 @@ bxcdn.net
 
 event.bestfreecdn.com
 stats-go.bestfreecdn.com
+
+# CDNvideo (LLC "CDN-video")
+
+rum.cdnvideo.ru
+rum20.a.trbcdn.net
+rum30.a.trbcdn.net
