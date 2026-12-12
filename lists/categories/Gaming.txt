@@ -13,6 +13,32 @@ as.telemetry.h5.wildrift.leagueoflegends.com
 eu.telemetry.h5.wildrift.leagueoflegends.com
 na.telemetry.h5.wildrift.leagueoflegends.com
 analytics.riotgames.com.cdn.cloudflare.net
+ap.collector.globalriot.aws-usw2-prod.stage-glb-public-green.rc.pvp.net
+ap.collector.globalriot.aws-usw2-prod.stage-glb-public-blue.rc.pvp.net
+ap.collector.globalriot.aws-usw2-prod.prod-glb-public-green.rc.pvp.net
+ap.collector.globalriot.aws-usw2-prod.prod-glb-public-blue.rc.pvp.net
+apne.telemetry.sgp.pvp.net
+apse.telemetry.sgp.pvp.net
+astat.bugly.cros.wr.pvp.net
+astat.bugly.pub.amer.wr.pvp.net
+bugly.cros.wr.pvp.net
+bugly.pub.amer.wr.pvp.net
+eu.telemetry.sgp.pvp.net
+ios.bugly.prod01.amer.cros.wr.pvp.net
+ios.bugly.cros.wr.pvp.net
+ios.bugly.pub.amer.wr.pvp.net
+ios.bugly.wr.pvp.net
+logs.vg.ac.pvp.net
+logx.cros.wr.pvp.net
+na.telemetry.sgp.pvp.net
+personalisation-slackbot.val.sgp.pvp.net !
+sa.telemetry.sgp.pvp.net
+telemetry-dev-lope-main.loop.sgp.pvp.net
+telemetry-lope-main.loop.sgp.pvp.net
+telemetry-qa.loop.sgp.pvp.net
+telemetry.sgp.pvp.net
+android.bugly.prod01.amer.cros.wr.pvp.net
+android.bugly.wr.pvp.net
 
 # HOYOVERSE / MIHOYO
 log-upload.mihoyo.com
