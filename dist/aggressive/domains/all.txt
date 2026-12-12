@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12157
+# Total domains: 12158
 # Generated: 2026-12-12 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -2078,6 +2078,7 @@ analytics.muslimpro.com
 analytics.mux.com
 analytics.mxplayer.in
 analytics.my.jdownloader.org
+analytics.my.webex.com
 analytics.mycamtv.com
 analytics.mydigipay.com
 analytics.myfitnesspal.com

@@ -1,6 +1,6 @@
 # ============================================================
 # VOIP VIDEO CALL BLOCKLIST - AGGRESSIVE
-# Total domains: 54
+# Total domains: 55
 # Generated: 2026-12-12 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -15,6 +15,7 @@ analytics-portal.8x8.com
 analytics.8x8.com
 analytics.dialpad.com
 analytics.jitsi.net
+analytics.my.webex.com
 analytics.ringcentral.ca
 analytics.ringcentral.co.uk
 analytics.ringcentral.com

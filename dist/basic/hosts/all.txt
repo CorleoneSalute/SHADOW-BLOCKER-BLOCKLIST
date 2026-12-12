@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11649
+# Total domains: 11650
 # Generated: 2026-12-12 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -2027,6 +2027,7 @@
 0.0.0.0 analytics.mux.com
 0.0.0.0 analytics.mxplayer.in
 0.0.0.0 analytics.my.jdownloader.org
+0.0.0.0 analytics.my.webex.com
 0.0.0.0 analytics.mycamtv.com
 0.0.0.0 analytics.mydigipay.com
 0.0.0.0 analytics.myfitnesspal.com
