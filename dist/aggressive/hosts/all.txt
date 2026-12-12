@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12097
+# Total domains: 12098
 # Generated: 2026-12-12 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -8679,6 +8679,7 @@
 0.0.0.0 revive-adserver.net
 0.0.0.0 reviversoft.com
 0.0.0.0 revx.io
+0.0.0.0 reward-hunt.com
 0.0.0.0 reward4spot.com
 0.0.0.0 rewardzoneusa.com
 0.0.0.0 rezync.com

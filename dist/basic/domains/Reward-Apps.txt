@@ -1,6 +1,6 @@
 # ============================================================
 # REWARD APPS BLOCKLIST - BASIC
-# Total domains: 71
+# Total domains: 72
 # Generated: 2026-12-12 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -55,6 +55,7 @@ metrics.toluna.com
 metrics.upside.com
 moneysms.co
 nationalconsumercenter.com
+reward-hunt.com
 reward4spot.com
 rewardzoneusa.com
 samplesandsavings.com

@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11590
+# Total domains: 11591
 # Generated: 2026-12-12 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -8295,6 +8295,7 @@
 ||revive-adserver.net^
 ||reviversoft.com^
 ||revx.io^
+||reward-hunt.com^
 ||reward4spot.com^
 ||rewardzoneusa.com^
 ||rezync.com^

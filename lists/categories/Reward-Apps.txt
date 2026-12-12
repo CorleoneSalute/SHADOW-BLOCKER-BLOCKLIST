@@ -1,7 +1,7 @@
 # REWARD & INCENTIVE APPS BLOCKLIST 
 
-# Total domains: 73
-# Last update: 2026/10/03
+# Total domains: 74
+# Last update: 2026/12/12
 # Note: trailing "!" marks a domain as aggressive-only
 
 # Swagbucks

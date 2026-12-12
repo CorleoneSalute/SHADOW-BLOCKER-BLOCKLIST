@@ -1,6 +1,6 @@
 # ============================================================
 # REWARD APPS BLOCKLIST - AGGRESSIVE
-# Total domains: 73
+# Total domains: 74
 # Generated: 2026-12-12 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -56,6 +56,7 @@
 0.0.0.0 metrics.upside.com
 0.0.0.0 moneysms.co
 0.0.0.0 nationalconsumercenter.com
+0.0.0.0 reward-hunt.com
 0.0.0.0 reward4spot.com
 0.0.0.0 rewardzoneusa.com
 0.0.0.0 samplesandsavings.com
