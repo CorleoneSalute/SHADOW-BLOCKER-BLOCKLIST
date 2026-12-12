@@ -1,7 +1,7 @@
 AD NETWORK BLOCKLIST 
 
 # Total domains: 2647
-# Total platforms: 477
+# Total platforms: 478
 # Last update: 2026/12/12
 # Note: trailing "!" marks a domain as aggressive-only
 
@@ -4012,3 +4012,16 @@ ads8.com
 # Volumix Ads ⚠️ scam
 
 volumixads.com
+
+# Madington
+
+madington.com
+delivered-by-madington.com
+streamedby.com
+madington.io
+netricsales.com
+leeads.com
+adprofit.se
+livewrapped.com
+borgowilli.se
+zalster.com
