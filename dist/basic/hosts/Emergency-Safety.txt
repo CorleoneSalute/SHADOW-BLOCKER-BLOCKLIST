@@ -1,6 +1,6 @@
 # ============================================================
 # EMERGENCY SAFETY BLOCKLIST - BASIC
-# Total domains: 4
+# Total domains: 6
 # Generated: 2026-12-12 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -9,3 +9,5 @@
 0.0.0.0 adsconfig.life360.com
 0.0.0.0 adserver-ingress-direct-usw2.nativo-prod.life360.com
 0.0.0.0 amplitude.life360.com
+0.0.0.0 sentry-de.findmykids.org
+0.0.0.0 sentry.findmykids.org

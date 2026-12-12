@@ -1,6 +1,6 @@
 # EMERGENCY & SAFETY BLOCKLIST
-# Total domains: 7
-# Last update: 2026/11/10
+# Total domains: 9
+# Last update: 2026/12/12
 # Note: trailing "!" marks a domain as aggressive-only
 
 # CITIZEN

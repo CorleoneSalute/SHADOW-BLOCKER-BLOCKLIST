@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11619
+# Total domains: 11621
 # Generated: 2026-12-12 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -8877,6 +8877,7 @@ seniorfriendfinder.com
 sense360.com
 sentry-26.meitu.com
 sentry-back.bolshoe.tv
+sentry-de.findmykids.org
 sentry-ingest.zepp.com
 sentry-int.paytmpayments.com
 sentry-kchat.infomaniak.com
@@ -8925,6 +8926,7 @@ sentry.cloudlinux.com
 sentry.codeium.com
 sentry.douyucdn.cn
 sentry.elitehrv.com
+sentry.findmykids.org
 sentry.gitlab.net
 sentry.highscore.com
 sentry.hub.klippa.com

@@ -1,6 +1,6 @@
 # ============================================================
 # EMERGENCY SAFETY BLOCKLIST - AGGRESSIVE
-# Total domains: 7
+# Total domains: 9
 # Generated: 2026-12-12 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -12,3 +12,5 @@
 ||growthbook-proxy.citizen.com^
 ||growthbook.citizen.com^
 ||growthbook.server.citizen.com^
+||sentry-de.findmykids.org^
+||sentry.findmykids.org^

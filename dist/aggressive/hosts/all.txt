@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12127
+# Total domains: 12129
 # Generated: 2026-12-12 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -9280,6 +9280,7 @@
 0.0.0.0 sense360.com
 0.0.0.0 sentry-26.meitu.com
 0.0.0.0 sentry-back.bolshoe.tv
+0.0.0.0 sentry-de.findmykids.org
 0.0.0.0 sentry-ingest.zepp.com
 0.0.0.0 sentry-int.paytmpayments.com
 0.0.0.0 sentry-kchat.infomaniak.com
@@ -9328,6 +9329,7 @@
 0.0.0.0 sentry.codeium.com
 0.0.0.0 sentry.douyucdn.cn
 0.0.0.0 sentry.elitehrv.com
+0.0.0.0 sentry.findmykids.org
 0.0.0.0 sentry.gitlab.net
 0.0.0.0 sentry.highscore.com
 0.0.0.0 sentry.hub.klippa.com
