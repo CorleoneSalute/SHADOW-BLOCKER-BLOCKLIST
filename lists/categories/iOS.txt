@@ -211,6 +211,7 @@ xp.v.aaplimg.com !
 cdn-xp-ingest-ab.v.aaplimg.com !
 iphonesubmissions.v.aaplimg.com !
 ip-geolocation.v.aaplimg.com !
+events.apple.com.v.aaplimg.com
 
 # --- ANALYTICS CDN — .g.aaplimg.com ---
 cstat.g.aaplimg.com !
