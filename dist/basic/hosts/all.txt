@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11652
+# Total domains: 11653
 # Generated: 2026-12-12 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -3754,6 +3754,7 @@
 0.0.0.0 cms.analytics.yahoo.com
 0.0.0.0 cmxanalytics.cvshealth.com
 0.0.0.0 cn-app-ads.apple.com
+0.0.0.0 cn-sdqd-ccc-live-tracker-03.chat.bilibili.com
 0.0.0.0 cn-zh-ort-stsdk.vivoglobal.com
 0.0.0.0 cn-zh-prt-stsdk.vivoglobal.com
 0.0.0.0 cn-zh-stsdk.vivoglobal.com
