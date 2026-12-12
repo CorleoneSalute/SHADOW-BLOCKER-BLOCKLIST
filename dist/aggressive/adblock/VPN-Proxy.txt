@@ -1,6 +1,6 @@
 # ============================================================
 # VPN PROXY BLOCKLIST - AGGRESSIVE
-# Total domains: 73
+# Total domains: 75
 # Generated: 2026-12-12 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -28,6 +28,8 @@
 ||analytics.vyprvpn.com^
 ||analytics.windscribe.com^
 ||biscience.com^
+||click.togglevpn.net^
+||click.togglevpn.org^
 ||clickstream-os.com^
 ||clientlogs.tunnelbear.com^
 ||crashes.ivpn.net^

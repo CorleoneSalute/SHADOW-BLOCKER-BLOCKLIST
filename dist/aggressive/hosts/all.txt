@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12140
+# Total domains: 12142
 # Generated: 2026-12-12 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -3773,6 +3773,8 @@
 0.0.0.0 click.stat.hao.360.cn
 0.0.0.0 click.stats.zynga.com
 0.0.0.0 click.taboola.com
+0.0.0.0 click.togglevpn.net
+0.0.0.0 click.togglevpn.org
 0.0.0.0 click.zetaglobal.com
 0.0.0.0 click2.javhd.com
 0.0.0.0 clickagy.com

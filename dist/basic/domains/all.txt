@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11632
+# Total domains: 11634
 # Generated: 2026-12-12 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -3671,6 +3671,8 @@ click.startappservice.com
 click.stat.hao.360.cn
 click.stats.zynga.com
 click.taboola.com
+click.togglevpn.net
+click.togglevpn.org
 click.zetaglobal.com
 clickagy.com
 clickbank.com
