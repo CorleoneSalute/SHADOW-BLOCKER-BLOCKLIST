@@ -1,6 +1,6 @@
 # ============================================================
 # ANTIVIRUS BLOCKLIST - AGGRESSIVE
-# Total domains: 86
+# Total domains: 87
 # Generated: 2026-12-12 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -58,6 +58,7 @@ metrics.sophosapps.com
 mi.telemetry.lab.norton.com
 mkt.pcpitstop.com
 rmmetrics.mcafee.com
+securewalle.com
 sftelemetry.sophos.com
 sls-telemetry.sophosupd.com
 smetrics.bitdefender.com

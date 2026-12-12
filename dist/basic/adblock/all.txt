@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11591
+# Total domains: 11592
 # Generated: 2026-12-12 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -8821,6 +8821,7 @@
 ||secure.lavasoft.com^
 ||secure.quantserve.com^
 ||secure.report.iss.xiaomi.com^
+||securewalle.com^
 ||security-analytics.geoedge.com^
 ||security-metrics.infra.owhealth.com^
 ||security.adikteev.com^

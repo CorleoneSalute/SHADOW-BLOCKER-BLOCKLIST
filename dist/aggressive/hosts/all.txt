@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12098
+# Total domains: 12099
 # Generated: 2026-12-12 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -9222,6 +9222,7 @@
 0.0.0.0 securemetrics.v.aaplimg.com
 0.0.0.0 securemvt.apple.com
 0.0.0.0 securemvt.v.aaplimg.com
+0.0.0.0 securewalle.com
 0.0.0.0 security-analytics.geoedge.com
 0.0.0.0 security-metrics.infra.owhealth.com
 0.0.0.0 security.adikteev.com
