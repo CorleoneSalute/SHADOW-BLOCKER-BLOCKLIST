@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11621
+# Total domains: 11631
 # Generated: 2026-12-12 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -571,6 +571,7 @@
 0.0.0.0 adprimehealth.com
 0.0.0.0 adprimemedia.com
 0.0.0.0 adprofex.com
+0.0.0.0 adprofit.se
 0.0.0.0 adprudence.com
 0.0.0.0 adptrck.com
 0.0.0.0 adpump.com
@@ -3199,6 +3200,7 @@
 0.0.0.0 books-analytics-events.news.apple-dns.net
 0.0.0.0 books-analytics-events.news.apple.com
 0.0.0.0 bookstats.kobo.com
+0.0.0.0 borgowilli.se
 0.0.0.0 bosslog.geniex.com
 0.0.0.0 bot.outbrain.com
 0.0.0.0 botemoda.com
@@ -4322,6 +4324,7 @@
 0.0.0.0 deferred-deeplink.adikteev.com
 0.0.0.0 deferred-deeplink.remerge.io
 0.0.0.0 deliveranceads.com
+0.0.0.0 delivered-by-madington.com
 0.0.0.0 delivery.adikteev.com
 0.0.0.0 delivery.adswizz.com
 0.0.0.0 delivery.remerge.io
@@ -5993,6 +5996,7 @@
 0.0.0.0 lcs.di.runestone.samsung.com
 0.0.0.0 lduhtrp.net
 0.0.0.0 learncyber.brightdata.com
+0.0.0.0 leeads.com
 0.0.0.0 legeerook.com
 0.0.0.0 lekkerads.com
 0.0.0.0 lekkerads.nl
@@ -6055,6 +6059,7 @@
 0.0.0.0 liverail.com
 0.0.0.0 livesession.io
 0.0.0.0 livestats.kaltura.com
+0.0.0.0 livewrapped.com
 0.0.0.0 lkg08-metrics.svcs.verizon.com
 0.0.0.0 lms.analytics.lc.cx
 0.0.0.0 lmy.de
@@ -6519,6 +6524,8 @@
 0.0.0.0 macreviver.com
 0.0.0.0 mactonic.com
 0.0.0.0 mactonic.net
+0.0.0.0 madington.com
+0.0.0.0 madington.io
 0.0.0.0 madison.logs.roku.com
 0.0.0.0 mads.amazon-adsystem.com
 0.0.0.0 maetrimal.com
@@ -7386,6 +7393,7 @@
 0.0.0.0 neswery.com
 0.0.0.0 net.rayjump.com
 0.0.0.0 netaffiliation.com
+0.0.0.0 netricsales.com
 0.0.0.0 netstorage.taboola.com
 0.0.0.0 network.adsfin.pro
 0.0.0.0 network.w4.com
@@ -9608,6 +9616,7 @@
 0.0.0.0 stream.remerge.io
 0.0.0.0 stream.zetaglobal.com
 0.0.0.0 streamadblocker.xyz
+0.0.0.0 streamedby.com
 0.0.0.0 streaming.conviva.com
 0.0.0.0 streamnoads.com
 0.0.0.0 streamrail.com
@@ -11584,6 +11593,7 @@
 0.0.0.0 z.clarity.ms
 0.0.0.0 za.gl
 0.0.0.0 za.uy
+0.0.0.0 zalster.com
 0.0.0.0 zasc-err-up.vivoglobal.com
 0.0.0.0 zasc-onrt-stsdk.vivoglobal.com
 0.0.0.0 zasc-ort-stsdk.vivoglobal.com

@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11621
+# Total domains: 11631
 # Generated: 2026-12-12 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -571,6 +571,7 @@ adprime.com
 adprimehealth.com
 adprimemedia.com
 adprofex.com
+adprofit.se
 adprudence.com
 adptrck.com
 adpump.com
@@ -3199,6 +3200,7 @@ books-analytics-events.apple.com
 books-analytics-events.news.apple-dns.net
 books-analytics-events.news.apple.com
 bookstats.kobo.com
+borgowilli.se
 bosslog.geniex.com
 bot.outbrain.com
 botemoda.com
@@ -4322,6 +4324,7 @@ defencebyte.net
 deferred-deeplink.adikteev.com
 deferred-deeplink.remerge.io
 deliveranceads.com
+delivered-by-madington.com
 delivery.adikteev.com
 delivery.adswizz.com
 delivery.remerge.io
@@ -5993,6 +5996,7 @@ lc.stats.avast.com
 lcs.di.runestone.samsung.com
 lduhtrp.net
 learncyber.brightdata.com
+leeads.com
 legeerook.com
 lekkerads.com
 lekkerads.nl
@@ -6055,6 +6059,7 @@ live.sekindo.com
 liverail.com
 livesession.io
 livestats.kaltura.com
+livewrapped.com
 lkg08-metrics.svcs.verizon.com
 lms.analytics.lc.cx
 lmy.de
@@ -6519,6 +6524,8 @@ macoptimizerpro.com
 macreviver.com
 mactonic.com
 mactonic.net
+madington.com
+madington.io
 madison.logs.roku.com
 mads.amazon-adsystem.com
 maetrimal.com
@@ -7386,6 +7393,7 @@ nesine-analytics.medianova.com
 neswery.com
 net.rayjump.com
 netaffiliation.com
+netricsales.com
 netstorage.taboola.com
 network.adsfin.pro
 network.w4.com
@@ -9608,6 +9616,7 @@ stream.adikteev.com
 stream.remerge.io
 stream.zetaglobal.com
 streamadblocker.xyz
+streamedby.com
 streaming.conviva.com
 streamnoads.com
 streamrail.com
@@ -11584,6 +11593,7 @@ yuppieads.com
 z.clarity.ms
 za.gl
 za.uy
+zalster.com
 zasc-err-up.vivoglobal.com
 zasc-onrt-stsdk.vivoglobal.com
 zasc-ort-stsdk.vivoglobal.com

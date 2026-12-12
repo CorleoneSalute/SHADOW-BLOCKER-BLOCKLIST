@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12129
+# Total domains: 12139
 # Generated: 2026-12-12 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -597,6 +597,7 @@ adprime.com
 adprimehealth.com
 adprimemedia.com
 adprofex.com
+adprofit.se
 adprudence.com
 adptrck.com
 adpump.com
@@ -3284,6 +3285,7 @@ books-analytics-events.news.apple.com
 books-personalization-server.apple.com
 bookstats.kobo.com
 boomtrain.com
+borgowilli.se
 bosslog.geniex.com
 bot.outbrain.com
 botemoda.com
@@ -4447,6 +4449,7 @@ defencebyte.net
 deferred-deeplink.adikteev.com
 deferred-deeplink.remerge.io
 deliveranceads.com
+delivered-by-madington.com
 delivery.adikteev.com
 delivery.adswizz.com
 delivery.remerge.io
@@ -6267,6 +6270,7 @@ lc.stats.avast.com
 lcs.di.runestone.samsung.com
 lduhtrp.net
 learncyber.brightdata.com
+leeads.com
 legeerook.com
 lekkerads.com
 lekkerads.nl
@@ -6339,6 +6343,7 @@ live.sekindo.com
 liverail.com
 livesession.io
 livestats.kaltura.com
+livewrapped.com
 lkg08-metrics.svcs.verizon.com
 lms.analytics.lc.cx
 lmy.de
@@ -6807,6 +6812,8 @@ macoptimizerpro.com
 macreviver.com
 mactonic.com
 mactonic.net
+madington.com
+madington.io
 madison.logs.roku.com
 mads.amazon-adsystem.com
 maetrimal.com
@@ -7680,6 +7687,7 @@ neswery.com
 net.rayjump.com
 netaffiliation.com
 netfactor.com
+netricsales.com
 netstorage.taboola.com
 network.adsfin.pro
 network.w4.com
@@ -10031,6 +10039,7 @@ stream.remerge.io
 stream.zetaglobal.com
 streamadblocker.xyz
 streamback.ff.avast.sec.miui.com
+streamedby.com
 streaming.conviva.com
 streamnoads.com
 streamrail.com
@@ -12089,6 +12098,7 @@ yximgs.com
 z.clarity.ms
 za.gl
 za.uy
+zalster.com
 zasc-err-up.vivoglobal.com
 zasc-onrt-stsdk.vivoglobal.com
 zasc-ort-stsdk.vivoglobal.com

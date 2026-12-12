@@ -1,6 +1,6 @@
 # ============================================================
 # AD NETWORK BLOCKLIST - AGGRESSIVE
-# Total domains: 2647
+# Total domains: 2657
 # Generated: 2026-12-12 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -237,6 +237,7 @@ adportonic.com
 adprime.com
 adprimehealth.com
 adprimemedia.com
+adprofit.se
 adprudence.com
 adptrck.com
 adpx-b-cdn.net
@@ -803,6 +804,7 @@ blueadss.com
 blueadvertising.com
 bluehost.outbrain.com
 bofseasonsgreetings.fi
+borgowilli.se
 bot.outbrain.com
 bpadlv.com
 bpadvertisinggh.com
@@ -1083,6 +1085,7 @@ decenterads.com
 deepads.ru
 deepintent.com
 deliveranceads.com
+delivered-by-madington.com
 delivery.adswizz.com
 delvr.iga.com.au
 demand.connectad.io
@@ -1520,6 +1523,7 @@ lapatilla.com
 lasthashsol.com
 lax1-ib.adnxs-simple.com
 lax1-ib.adnxs.com
+leeads.com
 lekkerads.com
 lekkerads.nl
 letmeads.com
@@ -1540,6 +1544,7 @@ live.chartboost.com
 live.demand.primis.tech
 live.primis.tech
 live.sekindo.com
+livewrapped.com
 log-api.oceanengine.com
 log-api.pangolin-sdk-toutiao.com
 log.outbrain.com
@@ -1559,6 +1564,8 @@ m.anycast.adnxs.com
 m.revcontent.com
 m2m1.inner-active.mobi
 m2pub.com
+madington.com
+madington.io
 mads.amazon-adsystem.com
 maltsalty.com
 market.epom.com
@@ -1652,6 +1659,7 @@ nativo.net
 nativomobileapps.share.ntv.io
 nerloop.com
 net.rayjump.com
+netricsales.com
 netstorage.taboola.com
 network.adsfin.pro
 new-www.outbrain.com
@@ -2181,6 +2189,7 @@ stats.ipinyou.com
 stickyadstv.com
 storage.outbrain.com
 store.criteo.com
+streamedby.com
 streamrail.com
 streamrail.net
 street-production.s3.amazonaws.com
@@ -2643,6 +2652,7 @@ yiweiads.com
 youappi.com
 yoyi.com.cn
 yuppieads.com
+zalster.com
 zefr.com
 zefrdata.com
 zemanta.com

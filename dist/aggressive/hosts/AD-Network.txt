@@ -1,6 +1,6 @@
 # ============================================================
 # AD NETWORK BLOCKLIST - AGGRESSIVE
-# Total domains: 2647
+# Total domains: 2657
 # Generated: 2026-12-12 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -237,6 +237,7 @@
 0.0.0.0 adprime.com
 0.0.0.0 adprimehealth.com
 0.0.0.0 adprimemedia.com
+0.0.0.0 adprofit.se
 0.0.0.0 adprudence.com
 0.0.0.0 adptrck.com
 0.0.0.0 adpx-b-cdn.net
@@ -803,6 +804,7 @@
 0.0.0.0 blueadvertising.com
 0.0.0.0 bluehost.outbrain.com
 0.0.0.0 bofseasonsgreetings.fi
+0.0.0.0 borgowilli.se
 0.0.0.0 bot.outbrain.com
 0.0.0.0 bpadlv.com
 0.0.0.0 bpadvertisinggh.com
@@ -1083,6 +1085,7 @@
 0.0.0.0 deepads.ru
 0.0.0.0 deepintent.com
 0.0.0.0 deliveranceads.com
+0.0.0.0 delivered-by-madington.com
 0.0.0.0 delivery.adswizz.com
 0.0.0.0 delvr.iga.com.au
 0.0.0.0 demand.connectad.io
@@ -1520,6 +1523,7 @@
 0.0.0.0 lasthashsol.com
 0.0.0.0 lax1-ib.adnxs-simple.com
 0.0.0.0 lax1-ib.adnxs.com
+0.0.0.0 leeads.com
 0.0.0.0 lekkerads.com
 0.0.0.0 lekkerads.nl
 0.0.0.0 letmeads.com
@@ -1540,6 +1544,7 @@
 0.0.0.0 live.demand.primis.tech
 0.0.0.0 live.primis.tech
 0.0.0.0 live.sekindo.com
+0.0.0.0 livewrapped.com
 0.0.0.0 log-api.oceanengine.com
 0.0.0.0 log-api.pangolin-sdk-toutiao.com
 0.0.0.0 log.outbrain.com
@@ -1559,6 +1564,8 @@
 0.0.0.0 m.revcontent.com
 0.0.0.0 m2m1.inner-active.mobi
 0.0.0.0 m2pub.com
+0.0.0.0 madington.com
+0.0.0.0 madington.io
 0.0.0.0 mads.amazon-adsystem.com
 0.0.0.0 maltsalty.com
 0.0.0.0 market.epom.com
@@ -1652,6 +1659,7 @@
 0.0.0.0 nativomobileapps.share.ntv.io
 0.0.0.0 nerloop.com
 0.0.0.0 net.rayjump.com
+0.0.0.0 netricsales.com
 0.0.0.0 netstorage.taboola.com
 0.0.0.0 network.adsfin.pro
 0.0.0.0 new-www.outbrain.com
@@ -2181,6 +2189,7 @@
 0.0.0.0 stickyadstv.com
 0.0.0.0 storage.outbrain.com
 0.0.0.0 store.criteo.com
+0.0.0.0 streamedby.com
 0.0.0.0 streamrail.com
 0.0.0.0 streamrail.net
 0.0.0.0 street-production.s3.amazonaws.com
@@ -2643,6 +2652,7 @@
 0.0.0.0 youappi.com
 0.0.0.0 yoyi.com.cn
 0.0.0.0 yuppieads.com
+0.0.0.0 zalster.com
 0.0.0.0 zefr.com
 0.0.0.0 zefrdata.com
 0.0.0.0 zemanta.com
