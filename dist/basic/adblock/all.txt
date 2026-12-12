@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11650
+# Total domains: 11651
 # Generated: 2026-12-12 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -2865,6 +2865,7 @@
 ||apps.hivestack.com^
 ||appservestar.com^
 ||appservice-analytics-prod.ethos11-prod-or1.ethos.adobe.net^
+||appservice-analytics-prod.ethos12-prod-or1.ethos.adobe.net^
 ||appsflyer-events.vimeo.com^
 ||appsflyer.flo.health^
 ||appsignal-endpoint.net^

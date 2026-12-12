@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12158
+# Total domains: 12159
 # Generated: 2026-12-12 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -2930,6 +2930,7 @@
 0.0.0.0 apps.hivestack.com
 0.0.0.0 appservestar.com
 0.0.0.0 appservice-analytics-prod.ethos11-prod-or1.ethos.adobe.net
+0.0.0.0 appservice-analytics-prod.ethos12-prod-or1.ethos.adobe.net
 0.0.0.0 appsflyer-events.vimeo.com
 0.0.0.0 appsflyer.flo.health
 0.0.0.0 appsflyersdk.com
