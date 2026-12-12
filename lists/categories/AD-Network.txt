@@ -1,7 +1,7 @@
 AD NETWORK BLOCKLIST 
 
 # Total domains: 2640
-# Total platforms: 472
+# Total platforms: 477
 # Last update: 2026/12/11
 # Note: trailing "!" marks a domain as aggressive-only
 
@@ -3990,3 +3990,25 @@ bpdadvertising.co.za
 #  B&P Advertising
 
 bpadlv.com
+
+# Ads Media Core
+
+adsmediacore.com
+
+# bitcoinad.pro ⚠️ scam
+
+bitcoinad.pro
+
+# ADmax / Maxreklam
+
+admax.com.tr
+maxreklam.com
+admaxserver.com
+
+# Xuanchuanyi / Easy Network Technology (宣传易)
+
+ads8.com
+
+# Volumix Ads ⚠️ scam
+
+volumixads.com
