@@ -1,6 +1,6 @@
 # ============================================================
 # VIDEO STREAMING BLOCKLIST - AGGRESSIVE
-# Total domains: 534
+# Total domains: 535
 # Generated: 2026-12-12 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -495,6 +495,7 @@
 0.0.0.0 track.cbs.com
 0.0.0.0 track.nbc.com
 0.0.0.0 track.netflix.com
+0.0.0.0 track.netogo.tv
 0.0.0.0 track.parsely.com
 0.0.0.0 tracking.hbomax.com
 0.0.0.0 tracking.hulu.com

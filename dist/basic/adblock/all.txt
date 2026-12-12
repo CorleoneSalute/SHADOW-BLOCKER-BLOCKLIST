@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11631
+# Total domains: 11632
 # Generated: 2026-12-12 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -10353,6 +10353,7 @@
 ||track.naturalcycles.com^
 ||track.nbc.com^
 ||track.netflix.com^
+||track.netogo.tv^
 ||track.optimizely.com^
 ||track.optimove.net^
 ||track.outbrain.com^

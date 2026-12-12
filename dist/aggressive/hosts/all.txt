@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12139
+# Total domains: 12140
 # Generated: 2026-12-12 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -10808,6 +10808,7 @@
 0.0.0.0 track.naturalcycles.com
 0.0.0.0 track.nbc.com
 0.0.0.0 track.netflix.com
+0.0.0.0 track.netogo.tv
 0.0.0.0 track.optimizely.com
 0.0.0.0 track.optimove.net
 0.0.0.0 track.outbrain.com
