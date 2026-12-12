@@ -1,6 +1,6 @@
 # ============================================================
 # CDN EDGE NETWORK BLOCKLIST - AGGRESSIVE
-# Total domains: 97
+# Total domains: 100
 # Generated: 2026-12-12 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -83,6 +83,9 @@
 ||qwdqwdqwd-analytics.medianova.com^
 ||rnd-analytics.medianova.com^
 ||rum-metrics.bunny.net^
+||rum.cdnvideo.ru^
+||rum20.a.trbcdn.net^
+||rum30.a.trbcdn.net^
 ||sebit-analytics.medianova.com^
 ||socar-analytics.medianova.com^
 ||ssport-analytics.medianova.com^

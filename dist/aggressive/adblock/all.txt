@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12099
+# Total domains: 12101
 # Generated: 2026-12-12 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -8912,6 +8912,7 @@
 ||rum19.linkedin.com^
 ||rum19.perf.linkedin.com^
 ||rum2.perf.linkedin.com^
+||rum20.a.trbcdn.net^
 ||rum20.perf.linkedin.com^
 ||rum21.perf.linkedin.com^
 ||rum22.perf.linkedin-ei.com^
@@ -8926,6 +8927,7 @@
 ||rum27.perf.linkedin.com^
 ||rum3.cdnvideo.ru^
 ||rum3.perf.linkedin.com^
+||rum30.a.trbcdn.net^
 ||rum4.perf.linkedin.com^
 ||rum5.cdnvideo.ru^
 ||rum5.perf.linkedin.com^

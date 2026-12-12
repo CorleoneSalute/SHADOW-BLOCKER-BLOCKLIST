@@ -1,6 +1,6 @@
 # ============================================================
 # CDN EDGE NETWORK BLOCKLIST - BASIC
-# Total domains: 95
+# Total domains: 98
 # Generated: 2026-12-12 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -81,6 +81,9 @@
 0.0.0.0 qwdqwdqwd-analytics.medianova.com
 0.0.0.0 rnd-analytics.medianova.com
 0.0.0.0 rum-metrics.bunny.net
+0.0.0.0 rum.cdnvideo.ru
+0.0.0.0 rum20.a.trbcdn.net
+0.0.0.0 rum30.a.trbcdn.net
 0.0.0.0 sebit-analytics.medianova.com
 0.0.0.0 socar-analytics.medianova.com
 0.0.0.0 ssport-analytics.medianova.com
