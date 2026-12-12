@@ -113,3 +113,7 @@ mkt.pcpitstop.com !
 
 # CleanSecurity
 analytics.csasecurityapp.com
+
+# securewalle.com ⚠️ malware/scareware
+
+securewalle.com
