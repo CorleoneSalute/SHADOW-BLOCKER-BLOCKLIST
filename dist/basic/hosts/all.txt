@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11594
+# Total domains: 11619
 # Generated: 2026-12-12 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -2457,6 +2457,8 @@
 0.0.0.0 andata.ist.apple.com
 0.0.0.0 andhrajyothy.com
 0.0.0.0 android-zone.org
+0.0.0.0 android.bugly.prod01.amer.cros.wr.pvp.net
+0.0.0.0 android.bugly.wr.pvp.net
 0.0.0.0 android.metrics.prod.cvshealth.com
 0.0.0.0 androidads20.adcolony.com
 0.0.0.0 androidads21.adcolony.com
@@ -2485,6 +2487,10 @@
 0.0.0.0 ap-southeast-1.dc.ads.linkedin.com
 0.0.0.0 ap.api.fpjs.io
 0.0.0.0 ap.coinis.com
+0.0.0.0 ap.collector.globalriot.aws-usw2-prod.prod-glb-public-blue.rc.pvp.net
+0.0.0.0 ap.collector.globalriot.aws-usw2-prod.prod-glb-public-green.rc.pvp.net
+0.0.0.0 ap.collector.globalriot.aws-usw2-prod.stage-glb-public-blue.rc.pvp.net
+0.0.0.0 ap.collector.globalriot.aws-usw2-prod.stage-glb-public-green.rc.pvp.net
 0.0.0.0 ap.lijit.com
 0.0.0.0 ap.unrulymedia.com
 0.0.0.0 apac-access.taboola.com
@@ -2765,6 +2771,7 @@
 0.0.0.0 apiserv.shouji.sogou.com
 0.0.0.0 apkevery.com
 0.0.0.0 apmebf.com
+0.0.0.0 apne.telemetry.sgp.pvp.net
 0.0.0.0 aporasal.net
 0.0.0.0 app-ads.apple.com
 0.0.0.0 app-analytics-cn3.zepp.com
@@ -2852,6 +2859,7 @@
 0.0.0.0 appstat.stat.mi.com
 0.0.0.0 appstore-trace-h5sdk.vivo.com.cn
 0.0.0.0 apptracker.gaana.com
+0.0.0.0 apse.telemetry.sgp.pvp.net
 0.0.0.0 apsoutheast-match.deepintent.com
 0.0.0.0 apu.samsungelectronics.com
 0.0.0.0 aqua-adserver.com
@@ -2932,6 +2940,8 @@
 0.0.0.0 assets.taboola.com
 0.0.0.0 assets.zetaglobal.com
 0.0.0.0 assetsconfigcdn.org
+0.0.0.0 astat.bugly.cros.wr.pvp.net
+0.0.0.0 astat.bugly.pub.amer.wr.pvp.net
 0.0.0.0 async-px.dynamicyield.com
 0.0.0.0 at-info-lgsmartad-com.aws-prd.net
 0.0.0.0 at-rdx2-lgtvsdp-com.aws-prd.net
@@ -3235,6 +3245,8 @@
 0.0.0.0 bttrack.com
 0.0.0.0 bug.kaspersky.com
 0.0.0.0 bugfender.com
+0.0.0.0 bugly.cros.wr.pvp.net
+0.0.0.0 bugly.pub.amer.wr.pvp.net
 0.0.0.0 bugreport.pt.xiaomi.com
 0.0.0.0 bugreport.xiaomi.net
 0.0.0.0 bugreporter.apple.com
@@ -4713,6 +4725,7 @@
 0.0.0.0 eu.mouseflow.com
 0.0.0.0 eu.smartlook.cloud
 0.0.0.0 eu.telemetry.h5.wildrift.leagueoflegends.com
+0.0.0.0 eu.telemetry.sgp.pvp.net
 0.0.0.0 eu.telemetry.zoomconnector.com
 0.0.0.0 eu.uxcam.com
 0.0.0.0 eu7-info-lgsmartad-com.aws-prd.net
@@ -5791,6 +5804,10 @@
 0.0.0.0 iolosystem.com
 0.0.0.0 iolovpn.com
 0.0.0.0 ioptimizer.com
+0.0.0.0 ios.bugly.cros.wr.pvp.net
+0.0.0.0 ios.bugly.prod01.amer.cros.wr.pvp.net
+0.0.0.0 ios.bugly.pub.amer.wr.pvp.net
+0.0.0.0 ios.bugly.wr.pvp.net
 0.0.0.0 ios.logs.prod.cvshealth.com
 0.0.0.0 ios.metrics.prod.cvshealth.com
 0.0.0.0 ios.shouji.sogou.com
@@ -6395,6 +6412,7 @@
 0.0.0.0 logs.sr.roku.com
 0.0.0.0 logs.tandem.net
 0.0.0.0 logs.thrillzz.com
+0.0.0.0 logs.vg.ac.pvp.net
 0.0.0.0 logs.visabenefits.in1.juspay.io
 0.0.0.0 logs.visabenefits.me1.juspay.io
 0.0.0.0 logs.vosita.com
@@ -6430,6 +6448,7 @@
 0.0.0.0 logtracker.orange.pl
 0.0.0.0 logupdate.avlyun.sec.miui.com
 0.0.0.0 logupload.oneplus.net
+0.0.0.0 logx.cros.wr.pvp.net
 0.0.0.0 logx.optimizely.com
 0.0.0.0 logzilla.zoom.us
 0.0.0.0 longview.logs.roku.com
@@ -7339,6 +7358,7 @@
 0.0.0.0 na-data.kameleoon.io
 0.0.0.0 na-eb2.3lift.com
 0.0.0.0 na.telemetry.h5.wildrift.leagueoflegends.com
+0.0.0.0 na.telemetry.sgp.pvp.net
 0.0.0.0 na1.fullstory.com
 0.0.0.0 nadvideo2.baidu.com
 0.0.0.0 nadvideocm.baidu.com
@@ -8599,6 +8619,7 @@
 0.0.0.0 s3zz.ad.weibo.com
 0.0.0.0 sa-east-1-1.telemetry.insights.video.a2z.com
 0.0.0.0 sa.coder.com
+0.0.0.0 sa.telemetry.sgp.pvp.net
 0.0.0.0 sa.tuisong.baidu.com
 0.0.0.0 safedk.com
 0.0.0.0 samax63.lol
@@ -9806,9 +9827,12 @@
 0.0.0.0 telemetry-api.rockstargames.com
 0.0.0.0 telemetry-console.api.playstation.com
 0.0.0.0 telemetry-coverage.mozilla.org
+0.0.0.0 telemetry-dev-lope-main.loop.sgp.pvp.net
 0.0.0.0 telemetry-gke-gw2.ssp.inmobi.com
 0.0.0.0 telemetry-gke-gw3.ssp.inmobi.com
 0.0.0.0 telemetry-in.battle.net
+0.0.0.0 telemetry-lope-main.loop.sgp.pvp.net
+0.0.0.0 telemetry-qa.loop.sgp.pvp.net
 0.0.0.0 telemetry-service.ubuntu.com
 0.0.0.0 telemetry.1password.com
 0.0.0.0 telemetry.1passwordservices.com
@@ -9981,6 +10005,7 @@
 0.0.0.0 telemetry.rockstargames.com
 0.0.0.0 telemetry.roku.com
 0.0.0.0 telemetry.sandbox.topperpay.com
+0.0.0.0 telemetry.sgp.pvp.net
 0.0.0.0 telemetry.shadow.tech
 0.0.0.0 telemetry.shazam.com
 0.0.0.0 telemetry.sonymobile.com

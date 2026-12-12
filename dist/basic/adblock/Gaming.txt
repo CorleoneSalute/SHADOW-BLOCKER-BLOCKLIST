@@ -1,6 +1,6 @@
 # ============================================================
 # GAMING BLOCKLIST - BASIC
-# Total domains: 120
+# Total domains: 145
 # Generated: 2026-12-12 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -35,9 +35,21 @@
 ||analytics.shadow.tech^
 ||analytics.store-jp.nintendo.com^
 ||analytics.xbox-interactive.com^
+||android.bugly.prod01.amer.cros.wr.pvp.net^
+||android.bugly.wr.pvp.net^
+||ap.collector.globalriot.aws-usw2-prod.prod-glb-public-blue.rc.pvp.net^
+||ap.collector.globalriot.aws-usw2-prod.prod-glb-public-green.rc.pvp.net^
+||ap.collector.globalriot.aws-usw2-prod.stage-glb-public-blue.rc.pvp.net^
+||ap.collector.globalriot.aws-usw2-prod.stage-glb-public-green.rc.pvp.net^
 ||api.xlogs.nvidia.com^
+||apne.telemetry.sgp.pvp.net^
 ||app.npf-argus.analytics.mng.nintendo.net^
+||apse.telemetry.sgp.pvp.net^
 ||as.telemetry.h5.wildrift.leagueoflegends.com^
+||astat.bugly.cros.wr.pvp.net^
+||astat.bugly.pub.amer.wr.pvp.net^
+||bugly.cros.wr.pvp.net^
+||bugly.pub.amer.wr.pvp.net^
 ||client-telemetry.roblox.com^
 ||clk.ubi.com^
 ||cross-promote-cdn.weplayer.cc^
@@ -51,9 +63,14 @@
 ||digdag.rb-prod.v2.analytics.mng.nintendo.net^
 ||errorservice.metrics.ea.com^
 ||eu.telemetry.h5.wildrift.leagueoflegends.com^
+||eu.telemetry.sgp.pvp.net^
 ||events.telemetry.data.nvidia.com^
 ||galaxy-log.gog.com^
 ||insights-collector.gog.com^
+||ios.bugly.cros.wr.pvp.net^
+||ios.bugly.prod01.amer.cros.wr.pvp.net^
+||ios.bugly.pub.amer.wr.pvp.net^
+||ios.bugly.wr.pvp.net^
 ||log-upload-os.hoyoverse.com^
 ||log-upload-os.mihoyo.com^
 ||log-upload.hoyoverse.com^
@@ -61,7 +78,9 @@
 ||log.defra01.shadow.tech^
 ||log.frsbg01.shadow.tech^
 ||logs.boosteroid.com^
+||logs.vg.ac.pvp.net^
 ||logserver.garena.tw^
+||logx.cros.wr.pvp.net^
 ||matomo.shadow.tech^
 ||metrics.ea.com^
 ||metrics.garena.tw^
@@ -75,11 +94,13 @@
 ||metrics.telemetry.data.nvidia.com^
 ||metrics.teleport.nvidia.com^
 ||na.telemetry.h5.wildrift.leagueoflegends.com^
+||na.telemetry.sgp.pvp.net^
 ||orbit-telemetry.ubi.com^
 ||overseauspider.yuanshen.com^
 ||prod.log.uswdc01.shadow.tech^
 ||rsg.sc.omtrdc.net^
 ||rum.battle.net^
+||sa.telemetry.sgp.pvp.net^
 ||sentry.highscore.com^
 ||smetrics.aem.playstation.com^
 ||smetrics.eu.playstation.com^
@@ -90,7 +111,10 @@
 ||stats.boosteroid.com^
 ||telemetry-api.rockstargames.com^
 ||telemetry-console.api.playstation.com^
+||telemetry-dev-lope-main.loop.sgp.pvp.net^
 ||telemetry-in.battle.net^
+||telemetry-lope-main.loop.sgp.pvp.net^
+||telemetry-qa.loop.sgp.pvp.net^
 ||telemetry.api.playstation.com^
 ||telemetry.artpipe.epicgames.com^
 ||telemetry.blacknut.com^
@@ -104,6 +128,7 @@
 ||telemetry.nvidia.com^
 ||telemetry.riotgames.com^
 ||telemetry.rockstargames.com^
+||telemetry.sgp.pvp.net^
 ||telemetry.shadow.tech^
 ||telemetry.unrealengine.com^
 ||tlog.moba.garena.tw^

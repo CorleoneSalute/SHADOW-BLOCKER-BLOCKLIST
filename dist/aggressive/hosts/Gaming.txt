@@ -1,6 +1,6 @@
 # ============================================================
 # GAMING BLOCKLIST - AGGRESSIVE
-# Total domains: 125
+# Total domains: 151
 # Generated: 2026-12-12 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -35,10 +35,22 @@
 0.0.0.0 analytics.shadow.tech
 0.0.0.0 analytics.store-jp.nintendo.com
 0.0.0.0 analytics.xbox-interactive.com
+0.0.0.0 android.bugly.prod01.amer.cros.wr.pvp.net
+0.0.0.0 android.bugly.wr.pvp.net
+0.0.0.0 ap.collector.globalriot.aws-usw2-prod.prod-glb-public-blue.rc.pvp.net
+0.0.0.0 ap.collector.globalriot.aws-usw2-prod.prod-glb-public-green.rc.pvp.net
+0.0.0.0 ap.collector.globalriot.aws-usw2-prod.stage-glb-public-blue.rc.pvp.net
+0.0.0.0 ap.collector.globalriot.aws-usw2-prod.stage-glb-public-green.rc.pvp.net
 0.0.0.0 api.xlogs.nvidia.com
+0.0.0.0 apne.telemetry.sgp.pvp.net
 0.0.0.0 app.npf-argus.analytics.mng.nintendo.net
+0.0.0.0 apse.telemetry.sgp.pvp.net
 0.0.0.0 as.telemetry.h5.wildrift.leagueoflegends.com
+0.0.0.0 astat.bugly.cros.wr.pvp.net
+0.0.0.0 astat.bugly.pub.amer.wr.pvp.net
 0.0.0.0 beacons.xboxlive.com
+0.0.0.0 bugly.cros.wr.pvp.net
+0.0.0.0 bugly.pub.amer.wr.pvp.net
 0.0.0.0 client-telemetry.roblox.com
 0.0.0.0 clk.ubi.com
 0.0.0.0 cross-promote-cdn.weplayer.cc
@@ -52,9 +64,14 @@
 0.0.0.0 digdag.rb-prod.v2.analytics.mng.nintendo.net
 0.0.0.0 errorservice.metrics.ea.com
 0.0.0.0 eu.telemetry.h5.wildrift.leagueoflegends.com
+0.0.0.0 eu.telemetry.sgp.pvp.net
 0.0.0.0 events.telemetry.data.nvidia.com
 0.0.0.0 galaxy-log.gog.com
 0.0.0.0 insights-collector.gog.com
+0.0.0.0 ios.bugly.cros.wr.pvp.net
+0.0.0.0 ios.bugly.prod01.amer.cros.wr.pvp.net
+0.0.0.0 ios.bugly.pub.amer.wr.pvp.net
+0.0.0.0 ios.bugly.wr.pvp.net
 0.0.0.0 log-upload-os.hoyoverse.com
 0.0.0.0 log-upload-os.mihoyo.com
 0.0.0.0 log-upload.hoyoverse.com
@@ -62,7 +79,9 @@
 0.0.0.0 log.defra01.shadow.tech
 0.0.0.0 log.frsbg01.shadow.tech
 0.0.0.0 logs.boosteroid.com
+0.0.0.0 logs.vg.ac.pvp.net
 0.0.0.0 logserver.garena.tw
+0.0.0.0 logx.cros.wr.pvp.net
 0.0.0.0 matomo.shadow.tech
 0.0.0.0 metrics.ea.com
 0.0.0.0 metrics.garena.tw
@@ -76,14 +95,17 @@
 0.0.0.0 metrics.telemetry.data.nvidia.com
 0.0.0.0 metrics.teleport.nvidia.com
 0.0.0.0 na.telemetry.h5.wildrift.leagueoflegends.com
+0.0.0.0 na.telemetry.sgp.pvp.net
 0.0.0.0 orbit-telemetry.ubi.com
 0.0.0.0 overseauspider.yuanshen.com
+0.0.0.0 personalisation-slackbot.val.sgp.pvp.net
 0.0.0.0 prod.log.uswdc01.shadow.tech
 0.0.0.0 receive-lp1.dg.srv.nintendo.net
 0.0.0.0 receive-lp1.er.srv.nintendo.net
 0.0.0.0 receive.p01.lp1.dg.srv.nintendo.net
 0.0.0.0 rsg.sc.omtrdc.net
 0.0.0.0 rum.battle.net
+0.0.0.0 sa.telemetry.sgp.pvp.net
 0.0.0.0 sentry.highscore.com
 0.0.0.0 smetrics.aem.playstation.com
 0.0.0.0 smetrics.eu.playstation.com
@@ -95,7 +117,10 @@
 0.0.0.0 tags-prod.weplayer.cc
 0.0.0.0 telemetry-api.rockstargames.com
 0.0.0.0 telemetry-console.api.playstation.com
+0.0.0.0 telemetry-dev-lope-main.loop.sgp.pvp.net
 0.0.0.0 telemetry-in.battle.net
+0.0.0.0 telemetry-lope-main.loop.sgp.pvp.net
+0.0.0.0 telemetry-qa.loop.sgp.pvp.net
 0.0.0.0 telemetry.api.playstation.com
 0.0.0.0 telemetry.artpipe.epicgames.com
 0.0.0.0 telemetry.blacknut.com
@@ -109,6 +134,7 @@
 0.0.0.0 telemetry.nvidia.com
 0.0.0.0 telemetry.riotgames.com
 0.0.0.0 telemetry.rockstargames.com
+0.0.0.0 telemetry.sgp.pvp.net
 0.0.0.0 telemetry.shadow.tech
 0.0.0.0 telemetry.unrealengine.com
 0.0.0.0 tlog.moba.garena.tw

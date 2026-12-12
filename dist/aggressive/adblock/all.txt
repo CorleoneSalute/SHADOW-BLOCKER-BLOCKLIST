@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12101
+# Total domains: 12127
 # Generated: 2026-12-12 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -2509,6 +2509,8 @@
 ||andata.ist.apple.com^
 ||andhrajyothy.com^
 ||android-zone.org^
+||android.bugly.prod01.amer.cros.wr.pvp.net^
+||android.bugly.wr.pvp.net^
 ||android.metrics.prod.cvshealth.com^
 ||androidads20.adcolony.com^
 ||androidads21.adcolony.com^
@@ -2543,6 +2545,10 @@
 ||ap-southeast-1.dc.ads.linkedin.com^
 ||ap.api.fpjs.io^
 ||ap.coinis.com^
+||ap.collector.globalriot.aws-usw2-prod.prod-glb-public-blue.rc.pvp.net^
+||ap.collector.globalriot.aws-usw2-prod.prod-glb-public-green.rc.pvp.net^
+||ap.collector.globalriot.aws-usw2-prod.stage-glb-public-blue.rc.pvp.net^
+||ap.collector.globalriot.aws-usw2-prod.stage-glb-public-green.rc.pvp.net^
 ||ap.lijit.com^
 ||ap.unrulymedia.com^
 ||apac-access.taboola.com^
@@ -2829,6 +2835,7 @@
 ||apkevery.com^
 ||apkrep.ff.avast.sec.miui.com^
 ||apmebf.com^
+||apne.telemetry.sgp.pvp.net^
 ||aporasal.net^
 ||app-ads.apple.com^
 ||app-analytics-cn3.zepp.com^
@@ -2918,6 +2925,7 @@
 ||appstat.stat.mi.com^
 ||appstore-trace-h5sdk.vivo.com.cn^
 ||apptracker.gaana.com^
+||apse.telemetry.sgp.pvp.net^
 ||apsoutheast-match.deepintent.com^
 ||apu.samsungelectronics.com^
 ||aqua-adserver.com^
@@ -2999,6 +3007,8 @@
 ||assets.taboola.com^
 ||assets.zetaglobal.com^
 ||assetsconfigcdn.org^
+||astat.bugly.cros.wr.pvp.net^
+||astat.bugly.pub.amer.wr.pvp.net^
 ||async-px.dynamicyield.com^
 ||at-info-lgsmartad-com.aws-prd.net^
 ||at-rdx2-lgtvsdp-com.aws-prd.net^
@@ -3323,6 +3333,8 @@
 ||bttrack.com^
 ||bug.kaspersky.com^
 ||bugfender.com^
+||bugly.cros.wr.pvp.net^
+||bugly.pub.amer.wr.pvp.net^
 ||bugreport.pt.xiaomi.com^
 ||bugreport.xiaomi.net^
 ||bugreporter.apple.com^
@@ -4872,6 +4884,7 @@
 ||eu.mouseflow.com^
 ||eu.smartlook.cloud^
 ||eu.telemetry.h5.wildrift.leagueoflegends.com^
+||eu.telemetry.sgp.pvp.net^
 ||eu.telemetry.zoomconnector.com^
 ||eu.uxcam.com^
 ||eu7-info-lgsmartad-com.aws-prd.net^
@@ -6046,6 +6059,10 @@
 ||iolosystem.com^
 ||iolovpn.com^
 ||ioptimizer.com^
+||ios.bugly.cros.wr.pvp.net^
+||ios.bugly.prod01.amer.cros.wr.pvp.net^
+||ios.bugly.pub.amer.wr.pvp.net^
+||ios.bugly.wr.pvp.net^
 ||ios.logs.prod.cvshealth.com^
 ||ios.metrics.prod.cvshealth.com^
 ||ios.shouji.sogou.com^
@@ -6680,6 +6697,7 @@
 ||logs.sr.roku.com^
 ||logs.tandem.net^
 ||logs.thrillzz.com^
+||logs.vg.ac.pvp.net^
 ||logs.visabenefits.in1.juspay.io^
 ||logs.visabenefits.me1.juspay.io^
 ||logs.vosita.com^
@@ -6715,6 +6733,7 @@
 ||logtracker.orange.pl^
 ||logupdate.avlyun.sec.miui.com^
 ||logupload.oneplus.net^
+||logx.cros.wr.pvp.net^
 ||logx.optimizely.com^
 ||logzilla.zoom.us^
 ||longview.logs.roku.com^
@@ -7632,6 +7651,7 @@
 ||na-data.kameleoon.io^
 ||na-eb2.3lift.com^
 ||na.telemetry.h5.wildrift.leagueoflegends.com^
+||na.telemetry.sgp.pvp.net^
 ||na1.fullstory.com^
 ||nadvideo2.baidu.com^
 ||nadvideocm.baidu.com^
@@ -8126,6 +8146,7 @@
 ||perr.h-cdn.com^
 ||perr.l-agent.me^
 ||perr.l-err.biz^
+||personalisation-slackbot.val.sgp.pvp.net^
 ||personalization.hbomax.com^
 ||personalization.hulu.com^
 ||personalization.yandex.com.tr^
@@ -8989,6 +9010,7 @@
 ||s3zz.ad.weibo.com^
 ||sa-east-1-1.telemetry.insights.video.a2z.com^
 ||sa.coder.com^
+||sa.telemetry.sgp.pvp.net^
 ||sa.tuisong.baidu.com^
 ||saa.cbsi.com^
 ||saa.paramountplus.com^
@@ -10253,9 +10275,12 @@
 ||telemetry-api.rockstargames.com^
 ||telemetry-console.api.playstation.com^
 ||telemetry-coverage.mozilla.org^
+||telemetry-dev-lope-main.loop.sgp.pvp.net^
 ||telemetry-gke-gw2.ssp.inmobi.com^
 ||telemetry-gke-gw3.ssp.inmobi.com^
 ||telemetry-in.battle.net^
+||telemetry-lope-main.loop.sgp.pvp.net^
+||telemetry-qa.loop.sgp.pvp.net^
 ||telemetry-service.ubuntu.com^
 ||telemetry.1password.com^
 ||telemetry.1passwordservices.com^
@@ -10428,6 +10453,7 @@
 ||telemetry.rockstargames.com^
 ||telemetry.roku.com^
 ||telemetry.sandbox.topperpay.com^
+||telemetry.sgp.pvp.net^
 ||telemetry.shadow.tech^
 ||telemetry.shazam.com^
 ||telemetry.sonymobile.com^
