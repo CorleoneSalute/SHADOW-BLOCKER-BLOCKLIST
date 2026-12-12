@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12152
+# Total domains: 12153
 # Generated: 2026-12-12 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -2339,6 +2339,7 @@ analytics.ticketmaster.ie
 analytics.ticketmaster.pl
 analytics.tidal.com
 analytics.tiktok.com
+analytics.tiktokb.com
 analytics.tiktokv.com
 analytics.timedochealth.com
 analytics.timesinternet.in

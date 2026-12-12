@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11644
+# Total domains: 11645
 # Generated: 2026-12-12 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -2287,6 +2287,7 @@ analytics.ticketmaster.ie
 analytics.ticketmaster.pl
 analytics.tidal.com
 analytics.tiktok.com
+analytics.tiktokb.com
 analytics.tiktokv.com
 analytics.timedochealth.com
 analytics.timesinternet.in

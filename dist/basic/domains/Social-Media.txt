@@ -1,6 +1,6 @@
 # ============================================================
 # SOCIAL MEDIA BLOCKLIST - BASIC
-# Total domains: 808
+# Total domains: 809
 # Generated: 2026-12-12 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -139,6 +139,7 @@ analytics.snapchat.com
 analytics.snssdk.com
 analytics.snssdk.com.bytedns1.com
 analytics.tiktok.com
+analytics.tiktokb.com
 analytics.tiktokv.com
 analytics.us.tiktok.com
 analytics.vk.ru
