@@ -87,6 +87,7 @@ analytics.adobe.com
 analytics.pnw.appsvc.an.adobe.com
 analytics.lon.appsvc.an.adobe.com
 analytics.discovery.adobe.net
+appservice-analytics-prod.ethos12-prod-or1.ethos.adobe.net
 analytics-labs.ethos11-prod-va7.ethos.adobe.net
 appservice-analytics-prod.ethos11-prod-or1.ethos.adobe.net
 sstats.adobe.com
