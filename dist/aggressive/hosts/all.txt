@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12161
+# Total domains: 12162
 # Generated: 2026-12-12 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -4990,6 +4990,7 @@
 0.0.0.0 events.api.boomtrain.com
 0.0.0.0 events.api.gamma.app
 0.0.0.0 events.api.nvidia.com
+0.0.0.0 events.apple.com.v.aaplimg.com
 0.0.0.0 events.applovin.com
 0.0.0.0 events.baidu.com
 0.0.0.0 events.betterhelp.com

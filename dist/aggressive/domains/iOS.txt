@@ -1,6 +1,6 @@
 # ============================================================
 # IOS BLOCKLIST - AGGRESSIVE
-# Total domains: 308
+# Total domains: 309
 # Generated: 2026-12-12 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -96,6 +96,7 @@ dz1dt3wqswdezgx4j2ryem5iad.apple.com
 dzc-metrics.mzstatic.com
 events-analytics.apple.com
 events-analytics.apple.com.akamaized.net
+events.apple.com.v.aaplimg.com
 experiments.apple.com
 experiments.apple.com.edgekey.net
 fbs.smoot.apple.com

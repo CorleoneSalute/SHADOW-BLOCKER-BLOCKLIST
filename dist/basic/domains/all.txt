@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11653
+# Total domains: 11654
 # Generated: 2026-12-12 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -4826,6 +4826,7 @@ events.analytics.dhbbtv.fi
 events.anzu.io
 events.api.gamma.app
 events.api.nvidia.com
+events.apple.com.v.aaplimg.com
 events.applovin.com
 events.betterhelp.com
 events.bidstack.com
