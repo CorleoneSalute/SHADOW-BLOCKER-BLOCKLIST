@@ -1,7 +1,7 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11581
-# Generated: 2026-12-11 (UTC) - auto-generated, do not edit by hand
+# Total domains: 11588
+# Generated: 2026-12-12 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -505,6 +505,8 @@
 0.0.0.0 admaster.co
 0.0.0.0 admaster.com.cn
 0.0.0.0 admaven.com
+0.0.0.0 admax.com.tr
+0.0.0.0 admaxserver.com
 0.0.0.0 admedia.com
 0.0.0.0 admedia.network
 0.0.0.0 admedia.ro
@@ -920,6 +922,7 @@
 0.0.0.0 ads6.speedbit.com
 0.0.0.0 ads6.textra.me
 0.0.0.0 ads7.speedbit.com
+0.0.0.0 ads8.com
 0.0.0.0 ads8.speedbit.com
 0.0.0.0 ads9.speedbit.com
 0.0.0.0 ads9.textra.me
@@ -1039,6 +1042,7 @@
 0.0.0.0 adsmcp.ai
 0.0.0.0 adsmeasurement.com
 0.0.0.0 adsmedia.ro
+0.0.0.0 adsmediacore.com
 0.0.0.0 adsmetadata.startappservice.com
 0.0.0.0 adsn.adtelligent.com
 0.0.0.0 adson.awempire.com
@@ -3148,6 +3152,7 @@
 0.0.0.0 biscience.com
 0.0.0.0 bit-guardian.com
 0.0.0.0 bit.do
+0.0.0.0 bitcoinad.pro
 0.0.0.0 bitigee.com
 0.0.0.0 bitmovin-analytics.net
 0.0.0.0 bizo.com
@@ -6552,6 +6557,7 @@
 0.0.0.0 maxf221.website
 0.0.0.0 maxfinishseveral.com
 0.0.0.0 maxmon23.online
+0.0.0.0 maxreklam.com
 0.0.0.0 maxs19.fun
 0.0.0.0 maxsa648.website
 0.0.0.0 maxstream.video
@@ -11135,6 +11141,7 @@
 0.0.0.0 vokutads.xs
 0.0.0.0 volasim.com
 0.0.0.0 volcano.analytics.swiftkey.com
+0.0.0.0 volumixads.com
 0.0.0.0 volvo.md-apis.medallia.com
 0.0.0.0 voominem.com
 0.0.0.0 vpaid.adikteev.com

@@ -1,7 +1,7 @@
 # ============================================================
 # AD NETWORK BLOCKLIST - AGGRESSIVE
-# Total domains: 2640
-# Generated: 2026-12-11 (UTC) - auto-generated, do not edit by hand
+# Total domains: 2647
+# Generated: 2026-12-12 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -195,6 +195,8 @@
 ||admaster.co^
 ||admaster.com.cn^
 ||admaven.com^
+||admax.com.tr^
+||admaxserver.com^
 ||admedia.com^
 ||admedia.network^
 ||admedia.ro^
@@ -298,6 +300,7 @@
 ||ads33.adtelligent.com^
 ||ads4you.digital^
 ||ads54.adtelligent.com^
+||ads8.com^
 ||adsafeprotected.com^
 ||adsailor.com^
 ||adsb4all.com^
@@ -351,6 +354,7 @@
 ||adsmartfromsky.ie^
 ||adsmcp.ai^
 ||adsmedia.ro^
+||adsmediacore.com^
 ||adsmetadata.startappservice.com^
 ||adsn.adtelligent.com^
 ||adsorb.io^
@@ -790,6 +794,7 @@
 ||bidtheatre.com^
 ||bidtoolads.com^
 ||bigo.sg^
+||bitcoinad.pro^
 ||bj1052.online^
 ||blobs.omnitagjs.com^
 ||blockchain-ads.com^
@@ -1573,6 +1578,7 @@
 ||mavinads.com^
 ||maxf221.website^
 ||maxmon23.online^
+||maxreklam.com^
 ||maxs19.fun^
 ||maxsa648.website^
 ||maxstream.video^
@@ -2500,6 +2506,7 @@
 ||vokutads.xml^
 ||vokutads.xs^
 ||volasim.com^
+||volumixads.com^
 ||voominem.com^
 ||vpdae.com^
 ||vt.outbrain.com^

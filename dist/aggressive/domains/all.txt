@@ -1,7 +1,7 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12088
-# Generated: 2026-12-11 (UTC) - auto-generated, do not edit by hand
+# Total domains: 12095
+# Generated: 2026-12-12 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -529,6 +529,8 @@ admaster.cc
 admaster.co
 admaster.com.cn
 admaven.com
+admax.com.tr
+admaxserver.com
 admedia.com
 admedia.network
 admedia.ro
@@ -957,6 +959,7 @@ ads54.adtelligent.com
 ads6.speedbit.com
 ads6.textra.me
 ads7.speedbit.com
+ads8.com
 ads8.speedbit.com
 ads9.speedbit.com
 ads9.textra.me
@@ -1080,6 +1083,7 @@ adsmartfromsky.ie
 adsmcp.ai
 adsmeasurement.com
 adsmedia.ro
+adsmediacore.com
 adsmetadata.startappservice.com
 adsn.adtelligent.com
 adson.awempire.com
@@ -3228,6 +3232,7 @@ birdpaper.com.cn
 biscience.com
 bit-guardian.com
 bit.do
+bitcoinad.pro
 bitigee.com
 bitly.lc
 bitmovin-analytics.net
@@ -6840,6 +6845,7 @@ maxbounty.com
 maxf221.website
 maxfinishseveral.com
 maxmon23.online
+maxreklam.com
 maxs19.fun
 maxsa648.website
 maxstream.video
@@ -11624,6 +11630,7 @@ vokutads.xml
 vokutads.xs
 volasim.com
 volcano.analytics.swiftkey.com
+volumixads.com
 volvo.md-apis.medallia.com
 voominem.com
 voxnest.com

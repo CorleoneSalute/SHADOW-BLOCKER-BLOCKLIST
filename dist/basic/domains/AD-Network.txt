@@ -1,7 +1,7 @@
 # ============================================================
 # AD NETWORK BLOCKLIST - BASIC
-# Total domains: 2630
-# Generated: 2026-12-11 (UTC) - auto-generated, do not edit by hand
+# Total domains: 2637
+# Generated: 2026-12-12 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -195,6 +195,8 @@ admaster.cc
 admaster.co
 admaster.com.cn
 admaven.com
+admax.com.tr
+admaxserver.com
 admedia.com
 admedia.network
 admedia.ro
@@ -298,6 +300,7 @@ ads30.adcolony.com
 ads33.adtelligent.com
 ads4you.digital
 ads54.adtelligent.com
+ads8.com
 adsafeprotected.com
 adsailor.com
 adsb4all.com
@@ -350,6 +353,7 @@ adsmartfromsky.co.uk
 adsmartfromsky.ie
 adsmcp.ai
 adsmedia.ro
+adsmediacore.com
 adsmetadata.startappservice.com
 adsn.adtelligent.com
 adsorb.io
@@ -787,6 +791,7 @@ bidtellect.com
 bidtheatre.com
 bidtoolads.com
 bigo.sg
+bitcoinad.pro
 bj1052.online
 blobs.omnitagjs.com
 blockchain-ads.com
@@ -1567,6 +1572,7 @@ match.taboola.com
 mavinads.com
 maxf221.website
 maxmon23.online
+maxreklam.com
 maxs19.fun
 maxsa648.website
 maxstream.video
@@ -2491,6 +2497,7 @@ vokutads.com
 vokutads.xml
 vokutads.xs
 volasim.com
+volumixads.com
 voominem.com
 vpdae.com
 vt.outbrain.com
