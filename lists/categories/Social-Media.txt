@@ -997,6 +997,17 @@ kevel.wattpad.com
 ad-server.wattpad.com
 track.wattpadhq.com
 
+# Xiaohongshu (RedNote)
+
+ads-video-al.xhscdn.com
+ads-video-p1.xhscdn.com
+ads-video-qc.xhscdn.com
+ads-splash-i1.xhscdn.com
+ads-splash-i2.xhscdn.com
+ads-splash-v1.xhscdn.com
+ads-splash-v2.xhscdn.com
+ads.rednote.com
+
 ## AGGRESSIVE LIST (24 domain)
 
 ### TIKTOK / BYTEDANCE
