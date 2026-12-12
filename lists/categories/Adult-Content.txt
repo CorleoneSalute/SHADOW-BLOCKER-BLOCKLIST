@@ -74,6 +74,9 @@ collector.hamxcatalog.world
 collector.xhvid.com
 collector.xhbig.com
 collector.xhit.live
+collector.auth.xhamster1.desi
+collector.xhamster1.pw
+collector.xhtotal.com
 
 # TXXX
 
