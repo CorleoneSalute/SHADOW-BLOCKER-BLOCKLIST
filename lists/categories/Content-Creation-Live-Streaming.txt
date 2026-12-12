@@ -131,3 +131,8 @@ monitor.scalable.lbry.tv
 
 telemetry.w.tv
 fp.w.tv
+
+# Tencent Live (云直播)
+
+metrics-lebwebrtcsdk.myqcloud.com
+ads-vp5-xhscdn.tliveapp.com
