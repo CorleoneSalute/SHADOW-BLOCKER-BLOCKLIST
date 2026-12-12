@@ -17,6 +17,7 @@ adeventtracker.spotify.com
 log.spotify.com
 log2.spotify.com
 cdn-spotify-experiments.conductrics.com
+microfrontend-analytics-cdn.spotifycdn.com
 
 # Deezer
 ads.deezer.com
