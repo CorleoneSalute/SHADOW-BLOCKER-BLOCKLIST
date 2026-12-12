@@ -75,6 +75,7 @@ sentry.douyucdn.cn
 data.bilibili.com
 ad.api.biligame.net
 line2.adscore.api.biligame.net
+cn-sdqd-ccc-live-tracker-03.chat.bilibili.com
 
 # NIMO TV ( HUYA GLOBAL)
 
