@@ -635,6 +635,21 @@ analytics.withlove.tv
 
 track.netogo.tv
 
+# Magio TV
+
+b-logs.magio.tv
+
+# Platform24 LLC (ООО «Платформа24»)
+
+metrics.24htv.platform24.tv
+metrics.clicktv.platform24.tv
+metrics.haier.platform24.tv
+metrics.stage.platform24.tv
+metrics.uzbeeline.platform24.tv
+metrics.zt.platform24.tv
+posthog.platform24.tv
+sentry.platform24.tv
+
 # ============================================================
 # SPORT STREAMING
 # ============================================================
