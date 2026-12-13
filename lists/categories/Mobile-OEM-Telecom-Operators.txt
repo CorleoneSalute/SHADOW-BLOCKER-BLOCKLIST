@@ -1251,6 +1251,13 @@ webrtc-telemetry.next.xcloudphone.com
 otel.xcloudphone.net
 webrtc-telemetry.xcloudphone.net
 
+# Hunan XiaoSuan Technology (小算科技)
+
+crash-api.xiaosuanyun.com
+crash-console.xiaosuanyun.com
+event-api.xiaosuanyun.com
+event-console.xiaosuanyun.com
+
 ## US Telecom Operators (17 domain)
 
 ### ATT (6 domain)
