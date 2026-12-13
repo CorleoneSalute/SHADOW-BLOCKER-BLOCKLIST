@@ -1,7 +1,7 @@
 # ============================================================
 # AD NETWORK BLOCKLIST - AGGRESSIVE
-# Total domains: 2657
-# Generated: 2026-12-12 (UTC) - auto-generated, do not edit by hand
+# Total domains: 2658
+# Generated: 2026-12-13 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -158,6 +158,7 @@ adgrowth.se
 adhit.com
 adhitz.com
 adiant.com
+adimage.media
 adinjector.net
 adinmo.com
 adintend.com

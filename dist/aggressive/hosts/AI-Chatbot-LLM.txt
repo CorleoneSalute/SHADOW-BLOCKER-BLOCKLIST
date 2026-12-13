@@ -1,7 +1,7 @@
 # ============================================================
 # AI CHATBOT LLM BLOCKLIST - AGGRESSIVE
 # Total domains: 49
-# Generated: 2026-12-12 (UTC) - auto-generated, do not edit by hand
+# Generated: 2026-12-13 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 

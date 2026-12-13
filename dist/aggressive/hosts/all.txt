@@ -1,7 +1,7 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12162
-# Generated: 2026-12-12 (UTC) - auto-generated, do not edit by hand
+# Total domains: 12163
+# Generated: 2026-12-13 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -470,6 +470,7 @@
 0.0.0.0 adiant.com
 0.0.0.0 adikteev.com
 0.0.0.0 adilisik-analytics.medianova.com
+0.0.0.0 adimage.media
 0.0.0.0 adimages.gns.go.com
 0.0.0.0 adimages.go.com
 0.0.0.0 adimg.afreecatv.com

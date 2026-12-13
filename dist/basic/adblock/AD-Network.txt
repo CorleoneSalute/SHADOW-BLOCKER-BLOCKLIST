@@ -1,7 +1,7 @@
 # ============================================================
 # AD NETWORK BLOCKLIST - BASIC
-# Total domains: 2647
-# Generated: 2026-12-12 (UTC) - auto-generated, do not edit by hand
+# Total domains: 2648
+# Generated: 2026-12-13 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -158,6 +158,7 @@
 ||adhit.com^
 ||adhitz.com^
 ||adiant.com^
+||adimage.media^
 ||adinjector.net^
 ||adinmo.com^
 ||adintend.com^
