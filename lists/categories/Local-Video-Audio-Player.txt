@@ -69,3 +69,8 @@ ads.realnetworks.com
 analytics.realnetworks.com
 realnetworks.com
 tracking.realnetworks.com
+
+# Lark Player
+
+api.ad.larkplayerapp.com
+apps.ad.larkplayerapp.com
