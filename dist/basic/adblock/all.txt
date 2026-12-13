@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11662
+# Total domains: 11671
 # Generated: 2026-12-13 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -3043,6 +3043,7 @@
 ||azurelogs.garmin.com^
 ||b-ca.adx.opera.com^
 ||b-eu.adx.opera.com^
+||b-logs.magio.tv^
 ||b-sg.adx.opera.com^
 ||b-sgo.adx.opera.com^
 ||b-trn.adx.opera.com^
@@ -6789,6 +6790,7 @@
 ||metrics-tracking.revolut.com^
 ||metrics-v2.datadome.co^
 ||metrics.1password.com^
+||metrics.24htv.platform24.tv^
 ||metrics.5bet.com^
 ||metrics.abema.tv^
 ||metrics.ableton.com^
@@ -6825,6 +6827,7 @@
 ||metrics.cbs.com^
 ||metrics.checkout51.com^
 ||metrics.clarovideo.com^
+||metrics.clicktv.platform24.tv^
 ||metrics.coinout.com^
 ||metrics.convertexperiments.com^
 ||metrics.conviva.com^
@@ -6886,6 +6889,7 @@
 ||metrics.gnome.org^
 ||metrics.gnosischain.com^
 ||metrics.godard.debian.org^
+||metrics.haier.platform24.tv^
 ||metrics.hbomax.com^
 ||metrics.healthvana.com^
 ||metrics.helloalma.com^
@@ -6998,6 +7002,7 @@
 ||metrics.soundverse.ai^
 ||metrics.speedbit.com^
 ||metrics.squareup.com^
+||metrics.stage.platform24.tv^
 ||metrics.stan.com.au^
 ||metrics.steelseries.com^
 ||metrics.styleseat.com^
@@ -7028,6 +7033,7 @@
 ||metrics.unpaywall.org^
 ||metrics.upside.com^
 ||metrics.utorrent.net^
+||metrics.uzbeeline.platform24.tv^
 ||metrics.vagaro.com^
 ||metrics.veridas.com^
 ||metrics.viaplay.com^
@@ -7048,6 +7054,7 @@
 ||metrics.zee5.com^
 ||metrics.zenoti.com^
 ||metrics.zetaglobal.com^
+||metrics.zt.platform24.tv^
 ||metrics1-data-hicloud-com.ge.dbankedge.cn^
 ||metrics1-data-hicloud-com.gere.dbankedge.cn^
 ||metrics1-drcn-dt-dbankcloud-cn.ge.dbankedge.cn^
@@ -8034,6 +8041,7 @@
 ||posthog.antarcticwallet.com^
 ||posthog.element.io^
 ||posthog.hss.element.io^
+||posthog.platform24.tv^
 ||posthog.trychatgpt.ru^
 ||postman.fortect.com^
 ||postrelease.com^
@@ -8981,6 +8989,7 @@
 ||sentry.logging.eu-de.prod.deutschlandgpt.de^
 ||sentry.matrix.org^
 ||sentry.minddoc.com^
+||sentry.platform24.tv^
 ||sentry.predict.fun^
 ||sentry.prequel.app^
 ||sentry.privadovpn.com^

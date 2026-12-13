@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12170
+# Total domains: 12179
 # Generated: 2026-12-13 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -3116,6 +3116,7 @@
 0.0.0.0 azurelogs.garmin.com
 0.0.0.0 b-ca.adx.opera.com
 0.0.0.0 b-eu.adx.opera.com
+0.0.0.0 b-logs.magio.tv
 0.0.0.0 b-sg.adx.opera.com
 0.0.0.0 b-sg.geo2.op-mobile.opera.com
 0.0.0.0 b-sgo.adx.opera.com
@@ -7077,6 +7078,7 @@
 0.0.0.0 metrics-tracking.revolut.com
 0.0.0.0 metrics-v2.datadome.co
 0.0.0.0 metrics.1password.com
+0.0.0.0 metrics.24htv.platform24.tv
 0.0.0.0 metrics.5bet.com
 0.0.0.0 metrics.abema.tv
 0.0.0.0 metrics.ableton.com
@@ -7113,6 +7115,7 @@
 0.0.0.0 metrics.cbs.com
 0.0.0.0 metrics.checkout51.com
 0.0.0.0 metrics.clarovideo.com
+0.0.0.0 metrics.clicktv.platform24.tv
 0.0.0.0 metrics.coinout.com
 0.0.0.0 metrics.convertexperiments.com
 0.0.0.0 metrics.conviva.com
@@ -7174,6 +7177,7 @@
 0.0.0.0 metrics.gnome.org
 0.0.0.0 metrics.gnosischain.com
 0.0.0.0 metrics.godard.debian.org
+0.0.0.0 metrics.haier.platform24.tv
 0.0.0.0 metrics.hbomax.com
 0.0.0.0 metrics.healthvana.com
 0.0.0.0 metrics.helloalma.com
@@ -7286,6 +7290,7 @@
 0.0.0.0 metrics.soundverse.ai
 0.0.0.0 metrics.speedbit.com
 0.0.0.0 metrics.squareup.com
+0.0.0.0 metrics.stage.platform24.tv
 0.0.0.0 metrics.stan.com.au
 0.0.0.0 metrics.steelseries.com
 0.0.0.0 metrics.styleseat.com
@@ -7316,6 +7321,7 @@
 0.0.0.0 metrics.unpaywall.org
 0.0.0.0 metrics.upside.com
 0.0.0.0 metrics.utorrent.net
+0.0.0.0 metrics.uzbeeline.platform24.tv
 0.0.0.0 metrics.vagaro.com
 0.0.0.0 metrics.veridas.com
 0.0.0.0 metrics.viaplay.com
@@ -7336,6 +7342,7 @@
 0.0.0.0 metrics.zee5.com
 0.0.0.0 metrics.zenoti.com
 0.0.0.0 metrics.zetaglobal.com
+0.0.0.0 metrics.zt.platform24.tv
 0.0.0.0 metrics1-data-hicloud-com.ge.dbankedge.cn
 0.0.0.0 metrics1-data-hicloud-com.gere.dbankedge.cn
 0.0.0.0 metrics1-drcn-dt-dbankcloud-cn.ge.dbankedge.cn
@@ -8381,6 +8388,7 @@
 0.0.0.0 posthog.antarcticwallet.com
 0.0.0.0 posthog.element.io
 0.0.0.0 posthog.hss.element.io
+0.0.0.0 posthog.platform24.tv
 0.0.0.0 posthog.trychatgpt.ru
 0.0.0.0 postman.fortect.com
 0.0.0.0 postrelease.com
@@ -9384,6 +9392,7 @@
 0.0.0.0 sentry.logging.eu-de.prod.deutschlandgpt.de
 0.0.0.0 sentry.matrix.org
 0.0.0.0 sentry.minddoc.com
+0.0.0.0 sentry.platform24.tv
 0.0.0.0 sentry.predict.fun
 0.0.0.0 sentry.prequel.app
 0.0.0.0 sentry.privadovpn.com

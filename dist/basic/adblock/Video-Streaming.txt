@@ -1,6 +1,6 @@
 # ============================================================
 # VIDEO STREAMING BLOCKLIST - BASIC
-# Total domains: 487
+# Total domains: 496
 # Generated: 2026-12-13 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -168,6 +168,7 @@
 ||api.youbora.com^
 ||apperr.log.mgtv.com^
 ||audience.api.brightcove.com^
+||b-logs.magio.tv^
 ||beacon.namava.tv^
 ||beacon.netflix.com^
 ||beacon.pluto.tv^
@@ -296,6 +297,7 @@
 ||marketing.mgtv.net^
 ||metric.brightcove.com^
 ||metrics-service.prod.netflix.net^
+||metrics.24htv.platform24.tv^
 ||metrics.abema.tv^
 ||metrics.binge.com.au^
 ||metrics.bitmovin.com^
@@ -303,6 +305,7 @@
 ||metrics.britbox.com^
 ||metrics.cbs.com^
 ||metrics.clarovideo.com^
+||metrics.clicktv.platform24.tv^
 ||metrics.conviva.com^
 ||metrics.crave.ca^
 ||metrics.crunchyroll.com^
@@ -314,6 +317,7 @@
 ||metrics.espn.com^
 ||metrics.fubo.tv^
 ||metrics.globo.com^
+||metrics.haier.platform24.tv^
 ||metrics.hbomax.com^
 ||metrics.hotstar.com^
 ||metrics.hulu.com^
@@ -335,10 +339,12 @@
 ||metrics.plex.tv^
 ||metrics.pluto.tv^
 ||metrics.skyshowtime.com^
+||metrics.stage.platform24.tv^
 ||metrics.stan.com.au^
 ||metrics.tubitv.com^
 ||metrics.tv2.dk^
 ||metrics.tving.com^
+||metrics.uzbeeline.platform24.tv^
 ||metrics.viaplay.com^
 ||metrics.videoland.com^
 ||metrics.voot.com^
@@ -348,6 +354,7 @@
 ||metrics.youbora.com^
 ||metrics.zappingtv.com^
 ||metrics.zee5.com^
+||metrics.zt.platform24.tv^
 ||monitoring.youbora.com^
 ||n.jwpltx.com^
 ||new-telemetry.insights.video.a2z.com^
@@ -378,6 +385,7 @@
 ||playlog.youku.com^
 ||plex-attribution.plex.tv^
 ||pluto.tv.sc.omtrdc.net^
+||posthog.platform24.tv^
 ||ppad.gslb.pptv.com^
 ||pre.smartplugin.youbora.com^
 ||presentationtracking.netflix.com^
@@ -407,6 +415,7 @@
 ||sentry.bolshoe.tv^
 ||sentry.clients.nowtv.it^
 ||sentry.justwatch.com^
+||sentry.platform24.tv^
 ||sentry.voka.tv^
 ||service-ad-impression-proxy.clusters.pluto.tv^
 ||settings-analytics.hotstar.com^

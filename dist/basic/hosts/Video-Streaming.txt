@@ -1,6 +1,6 @@
 # ============================================================
 # VIDEO STREAMING BLOCKLIST - BASIC
-# Total domains: 487
+# Total domains: 496
 # Generated: 2026-12-13 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -168,6 +168,7 @@
 0.0.0.0 api.youbora.com
 0.0.0.0 apperr.log.mgtv.com
 0.0.0.0 audience.api.brightcove.com
+0.0.0.0 b-logs.magio.tv
 0.0.0.0 beacon.namava.tv
 0.0.0.0 beacon.netflix.com
 0.0.0.0 beacon.pluto.tv
@@ -296,6 +297,7 @@
 0.0.0.0 marketing.mgtv.net
 0.0.0.0 metric.brightcove.com
 0.0.0.0 metrics-service.prod.netflix.net
+0.0.0.0 metrics.24htv.platform24.tv
 0.0.0.0 metrics.abema.tv
 0.0.0.0 metrics.binge.com.au
 0.0.0.0 metrics.bitmovin.com
@@ -303,6 +305,7 @@
 0.0.0.0 metrics.britbox.com
 0.0.0.0 metrics.cbs.com
 0.0.0.0 metrics.clarovideo.com
+0.0.0.0 metrics.clicktv.platform24.tv
 0.0.0.0 metrics.conviva.com
 0.0.0.0 metrics.crave.ca
 0.0.0.0 metrics.crunchyroll.com
@@ -314,6 +317,7 @@
 0.0.0.0 metrics.espn.com
 0.0.0.0 metrics.fubo.tv
 0.0.0.0 metrics.globo.com
+0.0.0.0 metrics.haier.platform24.tv
 0.0.0.0 metrics.hbomax.com
 0.0.0.0 metrics.hotstar.com
 0.0.0.0 metrics.hulu.com
@@ -335,10 +339,12 @@
 0.0.0.0 metrics.plex.tv
 0.0.0.0 metrics.pluto.tv
 0.0.0.0 metrics.skyshowtime.com
+0.0.0.0 metrics.stage.platform24.tv
 0.0.0.0 metrics.stan.com.au
 0.0.0.0 metrics.tubitv.com
 0.0.0.0 metrics.tv2.dk
 0.0.0.0 metrics.tving.com
+0.0.0.0 metrics.uzbeeline.platform24.tv
 0.0.0.0 metrics.viaplay.com
 0.0.0.0 metrics.videoland.com
 0.0.0.0 metrics.voot.com
@@ -348,6 +354,7 @@
 0.0.0.0 metrics.youbora.com
 0.0.0.0 metrics.zappingtv.com
 0.0.0.0 metrics.zee5.com
+0.0.0.0 metrics.zt.platform24.tv
 0.0.0.0 monitoring.youbora.com
 0.0.0.0 n.jwpltx.com
 0.0.0.0 new-telemetry.insights.video.a2z.com
@@ -378,6 +385,7 @@
 0.0.0.0 playlog.youku.com
 0.0.0.0 plex-attribution.plex.tv
 0.0.0.0 pluto.tv.sc.omtrdc.net
+0.0.0.0 posthog.platform24.tv
 0.0.0.0 ppad.gslb.pptv.com
 0.0.0.0 pre.smartplugin.youbora.com
 0.0.0.0 presentationtracking.netflix.com
@@ -407,6 +415,7 @@
 0.0.0.0 sentry.bolshoe.tv
 0.0.0.0 sentry.clients.nowtv.it
 0.0.0.0 sentry.justwatch.com
+0.0.0.0 sentry.platform24.tv
 0.0.0.0 sentry.voka.tv
 0.0.0.0 service-ad-impression-proxy.clusters.pluto.tv
 0.0.0.0 settings-analytics.hotstar.com
