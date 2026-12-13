@@ -650,6 +650,12 @@ metrics.zt.platform24.tv
 posthog.platform24.tv
 sentry.platform24.tv
 
+# Platform24 AB
+
+aws-logs.platform24.com
+data-collect-s3.platform24.com
+data-collect.platform24.com
+
 # ============================================================
 # SPORT STREAMING
 # ============================================================
