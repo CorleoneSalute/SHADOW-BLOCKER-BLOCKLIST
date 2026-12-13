@@ -1,7 +1,7 @@
 # Pet Care Blocklist
 
-# Total domains: 20
-# Last update: 2026/12/09
+# Total domains: 26
+# Last update: 2026/12/13
 # Note: trailing "!" marks a domain as aggressive-only
 
 # Tractive

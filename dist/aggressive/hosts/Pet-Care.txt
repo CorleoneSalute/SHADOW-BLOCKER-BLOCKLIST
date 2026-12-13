@@ -1,6 +1,6 @@
 # ============================================================
 # PET CARE BLOCKLIST - AGGRESSIVE
-# Total domains: 20
+# Total domains: 26
 # Generated: 2026-12-13 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -20,8 +20,14 @@
 0.0.0.0 data.app-analytics.petdesk.com
 0.0.0.0 logs.fitbark.com
 0.0.0.0 logs.petcube.com
+0.0.0.0 metrics.alvarpet.com
+0.0.0.0 metrics.kivuton.fi
+0.0.0.0 metrics.vetapet.com
+0.0.0.0 metrics.vetapet.fi
 0.0.0.0 smetrics.petsmart.com
 0.0.0.0 tracking.bark.co
 0.0.0.0 tracking.chewy.com
 0.0.0.0 trckr.petcube.com
+0.0.0.0 trk.vetapet.com
+0.0.0.0 trk.vetapet.fi
 0.0.0.0 weeklyad.petsmart.com

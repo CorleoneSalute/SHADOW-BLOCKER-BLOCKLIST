@@ -1,6 +1,6 @@
 # ============================================================
 # PET CARE BLOCKLIST - BASIC
-# Total domains: 20
+# Total domains: 26
 # Generated: 2026-12-13 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -20,8 +20,14 @@
 ||data.app-analytics.petdesk.com^
 ||logs.fitbark.com^
 ||logs.petcube.com^
+||metrics.alvarpet.com^
+||metrics.kivuton.fi^
+||metrics.vetapet.com^
+||metrics.vetapet.fi^
 ||smetrics.petsmart.com^
 ||tracking.bark.co^
 ||tracking.chewy.com^
 ||trckr.petcube.com^
+||trk.vetapet.com^
+||trk.vetapet.fi^
 ||weeklyad.petsmart.com^

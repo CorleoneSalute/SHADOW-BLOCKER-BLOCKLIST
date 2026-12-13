@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11679
+# Total domains: 11685
 # Generated: 2026-12-13 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -6802,6 +6802,7 @@
 0.0.0.0 metrics.add.app
 0.0.0.0 metrics.alipay.com
 0.0.0.0 metrics.altlinux.org
+0.0.0.0 metrics.alvarpet.com
 0.0.0.0 metrics.amani.ai
 0.0.0.0 metrics.amd.com
 0.0.0.0 metrics.anthropic.com
@@ -6922,6 +6923,7 @@
 0.0.0.0 metrics.jwplayer.com
 0.0.0.0 metrics.kaizen.nvidia.com
 0.0.0.0 metrics.kindara.com
+0.0.0.0 metrics.kivuton.fi
 0.0.0.0 metrics.landr.com
 0.0.0.0 metrics.lenovo.com
 0.0.0.0 metrics.lensa-ai.com
@@ -7041,6 +7043,8 @@
 0.0.0.0 metrics.uzbeeline.platform24.tv
 0.0.0.0 metrics.vagaro.com
 0.0.0.0 metrics.veridas.com
+0.0.0.0 metrics.vetapet.com
+0.0.0.0 metrics.vetapet.fi
 0.0.0.0 metrics.viaplay.com
 0.0.0.0 metrics.videoland.com
 0.0.0.0 metrics.vidmoly.to
@@ -10851,6 +10855,8 @@
 0.0.0.0 trk.sender.stripchat.com
 0.0.0.0 trk.trx.vimeo.com
 0.0.0.0 trk.vera.bet.br
+0.0.0.0 trk.vetapet.com
+0.0.0.0 trk.vetapet.fi
 0.0.0.0 trk.vivino.com
 0.0.0.0 trk.vodafone.com.tr
 0.0.0.0 trk.www.orange.com
