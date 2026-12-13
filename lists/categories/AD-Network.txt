@@ -1,7 +1,7 @@
 AD NETWORK BLOCKLIST 
 
 # Total domains: 2661
-# Total platforms: 480
+# Total platforms: 481
 # Last update: 2026/12/13
 # Note: trailing "!" marks a domain as aggressive-only
 
@@ -4038,3 +4038,9 @@ adwiz.co.uk
 
 adsmagic.in
 ads-adsmagic.in
+
+# rtbstk.tv
+
+rtbstk.tv
+tracker-use.ortb.net
+ortb.net
