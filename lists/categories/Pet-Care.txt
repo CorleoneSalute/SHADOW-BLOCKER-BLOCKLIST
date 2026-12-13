@@ -46,3 +46,12 @@ tracking.bark.co
 # Dogfy Diet
 
 analytics.dogfydiet.com
+
+# VetaPet Group Oy
+
+metrics.vetapet.fi
+trk.vetapet.fi
+metrics.vetapet.com
+trk.vetapet.com
+metrics.alvarpet.com
+metrics.kivuton.fi
