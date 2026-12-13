@@ -739,3 +739,7 @@ stat.moneymoon539.casino
 
 stat.nv.casino
 stat.nv136.casino
+
+# Odibets
+
+tracking-api.apps.odibets.com
