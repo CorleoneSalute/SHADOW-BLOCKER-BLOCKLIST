@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11674
+# Total domains: 11676
 # Generated: 2026-12-13 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -2571,6 +2571,7 @@ api.activity.browser.miui.com
 api.ad-fox.yandex.com
 api.ad-maven.com
 api.ad.intl.xiaomi.com
+api.ad.larkplayerapp.com
 api.ad.plus
 api.ad.sina.com.cn
 api.ad.smaato.net
@@ -2866,6 +2867,7 @@ appmetrika.yandex.com
 appmetrika.yandex.com.tr
 appmetrika.yandex.ru
 appnexus.com
+apps.ad.larkplayerapp.com
 apps.hivestack.com
 appservestar.com
 appservice-analytics-prod.ethos11-prod-or1.ethos.adobe.net

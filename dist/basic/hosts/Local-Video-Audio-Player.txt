@@ -1,6 +1,6 @@
 # ============================================================
 # LOCAL VIDEO AUDIO PLAYER BLOCKLIST - BASIC
-# Total domains: 45
+# Total domains: 47
 # Generated: 2026-12-13 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -24,6 +24,8 @@
 0.0.0.0 analytics.realnetworks.com
 0.0.0.0 analytics.timesinternet.in
 0.0.0.0 analytics.xplayerapp.com
+0.0.0.0 api.ad.larkplayerapp.com
+0.0.0.0 apps.ad.larkplayerapp.com
 0.0.0.0 crash.cyberlink.com
 0.0.0.0 crashes.videolan.org
 0.0.0.0 display.ad.daum.net

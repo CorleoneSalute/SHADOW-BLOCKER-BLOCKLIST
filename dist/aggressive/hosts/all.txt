@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12182
+# Total domains: 12184
 # Generated: 2026-12-13 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -2629,6 +2629,7 @@
 0.0.0.0 api.ad-fox.yandex.com
 0.0.0.0 api.ad-maven.com
 0.0.0.0 api.ad.intl.xiaomi.com
+0.0.0.0 api.ad.larkplayerapp.com
 0.0.0.0 api.ad.plus
 0.0.0.0 api.ad.sina.com.cn
 0.0.0.0 api.ad.smaato.net
@@ -2931,6 +2932,7 @@
 0.0.0.0 appmetrika.yandex.com.tr
 0.0.0.0 appmetrika.yandex.ru
 0.0.0.0 appnexus.com
+0.0.0.0 apps.ad.larkplayerapp.com
 0.0.0.0 apps.hivestack.com
 0.0.0.0 appservestar.com
 0.0.0.0 appservice-analytics-prod.ethos11-prod-or1.ethos.adobe.net
