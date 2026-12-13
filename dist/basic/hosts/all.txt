@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11676
+# Total domains: 11679
 # Generated: 2026-12-13 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -7666,6 +7666,7 @@
 0.0.0.0 orsplc.di.runestone.samsung.com
 0.0.0.0 ort-stsdk.vivoglobal.com
 0.0.0.0 ort.stsdk.vivoglobal.com
+0.0.0.0 ortb.net
 0.0.0.0 ortb.yieldlab.net
 0.0.0.0 os-12-5-alpha.logs.roku.com
 0.0.0.0 os-mon.snssdk.com
@@ -8463,6 +8464,7 @@
 0.0.0.0 rtb.zetaglobal.com
 0.0.0.0 rtbhouse.com
 0.0.0.0 rtbnep.admaster.cc
+0.0.0.0 rtbstk.tv
 0.0.0.0 rtc-logger-i18n.tiktokv.com
 0.0.0.0 rtc-logger-ie.tiktokv.eu
 0.0.0.0 rtc-logger-ttp2.tiktokv.us
@@ -10480,6 +10482,7 @@
 0.0.0.0 tracker-preview.ai.xiaomi.com
 0.0.0.0 tracker-preview.xiaomixiaoai.com
 0.0.0.0 tracker-server.high-cdn.com
+0.0.0.0 tracker-use.ortb.net
 0.0.0.0 tracker.5eplaycdn.com
 0.0.0.0 tracker.adikteev.com
 0.0.0.0 tracker.adobe.com

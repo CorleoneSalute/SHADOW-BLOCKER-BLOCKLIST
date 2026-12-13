@@ -1,6 +1,6 @@
 # ============================================================
 # AD NETWORK BLOCKLIST - AGGRESSIVE
-# Total domains: 2661
+# Total domains: 2664
 # Generated: 2026-12-13 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1732,6 +1732,7 @@ orangead.fi
 orangecloud.fi
 orangedigital.fi
 orangemail.fi
+ortb.net
 ortb.yieldlab.net
 oskiwood.com
 oth.dt00.net
@@ -1987,6 +1988,7 @@ rtb.us5.us.criteo.com
 rtb.yieldlab.net
 rtbhouse.com
 rtbnep.admaster.cc
+rtbstk.tv
 rtdp.seedtag.com
 rtk.sonobi.com
 rubiconproject.com
@@ -2366,6 +2368,7 @@ track2.adition.com
 track2.bidstack.com
 track4ref.com
 trackedevt.1rx.io
+tracker-use.ortb.net
 tracking.bidstack.com
 tracking.cp.ligatus.com
 tracking.fyber.com

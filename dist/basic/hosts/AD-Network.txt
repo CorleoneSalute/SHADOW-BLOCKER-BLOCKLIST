@@ -1,6 +1,6 @@
 # ============================================================
 # AD NETWORK BLOCKLIST - BASIC
-# Total domains: 2651
+# Total domains: 2654
 # Generated: 2026-12-13 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1725,6 +1725,7 @@
 0.0.0.0 orangecloud.fi
 0.0.0.0 orangedigital.fi
 0.0.0.0 orangemail.fi
+0.0.0.0 ortb.net
 0.0.0.0 ortb.yieldlab.net
 0.0.0.0 oskiwood.com
 0.0.0.0 oth.dt00.net
@@ -1980,6 +1981,7 @@
 0.0.0.0 rtb.yieldlab.net
 0.0.0.0 rtbhouse.com
 0.0.0.0 rtbnep.admaster.cc
+0.0.0.0 rtbstk.tv
 0.0.0.0 rtdp.seedtag.com
 0.0.0.0 rtk.sonobi.com
 0.0.0.0 rubiconproject.com
@@ -2358,6 +2360,7 @@
 0.0.0.0 track2.bidstack.com
 0.0.0.0 track4ref.com
 0.0.0.0 trackedevt.1rx.io
+0.0.0.0 tracker-use.ortb.net
 0.0.0.0 tracking.bidstack.com
 0.0.0.0 tracking.cp.ligatus.com
 0.0.0.0 tracking.fyber.com
