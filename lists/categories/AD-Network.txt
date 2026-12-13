@@ -1,7 +1,7 @@
 AD NETWORK BLOCKLIST 
 
 # Total domains: 2658
-# Total platforms: 478
+# Total platforms: 480
 # Last update: 2026/12/13
 # Note: trailing "!" marks a domain as aggressive-only
 
@@ -4029,3 +4029,12 @@ zalster.com
 Adimage
 
 adimage.media
+
+# AdWiz Limited
+
+adwiz.co.uk
+
+# AdsMagic Media Private Limited
+
+adsmagic.in
+ads-adsmagic.in
