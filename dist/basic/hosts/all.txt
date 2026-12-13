@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11685
+# Total domains: 11686
 # Generated: 2026-12-13 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -6760,6 +6760,7 @@
 0.0.0.0 metrics-drru.dt.hihonorcloud.com
 0.0.0.0 metrics-edge.icloud.com
 0.0.0.0 metrics-eric.oss.demo.coder.com
+0.0.0.0 metrics-freedommedia.platform24.tv
 0.0.0.0 metrics-grafana.euw.forter.com
 0.0.0.0 metrics-grafana.use.forter.com
 0.0.0.0 metrics-hd.ops.kobo.com
