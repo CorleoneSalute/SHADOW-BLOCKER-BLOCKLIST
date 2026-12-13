@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12179
+# Total domains: 12182
 # Generated: 2026-12-13 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -3100,6 +3100,7 @@
 0.0.0.0 awltovhc.com
 0.0.0.0 awmads.com
 0.0.0.0 aws-glue.sc-prod.net
+0.0.0.0 aws-logs.platform24.com
 0.0.0.0 aws.external.logs.roku.com
 0.0.0.0 awslogs.garmin.com
 0.0.0.0 awxibrm.com
@@ -4347,6 +4348,8 @@
 0.0.0.0 data-ads.realmemobile.com
 0.0.0.0 data-analysis.fedoraproject.org
 0.0.0.0 data-axle.com
+0.0.0.0 data-collect-s3.platform24.com
+0.0.0.0 data-collect.platform24.com
 0.0.0.0 data-collection.brightcove.com
 0.0.0.0 data-event-proxy.viber.com
 0.0.0.0 data-events.cdn.viber.com

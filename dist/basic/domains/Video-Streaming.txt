@@ -1,6 +1,6 @@
 # ============================================================
 # VIDEO STREAMING BLOCKLIST - BASIC
-# Total domains: 496
+# Total domains: 499
 # Generated: 2026-12-13 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -168,6 +168,7 @@ api.conviva.com
 api.youbora.com
 apperr.log.mgtv.com
 audience.api.brightcove.com
+aws-logs.platform24.com
 b-logs.magio.tv
 beacon.namava.tv
 beacon.netflix.com
@@ -206,6 +207,8 @@ customerevents.netflix.com
 customerevents.us-west-2.prodaa.netflix.com
 cws.conviva.com
 d9.flashtalking.com
+data-collect-s3.platform24.com
+data-collect.platform24.com
 data-collection.brightcove.com
 data.conviva.com
 data.mux.com

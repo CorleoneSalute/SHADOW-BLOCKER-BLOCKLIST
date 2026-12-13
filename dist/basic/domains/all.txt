@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11671
+# Total domains: 11674
 # Generated: 2026-12-13 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -3028,6 +3028,7 @@ awin1.com
 awltovhc.com
 awmads.com
 aws-glue.sc-prod.net
+aws-logs.platform24.com
 aws.external.logs.roku.com
 awslogs.garmin.com
 awxibrm.com
@@ -4224,6 +4225,8 @@ dashsphere.com
 data-ads.realmemobile.com
 data-analysis.fedoraproject.org
 data-axle.com
+data-collect-s3.platform24.com
+data-collect.platform24.com
 data-collection.brightcove.com
 data-event-proxy.viber.com
 data-events.cdn.viber.com
