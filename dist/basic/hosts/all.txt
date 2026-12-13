@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11658
+# Total domains: 11662
 # Generated: 2026-12-13 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -4044,7 +4044,9 @@
 0.0.0.0 cradver.livejasmin.com
 0.0.0.0 crakrevenue.com
 0.0.0.0 crash-analytics.uber.com
+0.0.0.0 crash-api.xiaosuanyun.com
 0.0.0.0 crash-cn.opera.com
+0.0.0.0 crash-console.xiaosuanyun.com
 0.0.0.0 crash-pings.mozilla.org
 0.0.0.0 crash-reports-xpsp2.mozilla.com
 0.0.0.0 crash-reports.facebook.com
@@ -4766,6 +4768,8 @@
 0.0.0.0 evassmat.com
 0.0.0.0 event-api.blissdrama.tv
 0.0.0.0 event-api.realme.com
+0.0.0.0 event-api.xiaosuanyun.com
+0.0.0.0 event-console.xiaosuanyun.com
 0.0.0.0 event-tracking.samsung.com
 0.0.0.0 event.appsflyer.com
 0.0.0.0 event.bestfreecdn.com

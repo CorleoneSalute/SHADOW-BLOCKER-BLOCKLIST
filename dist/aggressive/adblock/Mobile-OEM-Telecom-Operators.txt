@@ -1,6 +1,6 @@
 # ============================================================
 # MOBILE OEM TELECOM OPERATORS BLOCKLIST - AGGRESSIVE
-# Total domains: 1177
+# Total domains: 1181
 # Generated: 2026-12-13 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -294,6 +294,8 @@
 ||conf-sg-dc.heytapdl.com^
 ||config.samsungads.com^
 ||cpu.samsungelectronics.com^
+||crash-api.xiaosuanyun.com^
+||crash-console.xiaosuanyun.com^
 ||crash.motorola.com^
 ||crash.nothing.tech^
 ||crash.oneplus.net^
@@ -397,6 +399,8 @@
 ||eumarketing.event-tracking.samsung.com^
 ||europe.event-tracking.samsung.com^
 ||event-api.realme.com^
+||event-api.xiaosuanyun.com^
+||event-console.xiaosuanyun.com^
 ||event-tracking.samsung.com^
 ||event.c.mi.com^
 ||event.dc.heytapmobi.com^
