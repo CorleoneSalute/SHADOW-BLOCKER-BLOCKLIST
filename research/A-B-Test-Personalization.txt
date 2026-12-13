@@ -1,639 +1,370 @@
 # PERSONALIZATION & A/B TESTING PLATFORMS RESEARCH LIST
 
----
+OPTIMIZELY
+
+optimizely.com
+*.optimizely.com
+cdn.optimizely.com
+cdn-eu.optimizely.com
+cdn3.optimizely.com
+api.optimizely.com
+app.optimizely.com
+sdk.optimizely.com
+optimizely-edge.com
+edge.optimizely.com
+cname.optimizely-edge.com
+logx.optimizely.com
+p13nlog.optimizely.com
+log.optimizely.com
+data.optimizely.com
+
+VWO (VISUAL WEBSITE OPTIMIZER)
+
+vwo.com
+visualwebsiteoptimizer.com
+*.vwo.com
+dacdn.visualwebsiteoptimizer.com
+cdn.vwo.com
+app.vwo.com
+dev.visualwebsiteoptimizer.com
+pushcrew.visualwebsiteoptimizer.com
+
+AB TASTY
+
+abtasty.com
+*.abtasty.com
+cdn.abtasty.com
+try.abtasty.com
+api.abtasty.com
+app.abtasty.com
+editor-assets.abtasty.com
+developers.abtasty.com
+docs.abtasty.com
+support.abtasty.com
+
+ADOBE TARGET
+
+target.adobe.com
+*.tt.omtrdc.net
+tt.omtrdc.net
+mboxedge*.tt.omtrdc.net
+mboxedge[XX]-alb[YY].tt.omtrdc.net
+tttarget.tt.omtrdc.net
+api.target.adobe.com
+cdn.tt.omtrdc.net
+
+KAMELEOON
+
+kameleoon.com
+kameleoon.eu
+kameleoon.io
+*.kameleoon.com
+cdn.kameleoon.com
+static.kameleoon.com
+static.experimentation.dev
+api.kameleoon.com
+app.kameleoon.com
+sdk-config.experimentation.dev
+eu-data.kameleoon.eu
+eu-data.kameleoon.io
+na-data.kameleoon.io
+eu-data.experiment.dev
+[SITECODE].kameleoon.eu
+[SITECODE].kameleoon.io
+logger.kameleoon.io
+data.kameleoon.net
+sdk-config.kameleoon.eu
+client-config.kameleoon.com
+back-office.kameleoon.com
+*.kameleoon.net
+*.experimentation.dev
+
+CONVERT.COM
+
+convert.com
+cdn-3.convertexperiments.com
+cdn-4.convertexperiments.com
+app.convert.com
+api.convert.com
+convertexperiments.com
+app.convertexperiments.com
+*.metrics.convertexperiments.com
+cdn-provider-dev.convertexperiments.com
+
+WEBTRENDS OPTIMIZE
+
+webtrends-optimize.com
+*.webtrends-optimize.com
+c.webtrends-optimize.com
+cdn.webtrends-optimize.com
+api.webtrends-optimize.com
+ots.wtopt.io
+app.webtrends-optimize.com
+
+MAXYMISER (Oracle) END OF LIFE — May 31, 2024
+
+maxymiser.com
+maxymiser.net
+service.maxymiser.net
+cdn.maxymiser.com
+api.maxymiser.com
+api-eu.maxymiser.com
+api-us.maxymiser.com
+
+SITESPECT
+
+sitespect.com
+*.sitespect.com
+api.sitespect.com
+app.sitespect.com
+
+VARIFY.IO
+
+varify.io
+*.varify.io
+app.varify.io
+developers.varify.io
+ip.varify.dev
+cdn.varify.io
+
+ABSMARTLY
+
+absmartly.com
+absmartly.io
+*.absmartly.io
+*.absmartly.com
+{your-company}.absmartly.io/v1
+{your-company}.absmartly.com/v1
+sandbox.absmartly.io/v1
+sandbox-api.absmartly.com/v1
+
+CUSTOMFIT.AI
+
+customfit.ai
+*.customfit.ai
+dashboard.customfit.ai
+app.customfit.ai
+doc.customfit.ai
+apidocs.customfit.ai
+sdk.customfit.ai
+api.customfit.ai
+
+SYMPLIFY (formerly SiteGainer)
+
+symplify.com
+*.symplify.com
+sitegainer.com
+*.sitegainer.com
+cdn-sitegainer.com
+conversion.symplify.com
+con.symplify.com
+app.symplify.com
+help.symplify.com
+
+CONDUCTRICS
+
+conductrics.com
+*.conductrics.com
+api.conductrics.com
+console.conductrics.com
+
+ABLYFT
+
+ablyft.com
+*.ablyft.com
+cdn.ablyft.com
+app.ablyft.com
+docs.ablyft.com
+
+INTELLIGEMS
+
+intelligems.io
+*.intelligems.io
+app.intelligems.io
+docs.intelligems.io
+headless.intelligems.io
+cdn.intelligems.io
+
+SHOPLIFT
+
+shoplift.ai
+*.shoplift.ai
+app.shoplift.ai
+docs.shoplift.ai
+
+DYNAMIC YIELD
+
+dynamicyield.com
+cdn.dynamicyield.com
+cdn-eu.dynamicyield.com
+st.dynamicyield.com
+st-eu.dynamicyield.com
+rcom.dynamicyield.com
+rcom-eu.dynamicyield.com
+rcom-dump.dynamicyield.com
+dy-api.com
+dy-api.eu
+api.dynamicyield.com
+async-px.dynamicyield.com
+
+MONETATE
+
+monetate.net
+monetate.com
+cdn.monetate.net
+se.monetate.net
+engine.monetate.net
+engine-global.monetate.net
+api.monetate.net
+f.monetate.net
+r.monetate.net
+s.monetate.net
+sb.monetate.net
+sf.monetate.net
+b.monetate.net
+d.monetate.net
+marketer.monetate.net
+retailer.monetate.net
+search.monetate.net
+action-template-images.monetate.net
+
+EVERGAGE (Salesforce Interaction Studio)
+
+evergage.com
+doc.evergage.com
+cdn.evergage.com
+cdn.evgnet.com
+api.evergage.com
+collect.evergage.com
+developer.evergage.com
+
+NOSTO
+
+nosto.com
+*.nosto.com
+api.nosto.com
+cdn.nosto.com
+connect.nosto.com
+search.nosto.com
+
+BARILLIANCE
+
+barilliance.com
+*.barilliance.com
+cbar.barilliance.com
+cdn.barilliance.com
+help.barilliance.com
+
+NUDGE
+
+nudgenow.com
+*.nudgenow.com
+docs.nudgenow.com
+app.nudge.net
+
+PERSONYZE
+
+personyze.com
+*.personyze.com
+cdn.personyze.com
+wiki.personyze.com
+
+QUBIT (Coveo)
+
+qubit.com
+*.qubit.com
+goqubit.com
+*.goqubit.com
+static.goqubit.com
+api.qubit.com
+recs.qubit.com
+sse.qubit.com
+lookup.qubit.com
+opentag-stats.qubit.com
+gong-eb.qubit.com
+gong-gc.qubit.com
+app.qubit.com
+dd6zx4ibq538k.cloudfront.net
+
+LAUNCHDARKLY
+
+launchdarkly.com
+app.launchdarkly.com
+app.launchdarkly.us
+sdk.launchdarkly.com
+clientsdk.launchdarkly.com
+stream.launchdarkly.com
+stream.intuit.launchdarkly.com
+clientstream.launchdarkly.com
+clientstream-ga.launchdarkly.com
+clientstream.eu.launchdarkly.com
+events.launchdarkly.com
+events.intuit.launchdarkly.com
+mobile.launchdarkly.com
+static.launchdarkly.com
+go.launchdarkly.com
+vitalstatistix.launchdarkly.com
+whatsnew.launchdarkly.com
+otel.observability.app.launchdarkly.com
+pub.observability.app.launchdarkly.com
+
+SPLIT.IO
+
+split.io
+api.split.io
+auth.split.io
+sdk.split.io
+events.split.io
+streaming.split.io
+cdn.split.io
+telemetry.split.io
+
+FLAGSMITH
+
+flagsmith.com
+getflagsmith.io
+edge.api.flagsmith.com
+api.flagsmith.com
+app.flagsmith.com
+docs.flagsmith.com
+
+UNLEASH
+
+getunleash.io
+*.getunleash.io
+app.getunleash.io
+us.app.getunleash.io
+eu.app.getunleash.io
+api.getunleash.io
+us.api.getunleash.io
+eu.api.getunleash.io
+edge.getunleash.io
+us.edge.getunleash.io
+eu.edge.getunleash.io
+docs.getunleash.io
+academy.getunleash.io
+
+CONFIGCAT
+
+configcat.com
+*.configcat.com
+cdn.configcat.com
+cdn-global.configcat.com
+cdn-eu.configcat.com
+api.configcat.com
+app.configcat.com
+docs.configcat.com
+
+DEVCYCLE
 
-## 🔴 CORE A/B TESTING PLATFORMS
-
-### OPTIMIZELY
-
-**Core:**
-- optimizely.com
-- *.optimizely.com
-
-**CDN:**
-- cdn.optimizely.com
-- cdn-eu.optimizely.com
-- cdn3.optimizely.com
-
-**API & Edge:**
-- api.optimizely.com
-- app.optimizely.com
-- sdk.optimizely.com
-- optimizely-edge.com
-- edge.optimizely.com
-- cname.optimizely-edge.com
-
-**Logging & Analytics:**
-- logx.optimizely.com
-- p13nlog.optimizely.com
-- log.optimizely.com
-- data.optimizely.com
-
-**Content (Welcome/NewsCred):**
-- **\*.welcomesoftware.com**
-- **\*.newscred.com**
-- **newscred-cmp-files.s3-accelerate.amazonaws.com**
-- **welcome-filestack.s3.amazonaws.com**
-- **status.optimizely.com**
-
----
-
-### VWO (VISUAL WEBSITE OPTIMIZER)
-
-**Core:**
-- vwo.com
-- visualwebsiteoptimizer.com
-- *.vwo.com
-
-**CDN & Services:**
-- dacdn.visualwebsiteoptimizer.com
-- cdn.vwo.com
-- app.vwo.com
-- dev.visualwebsiteoptimizer.com
-
-**Push & Other:**
-- pushcrew.visualwebsiteoptimizer.com
-
-- **useruploads.vwo.io**
-- **cdn.pushcrew.com**
-- **static.wingify.com**
-
----
-
-### AB TASTY
-
-**Core:**
-- abtasty.com
-- *.abtasty.com
-
-**CDN:**
-- cdn.abtasty.com
-
-**API & Services:**
-- try.abtasty.com
-- api.abtasty.com
-- app.abtasty.com
-
-- **editor-assets.abtasty.com**
-- **developers.abtasty.com**
-- **docs.abtasty.com**
-- **support.abtasty.com**
-
----
-
-### ADOBE TARGET
-
-**Core:**
-- target.adobe.com
-- *.tt.omtrdc.net
-- tt.omtrdc.net
-
-**Edge Servers:**
-- mboxedge*.tt.omtrdc.net
-- mboxedge[XX]-alb[YY].tt.omtrdc.net
-- tttarget.tt.omtrdc.net
-
-**API & CDN:**
-- api.target.adobe.com
-- cdn.tt.omtrdc.net
-
----
-
-### KAMELEOON
-
-**Core:**
-- kameleoon.com
-- kameleoon.eu
-- kameleoon.io
-- *.kameleoon.com
-
-**CDN & Static:**
-- cdn.kameleoon.com
-- static.kameleoon.com
-- static.experimentation.dev
-
-**API & Services:**
-- api.kameleoon.com
-- app.kameleoon.com
-- sdk-config.experimentation.dev
-
-**Data & Tracking:**
-- eu-data.kameleoon.eu
-- eu-data.kameleoon.io
-- na-data.kameleoon.io
-- eu-data.experiment.dev
-
-**Customer-Specific:**
-- [SITECODE].kameleoon.eu
-- [SITECODE].kameleoon.io
-
-- **logger.kameleoon.io**
-- **data.kameleoon.net**
-- **sdk-config.kameleoon.eu**
-- **client-config.kameleoon.com**
-- **back-office.kameleoon.com**
-- **\*.kameleoon.net**
-- **\*.experimentation.dev**
-
----
-
-### CONVERT.COM
-
-**Core:**
-- convert.com
-
-**CDN:**
-- cdn-3.convertexperiments.com
-- cdn-4.convertexperiments.com
-
-**Services:**
-- app.convert.com
-- api.convert.com
-- convertexperiments.com
-- app.convertexperiments.com
-
-**Tracking/Metrics:**
-- *.metrics.convertexperiments.com
-
-**Provider:**
-- cdn-provider-dev.convertexperiments.com
-
----
-
-### WEBTRENDS OPTIMIZE
-
-**Core:**
-- webtrends-optimize.com
-- *.webtrends-optimize.com
-
-**CDN & Services:**
-- c.webtrends-optimize.com
-- cdn.webtrends-optimize.com
-
-**API:**
-- api.webtrends-optimize.com
-- ots.wtopt.io
-
-**Application:**
-- app.webtrends-optimize.com
-
----
-
-### MAXYMISER (Oracle) ❌ END OF LIFE — May 31, 2024
-
-**Core (INACTIVE):**
-- maxymiser.com
-- maxymiser.net
-
-**Services (INACTIVE):**
-- service.maxymiser.net
-- cdn.maxymiser.com
-
-**API (INACTIVE):**
-- api.maxymiser.com
-- api-eu.maxymiser.com
-- api-us.maxymiser.com
-
----
-
-### SITESPECT
-
-**Core:**
-- sitespect.com
-- *.sitespect.com
-
-**API & Application:**
-- api.sitespect.com
-- app.sitespect.com
-
-**DNS/CNAME (Cloud ):**
-- **\*.ssopt.net**
-- **{hostname}.ssopt.net**
-- **www.example.com.ssopt.net**
-
----
-
-### VARIFY.IO ⭐ NEW
-
-**Core:**
-- varify.io
-- *.varify.io
-
-**Application & Dev:**
-- app.varify.io
-- developers.varify.io
-- ip.varify.dev
-- cdn.varify.io
-
-**Customer CNAME:**
-- {customer-subdomain}.{customer-domain}.com → app.varify.io
-
----
-
-### ABSMARTLY ⭐ NEW
-
-**Core:**
-- absmartly.com
-- absmartly.io
-- *.absmartly.io
-- *.absmartly.com
-
-**API/Collector Endpoints:**
-- {your-company}.absmartly.io/v1
-- {your-company}.absmartly.com/v1
-- sandbox.absmartly.io/v1
-- sandbox-api.absmartly.com/v1
-
-**CDN:**
-- unpkg.com/@absmartly/javascript-sdk/dist/absmartly.min.js
-
----
-
-### CUSTOMFIT.AI ⭐ NEW
-
-**Core:**
-- customfit.ai
-- *.customfit.ai
-
-**Application & API:**
-- dashboard.customfit.ai
-- app.customfit.ai
-- doc.customfit.ai
-- apidocs.customfit.ai
-
-- **sdk.customfit.ai**
-- **api.customfit.ai**
-
----
-
-### SYMPLIFY (formerly SiteGainer) ⭐ NEW
-
-**Core (Current):**
-- symplify.com
-- *.symplify.com
-
-**Core (Legacy — ACTIVE):**
-- sitegainer.com
-- *.sitegainer.com
-
-**CDN:**
-- cdn-sitegainer.com
-
-**Application:**
-- conversion.symplify.com
-- con.symplify.com
-- app.symplify.com
-- help.symplify.com
-
----
-
-### CONDUCTRICS ⭐ NEW
-
-**Core:**
-- conductrics.com
-- *.conductrics.com
-
-**API & Console:**
-- api.conductrics.com
-- console.conductrics.com
-
----
-
-### ABLYFT ⭐ NEW
-
-**Core:**
-- ablyft.com
-- *.ablyft.com
-
-**CDN & Application:**
-- cdn.ablyft.com
-- app.ablyft.com
-- docs.ablyft.com
-
----
-
-### INTELLIGEMS (Shopify-only) ⭐ NEW
-
-**Core:**
-- intelligems.io
-- *.intelligems.io
-
-**Application:**
-- app.intelligems.io
-- docs.intelligems.io
-- headless.intelligems.io
-
-- **cdn.intelligems.io**
-
-**Shopify:**
-- apps.shopify.com/intelligems
-
----
-
-### SHOPLIFT (Shopify-only) ⭐ NEW
-
-**Core:**
-- shoplift.ai
-- *.shoplift.ai
-
-**Application:**
-- app.shoplift.ai
-- docs.shoplift.ai
-
-**Shopify:**
-- apps.shopify.com/shoplift
-
----
-
-## 🟠 E-COMMERCE PERSONALIZATION
-
-### DYNAMIC YIELD
-
-**Core:**
-- dynamicyield.com
-
-**CDN:**
-- cdn.dynamicyield.com
-- cdn-eu.dynamicyield.com
-
-**Services:**
-- st.dynamicyield.com
-- st-eu.dynamicyield.com
-- rcom.dynamicyield.com
-- rcom-eu.dynamicyield.com
-- rcom-dump.dynamicyield.com
-
-**API:**
-- dy-api.com
-- dy-api.eu
-- api.dynamicyield.com
-
-- **async-px.dynamicyield.com**
-
-- **link.dyo.io**
-
----
-
-### MONETATE
-
-**Core:**
-- monetate.net
-- monetate.com
-
-**CDN:**
-- cdn.monetate.net
-
-**Engine & Services:**
-- se.monetate.net
-- engine.monetate.net
-- engine-global.monetate.net
-
-**API & Proxy:**
-- api.monetate.net
-- f.monetate.net
-- r.monetate.net
-- s.monetate.net
-
-- **sb.monetate.net**
-- **sf.monetate.net**
-- **b.monetate.net**
-- **d.monetate.net**
-- **marketer.monetate.net**
-- **retailer.monetate.net**
-- **search.monetate.net**
-- **action-template-images.monetate.net**
-
----
-
-### EVERGAGE (Salesforce Interaction Studio)
-
-**Core (Legacy):**
-- evergage.com
-- doc.evergage.com
-
-**CDN:**
-- cdn.evergage.com
-- cdn.evgnet.com
-
-**API & Tracking:**
-- api.evergage.com
-- collect.evergage.com
-- developer.evergage.com
-
----
-
-### NOSTO
-
-**Core:**
-- nosto.com
-- *.nosto.com
-
-**API & Connect:**
-- api.nosto.com
-- cdn.nosto.com
-- connect.nosto.com
-- search.nosto.com
-
-**UGC/Stackla (Acquired):**
-- plugins.stackla.com
-- api.stackla.com
-
-**Admin:**
-- my.nosto.com
-
----
-
-### BARILLIANCE
-
-**Core:**
-- barilliance.com
-- *.barilliance.com
-
-**API & CDN:**
-- cbar.barilliance.com
-- cdn.barilliance.com
-- help.barilliance.com
-
----
-
-### NUDGE (nudgenow.com) ⭐ NEW
-
-**Core:**
-- nudgenow.com
-- *.nudgenow.com
-- docs.nudgenow.com
-- app.nudge.net
-
----
-
-### PERSONYZE ⭐ NEW
-
-**Core:**
-- personyze.com
-- *.personyze.com
-- cdn.personyze.com
-- wiki.personyze.com
-
----
-
-### QUBIT (Coveo) ⭐ NEW
-
-**Core:**
-- qubit.com
-- *.qubit.com
-- goqubit.com
-- *.goqubit.com
-
-**CDN & Smartserve:**
-- static.goqubit.com
-
-**API:**
-- api.qubit.com
-- recs.qubit.com
-- sse.qubit.com
-- lookup.qubit.com
-
-**Tracking:**
-- opentag-stats.qubit.com
-- gong-eb.qubit.com
-- gong-gc.qubit.com
-
-**Application:**
-- app.qubit.com
-
-- **dd6zx4ibq538k.cloudfront.net**
-
----
-
-## 🟡 FEATURE FLAGS & EXPERIMENTATION
-
-### LAUNCHDARKLY
-
-**Core:**
-- launchdarkly.com
-- app.launchdarkly.com
-- app.launchdarkly.us
-
-**SDK Endpoints:**
-- sdk.launchdarkly.com
-- clientsdk.launchdarkly.com
-
-**Streaming:**
-- stream.launchdarkly.com
-- stream.intuit.launchdarkly.com
-- clientstream.launchdarkly.com
-- clientstream-ga.launchdarkly.com
-- clientstream.eu.launchdarkly.com
-
-**Events:**
-- events.launchdarkly.com
-- events.intuit.launchdarkly.com
-
-**Other Services:**
-- mobile.launchdarkly.com
-- static.launchdarkly.com
-- go.launchdarkly.com
-- vitalstatistix.launchdarkly.com
-- whatsnew.launchdarkly.com
-
-**Observability**
-- **otel.observability.app.launchdarkly.com**
-- **pub.observability.app.launchdarkly.com**
-
----
-
-### SPLIT.IO
-
-**Core:**
-- split.io
-
-**API & Services:**
-- api.split.io
-- auth.split.io
-- sdk.split.io
-- events.split.io
-- streaming.split.io
-
-**CDN & Telemetry:**
-- cdn.split.io
-- telemetry.split.io
-
----
-
-### FLAGSMITH
-
-**Core:**
-- flagsmith.com
-- getflagsmith.io
-
-**API & Application:**
-- edge.api.flagsmith.com
-- api.flagsmith.com
-- app.flagsmith.com
-- docs.flagsmith.com
-
----
-
-### UNLEASH
-
-**Core:**
-- getunleash.io
-- *.getunleash.io
-
-**Application (Regional):**
-- app.getunleash.io
-- us.app.getunleash.io
-- eu.app.getunleash.io
-
-**API (Regional):**
-- api.getunleash.io
-- us.api.getunleash.io
-- eu.api.getunleash.io
-
-**Edge (Regional):**
-- edge.getunleash.io
-- us.edge.getunleash.io
-- eu.edge.getunleash.io
-
-**Documentation:**
-- docs.getunleash.io
-- academy.getunleash.io
-
----
-
-### CONFIGCAT
-
-**Core:**
-- configcat.com
-- *.configcat.com
-
-**CDN (Regional):**
-- cdn.configcat.com
-- cdn-global.configcat.com
-- cdn-eu.configcat.com
-
-**API & Application:**
-- api.configcat.com
-- app.configcat.com
-- docs.configcat.com
-
----
-
-### DEVCYCLE
-
-**Core:**
 - devcycle.com
-
-**Services:**
 - sdk-api.devcycle.com
 - events.devcycle.com
 - auth.devcycle.com
 - app.devcycle.com
 - docs.devcycle.com
 
----
-
-### HARNESS (Feature Flags)
+HARNESS (Feature Flags)
 
 **Core:**
 - harness.io
