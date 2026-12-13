@@ -1,6 +1,6 @@
 # ============================================================
 # AD NETWORK BLOCKLIST - BASIC
-# Total domains: 2648
+# Total domains: 2651
 # Generated: 2026-12-13 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -247,6 +247,7 @@
 0.0.0.0 adroll.com
 0.0.0.0 adru.net
 0.0.0.0 ads-adplify.com
+0.0.0.0 ads-adsmagic.in
 0.0.0.0 ads-bidstrade.io
 0.0.0.0 ads-i-cf.undertone.com
 0.0.0.0 ads-i.undertone.com
@@ -347,6 +348,7 @@
 0.0.0.0 adskeeper.com
 0.0.0.0 adskeeper.net
 0.0.0.0 adslinkers.com
+0.0.0.0 adsmagic.in
 0.0.0.0 adsmarket.com
 0.0.0.0 adsmarketplace.com
 0.0.0.0 adsmart.com
@@ -440,6 +442,7 @@
 0.0.0.0 adweb.gr
 0.0.0.0 adwidecenter.com
 0.0.0.0 adwiser.kr
+0.0.0.0 adwiz.co.uk
 0.0.0.0 adwoox.com
 0.0.0.0 adx-pro.com
 0.0.0.0 adx.adform.net

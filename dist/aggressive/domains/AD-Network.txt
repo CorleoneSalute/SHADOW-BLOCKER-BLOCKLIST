@@ -1,6 +1,6 @@
 # ============================================================
 # AD NETWORK BLOCKLIST - AGGRESSIVE
-# Total domains: 2658
+# Total domains: 2661
 # Generated: 2026-12-13 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -247,6 +247,7 @@ adrokt.com
 adroll.com
 adru.net
 ads-adplify.com
+ads-adsmagic.in
 ads-bidstrade.io
 ads-i-cf.undertone.com
 ads-i.undertone.com
@@ -348,6 +349,7 @@ adskeeper.co.uk
 adskeeper.com
 adskeeper.net
 adslinkers.com
+adsmagic.in
 adsmarket.com
 adsmarketplace.com
 adsmart.com
@@ -441,6 +443,7 @@ adwatchmedia.com
 adweb.gr
 adwidecenter.com
 adwiser.kr
+adwiz.co.uk
 adwoox.com
 adx-pro.com
 adx.adform.net

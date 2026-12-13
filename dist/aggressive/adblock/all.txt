@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12163
+# Total domains: 12166
 # Generated: 2026-12-13 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -615,6 +615,7 @@
 ||adrta.com^
 ||adru.net^
 ||ads-adplify.com^
+||ads-adsmagic.in^
 ||ads-aka-us-east-1.delivery.roku.com^
 ||ads-aka-us-east-2.delivery.roku.com^
 ||ads-aka-us-west-2.delivery.roku.com^
@@ -1084,6 +1085,7 @@
 ||adsld.link^
 ||adslinkers.com^
 ||adslinks.site^
+||adsmagic.in^
 ||adsmanager.truecaller.com^
 ||adsmarket.com^
 ||adsmarketplace.com^
@@ -1259,6 +1261,7 @@
 ||adweb.ximalaya.com^
 ||adwidecenter.com^
 ||adwiser.kr^
+||adwiz.co.uk^
 ||adwoox.com^
 ||adx-ads-fr-heytapmobila-c7870.fr-w01.cngw.heytapmobile.com^
 ||adx-ads-fr.heytapmobile.com^

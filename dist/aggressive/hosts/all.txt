@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12163
+# Total domains: 12166
 # Generated: 2026-12-13 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -615,6 +615,7 @@
 0.0.0.0 adrta.com
 0.0.0.0 adru.net
 0.0.0.0 ads-adplify.com
+0.0.0.0 ads-adsmagic.in
 0.0.0.0 ads-aka-us-east-1.delivery.roku.com
 0.0.0.0 ads-aka-us-east-2.delivery.roku.com
 0.0.0.0 ads-aka-us-west-2.delivery.roku.com
@@ -1084,6 +1085,7 @@
 0.0.0.0 adsld.link
 0.0.0.0 adslinkers.com
 0.0.0.0 adslinks.site
+0.0.0.0 adsmagic.in
 0.0.0.0 adsmanager.truecaller.com
 0.0.0.0 adsmarket.com
 0.0.0.0 adsmarketplace.com
@@ -1259,6 +1261,7 @@
 0.0.0.0 adweb.ximalaya.com
 0.0.0.0 adwidecenter.com
 0.0.0.0 adwiser.kr
+0.0.0.0 adwiz.co.uk
 0.0.0.0 adwoox.com
 0.0.0.0 adx-ads-fr-heytapmobila-c7870.fr-w01.cngw.heytapmobile.com
 0.0.0.0 adx-ads-fr.heytapmobile.com
