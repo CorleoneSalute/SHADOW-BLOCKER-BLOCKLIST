@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11686
+# Total domains: 11687
 # Generated: 2026-12-13 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -10531,6 +10531,7 @@
 ||trackers.reddit.com^
 ||tracking-adnet.vivo.com.cn^
 ||tracking-ams5.cj.com^
+||tracking-api.apps.odibets.com^
 ||tracking-api.italki.com^
 ||tracking-livestage.solvhealth.com^
 ||tracking-retail.corsair.com^

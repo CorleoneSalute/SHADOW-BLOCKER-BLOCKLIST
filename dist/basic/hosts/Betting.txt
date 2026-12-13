@@ -1,6 +1,6 @@
 # ============================================================
 # BETTING BLOCKLIST - BASIC
-# Total domains: 428
+# Total domains: 429
 # Generated: 2026-12-13 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -386,6 +386,7 @@
 0.0.0.0 tracker-pm2.maxbet.ro
 0.0.0.0 tracker.getsbet.ro
 0.0.0.0 tracker.williamhill.com
+0.0.0.0 tracking-api.apps.odibets.com
 0.0.0.0 tracking.888africa.com
 0.0.0.0 tracking.bet-match.io
 0.0.0.0 tracking.bet.buzz
