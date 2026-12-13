@@ -4709,6 +4709,7 @@ adebiscname.auone.jp
 adebiscname.sumirin-ht.co.jp
 adebisu.wowow.co.jp
 adelixir.com
+adeptmind.ai
 adex.kintetsu-re.co.jp
 adex.naruko333.jp
 adex.predear.com
@@ -6465,7 +6466,6 @@ app.dolinakrzny.digimuth.com
 app.domclick.ru
 app.dreambox.ru.com
 app.dtlphx.net
-app.dub.co
 app.e.dowjones.com
 app.e.flukecal.com
 app.e.gettyimages.com
@@ -15356,6 +15356,7 @@ foomjy.teacollection.com
 footballmedal.com
 footprintdns.com
 footprintlive.com
+fopkit.com
 forbes.realclearpolitics.com
 forbidden.actonservice.com
 forbin.actonservice.com
@@ -29225,6 +29226,7 @@ podbooth.martela.se
 podcorn.com
 podname.com
 podscribe.com
+podstudioapp.com
 poemprompt.com
 poeticmetric.com
 poeticpackage.com
@@ -29678,6 +29680,7 @@ pumlmb.netcologne.de
 pumpedpancake.com
 pumpedpurpose.com
 pumpkin.abine.com
+punabuse.com
 puncherr.com
 punyplant.com
 puppetcorp.com
@@ -29951,6 +29954,7 @@ qualaroo.com
 qualitas-app.hotdoc.com.au
 quant.jp
 quantcount.com
+quantifygolf.com
 quantserve.com
 quantumlagoon.com
 quantummetric.com
@@ -30212,6 +30216,7 @@ readingpartners.actonservice.com
 readnotify.com
 readourminds.com
 readtargeting.com
+readthisweb.com
 ready.curriculumassociates.com
 ready.nerdery.com
 readymoon.com
@@ -36991,7 +36996,6 @@ splyt.com
 spmaeu.gumtree.com.au
 spmyma.moscowfresh.ru
 sponsorcounter.de
-sponsored.com
 spookyexchange.com
 spookyskate.com
 spookysleet.com
