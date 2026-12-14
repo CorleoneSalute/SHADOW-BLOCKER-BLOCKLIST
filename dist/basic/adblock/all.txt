@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11719
+# Total domains: 11720
 # Generated: 2026-12-14 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -10365,6 +10365,7 @@
 ||track.cint.com^
 ||track.cj.com^
 ||track.clickbooth.com^
+||track.clipmyhorse.tv^
 ||track.coder.com^
 ||track.collegefb.cbssports.com^
 ||track.commissionfactory.com^

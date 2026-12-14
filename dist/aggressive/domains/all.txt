@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12227
+# Total domains: 12228
 # Generated: 2026-12-14 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -10820,6 +10820,7 @@ track.chocolateplatform.com
 track.cint.com
 track.cj.com
 track.clickbooth.com
+track.clipmyhorse.tv
 track.coder.com
 track.collegefb.cbssports.com
 track.commissionfactory.com

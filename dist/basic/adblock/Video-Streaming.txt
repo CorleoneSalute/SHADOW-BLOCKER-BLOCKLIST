@@ -1,6 +1,6 @@
 # ============================================================
 # VIDEO STREAMING BLOCKLIST - BASIC
-# Total domains: 500
+# Total domains: 501
 # Generated: 2026-12-14 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -468,6 +468,7 @@
 ||telemetry.pluto.tv^
 ||telemetry.tubitv.com^
 ||track.cbs.com^
+||track.clipmyhorse.tv^
 ||track.nbc.com^
 ||track.netflix.com^
 ||track.netogo.tv^
