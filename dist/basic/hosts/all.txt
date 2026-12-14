@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11688
+# Total domains: 11712
 # Generated: 2026-12-14 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -204,11 +204,14 @@
 0.0.0.0 ad-instantpage-ttp2.tiktokv.us
 0.0.0.0 ad-instantpage-va.tiktokv.com
 0.0.0.0 ad-instantpage.tiktokv.us
+0.0.0.0 ad-leaps.com
 0.0.0.0 ad-locus.com
 0.0.0.0 ad-machina.com
 0.0.0.0 ad-maven.com
 0.0.0.0 ad-media.ro
 0.0.0.0 ad-metrics.espn.com
+0.0.0.0 ad-newsview.xyz
+0.0.0.0 ad-nieuws24.pro
 0.0.0.0 ad-old-proxy.weplayer.cc
 0.0.0.0 ad-on.fr
 0.0.0.0 ad-ops.hu
@@ -358,6 +361,7 @@
 0.0.0.0 ad8641f3cff742de893d919add74c2bb.ssm1.internet.sony.tv
 0.0.0.0 ad8641f3cff742de893d919add74c2bb.ssm2.internet.sony.tv
 0.0.0.0 ada.baidu.com
+0.0.0.0 ada24.pro
 0.0.0.0 adadapted.com
 0.0.0.0 adap.tv
 0.0.0.0 adapace.com
@@ -422,6 +426,7 @@
 0.0.0.0 adfootmedia.com
 0.0.0.0 adform.com
 0.0.0.0 adform.net
+0.0.0.0 adforyounews.com
 0.0.0.0 adfox.yandex.com
 0.0.0.0 adfusion.pl
 0.0.0.0 adgebra.co
@@ -968,12 +973,14 @@
 0.0.0.0 adscms.msc.sbz.apple.com
 0.0.0.0 adsconfig.life360.com
 0.0.0.0 adsconflux.com
+0.0.0.0 adsdaily.com
 0.0.0.0 adsdianying.baidu.com
 0.0.0.0 adsdk.bing.net
 0.0.0.0 adsdktest.apple.com
 0.0.0.0 adsdomaintracking.com
 0.0.0.0 adseaimg.apusapps.com
 0.0.0.0 adsehera.ximalaya.com
+0.0.0.0 adselect.co
 0.0.0.0 adselect.net
 0.0.0.0 adselfserve.bright.md
 0.0.0.0 adsenhance.com
@@ -1019,6 +1026,11 @@
 0.0.0.0 adserving-tmp.unibet.com
 0.0.0.0 adserving.unibet.com
 0.0.0.0 adsexo.com
+0.0.0.0 adsfac.eu
+0.0.0.0 adsfac.info
+0.0.0.0 adsfac.net
+0.0.0.0 adsfac.sg
+0.0.0.0 adsfac.us
 0.0.0.0 adsfactor.net
 0.0.0.0 adsfloow.net
 0.0.0.0 adsfly.app
@@ -1137,6 +1149,7 @@
 0.0.0.0 adultfriendfinder.com
 0.0.0.0 adup-tech.com
 0.0.0.0 adurly.cc
+0.0.0.0 aduwant.com
 0.0.0.0 adv-event-vodka.freefiremobile.com
 0.0.0.0 adv.fg.freefiremobile.com
 0.0.0.0 adv.gin.freefiremobile.com
@@ -2972,6 +2985,7 @@
 0.0.0.0 atharori.net
 0.0.0.0 atiads.com
 0.0.0.0 atiads.tv
+0.0.0.0 atjleads.com
 0.0.0.0 atlasdmt.com
 0.0.0.0 atlassolutions.com
 0.0.0.0 atomcurve.com
@@ -4981,6 +4995,7 @@
 0.0.0.0 facebookads.com
 0.0.0.0 facemap.foldlife.net
 0.0.0.0 faces3cdn.goforandroid.com
+0.0.0.0 facilitatedigital.com
 0.0.0.0 faf.fedoraproject.org
 0.0.0.0 fainbory.com
 0.0.0.0 fairbid.fyber.com
@@ -6053,6 +6068,7 @@
 0.0.0.0 libittarc.com
 0.0.0.0 libs.acoustic.co
 0.0.0.0 lift-studies.adikteev.com
+0.0.0.0 liftmyads.com
 0.0.0.0 liftoff.ai
 0.0.0.0 liftoff.io
 0.0.0.0 ligatus.at
@@ -6673,6 +6689,7 @@
 0.0.0.0 measurement.criteo.com
 0.0.0.0 measurement.zetaglobal.com
 0.0.0.0 medallia.com
+0.0.0.0 media-news.xyz
 0.0.0.0 media.admob.com
 0.0.0.0 media.gosmspro.com
 0.0.0.0 media.net
@@ -7391,6 +7408,7 @@
 0.0.0.0 myhackedemail.com
 0.0.0.0 myherotech.com
 0.0.0.0 myipinfo.io
+0.0.0.0 mykneads24.com
 0.0.0.0 mylead.global
 0.0.0.0 mynwaf.com
 0.0.0.0 myopenads.com
@@ -7457,11 +7475,15 @@
 0.0.0.0 news-cdn.site
 0.0.0.0 news-events-old.apple.com
 0.0.0.0 news-events.apple.com
+0.0.0.0 news-shop.xyz
 0.0.0.0 news-sports-events.apple.com
+0.0.0.0 news-xxajive.xyz
+0.0.0.0 news-xyudale.xyz
 0.0.0.0 news.mgid.com
 0.0.0.0 news.revcontent.com
 0.0.0.0 newscgp.com
 0.0.0.0 newscorpau.taboola.com
+0.0.0.0 newsfor24pro.com
 0.0.0.0 newskit-events.apple.com
 0.0.0.0 newt.analytics.mobile.ig.com
 0.0.0.0 nexage.com
@@ -8271,6 +8293,7 @@
 0.0.0.0 reachms.bfmio.com
 0.0.0.0 realdefen.se
 0.0.0.0 realdefense.com
+0.0.0.0 realeus24.com
 0.0.0.0 realnetworks.com
 0.0.0.0 realtime.adikteev.com
 0.0.0.0 realtime.luckyorange.com
@@ -9263,6 +9286,7 @@
 0.0.0.0 smaato.com
 0.0.0.0 smaato.net
 0.0.0.0 smadex.com
+0.0.0.0 small-news.xyz
 0.0.0.0 smallads.com.br
 0.0.0.0 smart.admaven.com
 0.0.0.0 smartad-apac.bidder.taboola.com

@@ -1,6 +1,6 @@
 # ============================================================
 # AD NETWORK BLOCKLIST - AGGRESSIVE
-# Total domains: 2664
+# Total domains: 2688
 # Generated: 2026-12-14 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -57,9 +57,12 @@
 0.0.0.0 ad-host-backup-america.oss-us-west-1.aliyuncs.com
 0.0.0.0 ad-host-backup-asia.oss-ap-southeast-1.aliyuncs.com
 0.0.0.0 ad-host-backup-europe.oss-eu-central-1.aliyuncs.com
+0.0.0.0 ad-leaps.com
 0.0.0.0 ad-locus.com
 0.0.0.0 ad-machina.com
 0.0.0.0 ad-media.ro
+0.0.0.0 ad-newsview.xyz
+0.0.0.0 ad-nieuws24.pro
 0.0.0.0 ad-on.fr
 0.0.0.0 ad-ops.hu
 0.0.0.0 ad-platform.biz
@@ -98,6 +101,7 @@
 0.0.0.0 ad1data.com
 0.0.0.0 ad4hr.com
 0.0.0.0 ad7.biz
+0.0.0.0 ada24.pro
 0.0.0.0 adadapted.com
 0.0.0.0 adap.tv
 0.0.0.0 adapace.com
@@ -141,6 +145,7 @@
 0.0.0.0 adfootmedia.com
 0.0.0.0 adform.com
 0.0.0.0 adform.net
+0.0.0.0 adforyounews.com
 0.0.0.0 adfusion.pl
 0.0.0.0 adgebra.co
 0.0.0.0 adgebra.in
@@ -314,7 +319,9 @@
 0.0.0.0 adsclk.com
 0.0.0.0 adsconflux.com
 0.0.0.0 adsctv.com
+0.0.0.0 adsdaily.com
 0.0.0.0 adsdomaintracking.com
+0.0.0.0 adselect.co
 0.0.0.0 adselect.net
 0.0.0.0 adsenhance.com
 0.0.0.0 adsensei.ai
@@ -330,6 +337,11 @@
 0.0.0.0 adservices.google.com
 0.0.0.0 adserving-edge.videoplaza.tv
 0.0.0.0 adsexo.com
+0.0.0.0 adsfac.eu
+0.0.0.0 adsfac.info
+0.0.0.0 adsfac.net
+0.0.0.0 adsfac.sg
+0.0.0.0 adsfac.us
 0.0.0.0 adsfactor.net
 0.0.0.0 adsfloow.net
 0.0.0.0 adsfly.app
@@ -423,6 +435,7 @@
 0.0.0.0 adtrck.pro
 0.0.0.0 adtryx.com
 0.0.0.0 adup-tech.com
+0.0.0.0 aduwant.com
 0.0.0.0 adv9.net
 0.0.0.0 advads.net
 0.0.0.0 advartiso.com
@@ -741,6 +754,7 @@
 0.0.0.0 at-us-east.amazon-adsystem.com
 0.0.0.0 atiads.com
 0.0.0.0 atiads.tv
+0.0.0.0 atjleads.com
 0.0.0.0 atozadvert.com
 0.0.0.0 auction-load.unityads.unity3d.com
 0.0.0.0 auction.bidmachine.io
@@ -1244,6 +1258,7 @@
 0.0.0.0 expatinfoholland.nl
 0.0.0.0 exponential.com
 0.0.0.0 ezadsystem.com
+0.0.0.0 facilitatedigital.com
 0.0.0.0 fairbid.fyber.com
 0.0.0.0 fam.adingo.jp
 0.0.0.0 fantarts.com
@@ -1532,6 +1547,7 @@
 0.0.0.0 lekkerads.nl
 0.0.0.0 letmeads.com
 0.0.0.0 lexicon.33across.com
+0.0.0.0 liftmyads.com
 0.0.0.0 liftoff.ai
 0.0.0.0 liftoff.io
 0.0.0.0 ligatus.at
@@ -1598,6 +1614,7 @@
 0.0.0.0 maxv.lol
 0.0.0.0 maxwe241.site
 0.0.0.0 measurement-api.criteo.com
+0.0.0.0 media-news.xyz
 0.0.0.0 media.admob.com
 0.0.0.0 media.net
 0.0.0.0 media.thespike.gg
@@ -1646,6 +1663,7 @@
 0.0.0.0 myadsystem.com
 0.0.0.0 mydsp.io
 0.0.0.0 myipinfo.io
+0.0.0.0 mykneads24.com
 0.0.0.0 myopenads.com
 0.0.0.0 myweb3id.io
 0.0.0.0 n.ads1-adnow.com
@@ -1669,10 +1687,14 @@
 0.0.0.0 new-www.outbrain.com
 0.0.0.0 newffads.com
 0.0.0.0 news-cdn.site
+0.0.0.0 news-shop.xyz
+0.0.0.0 news-xxajive.xyz
+0.0.0.0 news-xyudale.xyz
 0.0.0.0 news.mgid.com
 0.0.0.0 news.revcontent.com
 0.0.0.0 newscgp.com
 0.0.0.0 newscorpau.taboola.com
+0.0.0.0 newsfor24pro.com
 0.0.0.0 nexage.com
 0.0.0.0 nextmillennium.com
 0.0.0.0 nextmillennium.io
@@ -1921,6 +1943,7 @@
 0.0.0.0 rdi.criteo.com
 0.0.0.0 re.applovin.com
 0.0.0.0 reachms.bfmio.com
+0.0.0.0 realeus24.com
 0.0.0.0 rec.plista.com
 0.0.0.0 recommendations.outbrain.com
 0.0.0.0 redcarpat.com
@@ -2114,6 +2137,7 @@
 0.0.0.0 smaato.com
 0.0.0.0 smaato.net
 0.0.0.0 smadex.com
+0.0.0.0 small-news.xyz
 0.0.0.0 smallads.com.br
 0.0.0.0 smart.admaven.com
 0.0.0.0 smartad-apac.bidder.taboola.com

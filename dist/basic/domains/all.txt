@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11688
+# Total domains: 11712
 # Generated: 2026-12-14 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -204,11 +204,14 @@ ad-instantpage-ttp2.tiktokv.eu
 ad-instantpage-ttp2.tiktokv.us
 ad-instantpage-va.tiktokv.com
 ad-instantpage.tiktokv.us
+ad-leaps.com
 ad-locus.com
 ad-machina.com
 ad-maven.com
 ad-media.ro
 ad-metrics.espn.com
+ad-newsview.xyz
+ad-nieuws24.pro
 ad-old-proxy.weplayer.cc
 ad-on.fr
 ad-ops.hu
@@ -358,6 +361,7 @@ ad7.biz
 ad8641f3cff742de893d919add74c2bb.ssm1.internet.sony.tv
 ad8641f3cff742de893d919add74c2bb.ssm2.internet.sony.tv
 ada.baidu.com
+ada24.pro
 adadapted.com
 adap.tv
 adapace.com
@@ -422,6 +426,7 @@ adfly.vn
 adfootmedia.com
 adform.com
 adform.net
+adforyounews.com
 adfox.yandex.com
 adfusion.pl
 adgebra.co
@@ -968,12 +973,14 @@ adscms.mdn.sbz.apple.com
 adscms.msc.sbz.apple.com
 adsconfig.life360.com
 adsconflux.com
+adsdaily.com
 adsdianying.baidu.com
 adsdk.bing.net
 adsdktest.apple.com
 adsdomaintracking.com
 adseaimg.apusapps.com
 adsehera.ximalaya.com
+adselect.co
 adselect.net
 adselfserve.bright.md
 adsenhance.com
@@ -1019,6 +1026,11 @@ adserving-edge.videoplaza.tv
 adserving-tmp.unibet.com
 adserving.unibet.com
 adsexo.com
+adsfac.eu
+adsfac.info
+adsfac.net
+adsfac.sg
+adsfac.us
 adsfactor.net
 adsfloow.net
 adsfly.app
@@ -1137,6 +1149,7 @@ adult.xyz
 adultfriendfinder.com
 adup-tech.com
 adurly.cc
+aduwant.com
 adv-event-vodka.freefiremobile.com
 adv.fg.freefiremobile.com
 adv.gin.freefiremobile.com
@@ -2972,6 +2985,7 @@ atdmt.com
 atharori.net
 atiads.com
 atiads.tv
+atjleads.com
 atlasdmt.com
 atlassolutions.com
 atomcurve.com
@@ -4981,6 +4995,7 @@ facebook.flo.health
 facebookads.com
 facemap.foldlife.net
 faces3cdn.goforandroid.com
+facilitatedigital.com
 faf.fedoraproject.org
 fainbory.com
 fairbid.fyber.com
@@ -6053,6 +6068,7 @@ liberty.logs.roku.com
 libittarc.com
 libs.acoustic.co
 lift-studies.adikteev.com
+liftmyads.com
 liftoff.ai
 liftoff.io
 ligatus.at
@@ -6673,6 +6689,7 @@ measurement.adikteev.com
 measurement.criteo.com
 measurement.zetaglobal.com
 medallia.com
+media-news.xyz
 media.admob.com
 media.gosmspro.com
 media.net
@@ -7391,6 +7408,7 @@ mydsp.io
 myhackedemail.com
 myherotech.com
 myipinfo.io
+mykneads24.com
 mylead.global
 mynwaf.com
 myopenads.com
@@ -7457,11 +7475,15 @@ news-app-events.apple.com
 news-cdn.site
 news-events-old.apple.com
 news-events.apple.com
+news-shop.xyz
 news-sports-events.apple.com
+news-xxajive.xyz
+news-xyudale.xyz
 news.mgid.com
 news.revcontent.com
 newscgp.com
 newscorpau.taboola.com
+newsfor24pro.com
 newskit-events.apple.com
 newt.analytics.mobile.ig.com
 nexage.com
@@ -8271,6 +8293,7 @@ re.applovin.com
 reachms.bfmio.com
 realdefen.se
 realdefense.com
+realeus24.com
 realnetworks.com
 realtime.adikteev.com
 realtime.luckyorange.com
@@ -9263,6 +9286,7 @@ smaad.net
 smaato.com
 smaato.net
 smadex.com
+small-news.xyz
 smallads.com.br
 smart.admaven.com
 smartad-apac.bidder.taboola.com

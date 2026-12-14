@@ -1,6 +1,6 @@
 # ============================================================
 # AD NETWORK BLOCKLIST - BASIC
-# Total domains: 2654
+# Total domains: 2678
 # Generated: 2026-12-14 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -57,9 +57,12 @@
 ||ad-host-backup-america.oss-us-west-1.aliyuncs.com^
 ||ad-host-backup-asia.oss-ap-southeast-1.aliyuncs.com^
 ||ad-host-backup-europe.oss-eu-central-1.aliyuncs.com^
+||ad-leaps.com^
 ||ad-locus.com^
 ||ad-machina.com^
 ||ad-media.ro^
+||ad-newsview.xyz^
+||ad-nieuws24.pro^
 ||ad-on.fr^
 ||ad-ops.hu^
 ||ad-platform.biz^
@@ -98,6 +101,7 @@
 ||ad1data.com^
 ||ad4hr.com^
 ||ad7.biz^
+||ada24.pro^
 ||adadapted.com^
 ||adap.tv^
 ||adapace.com^
@@ -141,6 +145,7 @@
 ||adfootmedia.com^
 ||adform.com^
 ||adform.net^
+||adforyounews.com^
 ||adfusion.pl^
 ||adgebra.co^
 ||adgebra.in^
@@ -313,7 +318,9 @@
 ||adschemist.com^
 ||adsclk.com^
 ||adsconflux.com^
+||adsdaily.com^
 ||adsdomaintracking.com^
+||adselect.co^
 ||adselect.net^
 ||adsenhance.com^
 ||adsensei.ai^
@@ -329,6 +336,11 @@
 ||adservices.google.com^
 ||adserving-edge.videoplaza.tv^
 ||adsexo.com^
+||adsfac.eu^
+||adsfac.info^
+||adsfac.net^
+||adsfac.sg^
+||adsfac.us^
 ||adsfactor.net^
 ||adsfloow.net^
 ||adsfly.app^
@@ -422,6 +434,7 @@
 ||adtrck.pro^
 ||adtryx.com^
 ||adup-tech.com^
+||aduwant.com^
 ||adv9.net^
 ||advads.net^
 ||advartiso.com^
@@ -739,6 +752,7 @@
 ||at-us-east.amazon-adsystem.com^
 ||atiads.com^
 ||atiads.tv^
+||atjleads.com^
 ||atozadvert.com^
 ||auction-load.unityads.unity3d.com^
 ||auction.bidmachine.io^
@@ -1240,6 +1254,7 @@
 ||expatinfoholland.nl^
 ||exponential.com^
 ||ezadsystem.com^
+||facilitatedigital.com^
 ||fairbid.fyber.com^
 ||fam.adingo.jp^
 ||fantarts.com^
@@ -1526,6 +1541,7 @@
 ||lekkerads.nl^
 ||letmeads.com^
 ||lexicon.33across.com^
+||liftmyads.com^
 ||liftoff.ai^
 ||liftoff.io^
 ||ligatus.at^
@@ -1592,6 +1608,7 @@
 ||maxv.lol^
 ||maxwe241.site^
 ||measurement-api.criteo.com^
+||media-news.xyz^
 ||media.admob.com^
 ||media.net^
 ||media.thespike.gg^
@@ -1640,6 +1657,7 @@
 ||myadsystem.com^
 ||mydsp.io^
 ||myipinfo.io^
+||mykneads24.com^
 ||myopenads.com^
 ||myweb3id.io^
 ||n.ads1-adnow.com^
@@ -1663,10 +1681,14 @@
 ||new-www.outbrain.com^
 ||newffads.com^
 ||news-cdn.site^
+||news-shop.xyz^
+||news-xxajive.xyz^
+||news-xyudale.xyz^
 ||news.mgid.com^
 ||news.revcontent.com^
 ||newscgp.com^
 ||newscorpau.taboola.com^
+||newsfor24pro.com^
 ||nexage.com^
 ||nextmillennium.com^
 ||nextmillennium.io^
@@ -1914,6 +1936,7 @@
 ||rdi.criteo.com^
 ||re.applovin.com^
 ||reachms.bfmio.com^
+||realeus24.com^
 ||rec.plista.com^
 ||recommendations.outbrain.com^
 ||redcarpat.com^
@@ -2107,6 +2130,7 @@
 ||smaato.com^
 ||smaato.net^
 ||smadex.com^
+||small-news.xyz^
 ||smallads.com.br^
 ||smart.admaven.com^
 ||smartad-apac.bidder.taboola.com^
