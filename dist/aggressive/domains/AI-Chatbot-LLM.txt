@@ -1,10 +1,11 @@
 # ============================================================
 # AI CHATBOT LLM BLOCKLIST - AGGRESSIVE
-# Total domains: 49
+# Total domains: 51
 # Generated: 2026-12-14 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
+ads.kito.chat
 ads.openai.com
 analytics.character.ai
 analytics.codeium.com
@@ -53,4 +54,5 @@ track.coder.com
 track.romanticai.com
 tracker.yeschat.ai
 v1.telemetry.coder.com
+www.ads.kito.chat
 zemomedia.com

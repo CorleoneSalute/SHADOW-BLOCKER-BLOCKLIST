@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11713
+# Total domains: 11715
 # Generated: 2026-12-14 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -783,6 +783,7 @@ ads.internetdownloadmanager.com
 ads.javmost.com
 ads.jwplayer.com
 ads.kakaopay.com
+ads.kito.chat
 ads.lastpass.com
 ads.lgtvcommon.com
 ads.life360.com
@@ -11450,6 +11451,7 @@ www.adperio.com
 www.adroll.com
 www.ads-partners.wetransfer.com
 www.ads.giphy.com
+www.ads.kito.chat
 www.ads.wineenthusiast.com
 www.advidi.com
 www.advinapps.com
