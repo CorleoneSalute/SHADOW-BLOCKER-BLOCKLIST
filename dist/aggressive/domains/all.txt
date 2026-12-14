@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12226
+# Total domains: 12227
 # Generated: 2026-12-14 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -9432,6 +9432,7 @@ sentry.logging.deutschlandgpt.de
 sentry.logging.eu-de.prod.deutschlandgpt.de
 sentry.matrix.org
 sentry.minddoc.com
+sentry.payop.com
 sentry.platform24.tv
 sentry.predict.fun
 sentry.prequel.app

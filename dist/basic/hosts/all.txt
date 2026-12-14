@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11718
+# Total domains: 11719
 # Generated: 2026-12-14 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -9029,6 +9029,7 @@
 0.0.0.0 sentry.logging.eu-de.prod.deutschlandgpt.de
 0.0.0.0 sentry.matrix.org
 0.0.0.0 sentry.minddoc.com
+0.0.0.0 sentry.payop.com
 0.0.0.0 sentry.platform24.tv
 0.0.0.0 sentry.predict.fun
 0.0.0.0 sentry.prequel.app
