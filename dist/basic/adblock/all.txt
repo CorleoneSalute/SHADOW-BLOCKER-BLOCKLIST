@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11715
+# Total domains: 11716
 # Generated: 2026-12-14 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1742,6 +1742,7 @@
 ||analytics.changers.com^
 ||analytics.character.ai^
 ||analytics.checkout51.com^
+||analytics.cheftalk.ai^
 ||analytics.chewy.com^
 ||analytics.clarovideo.com^
 ||analytics.cleanvoice.ai^

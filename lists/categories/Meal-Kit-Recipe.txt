@@ -1,7 +1,7 @@
 # MEAL KIT & RECIPE BLOCKLIST
 
-# Total domains: 39
-# Last update: 2026/12/01
+# Total domains: 40
+# Last update: 2026/12/14
 # Note: trailing "!" marks a domain as aggressive-only
 
 # HelloFresh Group

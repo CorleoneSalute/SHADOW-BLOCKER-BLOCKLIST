@@ -1,6 +1,6 @@
 # ============================================================
 # MEAL KIT RECIPE BLOCKLIST - BASIC
-# Total domains: 39
+# Total domains: 40
 # Generated: 2026-12-14 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -11,6 +11,7 @@
 0.0.0.0 analytics.anylist.com
 0.0.0.0 analytics.bigoven.com
 0.0.0.0 analytics.blueapron.com
+0.0.0.0 analytics.cheftalk.ai
 0.0.0.0 analytics.cookpad.com
 0.0.0.0 analytics.copymethat.com
 0.0.0.0 analytics.eatthismuch.com
