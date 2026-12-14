@@ -1,6 +1,6 @@
 # MEAL KIT & RECIPE BLOCKLIST
 
-# Total domains: 40
+# Total domains: 41
 # Last update: 2026/12/14
 # Note: trailing "!" marks a domain as aggressive-only
 
