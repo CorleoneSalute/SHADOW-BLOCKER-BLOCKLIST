@@ -103,3 +103,7 @@ track.simplyrecipes.com
 
 track.heyrecipe.com
 track.smtp1.heyrecipe.com
+
+# ChefTalk
+
+analytics.cheftalk.ai
