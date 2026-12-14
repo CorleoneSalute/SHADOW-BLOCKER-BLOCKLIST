@@ -657,6 +657,10 @@ data-collect-s3.platform24.com
 data-collect.platform24.com
 metrics-freedommedia.platform24.tv
 
+# ClipMyHorse.TV
+
+track.clipmyhorse.tv
+
 # ============================================================
 # SPORT STREAMING
 # ============================================================
