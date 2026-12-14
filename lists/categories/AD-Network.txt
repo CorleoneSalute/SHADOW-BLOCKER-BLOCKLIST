@@ -1,7 +1,7 @@
 AD NETWORK BLOCKLIST 
 
 # Total domains: 2664
-# Total platforms: 481
+# Total platforms: 488
 # Last update: 2026/12/13
 # Note: trailing "!" marks a domain as aggressive-only
 
@@ -4044,3 +4044,52 @@ ads-adsmagic.in
 rtbstk.tv
 tracker-use.ortb.net
 ortb.net
+
+# adsdaily.com
+
+adsdaily.com
+
+# Push notification spam / Adware
+
+ad-newsview.xyz
+news-xxajive.xyz
+news-xyudale.xyz
+media-news.xyz
+small-news.xyz
+news-shop.xyz
+ada24.pro
+ad-nieuws24.pro
+newsfor24pro.com
+realeus24.com
+adforyounews.com
+mykneads24.com
+atjleads.com
+
+# Facilitate Digital
+
+adsfac.eu
+adsfac.net
+adsfac.sg
+adsfac.us
+adsfac.info
+facilitatedigital.com
+
+# adselect.co
+
+adselect.co
+
+# adselect.net ⚠️ scam
+
+adselect.net
+
+# Liftmyads Media
+
+liftmyads.com
+
+# ADLEAPS STRATEGIES OÜ
+
+ad-leaps.com
+
+# AdYouWant (infolife)
+
+aduwant.com
