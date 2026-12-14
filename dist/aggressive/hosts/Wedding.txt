@@ -1,6 +1,6 @@
 # ============================================================
 # WEDDING BLOCKLIST - AGGRESSIVE
-# Total domains: 13
+# Total domains: 14
 # Generated: 2026-12-14 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -15,6 +15,7 @@
 0.0.0.0 metrics.theknot.com
 0.0.0.0 pixel.theknot.com
 0.0.0.0 pixel.zola.com
+0.0.0.0 tracking.easywedding.me
 0.0.0.0 tracking.theknot.com
 0.0.0.0 tracking.weddingwire.com
 0.0.0.0 tracking.zola.com

@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11712
+# Total domains: 11713
 # Generated: 2026-12-14 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -10624,6 +10624,7 @@
 0.0.0.0 tracking.datemyage.com
 0.0.0.0 tracking.dominicancupid.com
 0.0.0.0 tracking.dowjones.com
+0.0.0.0 tracking.easywedding.me
 0.0.0.0 tracking.effiliation.com
 0.0.0.0 tracking.elitecupid.com
 0.0.0.0 tracking.ent.oviahealth.com
