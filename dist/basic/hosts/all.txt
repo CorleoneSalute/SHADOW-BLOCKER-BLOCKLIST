@@ -1,7 +1,7 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11687
-# Generated: 2026-12-13 (UTC) - auto-generated, do not edit by hand
+# Total domains: 11688
+# Generated: 2026-12-14 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -1567,6 +1567,7 @@
 0.0.0.0 analytics-v2.tensor.trade
 0.0.0.0 analytics-v2.thalesmarket.io
 0.0.0.0 analytics-v6.tiktok.com
+0.0.0.0 analytics-webgitlab.partners.paysafecard.com
 0.0.0.0 analytics-worker.robin.markets
 0.0.0.0 analytics.1password.com
 0.0.0.0 analytics.3dmark.com

@@ -1,7 +1,7 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12195
-# Generated: 2026-12-13 (UTC) - auto-generated, do not edit by hand
+# Total domains: 12196
+# Generated: 2026-12-14 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -1618,6 +1618,7 @@ analytics-useast2a.tiktok.com
 analytics-v2.tensor.trade
 analytics-v2.thalesmarket.io
 analytics-v6.tiktok.com
+analytics-webgitlab.partners.paysafecard.com
 analytics-worker.robin.markets
 analytics.1password.com
 analytics.3dmark.com
