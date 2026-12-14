@@ -1,4 +1,5 @@
 # WEDDING BLOCKLIST
+
 # Total domains: 13
 # Last update: 2026/11/06
 # Note: trailing "!" marks a domain as aggressive-only
@@ -21,3 +22,7 @@ evs.web-trk.zola.com
 
 # JOY (WithJoy)
 analytics.withjoy.com
+
+# Easy Wedding
+
+tracking.easywedding.me
