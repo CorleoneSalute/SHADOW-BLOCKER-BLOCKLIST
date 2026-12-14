@@ -195,3 +195,7 @@ otel.bask.health
 
 analytics.healthifyme.com
 diagnostic.healthifyme.com !
+
+# Diabetes:M
+
+analytics.diabetes-m.com
