@@ -190,3 +190,7 @@ tracker.iv.shopeepay.com.br
 # PT. Airpay International Indonesia
 
 tracker.iv.airpay.co.id
+
+# Payop (Transferop Payment Gateway Ltd.)
+
+sentry.payop.com
