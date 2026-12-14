@@ -164,6 +164,7 @@ analytics.mydigipay.com
 # Paysafecard
 
 analytics.partners.paysafecard.com
+analytics-webgitlab.partners.paysafecard.com
 
 # Tpay
 
