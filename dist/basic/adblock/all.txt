@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11717
+# Total domains: 11718
 # Generated: 2026-12-14 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1790,6 +1790,7 @@
 ||analytics.descript.com^
 ||analytics.devcycle.com^
 ||analytics.dhbbtv.fi^
+||analytics.diabetes-m.com^
 ||analytics.dialpad.com^
 ||analytics.didichuxing.com^
 ||analytics.didomi.io^

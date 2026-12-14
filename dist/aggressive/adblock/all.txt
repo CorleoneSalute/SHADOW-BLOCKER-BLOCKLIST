@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12225
+# Total domains: 12226
 # Generated: 2026-12-14 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1841,6 +1841,7 @@
 ||analytics.descript.com^
 ||analytics.devcycle.com^
 ||analytics.dhbbtv.fi^
+||analytics.diabetes-m.com^
 ||analytics.dialpad.com^
 ||analytics.didichuxing.com^
 ||analytics.didomi.io^
