@@ -107,3 +107,4 @@ track.smtp1.heyrecipe.com
 # ChefTalk
 
 analytics.cheftalk.ai
+analytics.cheftalk.app
