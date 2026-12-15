@@ -199,3 +199,8 @@ diagnostic.healthifyme.com !
 # Diabetes:M
 
 analytics.diabetes-m.com
+
+# Ascension Health
+
+analytics.ascension.org
+ads.healthcare.ascension.org
