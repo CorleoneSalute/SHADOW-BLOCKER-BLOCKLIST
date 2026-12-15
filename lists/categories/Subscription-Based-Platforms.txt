@@ -38,3 +38,7 @@ data.analytics-cdn.teachable.com
 
 # ZANFIA
 tracking.zanfia.com
+
+# Patreon
+
+track.patreon.com
