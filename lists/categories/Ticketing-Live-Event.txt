@@ -29,6 +29,7 @@ log.stubhub.com
 
 # SeatGeek
 tracking.seatgeek.com
+tracker.seatgeek.com
 
 # Vivid Seats
 gtm-analytics.vividseats.com
