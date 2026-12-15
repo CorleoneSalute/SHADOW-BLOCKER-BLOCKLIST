@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11760
+# Total domains: 11761
 # Generated: 2026-12-15 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -4910,6 +4910,7 @@
 0.0.0.0 events.mz.unity3d.com
 0.0.0.0 events.nativo.com
 0.0.0.0 events.outbrain.com
+0.0.0.0 events.oviahealth.com
 0.0.0.0 events.plista.com
 0.0.0.0 events.plus.yandex.net
 0.0.0.0 events.reddit.com

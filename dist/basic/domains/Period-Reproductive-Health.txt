@@ -1,6 +1,6 @@
 # ============================================================
 # PERIOD REPRODUCTIVE HEALTH BLOCKLIST - BASIC
-# Total domains: 66
+# Total domains: 67
 # Generated: 2026-12-15 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -37,6 +37,7 @@ appsflyer.flo.health
 branch.flo.health
 crashes.infra.owhealth.com
 crashes.owhealth.com
+events.oviahealth.com
 facebook.flo.health
 looker.babycenter.com
 marketing.flo.health

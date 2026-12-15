@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12269
+# Total domains: 12270
 # Generated: 2026-12-15 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -5077,6 +5077,7 @@
 ||events.mz.unity3d.com^
 ||events.nativo.com^
 ||events.outbrain.com^
+||events.oviahealth.com^
 ||events.plista.com^
 ||events.plus.yandex.net^
 ||events.reddit.com^
