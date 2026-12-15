@@ -136,3 +136,7 @@ api.coinis.com
 cdn.coinis.com
 ssp.coinis.com
 ap.coinis.com
+
+# BizonAds
+
+bizonads.com
