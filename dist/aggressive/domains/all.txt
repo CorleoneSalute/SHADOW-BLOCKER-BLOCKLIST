@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12267
+# Total domains: 12268
 # Generated: 2026-12-15 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -9947,6 +9947,7 @@ starz-analytics.medianova.com
 stat.360safe.com
 stat.api.xiaomi.com
 stat.avira.com
+stat.brightchat.org
 stat.browser.heytapmobi.com
 stat.browser.nearme.com.cn
 stat.browser.oppomobile.com

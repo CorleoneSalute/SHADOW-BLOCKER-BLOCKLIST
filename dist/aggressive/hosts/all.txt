@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12267
+# Total domains: 12268
 # Generated: 2026-12-15 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -9947,6 +9947,7 @@
 0.0.0.0 stat.360safe.com
 0.0.0.0 stat.api.xiaomi.com
 0.0.0.0 stat.avira.com
+0.0.0.0 stat.brightchat.org
 0.0.0.0 stat.browser.heytapmobi.com
 0.0.0.0 stat.browser.nearme.com.cn
 0.0.0.0 stat.browser.oppomobile.com

@@ -1,7 +1,7 @@
 # VoIP & VIDEO CALL BLOCKLIST
 
-# Total domains: 55
-# Last update: 2026/12/12
+# Total domains: 56
+# Last update: 2026/12/15
 # Note: trailing "!" marks a domain as aggressive-only
 
 # GOOGLE MEET
