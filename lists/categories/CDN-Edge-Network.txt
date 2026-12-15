@@ -125,3 +125,8 @@ stats-go.bestfreecdn.com
 rum.cdnvideo.ru
 rum20.a.trbcdn.net
 rum30.a.trbcdn.net
+
+# KeyCDN
+
+analytics-5900.kxcdn.com
+piwik-8734.kxcdn.com
