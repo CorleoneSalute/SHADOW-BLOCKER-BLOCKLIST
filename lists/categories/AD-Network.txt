@@ -1,7 +1,7 @@
 AD NETWORK BLOCKLIST 
 
 # Total domains: 2688
-# Total platforms: 488
+# Total platforms: 498
 # Last update: 2026/12/14
 # Note: trailing "!" marks a domain as aggressive-only
 
@@ -4093,3 +4093,64 @@ ad-leaps.com
 # AdYouWant (infolife)
 
 aduwant.com
+
+# Admixer
+
+admixer.com
+admixer.net
+admixer.org
+admixer.info
+admixer.biz
+admixer.us
+admixer.mobi
+dmixer.net
+qdmixer.net
+aqdmixer.net
+qadmixer.net
+wdmixer.net
+awdmixer.net
+wadmixer.net
+sdmixer.net
+player.best
+
+# novaads.app
+
+novaads.app
+
+# NovaAds
+
+novaads.io
+
+# NOVAON GROUP
+
+novaon.net
+novaon.vn
+novaon.asia
+novaads.com
+novaonads.com
+novaondigital.com
+novanet.vn
+
+# NovaNext
+
+novanext.ca
+
+# bruceads.com
+
+bruceads.com
+
+# hyperads.xyz
+
+hyperads.xyz
+
+# HyperAds
+
+hyperads.co
+
+# Adspace®
+
+adspaceagency.com
+
+# Adsup LLC
+
+adsup.me
