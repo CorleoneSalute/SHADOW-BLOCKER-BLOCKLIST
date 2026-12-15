@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12229
+# Total domains: 12257
 # Generated: 2026-12-15 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -547,11 +547,16 @@ admetrica.yandex.com.tr
 admin-advertising.roku.com
 admitad.com
 admix.in
+admixer.biz
 admixer.co.kr
 admixer.com
+admixer.info
+admixer.mobi
 admixer.net
+admixer.org
 admixer.tech
 admixer.ua
+admixer.us
 admixplay.com
 admktg.yahoo.com
 admob-cn.com
@@ -1117,6 +1122,7 @@ adsorb.io
 adspa-uat.acer.com
 adspa.acer.com
 adspace.adskeeper.com
+adspaceagency.com
 adspdrive.com
 adspecs.oath.com
 adspecs.yahoo.com
@@ -1145,6 +1151,7 @@ adsterra.com
 adstradata.com
 adstrcksrv.com
 adstudio.spotify.com
+adsup.me
 adsupply.com
 adsupplyexchange.com
 adsvideo.biz.weibo.com
@@ -2966,6 +2973,7 @@ apptracker.gaana.com
 apse.telemetry.sgp.pvp.net
 apsoutheast-match.deepintent.com
 apu.samsungelectronics.com
+aqdmixer.net
 aqua-adserver.com
 aquaplatform.com
 aquaplatform.net
@@ -3108,6 +3116,7 @@ aw.bobble.ai
 aw.handcent.com
 awaps.yandex.net
 awaps.yandex.ru
+awdmixer.net
 awin.co.uk
 awin.com
 awin.de
@@ -3359,6 +3368,7 @@ bringads.ru
 briskrange.com
 brisktopia.com
 broadstreetads.com
+bruceads.com
 brx.ads.vip.bf1.yahoo.com
 bryan.logs.roku.com
 bs-sec-gw.taboola.com
@@ -4622,6 +4632,7 @@ dm.bytedance.com
 dm.bytedance.net
 dm.hybrid.ai
 dmads.dailymotion.com
+dmixer.net
 dmp-data.adobe.io
 dmp.adform.net
 dmp.teads.tv
@@ -5817,6 +5828,8 @@ hwtpc-o.api.leiniao.com
 hybird.rayjump.com
 hybrid.ai
 hybrid.ru
+hyperads.co
+hyperads.xyz
 hz-telemetry-stage-next.adobe.io
 hz-telemetry.adobe.io
 i-in.browser.heytapmobile.com
@@ -7825,8 +7838,17 @@ notify.bugsnag.smartbear.com
 notify.firetv.bugsnag.appstore.a2z.com
 notld-analytics.dp.lightricks.com
 nova-ads.fun
+novaads.app
+novaads.com
 novaads.com.mx
 novaads.io
+novanet.vn
+novanext.ca
+novaon.asia
+novaon.net
+novaon.vn
+novaonads.com
+novaondigital.com
 npaw.com
 nqs-apac.youbora.com
 nqs-eu.youbora.com
@@ -8379,6 +8401,7 @@ player-telemetry.amazon.com
 player-telemetry.netflix.com
 player-telemetry.tv.apple.com
 player-telemetry.vimeo.com
+player.best
 player.vertamedia.com
 playlog.youku.com
 plerdy.com
@@ -8586,6 +8609,8 @@ pxlme.me
 q.clarity.ms
 q.gs
 q.stripe.com
+qadmixer.net
+qdmixer.net
 qksrv.net
 qksz.net
 qlik.analytics.weather.com
@@ -9305,6 +9330,7 @@ sdklog.cloud.vewd.com
 sdkopmetrics-asia.dsp-api.moloco.com
 sdkopmetrics-eu.dsp-api.moloco.com
 sdkopmetrics-us.dsp-api.moloco.com
+sdmixer.net
 se-info-lgsmartad-com.aws-prd.net
 se-rdx2-lgtvsdp-com.aws-prd.net
 search.spotxchange.com
@@ -11785,6 +11811,7 @@ w.ligatus.com
 w1.luckyorange.com
 w4.com
 w55c.net
+wadmixer.net
 waf-metrics.bunnycdn.com
 walmartmx.md-apis.medallia.com
 wan.douyu.com
@@ -11796,6 +11823,7 @@ watwait.com
 wave.outbrain.com
 wcs.naver.com
 wd.adcolony.com
+wdmixer.net
 wearecontext.com
 weather-analytics-events.apple.com
 weather-analytics-events.news.apple-dns.net

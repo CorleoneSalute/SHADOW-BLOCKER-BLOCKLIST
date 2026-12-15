@@ -1,6 +1,6 @@
 # In-File Duplicate Domain Report
 
-Generated: 2026-12-15 03:31 UTC
+Generated: 2026-12-15 18:26 UTC
 
 Domains that appear more than once within the SAME category
 file - usually a copy-paste mistake in a large file. The build
@@ -12,13 +12,16 @@ identical (same case, same trailing "!" flag). "no" means they
 differ - worth a closer look, since a mismatched "!" flag
 changes which tier the domain ends up in.
 
-7 duplicate domain(s) found across 2 file(s):
+10 duplicate domain(s) found across 2 file(s):
 
 ## AD-Network
 
 | Domain | Lines | Exact match |
 |---|---|---|
+| admixer.com | 2027, 4099 | yes |
+| admixer.net | 2028, 4100 | yes |
 | adselect.net | 3574, 4083 | yes |
+| novaads.io | 3618, 4122 | yes |
 | maxsa648.website | 3949, 3951 | yes |
 | maxthu741.site | 3950, 3952 | yes |
 

@@ -1,6 +1,6 @@
 # ============================================================
 # AD NETWORK BLOCKLIST - AGGRESSIVE
-# Total domains: 2688
+# Total domains: 2716
 # Generated: 2026-12-15 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -209,11 +209,16 @@
 0.0.0.0 admeta.com
 0.0.0.0 admeta.network
 0.0.0.0 admix.in
+0.0.0.0 admixer.biz
 0.0.0.0 admixer.co.kr
 0.0.0.0 admixer.com
+0.0.0.0 admixer.info
+0.0.0.0 admixer.mobi
 0.0.0.0 admixer.net
+0.0.0.0 admixer.org
 0.0.0.0 admixer.tech
 0.0.0.0 admixer.ua
+0.0.0.0 admixer.us
 0.0.0.0 admixplay.com
 0.0.0.0 admob-cn.com
 0.0.0.0 admob.biz
@@ -375,6 +380,7 @@
 0.0.0.0 adsn.adtelligent.com
 0.0.0.0 adsorb.io
 0.0.0.0 adspace.adskeeper.com
+0.0.0.0 adspaceagency.com
 0.0.0.0 adspdrive.com
 0.0.0.0 adspirit.de
 0.0.0.0 adspirit.net
@@ -396,6 +402,7 @@
 0.0.0.0 adster.tech
 0.0.0.0 adsterra.com
 0.0.0.0 adstrcksrv.com
+0.0.0.0 adsup.me
 0.0.0.0 adsupply.com
 0.0.0.0 adsupplyexchange.com
 0.0.0.0 adswad.com
@@ -727,6 +734,7 @@
 0.0.0.0 apps.hivestack.com
 0.0.0.0 appservestar.com
 0.0.0.0 apsoutheast-match.deepintent.com
+0.0.0.0 aqdmixer.net
 0.0.0.0 aqua-adserver.com
 0.0.0.0 aquaplatform.com
 0.0.0.0 aquaplatform.net
@@ -765,6 +773,7 @@
 0.0.0.0 auth.connectad.io
 0.0.0.0 avads.ai
 0.0.0.0 avads.net
+0.0.0.0 awdmixer.net
 0.0.0.0 awmads.com
 0.0.0.0 axon.ai
 0.0.0.0 ay267.com
@@ -834,6 +843,7 @@
 0.0.0.0 bringads.com
 0.0.0.0 bringads.ru
 0.0.0.0 broadstreetads.com
+0.0.0.0 bruceads.com
 0.0.0.0 bs-sec-gw.taboola.com
 0.0.0.0 btl.sharethrough.com
 0.0.0.0 btloader.com
@@ -1139,6 +1149,7 @@
 0.0.0.0 dm.bytedance.com
 0.0.0.0 dm.bytedance.net
 0.0.0.0 dm.hybrid.ai
+0.0.0.0 dmixer.net
 0.0.0.0 dmp.adform.net
 0.0.0.0 dmp.teads.tv
 0.0.0.0 dmp.v.fwmrm.net
@@ -1398,6 +1409,8 @@
 0.0.0.0 hybird.rayjump.com
 0.0.0.0 hybrid.ai
 0.0.0.0 hybrid.ru
+0.0.0.0 hyperads.co
+0.0.0.0 hyperads.xyz
 0.0.0.0 i-sdk.mediation.unity3d.com
 0.0.0.0 i-ssl.ligatus.com
 0.0.0.0 i.adingo.jp
@@ -1704,8 +1717,17 @@
 0.0.0.0 nordeadrive.fi
 0.0.0.0 notifications-gke-sdk-bidding-a.fyber.com
 0.0.0.0 nova-ads.fun
+0.0.0.0 novaads.app
+0.0.0.0 novaads.com
 0.0.0.0 novaads.com.mx
 0.0.0.0 novaads.io
+0.0.0.0 novanet.vn
+0.0.0.0 novanext.ca
+0.0.0.0 novaon.asia
+0.0.0.0 novaon.net
+0.0.0.0 novaon.vn
+0.0.0.0 novaonads.com
+0.0.0.0 novaondigital.com
 0.0.0.0 nr-events-il.taboola.com
 0.0.0.0 nr-events-la.taboola.com
 0.0.0.0 nr.taboola.com
@@ -1855,6 +1877,7 @@
 0.0.0.0 platform.verve.com
 0.0.0.0 platformance.io
 0.0.0.0 playdigo.com
+0.0.0.0 player.best
 0.0.0.0 player.vertamedia.com
 0.0.0.0 plista.co.uk
 0.0.0.0 plista.com
@@ -1925,6 +1948,8 @@
 0.0.0.0 push-ad.com
 0.0.0.0 px.adswizz.com
 0.0.0.0 px.sharethrough.com
+0.0.0.0 qadmixer.net
+0.0.0.0 qdmixer.net
 0.0.0.0 quantserve.com
 0.0.0.0 r.applovin.com
 0.0.0.0 r.ligatus.com
@@ -2080,6 +2105,7 @@
 0.0.0.0 sdkopmetrics-asia.dsp-api.moloco.com
 0.0.0.0 sdkopmetrics-eu.dsp-api.moloco.com
 0.0.0.0 sdkopmetrics-us.dsp-api.moloco.com
+0.0.0.0 sdmixer.net
 0.0.0.0 search.spotxchange.com
 0.0.0.0 secure.33across.com
 0.0.0.0 secure.dianomi.com
@@ -2557,9 +2583,11 @@
 0.0.0.0 vx.liftoff.io
 0.0.0.0 vyom.co.in
 0.0.0.0 w.ligatus.com
+0.0.0.0 wadmixer.net
 0.0.0.0 watwait.com
 0.0.0.0 wave.outbrain.com
 0.0.0.0 wd.adcolony.com
+0.0.0.0 wdmixer.net
 0.0.0.0 wearecontext.com
 0.0.0.0 web.adblade.com
 0.0.0.0 web3ads.ai

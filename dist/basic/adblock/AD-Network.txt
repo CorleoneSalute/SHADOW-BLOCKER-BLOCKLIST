@@ -1,6 +1,6 @@
 # ============================================================
 # AD NETWORK BLOCKLIST - BASIC
-# Total domains: 2678
+# Total domains: 2706
 # Generated: 2026-12-15 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -209,11 +209,16 @@
 ||admeta.com^
 ||admeta.network^
 ||admix.in^
+||admixer.biz^
 ||admixer.co.kr^
 ||admixer.com^
+||admixer.info^
+||admixer.mobi^
 ||admixer.net^
+||admixer.org^
 ||admixer.tech^
 ||admixer.ua^
+||admixer.us^
 ||admixplay.com^
 ||admob-cn.com^
 ||admob.biz^
@@ -374,6 +379,7 @@
 ||adsn.adtelligent.com^
 ||adsorb.io^
 ||adspace.adskeeper.com^
+||adspaceagency.com^
 ||adspdrive.com^
 ||adspirit.de^
 ||adspirit.net^
@@ -395,6 +401,7 @@
 ||adster.tech^
 ||adsterra.com^
 ||adstrcksrv.com^
+||adsup.me^
 ||adsupply.com^
 ||adsupplyexchange.com^
 ||adswad.com^
@@ -725,6 +732,7 @@
 ||apps.hivestack.com^
 ||appservestar.com^
 ||apsoutheast-match.deepintent.com^
+||aqdmixer.net^
 ||aqua-adserver.com^
 ||aquaplatform.com^
 ||aquaplatform.net^
@@ -763,6 +771,7 @@
 ||auth.connectad.io^
 ||avads.ai^
 ||avads.net^
+||awdmixer.net^
 ||awmads.com^
 ||axon.ai^
 ||ay267.com^
@@ -831,6 +840,7 @@
 ||bringads.com^
 ||bringads.ru^
 ||broadstreetads.com^
+||bruceads.com^
 ||bs-sec-gw.taboola.com^
 ||btl.sharethrough.com^
 ||btloader.com^
@@ -1135,6 +1145,7 @@
 ||dm.bytedance.com^
 ||dm.bytedance.net^
 ||dm.hybrid.ai^
+||dmixer.net^
 ||dmp.adform.net^
 ||dmp.teads.tv^
 ||dmp.v.fwmrm.net^
@@ -1393,6 +1404,8 @@
 ||hybird.rayjump.com^
 ||hybrid.ai^
 ||hybrid.ru^
+||hyperads.co^
+||hyperads.xyz^
 ||i-sdk.mediation.unity3d.com^
 ||i-ssl.ligatus.com^
 ||i.adingo.jp^
@@ -1697,8 +1710,17 @@
 ||nordeadrive.fi^
 ||notifications-gke-sdk-bidding-a.fyber.com^
 ||nova-ads.fun^
+||novaads.app^
+||novaads.com^
 ||novaads.com.mx^
 ||novaads.io^
+||novanet.vn^
+||novanext.ca^
+||novaon.asia^
+||novaon.net^
+||novaon.vn^
+||novaonads.com^
+||novaondigital.com^
 ||nr-events-il.taboola.com^
 ||nr-events-la.taboola.com^
 ||nr.taboola.com^
@@ -1848,6 +1870,7 @@
 ||platform.verve.com^
 ||platformance.io^
 ||playdigo.com^
+||player.best^
 ||player.vertamedia.com^
 ||plista.co.uk^
 ||plista.com^
@@ -1918,6 +1941,8 @@
 ||push-ad.com^
 ||px.adswizz.com^
 ||px.sharethrough.com^
+||qadmixer.net^
+||qdmixer.net^
 ||quantserve.com^
 ||r.applovin.com^
 ||r.ligatus.com^
@@ -2073,6 +2098,7 @@
 ||sdkopmetrics-asia.dsp-api.moloco.com^
 ||sdkopmetrics-eu.dsp-api.moloco.com^
 ||sdkopmetrics-us.dsp-api.moloco.com^
+||sdmixer.net^
 ||search.spotxchange.com^
 ||secure.33across.com^
 ||secure.dianomi.com^
@@ -2548,9 +2574,11 @@
 ||vx.liftoff.io^
 ||vyom.co.in^
 ||w.ligatus.com^
+||wadmixer.net^
 ||watwait.com^
 ||wave.outbrain.com^
 ||wd.adcolony.com^
+||wdmixer.net^
 ||wearecontext.com^
 ||web.adblade.com^
 ||web3ads.ai^
