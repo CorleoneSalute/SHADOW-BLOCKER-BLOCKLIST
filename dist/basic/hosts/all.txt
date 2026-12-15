@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11750
+# Total domains: 11752
 # Generated: 2026-12-15 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -773,6 +773,7 @@
 0.0.0.0 ads.groundtruth.com
 0.0.0.0 ads.gumgum.com
 0.0.0.0 ads.hbomax.com
+0.0.0.0 ads.healthcare.ascension.org
 0.0.0.0 ads.heytapmobi.com
 0.0.0.0 ads.heytapmobile.com
 0.0.0.0 ads.hotstar.com
@@ -1664,6 +1665,7 @@
 0.0.0.0 analytics.argontv.nl
 0.0.0.0 analytics.aristocrat.com
 0.0.0.0 analytics.art19.com
+0.0.0.0 analytics.ascension.org
 0.0.0.0 analytics.astrill.com
 0.0.0.0 analytics.asus.com
 0.0.0.0 analytics.asus.com.cn

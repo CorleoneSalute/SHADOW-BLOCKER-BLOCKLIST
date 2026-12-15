@@ -1,6 +1,6 @@
 # ============================================================
 # TELEHEALTH DIGITAL HEALTH BLOCKLIST - AGGRESSIVE
-# Total domains: 86
+# Total domains: 88
 # Generated: 2026-12-15 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -8,10 +8,12 @@
 acranalytics.cvshealth.com
 activity-metrics.infra.alto.com
 ad.mdrevolution.com
+ads.healthcare.ascension.org
 adselfserve.bright.md
 adsense.bright.md
 aip-rcc-analytics-api.prod.cvshealth.com
 analytics-api.felixforyou.ca
+analytics.ascension.org
 analytics.async.mdlive.com
 analytics.bask.health
 analytics.ca.visitnow.org
