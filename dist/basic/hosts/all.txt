@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11761
+# Total domains: 11762
 # Generated: 2026-12-15 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -9962,6 +9962,7 @@
 0.0.0.0 telemetry-lope-main.loop.sgp.pvp.net
 0.0.0.0 telemetry-qa.loop.sgp.pvp.net
 0.0.0.0 telemetry-service.ubuntu.com
+0.0.0.0 telemetry-va7.adobe.io
 0.0.0.0 telemetry.1password.com
 0.0.0.0 telemetry.1passwordservices.com
 0.0.0.0 telemetry.ableton.com

@@ -1,6 +1,6 @@
 # ============================================================
 # PHOTO EDITING FILTER BLOCKLIST - BASIC
-# Total domains: 77
+# Total domains: 78
 # Generated: 2026-12-15 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -71,6 +71,7 @@
 0.0.0.0 sentry.prequel.app
 0.0.0.0 sstats.adobe.com
 0.0.0.0 t.picsart.com
+0.0.0.0 telemetry-va7.adobe.io
 0.0.0.0 telemetry.adobe.io
 0.0.0.0 telemetry.reface.ai
 0.0.0.0 tracker.adobe.com

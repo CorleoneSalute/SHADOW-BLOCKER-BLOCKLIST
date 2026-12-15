@@ -1,6 +1,6 @@
 # ============================================================
 # PHOTO EDITING FILTER BLOCKLIST - AGGRESSIVE
-# Total domains: 89
+# Total domains: 90
 # Generated: 2026-12-15 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -83,6 +83,7 @@ sentry-26.meitu.com
 sentry.prequel.app
 sstats.adobe.com
 t.picsart.com
+telemetry-va7.adobe.io
 telemetry.adobe.io
 telemetry.reface.ai
 tracker.adobe.com
