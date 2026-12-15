@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12264
+# Total domains: 12266
 # Generated: 2026-12-15 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -6906,6 +6906,7 @@ marketing.ai.xiaomi.com
 marketing.dropbox.com
 marketing.event-tracking.samsung.com
 marketing.flo.health
+marketing.herself-health.com
 marketing.mgtv.net
 marketing.outbrain.com
 marketing.services.apple
@@ -7228,6 +7229,7 @@ metrics.hbomax.com
 metrics.healthvana.com
 metrics.helloalma.com
 metrics.helloclue.com
+metrics.herself-health.com
 metrics.hisensetv.com
 metrics.hotstar.com
 metrics.hp.com

@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11756
+# Total domains: 11758
 # Generated: 2026-12-15 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -6618,6 +6618,7 @@
 0.0.0.0 marketing.dropbox.com
 0.0.0.0 marketing.event-tracking.samsung.com
 0.0.0.0 marketing.flo.health
+0.0.0.0 marketing.herself-health.com
 0.0.0.0 marketing.mgtv.net
 0.0.0.0 marketing.outbrain.com
 0.0.0.0 marketing.services.apple
@@ -6940,6 +6941,7 @@
 0.0.0.0 metrics.healthvana.com
 0.0.0.0 metrics.helloalma.com
 0.0.0.0 metrics.helloclue.com
+0.0.0.0 metrics.herself-health.com
 0.0.0.0 metrics.hisensetv.com
 0.0.0.0 metrics.hotstar.com
 0.0.0.0 metrics.hp.com
