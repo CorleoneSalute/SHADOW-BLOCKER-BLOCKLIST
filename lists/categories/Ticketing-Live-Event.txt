@@ -1,7 +1,7 @@
 # Ticketing & Live Event Blocklist
 
-# Total domains: 25
-# Last update: 2026/12/12
+# Total domains: 26
+# Last update: 2026/12/15
 # Note: trailing "!" marks a domain as aggressive-only
 
 # Ticketmaster

@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12271
+# Total domains: 12272
 # Generated: 2026-12-15 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -11046,6 +11046,7 @@
 0.0.0.0 tracker.redditmedia.com
 0.0.0.0 tracker.remerge.io
 0.0.0.0 tracker.samplicio.us
+0.0.0.0 tracker.seatgeek.com
 0.0.0.0 tracker.sina.com.cn
 0.0.0.0 tracker.williamhill.com
 0.0.0.0 tracker.yandex.com
