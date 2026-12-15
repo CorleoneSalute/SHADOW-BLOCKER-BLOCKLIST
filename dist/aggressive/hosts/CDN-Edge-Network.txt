@@ -1,6 +1,6 @@
 # ============================================================
 # CDN EDGE NETWORK BLOCKLIST - AGGRESSIVE
-# Total domains: 101
+# Total domains: 103
 # Generated: 2026-12-15 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -12,6 +12,7 @@
 0.0.0.0 altinbas-analytics.medianova.com
 0.0.0.0 anadolu-ajansi-analytics.medianova.com
 0.0.0.0 anadoluajansi-analytics.medianova.com
+0.0.0.0 analytics-5900.kxcdn.com
 0.0.0.0 analytics-multicdn-demo-analytics.medianova.com
 0.0.0.0 analytics-new.medianova.com
 0.0.0.0 analytics.edgekey.net
@@ -78,6 +79,7 @@
 0.0.0.0 ozdilek-analytics.medianova.com
 0.0.0.0 pazarama-analytics.medianova.com
 0.0.0.0 penti-analytics.medianova.com
+0.0.0.0 piwik-8734.kxcdn.com
 0.0.0.0 proj-e-analytics.medianova.com
 0.0.0.0 pronet-analytics.medianova.com
 0.0.0.0 qwdqdqwd-analytics.medianova.com

@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11753
+# Total domains: 11755
 # Generated: 2026-12-15 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1505,6 +1505,7 @@
 0.0.0.0 analytic.underarmour.com
 0.0.0.0 analytic.watchporn.to
 0.0.0.0 analytic.wysa.io
+0.0.0.0 analytics-5900.kxcdn.com
 0.0.0.0 analytics-adapter.aws.mapquest.com
 0.0.0.0 analytics-api-ch-prod.greenvideo.io
 0.0.0.0 analytics-api.analytics-cluster.smartsupp.com
@@ -7953,6 +7954,7 @@
 0.0.0.0 pintient.com
 0.0.0.0 pips.taboola.com
 0.0.0.0 pisterper.com
+0.0.0.0 piwik-8734.kxcdn.com
 0.0.0.0 piwik-bz.apple.com
 0.0.0.0 piwik.uloz.to
 0.0.0.0 pix-h.infinitepay.io

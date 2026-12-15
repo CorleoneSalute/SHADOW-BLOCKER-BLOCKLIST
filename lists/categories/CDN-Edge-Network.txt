@@ -1,7 +1,7 @@
 # CDN & Edge Network Blocklist
 
-# Total domains: 101
-# Last update: 2026/12/12
+# Total domains: 103
+# Last update: 2026/12/15
 # Note: trailing "!" marks a domain as aggressive-only
 
 # CLOUDFLARE
