@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12266
+# Total domains: 12267
 # Generated: 2026-12-15 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -9769,6 +9769,7 @@
 0.0.0.0 smetrics.enterprise.com
 0.0.0.0 smetrics.eu.playstation.com
 0.0.0.0 smetrics.evernorth.com
+0.0.0.0 smetrics.fertilitylifelines.com
 0.0.0.0 smetrics.help.hulu.com
 0.0.0.0 smetrics.lww.com
 0.0.0.0 smetrics.majestic.co.uk

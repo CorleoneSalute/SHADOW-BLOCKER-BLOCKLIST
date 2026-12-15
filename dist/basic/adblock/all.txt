@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11758
+# Total domains: 11759
 # Generated: 2026-12-15 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -9359,6 +9359,7 @@
 ||smetrics.enterprise.com^
 ||smetrics.eu.playstation.com^
 ||smetrics.evernorth.com^
+||smetrics.fertilitylifelines.com^
 ||smetrics.help.hulu.com^
 ||smetrics.lww.com^
 ||smetrics.majestic.co.uk^

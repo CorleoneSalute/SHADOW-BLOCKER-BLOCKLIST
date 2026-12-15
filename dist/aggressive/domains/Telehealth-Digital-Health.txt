@@ -1,6 +1,6 @@
 # ============================================================
 # TELEHEALTH DIGITAL HEALTH BLOCKLIST - AGGRESSIVE
-# Total domains: 90
+# Total domains: 91
 # Generated: 2026-12-15 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -81,6 +81,7 @@ services-metrics.infra.alto.com
 sgtm.nurx.com
 slack-metrics.infra.alto.com
 smetrics.evernorth.com
+smetrics.fertilitylifelines.com
 smetrics.mdlive.com
 t.collect.sutterhealth.org
 t.tags.sutterhealth.org

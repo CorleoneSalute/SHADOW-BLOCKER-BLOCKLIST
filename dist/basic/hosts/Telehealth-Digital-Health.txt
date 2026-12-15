@@ -1,6 +1,6 @@
 # ============================================================
 # TELEHEALTH DIGITAL HEALTH BLOCKLIST - BASIC
-# Total domains: 87
+# Total domains: 88
 # Generated: 2026-12-15 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -80,6 +80,7 @@
 0.0.0.0 sgtm.nurx.com
 0.0.0.0 slack-metrics.infra.alto.com
 0.0.0.0 smetrics.evernorth.com
+0.0.0.0 smetrics.fertilitylifelines.com
 0.0.0.0 smetrics.mdlive.com
 0.0.0.0 t.collect.sutterhealth.org
 0.0.0.0 tc-ai-metrics.transcarent.com
