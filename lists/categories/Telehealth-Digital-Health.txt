@@ -209,3 +209,7 @@ ads.healthcare.ascension.org
 
 marketing.herself-health.com
 metrics.herself-health.com
+
+# Fertility LifeLines™, EMD Serono
+
+smetrics.fertilitylifelines.com
