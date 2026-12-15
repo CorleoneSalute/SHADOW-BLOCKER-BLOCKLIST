@@ -61,6 +61,7 @@ ringcentral.112.2o7.net
 analytics.8x8.com
 analytics-portal.8x8.com
 analytics-fe-np01-iad.8x8.com
+analytics-fe-p01-iad.8x8.com
 
 # DIALPAD
 analytics.dialpad.com
