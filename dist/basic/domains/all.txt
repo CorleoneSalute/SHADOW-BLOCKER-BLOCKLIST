@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11752
+# Total domains: 11750
 # Generated: 2026-12-15 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -950,8 +950,6 @@ ads8.com
 ads8.speedbit.com
 ads9.speedbit.com
 ads9.textra.me
-ads91.radioonlinehd.com
-ads92.radioonlinehd.com
 adsafeprotected.com
 adsailor.com
 adsalad.co.kr

@@ -1,12 +1,10 @@
 # ============================================================
 # PODCAST HOSTING BLOCKLIST - BASIC
-# Total domains: 43
+# Total domains: 41
 # Generated: 2026-12-15 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
-||ads91.radioonlinehd.com^
-||ads92.radioonlinehd.com^
 ||adsehera.ximalaya.com^
 ||adserver.podbean.com^
 ||adwbs.ximalaya.com^
