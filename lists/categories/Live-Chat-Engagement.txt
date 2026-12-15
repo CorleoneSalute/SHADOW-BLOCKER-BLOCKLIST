@@ -46,3 +46,7 @@ track.tidio.com
 
 # HELP SCOUT
 beaconapi.helpscout.net !
+
+# Hay Labs LDA
+
+track.hay.chat
