@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12272
+# Total domains: 12273
 # Generated: 2026-12-15 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -11061,6 +11061,7 @@
 0.0.0.0 tracking-ams5.cj.com
 0.0.0.0 tracking-api.apps.odibets.com
 0.0.0.0 tracking-api.italki.com
+0.0.0.0 tracking-eu.webex.com
 0.0.0.0 tracking-livestage.solvhealth.com
 0.0.0.0 tracking-retail.corsair.com
 0.0.0.0 tracking-sandbox.vodafone.com

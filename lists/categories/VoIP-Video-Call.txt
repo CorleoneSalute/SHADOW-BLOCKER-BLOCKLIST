@@ -1,6 +1,6 @@
 # VoIP & VIDEO CALL BLOCKLIST
 
-# Total domains: 57
+# Total domains: 58
 # Last update: 2026/12/15
 # Note: trailing "!" marks a domain as aggressive-only
 

@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11763
+# Total domains: 11764
 # Generated: 2026-12-15 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -10605,6 +10605,7 @@ tracking-adnet.vivo.com.cn
 tracking-ams5.cj.com
 tracking-api.apps.odibets.com
 tracking-api.italki.com
+tracking-eu.webex.com
 tracking-livestage.solvhealth.com
 tracking-retail.corsair.com
 tracking-sandbox.vodafone.com
