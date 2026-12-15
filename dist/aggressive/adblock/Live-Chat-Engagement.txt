@@ -1,6 +1,6 @@
 # ============================================================
 # LIVE CHAT ENGAGEMENT BLOCKLIST - AGGRESSIVE
-# Total domains: 22
+# Total domains: 23
 # Generated: 2026-12-15 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -21,6 +21,7 @@
 ||sentry-new.tidio.co^
 ||sentry.tidio.co^
 ||sentry.zopim.com^
+||track.hay.chat^
 ||track.tidio.com^
 ||tracking.livechatinc.com^
 ||tracking.tidio.com^

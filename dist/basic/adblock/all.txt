@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11755
+# Total domains: 11756
 # Generated: 2026-12-15 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -10433,6 +10433,7 @@
 ||track.gobble.com^
 ||track.gojek.com^
 ||track.goodnotes.com^
+||track.hay.chat^
 ||track.headway.co^
 ||track.heatmap.com^
 ||track.helloclue.com^

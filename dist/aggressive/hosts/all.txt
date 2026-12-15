@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12263
+# Total domains: 12264
 # Generated: 2026-12-15 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -10888,6 +10888,7 @@
 0.0.0.0 track.gobble.com
 0.0.0.0 track.gojek.com
 0.0.0.0 track.goodnotes.com
+0.0.0.0 track.hay.chat
 0.0.0.0 track.headway.co
 0.0.0.0 track.heatmap.com
 0.0.0.0 track.helloclue.com

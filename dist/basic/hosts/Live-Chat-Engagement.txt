@@ -1,6 +1,6 @@
 # ============================================================
 # LIVE CHAT ENGAGEMENT BLOCKLIST - BASIC
-# Total domains: 20
+# Total domains: 21
 # Generated: 2026-12-15 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -20,6 +20,7 @@
 0.0.0.0 sentry-new.tidio.co
 0.0.0.0 sentry.tidio.co
 0.0.0.0 sentry.zopim.com
+0.0.0.0 track.hay.chat
 0.0.0.0 track.tidio.com
 0.0.0.0 tracking.livechatinc.com
 0.0.0.0 tracking.tidio.com
