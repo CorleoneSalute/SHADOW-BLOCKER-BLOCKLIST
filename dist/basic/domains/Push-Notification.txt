@@ -1,6 +1,6 @@
 # ============================================================
 # PUSH NOTIFICATION BLOCKLIST - BASIC
-# Total domains: 89
+# Total domains: 90
 # Generated: 2026-12-15 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -45,6 +45,7 @@ app.richads.com
 app.roiads.co
 app.rollerads.com
 app.ungads.com
+bizonads.com
 cdn.ad-maven.com
 cdn.adoperator.com
 cdn.adprofex.com

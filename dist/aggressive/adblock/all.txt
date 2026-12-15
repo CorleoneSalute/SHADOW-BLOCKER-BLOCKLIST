@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12257
+# Total domains: 12258
 # Generated: 2026-12-15 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -3300,6 +3300,7 @@
 ||bityl.co^
 ||bizo.com^
 ||bizographics.com^
+||bizonads.com^
 ||bj1052.online^
 ||bjdata-ads.realmemobile.com^
 ||bjdata.ads.oppomobile.com^

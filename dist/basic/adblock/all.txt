@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11749
+# Total domains: 11750
 # Generated: 2026-12-15 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -3218,6 +3218,7 @@
 ||bitmovin-analytics.net^
 ||bizo.com^
 ||bizographics.com^
+||bizonads.com^
 ||bj1052.online^
 ||bjdata-ads.realmemobile.com^
 ||bjdata.ads.oppomobile.com^
