@@ -1,6 +1,6 @@
 # ============================================================
 # MUSIC STREAMING BLOCKLIST - BASIC
-# Total domains: 59
+# Total domains: 62
 # Generated: 2026-12-15 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -14,6 +14,8 @@
 ||ads.soundcloud.com^
 ||ads.spotify.com^
 ||ads.tunein.com^
+||ads91.radioonlinehd.com^
+||ads92.radioonlinehd.com^
 ||adserver.gslb.pandora.com^
 ||adserver.pandora.com^
 ||adstudio.spotify.com^
@@ -58,6 +60,7 @@
 ||stats.pandora.com^
 ||telemetry.soundcloud.com^
 ||track.liveone.com^
+||tracker.data.radioplayer.org^
 ||tracker.gaana.com^
 ||tracking.pandora.com^
 ||trck.iheartmedia.com^

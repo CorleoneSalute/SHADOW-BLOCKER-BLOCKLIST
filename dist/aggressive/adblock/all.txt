@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12258
+# Total domains: 12261
 # Generated: 2026-12-15 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -987,6 +987,8 @@
 ||ads8.speedbit.com^
 ||ads9.speedbit.com^
 ||ads9.textra.me^
+||ads91.radioonlinehd.com^
+||ads92.radioonlinehd.com^
 ||adsafeprotected.com^
 ||adsailor.com^
 ||adsalad.co.kr^
@@ -11010,6 +11012,7 @@
 ||tracker.apple.com^
 ||tracker.baidu.com^
 ||tracker.core.ac.uk^
+||tracker.data.radioplayer.org^
 ||tracker.doodstream.com^
 ||tracker.gaana.com^
 ||tracker.getsbet.ro^
