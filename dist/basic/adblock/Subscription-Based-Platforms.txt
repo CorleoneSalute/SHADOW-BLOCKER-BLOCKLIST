@@ -1,7 +1,7 @@
 # ============================================================
 # SUBSCRIPTION BASED PLATFORMS BLOCKLIST - BASIC
-# Total domains: 15
-# Generated: 2026-12-14 (UTC) - auto-generated, do not edit by hand
+# Total domains: 16
+# Generated: 2026-12-15 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -18,5 +18,6 @@
 ||stats.subscribestar.adult^
 ||stats.uscreen.io^
 ||track.locals.com^
+||track.patreon.com^
 ||tracking.zanfia.com^
 ||traffic-analytics.ghost.org^

@@ -1,7 +1,7 @@
 # Subscription-Based Platforms Blocklist
 
-# Total domains: 15
-# Last update: 2026/08/03
+# Total domains: 16
+# Last update: 2026/12/15
 # Note: trailing "!" marks a domain as aggressive-only
 
 # BUY ME A COFFEE

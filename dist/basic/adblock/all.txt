@@ -1,7 +1,7 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11720
-# Generated: 2026-12-14 (UTC) - auto-generated, do not edit by hand
+# Total domains: 11721
+# Generated: 2026-12-15 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -10442,6 +10442,7 @@
 ||track.ovia.com^
 ||track.parsely.com^
 ||track.passendo.com^
+||track.patreon.com^
 ||track.paybyrd.com^
 ||track.paytm.com^
 ||track.paytm.com.edgekey.net^
