@@ -103,6 +103,7 @@ www.everestjs.net
 advertising.adobe.com
 data.adobedc.net
 telemetry.adobe.io
+telemetry-va7.adobe.io
 rdc.adobe.io
 udp.adobe.io
 cc-metrics.adobe.io
