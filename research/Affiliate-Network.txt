@@ -1,7 +1,6 @@
 AFFILIATE NETWORK RESEARCH LIST
 
 CJ AFFILIATE (COMMISSION JUNCTION)
-============================================================
 cj.com
 commission-junction.com
 emjcd.com
@@ -47,9 +46,7 @@ support.cj.com
 cjads.com 
 commissions.api.cj.com 
 
-============================================================
 RAKUTEN ADVERTISING
-============================================================
 rakutenmarketing.com
 linksynergy.com
 link-share.com
@@ -79,9 +76,7 @@ advertiser.rakutenadvertising.com
 rakutenadvertising.com 
 rmp.rakuten.com 
 
-============================================================
 IMPACT
-============================================================
 impact.com
 impactradius.com
 impactradius-event.com
@@ -114,9 +109,7 @@ media.impact.com
 sjv.io 
 pxf.io 
 
-============================================================
 AWIN
-============================================================
 awin.com
 awin1.com
 dwin1.com
@@ -148,9 +141,7 @@ academy.awin.com
 onboarding.awin.com
 support.awin.com
 
-============================================================
 SHAREASALE
-============================================================
 shareasale.com
 shareasale-analytics.com
 www.shareasale.com
@@ -167,9 +158,7 @@ status.shareasale.com
 cdn.shareasale.com
 shareasale.atlassian.net
 
-============================================================
 PARTNERIZE
-============================================================
 partnerize.com
 performancehorizon.com
 prf.hn
@@ -191,9 +180,7 @@ phgconsole.performancehorizon.com
 appleservices-console.partnerize.com
 signup.performancehorizon.com
 
-============================================================
 FLEXOFFERS
-============================================================
 flexoffers.com
 flexlinks.com
 track.flexlinks.com
@@ -206,9 +193,7 @@ supportpro.flexoffers.com
 supportbeta.flexoffers.com
 help.flexoffers.com
 
-============================================================
 CLICKBANK
-============================================================
 clickbank.com
 clickbank.net
 clkbank.com
@@ -223,9 +208,7 @@ pay.clickbank.net
 receipt.clickbank.net
 analytics.clickbank.com
 
-============================================================
 ADMITAD
-============================================================
 admitad.com
 ad.admitad.com
 clicks.admitad.com
@@ -239,9 +222,7 @@ publishers.admitad.com
 cdn.admitad.com
 developers.admitad.com
 
-============================================================
 TRADEDOUBLER
-============================================================
 tradedoubler.com
 clk.tradedoubler.com
 tbs.tradedoubler.com
@@ -269,9 +250,7 @@ cdn.tradedoubler.com
 metapic.com 
 grow.tradedoubler.com 
 
-============================================================
 WEBGAINS
-============================================================
 webgains.com
 track.webgains.com
 api.webgains.com
@@ -284,9 +263,7 @@ analytics.webgains.io
 api.webgains.io 
 platform.webgains.com 
 
-============================================================
 PEPPERJAM / ASCEND
-============================================================
 pepperjam.com
 pepperjamnetwork.com
 pjatr.com
@@ -302,9 +279,7 @@ pntra.com
 pntrac.com 
 pntrack.com 
 
-============================================================
 AVANTLINK
-============================================================
 avantlink.com
 avantlink.ca
 www.avantlink.com
@@ -316,9 +291,7 @@ cdn.avmws.com
 support.avantlink.com
 avantmetrics.com 
 
-============================================================
 TRADETRACKER
-============================================================
 tradetracker.com
 tradetracker.net
 tc.tradetracker.net
@@ -328,9 +301,7 @@ www.tradetracker.net
 click.tradetracker.net
 affiliate.tradetracker.com
 
-============================================================
 AFFILAE
-============================================================
 affilae.com
 tracking.affilae.com
 api.affilae.com
@@ -339,9 +310,7 @@ www.affilae.com
 rest.affilae.com
 static.affilae.com
 
-============================================================
 NETAFFILIATION
-============================================================
 netaffiliation.com
 action.netaffiliation.com
 pdt.netaffiliation.com
@@ -354,9 +323,7 @@ wiki.netaffiliation.com
 metaffiliation.com 
 www.metaffiliation.com 
 
-============================================================
 EFFILIATION
-============================================================
 effiliation.com
 action.effiliation.com
 api.effiliation.com
@@ -365,9 +332,7 @@ www.effiliation.com
 apiv2.effiliation.com
 publisher.effiliation.com
 
-============================================================
 COMMISSION FACTORY (AUSTRALIA)
-============================================================
 commissionfactory.com
 www.commissionfactory.com
 track.commissionfactory.com
@@ -382,18 +347,14 @@ www.commissionfactory.com.au
 dev.commissionfactory.com 
 help.commissionfactory.com 
 
-============================================================
 LINKCONNECTOR
-============================================================
 linkconnector.com
 www.linkconnector.com
 track.linkconnector.com
 api.linkconnector.com
 blog.linkconnector.com
 
-============================================================
 MAXBOUNTY
-============================================================
 maxbounty.com
 www.maxbounty.com
 affat3e1.com
@@ -401,9 +362,7 @@ mb01.com
 mb101.com
 mb103.com
 
-============================================================
 PERFORM[CB]
-============================================================
 performcb.com
 www.performcb.com
 login.performcb.com
@@ -422,9 +381,7 @@ api.performcb.com
 blog.performcb.com 
 docs.performcb.com 
 
-============================================================
 CRAKREVENUE
-============================================================
 crakrevenue.com
 www.crakrevenue.com
 support.crakrevenue.com
@@ -453,26 +410,20 @@ gateway.crakrevenue.com
 frtyb.com
 grtyv.com
 
-============================================================
 CLICKDEALER
-============================================================
 clickdealer.com
 www.clickdealer.com
 partners.clickdealer.com
 blog.clickdealer.com
 
-============================================================
 A4D (ADS4DOUGH)
-============================================================
 a4d.com
 www.a4d.com
 a4dtrk.hasoffers.com
 ads4dough.com 
 www.ads4dough.com 
 
-============================================================
 MOBIDEA
-============================================================
 mobidea.com
 www.mobidea.com
 accounts.mobidea.com
@@ -480,15 +431,11 @@ topphoneapps.mobi
 academy.mobidea.com
 blog.mobidea.com
 
-============================================================
 TERRALEADS
-============================================================
 terraleads.com
 www.terraleads.com
 
-============================================================
 TORO ADVERTISING
-============================================================
 toroadvertising.com
 www.toroadvertising.com
 admin.toroadvertising.com
@@ -499,50 +446,38 @@ blog.toroadvertising.com
 c.affcpatrack.com
 affcpatrack.com
 
-============================================================
 IMONETIZEIT
-============================================================
 imonetizeit.com
 www.imonetizeit.com
 partner.imonetizeit.com
 imi4rd.com
 imonetizeit.net
 
-============================================================
 MAXWEB
-============================================================
 maxweb.com
 www.maxweb.com
 affiliate.maxweb.com 
 dev.maxweb.com 
 
-============================================================
 AFFILIATI
-============================================================
 affiliati.com
 www.affiliati.com
 affiliatinetwork.com 
 www.affiliatinetwork.com 
 login.affiliatinetwork.com 
 
-============================================================
 ADVIDI
-============================================================
 advidi.com
 www.advidi.com
 
-============================================================
 ADCOMBO
-============================================================
 adcombo.com
 www.adcombo.com
 my.adcombo.com
 blog.adcombo.com
 api.adcombo.com
 
-============================================================
 CPAMATICA
-============================================================
 cpamatica.io
 www.cpamatica.io
 cpamatica.com
@@ -550,9 +485,7 @@ partners.cpamatica.io
 affiliate.cpamatica.io
 loyalty.cpamatica.io 
 
-============================================================
 LEADBIT
-============================================================
 leadbit.com
 www.leadbit.com
 blog.leadbit.com
@@ -560,9 +493,7 @@ support.leadbit.com
 api.leadbit.com
 cdn.leadbit.com
 
-============================================================
 ZEYDOO
-============================================================
 zeydoo.com
 www.zeydoo.com
 app.zeydoo.com
@@ -572,9 +503,7 @@ help.zeydoo.com
 blog.zeydoo.com
 cdn.zeydoo.com
 
-============================================================
 MYLEAD
-============================================================
 mylead.global
 www.mylead.global
 pub.mylead.global
@@ -586,37 +515,27 @@ api.mylead.global
 support.mylead.global
 cdn.mylead.global
 
-============================================================
 REVENUEADS
-============================================================
 revenueads.com
 www.revenueads.com
 
-============================================================
 AFFILITEX
-============================================================
 affilitex.com
 www.affilitex.com
 partner.affilitex.com
 api.affilitex.com
 
-============================================================
 1ST PARTNERS
-============================================================
 1st.partners
 www.1st.partners
 
-============================================================
 MORENICHE
-============================================================
 moreniche.com
 www.moreniche.com
 partners.moreniche.com
 cdn.moreniche.com
 
-============================================================
 ALGO-AFFILIATES
-============================================================
 algo-affiliates.com
 www.algo-affiliates.com
 blog.algo-affiliates.com
@@ -625,9 +544,7 @@ cdn.algo-affiliates.com
 panel.algo-affiliates.com
 api.algo-affiliates.com
 
-============================================================
 TIMEONE PERFORMANCE
-============================================================
 timeone.io
 www.timeone.io
 performance.timeone.io
@@ -638,9 +555,7 @@ timeonegroup.com
 timeone.fr
 timeonegroup.fr
 
-============================================================
 TRAFFIC LIGHT
-============================================================
 cpa.tl
 www.cpa.tl
 blog.cpa.tl
@@ -648,9 +563,7 @@ support.cpa.tl
 cdn.cpa.tl
 api.cpa.tl
 
-============================================================
 REVENUELAB
-============================================================
 revenuelab.biz
 www.revenuelab.biz
 aff.revenuelab.biz
@@ -660,16 +573,12 @@ support.revenuelab.biz
 cdn.revenuelab.biz
 api.revenuelab.biz
 
-============================================================
 W4
-============================================================
 w4.com
 www.w4.com
 network.w4.com
 
-============================================================
 EVERAD
-============================================================
 everad.com
 www.everad.com
 panel.everad.com
@@ -679,9 +588,7 @@ cdn.everad.com
 api.everad.com
 my.everad.com
 
-============================================================
 MAGIC CLICK
-============================================================
 magicclick.partners
 www.magicclick.partners
 magic-click.xyz
@@ -689,18 +596,14 @@ support.magicclick.partners
 cdn.magicclick.partners
 api.magicclick.partners
 
-============================================================
 OFFERRUM
-============================================================
 offerrum.com
 www.offerrum.com
 panel.offerrum.com
 app.offerrum.com
 api.offerrum.com
 
-============================================================
 LOSPOLLOS
-============================================================
 lospollos.com
 www.lospollos.com
 blog.lospollos.com
@@ -710,9 +613,7 @@ cdn.lospollos.com
 support.lospollos.com
 api.lospollos.com
 
-============================================================
 DATIFY.LINK
-============================================================
 datify.link
 www.datify.link
 app.datify.link
@@ -721,9 +622,7 @@ api.datify.link
 support.datify.link
 cdn.datify.link
 
-============================================================
 CPA.HOUSE
-============================================================
 cpa.house
 www.cpa.house
 panel.cpa.house
@@ -731,9 +630,8 @@ app.cpa.house
 api.cpa.house
 blog.cpa.house
 support.cpa.house
-============================================================
+
 ADSEMPIRE
-============================================================
 adsempire.com
 www.adsempire.com
 panel.adsempire.com
@@ -742,5 +640,3 @@ api.adsempire.com
 support.adsempire.com
 blog.adsempire.com
 cdn.adsempire.com
-
-============================================================
