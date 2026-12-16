@@ -673,6 +673,18 @@ tracking.ib49853.dnr.dishtv.in
 tracking.ib90740.reports.dishtv.in
 tracking.ib93068.alert.dishtv.in
 
+# Groupe Canal+
+
+sgtm.elofizetek.canalplus.com
+sgtm.nabidka.canalplus.com
+sgtm.ponuka.canalplus.com
+ad-proxy-ws.canal-plus.com
+tr.academy.canal-plus.com
+tr.kontakt.canal-plus.com
+tr.contact.canalplus.fr
+tr.servicesclients.canalplus.fr
+tr.servicesclients.canalplus.ch
+
 # ============================================================
 # SPORT STREAMING
 # ============================================================
