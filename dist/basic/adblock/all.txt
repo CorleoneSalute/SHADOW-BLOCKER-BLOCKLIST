@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11786
+# Total domains: 11792
 # Generated: 2026-12-16 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -216,6 +216,7 @@
 ||ad-on.fr^
 ||ad-ops.hu^
 ||ad-platform.biz^
+||ad-proxy-ws.canal-plus.com^
 ||ad-proxy.weplayer.cc^
 ||ad-risk.prt.kuaishou.com^
 ||ad-saver.com^
@@ -10343,8 +10344,13 @@
 ||tr-st-sl.vivoglobal.com^
 ||tr-st-sysupgrade.vivoglobal.com^
 ||tr-stsdk.vivoglobal.com^
+||tr.academy.canal-plus.com^
+||tr.contact.canalplus.fr^
 ||tr.iadsdk.apple.com^
+||tr.kontakt.canal-plus.com^
 ||tr.outbrain.com^
+||tr.servicesclients.canalplus.ch^
+||tr.servicesclients.canalplus.fr^
 ||tr.snap.com^
 ||tr.snapchat.com^
 ||tr.work.ink^

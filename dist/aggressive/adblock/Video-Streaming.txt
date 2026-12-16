@@ -1,6 +1,6 @@
 # ============================================================
 # VIDEO STREAMING BLOCKLIST - AGGRESSIVE
-# Total domains: 555
+# Total domains: 561
 # Generated: 2026-12-16 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -25,6 +25,7 @@
 ||ad-beacon.peacocktv.com^
 ||ad-beacon.tubitv.com^
 ||ad-metrics.espn.com^
+||ad-proxy-ws.canal-plus.com^
 ||ad-server.pluto.tv^
 ||ad.1movies.tv^
 ||ad.9tv.co.il^
@@ -506,6 +507,11 @@
 ||telemetry.peacocktv.com^
 ||telemetry.pluto.tv^
 ||telemetry.tubitv.com^
+||tr.academy.canal-plus.com^
+||tr.contact.canalplus.fr^
+||tr.kontakt.canal-plus.com^
+||tr.servicesclients.canalplus.ch^
+||tr.servicesclients.canalplus.fr^
 ||track.cbs.com^
 ||track.clipmyhorse.tv^
 ||track.nbc.com^
