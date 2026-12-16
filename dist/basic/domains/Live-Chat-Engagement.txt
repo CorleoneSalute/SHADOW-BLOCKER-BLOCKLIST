@@ -1,14 +1,28 @@
 # ============================================================
 # LIVE CHAT ENGAGEMENT BLOCKLIST - BASIC
-# Total domains: 21
+# Total domains: 36
 # Generated: 2026-12-16 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
 analytics-api.analytics-cluster.smartsupp.com
 analytics.drift.com
+analytics.gladly.com
+analytics.gladly.qa
 analytics.liveperson.net
 analytics.smartsupp.com
+analytics.us-1-west.mertslounge.gladly.chat
+analytics.us-1.gladly.chat
+analytics.us-master.gladly.chat
+analytics.us-uat.gladly.chat
+beacon-origin.us-1-west.mertslounge.gladly.chat
+beacon-origin.us-1.gladly.chat
+beacon-origin.us-master.gladly.chat
+beacon-origin.us-uat.gladly.chat
+beacon.us-1-west.mertslounge.gladly.chat
+beacon.us-1.gladly.chat
+beacon.us-master.gladly.chat
+beacon.us-uat.gladly.chat
 es-logs.tidio.co
 frontend-telemetry.intercom.io
 intercom-reporting.com
@@ -20,6 +34,7 @@ metrics.intercom.io
 sentry-new.tidio.co
 sentry.tidio.co
 sentry.zopim.com
+track.gladly.com
 track.hay.chat
 track.tidio.com
 tracking.livechatinc.com

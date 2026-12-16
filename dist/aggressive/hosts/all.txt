@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12274
+# Total domains: 12289
 # Generated: 2026-12-16 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1943,6 +1943,8 @@
 0.0.0.0 analytics.githubnext.com
 0.0.0.0 analytics.gitlab.com
 0.0.0.0 analytics.givelify.com
+0.0.0.0 analytics.gladly.com
+0.0.0.0 analytics.gladly.qa
 0.0.0.0 analytics.glance.inmobi.com
 0.0.0.0 analytics.glarysoft.com
 0.0.0.0 analytics.globoplay.globo.com
@@ -2408,7 +2410,11 @@
 0.0.0.0 analytics.unpaywall.org
 0.0.0.0 analytics.untappd.com
 0.0.0.0 analytics.upside.com
+0.0.0.0 analytics.us-1-west.mertslounge.gladly.chat
+0.0.0.0 analytics.us-1.gladly.chat
 0.0.0.0 analytics.us-east-1.restream.io
+0.0.0.0 analytics.us-master.gladly.chat
+0.0.0.0 analytics.us-uat.gladly.chat
 0.0.0.0 analytics.us.tiktok.com
 0.0.0.0 analytics.usercentrics.com
 0.0.0.0 analytics.uvpn.me
@@ -3220,6 +3226,10 @@
 0.0.0.0 be-info-lgsmartad-com.aws-prd.net
 0.0.0.0 beachfront.com
 0.0.0.0 beachfront.io
+0.0.0.0 beacon-origin.us-1-west.mertslounge.gladly.chat
+0.0.0.0 beacon-origin.us-1.gladly.chat
+0.0.0.0 beacon-origin.us-master.gladly.chat
+0.0.0.0 beacon-origin.us-uat.gladly.chat
 0.0.0.0 beacon.aceservices.yahoo.net
 0.0.0.0 beacon.deutschlandgpt.de
 0.0.0.0 beacon.dropbox.com
@@ -3238,6 +3248,10 @@
 0.0.0.0 beacon.shzcld.com
 0.0.0.0 beacon.taboola.com
 0.0.0.0 beacon.twitch.tv
+0.0.0.0 beacon.us-1-west.mertslounge.gladly.chat
+0.0.0.0 beacon.us-1.gladly.chat
+0.0.0.0 beacon.us-master.gladly.chat
+0.0.0.0 beacon.us-uat.gladly.chat
 0.0.0.0 beacon.web.roku.com
 0.0.0.0 beaconapi.helpscout.net
 0.0.0.0 beacons.hulu.com
@@ -10891,6 +10905,7 @@
 0.0.0.0 track.gift.wine.com
 0.0.0.0 track.gifting.wine.com
 0.0.0.0 track.gingersoftware.com
+0.0.0.0 track.gladly.com
 0.0.0.0 track.glow.co
 0.0.0.0 track.go.moovit.com
 0.0.0.0 track.gobble.com
