@@ -661,6 +661,10 @@ metrics-freedommedia.platform24.tv
 
 track.clipmyhorse.tv
 
+# DramaBloom
+
+event.dramabloom.live
+
 # ============================================================
 # SPORT STREAMING
 # ============================================================
