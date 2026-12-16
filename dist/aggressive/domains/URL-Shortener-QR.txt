@@ -1,7 +1,7 @@
 # ============================================================
 # URL SHORTENER QR BLOCKLIST - AGGRESSIVE
-# Total domains: 318
-# Generated: 2026-12-15 (UTC) - auto-generated, do not edit by hand
+# Total domains: 319
+# Generated: 2026-12-16 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -114,6 +114,7 @@ detonnot.com
 ducolomal.com
 dyinglinks.com
 ecleneue.com
+edge.browser-fp.production.linktr.ee
 eleburic.com
 ethobleo.com
 eunsetee.com

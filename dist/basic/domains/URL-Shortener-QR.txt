@@ -1,7 +1,7 @@
 # ============================================================
 # URL SHORTENER QR BLOCKLIST - BASIC
-# Total domains: 281
-# Generated: 2026-12-15 (UTC) - auto-generated, do not edit by hand
+# Total domains: 282
+# Generated: 2026-12-16 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -99,6 +99,7 @@ deciomm.com
 detonnot.com
 ducolomal.com
 ecleneue.com
+edge.browser-fp.production.linktr.ee
 eleburic.com
 ethobleo.com
 eunsetee.com

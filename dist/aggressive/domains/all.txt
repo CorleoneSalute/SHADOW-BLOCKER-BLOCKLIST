@@ -1,7 +1,7 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12273
-# Generated: 2026-12-15 (UTC) - auto-generated, do not edit by hand
+# Total domains: 12274
+# Generated: 2026-12-16 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -4806,6 +4806,7 @@ eclick.baidu.com
 ect-analytics.line-apps.com
 edc.adform.net
 edge.adobedc.net
+edge.browser-fp.production.linktr.ee
 edge.fullstory.com
 edge.permutive.app
 edge.quantserve.com

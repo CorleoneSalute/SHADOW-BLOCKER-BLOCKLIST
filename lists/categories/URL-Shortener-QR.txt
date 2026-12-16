@@ -1,7 +1,7 @@
 # URL SHORTENER / LINK TRACKING BLOCKLIST
 
-# Total domains: 318
-# Last update: 2026/12/11
+# Total domains: 319
+# Last update: 2026/12/16
 # Note: trailing "!" marks a domain as aggressive-only
 
 # --- BITLY --- (4 domain)

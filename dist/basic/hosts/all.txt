@@ -1,7 +1,7 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11764
-# Generated: 2026-12-15 (UTC) - auto-generated, do not edit by hand
+# Total domains: 11765
+# Generated: 2026-12-16 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -4657,6 +4657,7 @@
 0.0.0.0 eclick.baidu.com
 0.0.0.0 ect-analytics.line-apps.com
 0.0.0.0 edc.adform.net
+0.0.0.0 edge.browser-fp.production.linktr.ee
 0.0.0.0 edge.fullstory.com
 0.0.0.0 edge.permutive.app
 0.0.0.0 edge.quantserve.com
