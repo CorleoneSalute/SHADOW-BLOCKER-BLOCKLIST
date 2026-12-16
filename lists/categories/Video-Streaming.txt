@@ -665,6 +665,14 @@ track.clipmyhorse.tv
 
 event.dramabloom.live
 
+# Dish TV India
+
+tracking.ib48440.noreply.dishtv.in
+tracking.ib69765.info.dishtv.in
+tracking.ib49853.dnr.dishtv.in
+tracking.ib90740.reports.dishtv.in
+tracking.ib93068.alert.dishtv.in
+
 # ============================================================
 # SPORT STREAMING
 # ============================================================
