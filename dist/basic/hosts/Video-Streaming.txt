@@ -1,6 +1,6 @@
 # ============================================================
 # VIDEO STREAMING BLOCKLIST - BASIC
-# Total domains: 502
+# Total domains: 507
 # Generated: 2026-12-16 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -476,6 +476,11 @@
 0.0.0.0 track.parsely.com
 0.0.0.0 tracking.hbomax.com
 0.0.0.0 tracking.hulu.com
+0.0.0.0 tracking.ib48440.noreply.dishtv.in
+0.0.0.0 tracking.ib49853.dnr.dishtv.in
+0.0.0.0 tracking.ib69765.info.dishtv.in
+0.0.0.0 tracking.ib90740.reports.dishtv.in
+0.0.0.0 tracking.ib93068.alert.dishtv.in
 0.0.0.0 tracking.jwplayer.com
 0.0.0.0 tracking.tubitv.com
 0.0.0.0 tvinteractive.tv

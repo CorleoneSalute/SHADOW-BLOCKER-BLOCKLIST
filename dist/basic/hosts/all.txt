@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11781
+# Total domains: 11786
 # Generated: 2026-12-16 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -10720,11 +10720,16 @@
 0.0.0.0 tracking.hongkongcupid.com
 0.0.0.0 tracking.hulu.com
 0.0.0.0 tracking.ib40151.mkt.sortenabet.bet.br
+0.0.0.0 tracking.ib48440.noreply.dishtv.in
+0.0.0.0 tracking.ib49853.dnr.dishtv.in
 0.0.0.0 tracking.ib56920.ads.betou.bet.br
 0.0.0.0 tracking.ib58193.marketing.picpay.com
 0.0.0.0 tracking.ib65939.ads.sortenabet.bet.br
+0.0.0.0 tracking.ib69765.info.dishtv.in
 0.0.0.0 tracking.ib70914.betou.bet.br
 0.0.0.0 tracking.ib82990.comunicacao.picpay.com
+0.0.0.0 tracking.ib90740.reports.dishtv.in
+0.0.0.0 tracking.ib93068.alert.dishtv.in
 0.0.0.0 tracking.ib93107.mkt.betou.bet.br
 0.0.0.0 tracking.ibotta.com
 0.0.0.0 tracking.image-line.com
