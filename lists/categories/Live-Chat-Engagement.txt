@@ -50,3 +50,21 @@ beaconapi.helpscout.net !
 # Hay Labs LDA
 
 track.hay.chat
+
+Glady
+
+analytics.gladly.com
+track.gladly.com
+analytics.us-1-west.mertslounge.gladly.chat
+analytics.us-1.gladly.chat
+analytics.us-master.gladly.chat
+beacon-origin.us-1-west.mertslounge.gladly.chat
+analytics.us-uat.gladly.chat
+beacon-origin.us-master.gladly.chat
+beacon-origin.us-1.gladly.chat
+beacon.us-1-west.mertslounge.gladly.chat
+beacon-origin.us-uat.gladly.chat
+beacon.us-master.gladly.chat
+beacon.us-1.gladly.chat
+beacon.us-uat.gladly.chat
+analytics.gladly.qa
