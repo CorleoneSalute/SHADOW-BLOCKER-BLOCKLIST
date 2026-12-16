@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11780
+# Total domains: 11781
 # Generated: 2026-12-16 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -4834,6 +4834,7 @@
 0.0.0.0 event.cn.msi.com
 0.0.0.0 event.collector.scopely.io
 0.0.0.0 event.dc.heytapmobi.com
+0.0.0.0 event.dramabloom.live
 0.0.0.0 event.mackeeper.com
 0.0.0.0 event.mi.com
 0.0.0.0 event.msi.com

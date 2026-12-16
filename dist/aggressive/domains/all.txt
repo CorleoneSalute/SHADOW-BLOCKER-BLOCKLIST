@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12289
+# Total domains: 12290
 # Generated: 2026-12-16 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -4996,6 +4996,7 @@ event.c.mi.com
 event.cn.msi.com
 event.collector.scopely.io
 event.dc.heytapmobi.com
+event.dramabloom.live
 event.mackeeper.com
 event.mi.com
 event.msi.com

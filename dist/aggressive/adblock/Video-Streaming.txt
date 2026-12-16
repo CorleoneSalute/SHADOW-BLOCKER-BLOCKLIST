@@ -1,6 +1,6 @@
 # ============================================================
 # VIDEO STREAMING BLOCKLIST - AGGRESSIVE
-# Total domains: 549
+# Total domains: 550
 # Generated: 2026-12-16 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -249,6 +249,7 @@
 ||espndotcom.tt.omtrdc.net^
 ||eu-west-1-1.telemetry.insights.video.a2z.com^
 ||event-api.blissdrama.tv^
+||event.dramabloom.live^
 ||events-analytics.hotstar.com^
 ||events.jwplayer.com^
 ||events.kaltura.com^
