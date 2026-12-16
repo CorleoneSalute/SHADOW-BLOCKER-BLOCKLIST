@@ -45,6 +45,7 @@ ads.line.me
 crs-hometab-event.line.me
 lap-click.tr.line.me !
 sentry-uit.line-apps.com
+sentry-relay-th.line-apps.com
 ad-feedback.line-apps.com
 point-ads.line-apps.com
 sentry-th.line-apps.com
