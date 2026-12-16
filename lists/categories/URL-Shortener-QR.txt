@@ -10,6 +10,10 @@ bityl.co !
 tracking.bitly.com
 analytics.bitly.com
 
+# Linktree
+
+edge.browser-fp.production.linktr.ee
+
 # --- REBRANDLY --- (3 domain)
 tracking.rebrandly.com
 pixel.rebrandly.com
