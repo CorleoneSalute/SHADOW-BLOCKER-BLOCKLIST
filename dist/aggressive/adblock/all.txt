@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12301
+# Total domains: 12302
 # Generated: 2026-12-16 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -9426,6 +9426,7 @@
 ||sentry-new.cams.run^
 ||sentry-new.tidio.co^
 ||sentry-read.svc.overdrive.com^
+||sentry-relay-th.line-apps.com^
 ||sentry-relay.short.io^
 ||sentry-reporter.ente.io^
 ||sentry-sre360-relay.yandex.net^

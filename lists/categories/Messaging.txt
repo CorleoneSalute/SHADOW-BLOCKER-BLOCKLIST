@@ -1,7 +1,7 @@
 # MESSAGING APPS BLOCKLIST
 
-# Total domains: 48
-# Last update: 2026/12/08
+# Total domains: 49
+# Last update: 2026/12/16
 # Note: trailing "!" marks a domain as aggressive-only
 
 # Element / Matrix

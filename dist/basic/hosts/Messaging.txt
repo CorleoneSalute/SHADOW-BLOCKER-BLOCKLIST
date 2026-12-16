@@ -1,6 +1,6 @@
 # ============================================================
 # MESSAGING BLOCKLIST - BASIC
-# Total domains: 44
+# Total domains: 45
 # Generated: 2026-12-16 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -44,6 +44,7 @@
 0.0.0.0 posthog.element.io
 0.0.0.0 posthog.hss.element.io
 0.0.0.0 sentry-metrics.tools.element.io
+0.0.0.0 sentry-relay-th.line-apps.com
 0.0.0.0 sentry-th.line-apps.com
 0.0.0.0 sentry-uit.line-apps.com
 0.0.0.0 sentry.matrix.org
