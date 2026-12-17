@@ -1,7 +1,7 @@
 AD NETWORK BLOCKLIST 
 
 # Total domains: 2716
-# Total platforms: 498
+# Total platforms: 499
 # Last update: 2026/12/15
 # Note: trailing "!" marks a domain as aggressive-only
 
@@ -4154,3 +4154,7 @@ adspaceagency.com
 # Adsup LLC
 
 adsup.me
+
+# adbunny.io ⚠️ scam
+
+adbunny.io
