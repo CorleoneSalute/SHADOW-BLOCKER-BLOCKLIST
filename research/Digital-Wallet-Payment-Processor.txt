@@ -8,22 +8,6 @@ payments.google.com
 pay.googleapis.com
 wallet.googleapis.com
 payment.googleapis.com
-analytics.google.com
-google-analytics.com
-www.google-analytics.com
-ssl.google-analytics.com
-firebase.googleapis.com
-firebaseinstallations.googleapis.com
-firebaselogging.googleapis.com
-firebaseremoteconfig.googleapis.com
-firebasedynamiclinks.googleapis.com
-firebaselogging-pa.googleapis.com
-fcm.googleapis.com
-app-measurement.com
-app-measurement.googleapis.com
-doubleclick.net
-googleadservices.com
-googlesyndication.com
 
 APPLE PAY / APPLE WALLET
 wallet.apple.com
@@ -34,10 +18,6 @@ applepay.cdn-apple.com
 apple-pay-gateway-cert.apple.com
 cn-apple-pay-gateway-cert.apple.com
 payments.apple.com
-metrics.apple.com
-metrics.icloud.com
-xp.apple.com
-diagassets.apple.com
 
 SAMSUNG PAY
 pay.samsung.com
@@ -51,13 +31,9 @@ eu.samsungpay.com
 api.pay.samsung.com
 api.wallet.samsung.com
 analytics.samsungpay.com
-analytics-api.samsungknox.com
 analytics.mpay.samsung.com
 samsungcloud.com
 account.samsung.com
-log-ingestion-eu.samsungacr.com
-devicelog.samsungcloudsolution.net
-acr0.samsungcloudsolution.com
 img.mpay.samsung.com
 us-partner.pay.samsung.com
 d35p4vvdul393k.cloudfront.net
@@ -185,10 +161,6 @@ api.emms.bbpos.com
 *.device.stripe-terminal-local-reader.net
 *.terminal-events.stripe.com
 stripe-point-of-sale-us-west-2.s3.us-west-2.amazonaws.com
-time.android.com
-time.cloudflare.com
-2.android.pool.ntp.org
-hcaptcha.com
 
 WISE (TransferWise)
 wise.com
@@ -251,9 +223,6 @@ developer-psd2.skrill.com
 pay.skrill.com
 mobile-api.skrill.com
 oauth2-psd2.skrill.com
-paysafe.com
-www.paysafe.com
-developer.paysafe.com
 
 NETELLER
 neteller.com
@@ -266,8 +235,6 @@ mobile-api.neteller.com
 oauth2-psd2.neteller.com
 test.merchant.neteller.com
 merchant.neteller.com
-paysafe.com
-www.paysafe.com
 
 PAYONEER
 payoneer.com
@@ -359,28 +326,6 @@ egg.alipay.com
 financeprod.alipay.com
 fun.alipay.com
 fuwu.alipay.com
-
-WECHAT PAY (Tencent)
-wechat.com
-weixin.qq.com
-pay.weixin.qq.com
-mch.weixin.qq.com
-api.wechat.com
-apihk.mch.weixin.qq.com
-api.mch.weixin.qq.com
-wxpay.weixin.qq.com
-developers.weixin.qq.com
-mp.weixin.qq.com
-qq.com
-gtimg.com
-qlogo.cn
-tencent-cloud.net
-myqcloud.com
-pingjs.qq.com
-pingtas.qq.com
-tajs.qq.com
-btrace.qq.com
-aegis.qq.com
 
 PAYTM (India)
 paytm.com
