@@ -1,6 +1,6 @@
 # In-File Duplicate Domain Report
 
-Generated: 2026-12-17 19:10 UTC
+Generated: 2026-12-17 20:16 UTC
 
 Domains that appear more than once within the SAME category
 file - usually a copy-paste mistake in a large file. The build
@@ -12,7 +12,7 @@ identical (same case, same trailing "!" flag). "no" means they
 differ - worth a closer look, since a mismatched "!" flag
 changes which tier the domain ends up in.
 
-13 duplicate domain(s) found across 3 file(s):
+10 duplicate domain(s) found across 2 file(s):
 
 ## AD-Network
 
@@ -33,12 +33,4 @@ changes which tier the domain ends up in.
 | analytics.api.536baywin.com | 645, 721 | yes |
 | sentry.api.536baywin.com | 646, 722 | yes |
 | site-analytics.api.536baywin.com | 647, 723 | yes |
-
-## Video-Streaming
-
-| Domain | Lines | Exact match |
-|---|---|---|
-| sgtm.elofizetek.canalplus.com | 678, 723 | yes |
-| sgtm.nabidka.canalplus.com | 679, 725 | yes |
-| sgtm.ponuka.canalplus.com | 680, 724 | yes |
 
