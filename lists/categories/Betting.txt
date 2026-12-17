@@ -173,7 +173,6 @@ ads.mrgreen.com
 tracker.williamhill.com
 smetrics2.williamhill.com
 smetrics.williamhill.com
-analytics.888casino.com
 analytics.777.com
 abtesting-unleash.williamhill.com !
 analytics.888casino.it
@@ -718,9 +717,6 @@ preview-analytics.casinofriday.com
 analytics.api.baywin.com
 sentry.api.baywin.com
 site-analytics.api.baywin.com
-analytics.api.536baywin.com
-sentry.api.536baywin.com
-site-analytics.api.536baywin.com
 analytics.api.538baywin.com
 site-analytics.api.538baywin.com
 sentry.api.538baywin.com
