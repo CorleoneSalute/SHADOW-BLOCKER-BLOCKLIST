@@ -1,10 +1,6 @@
-☁️ CLOUD STORAGE RESEARCH LIST
-======================================================================
+CLOUD STORAGE RESEARCH LIST
 
-## 🔴 GOOGLE DRIVE
-
-### CORE SERVICES
-```
+GOOGLE DRIVE
 drive.google.com
 docs.google.com
 sheets.google.com
@@ -15,10 +11,6 @@ one.google.com
 workspace.google.com
 admin.google.com
 sites.google.com
-```
-
-### AUTHENTICATION
-```
 accounts.google.com
 myaccount.google.com
 oauth2.googleapis.com
@@ -29,10 +21,6 @@ iamcredentials.googleapis.com
 pki.goog
 crl.pki.goog
 ocsp.pki.goog
-```
-
-### API
-```
 www.googleapis.com
 drive.googleapis.com
 driveactivity.googleapis.com
@@ -45,48 +33,26 @@ people.googleapis.com
 script.googleapis.com
 cloudsearch.googleapis.com
 vault.googleapis.com
-```
-
-### CONTENT DELIVERY
-```
 *.googleusercontent.com
 *.drive.google.com
 drive-thirdparty.googleusercontent.com
 *.gstatic.com
 fonts.googleapis.com
-```
-
-### SYNC & UPLOAD
-```
 upload.google.com
 dl.google.com
 backup.googleapis.com
 mobilesync-pa.googleapis.com
-```
-
-### GOOGLE PHOTOS
-```
 photos.google.com
 photos.googleapis.com
 lh.googleusercontent.com
-```
 
----
-
-## 🔴 MICROSOFT ONEDRIVE
-
-### CORE SERVICES
-```
+MICROSOFT ONEDRIVE
 onedrive.com
 www.onedrive.com
 onedrive.live.com
 1drv.com
 1drv.ms
 skydrive.live.com
-```
-
-### AUTHENTICATION
-```
 login.live.com
 login.microsoftonline.com
 login.windows.net
@@ -94,18 +60,10 @@ account.microsoft.com
 oauth.live.com
 aadcdn.msauth.net
 aadcdn.msftauth.net
-```
-
-### API
-```
 graph.microsoft.com
 apis.live.net
 api.onedrive.com
 api.onedrive.live.com
-```
-
-### SYNC & CONTENT
-```
 skyapi.onedrive.live.com
 skyapi.live.net
 skyapi.onedrive.com
@@ -119,32 +77,17 @@ g.live.com
 p.sfx.ms
 oneclient.sfx.ms
 odc.officeapps.live.com
-```
-
-### OFFICE ONLINE
-```
 officeapps.live.com
 office.live.com
 office.com
 www.office.com
-```
-
-### ONEDRIVE FOR BUSINESS
-```
 *.sharepoint.com
 *.onmicrosoft.com
 spoprod-a.akamaihd.net
 spoppe-a.akamaihd.net
-```
-
-### PHOTOS
-```
 photos.live.com
 
-
-🔴 DROPBOX — COMPLETE BLOCKLIST
--------------------------------
-CORE SERVICES
+DROPBOX
 dropbox.com
 www.dropbox.com
 www.db.tt
@@ -166,8 +109,6 @@ hellofax.com
 getdropbox.com
 links.dropbox.com
 dash.ai
-
-CONTENT DELIVERY
 dl.dropboxusercontent.com
 *.dropboxusercontent.com
 photos.dropbox.com
@@ -215,8 +156,6 @@ showbox-au.dropbox.com
 showbox-jp.dropbox.com
 showbox-uk.dropbox.com
 paper-attachments.s3.amazonaws.com
-
-API SERVICES
 api.dropbox.com
 api.dropboxapi.com
 api-content.dropbox.com
@@ -224,8 +163,6 @@ api-content-warp.dropbox.com
 notify.dropbox.com
 api-d.dropbox.com
 client-web.dropbox.com
-
-SYNC
 client.dropbox.com
 client-lb.dropbox.com
 bolt.dropbox.com
@@ -234,13 +171,9 @@ uc.dropbox.com
 block.dropbox.com
 d.dropbox.com
 dl-web.dropbox.com
-
-DROPBOX PAPER
 paper.dropbox.com
 paper-attachments.dropbox.com
 paper.dropboxstatic.com
-
-CAPTCHA / SECURITY
 c.evidon.com
 cdn.arkoselabs.com
 consent.dropbox.com
@@ -248,8 +181,6 @@ ungated.dropbox.com
 dropbox-api.arkoselabs.com
 dropbox-dns.com
 l.evidon.com
-
-TELEMETRY
 log.getdropbox.com
 client-log.dropbox.com
 client-analytics.dropbox.com
@@ -257,35 +188,21 @@ telemetry.dropbox.com
 thunder.dropbox.com
 beacon.dropbox.com
 marketing.dropbox.com
-
-STATIC ASSETS
 *.dropboxstatic.com
 www.dropboxstatic.com
 cfl.dropboxstatic.com
 aem.dropbox.com
 
-
-## 🔴 ICLOUD
-
-### CORE SERVICES
-```
+ICLOUD
 icloud.com
 www.icloud.com
 *.icloud.com
 setup.icloud.com
 statici.icloud.com
-```
-
-### AUTHENTICATION
-```
 appleid.apple.com
 appleid.cdn-apple.com
 idmsa.apple.com
 identity.apple.com
-```
-
-### ICLOUD DRIVE
-```
 *.icloud-content.com
 cvws.icloud-content.com
 *.apple-cloudkit.com
@@ -296,33 +213,18 @@ p25-ckdatabasews.icloud.com
 p44-ckdatabasews.icloud.com
 p55-ckdatabasews.icloud.com
 gateway.icloud.com
-```
-
-### PHOTOS
-```
 p*-content.icloud.com
 p.content.icloud.com
-```
-
-### MAIL
-```
 *.mail.icloud.com
 smtp.mail.me.com
 imap.mail.me.com
 mx01.mail.icloud.com
 mx02.mail.icloud.com
-```
-
-### FIND MY
-```
 fmipmobile.icloud.com
 fmip.icloud.com
 fmfmobile.icloud.com
 
-
-🔴 BOX — COMPLETE BLOCKLIST
----------------------------
-CORE SERVICES
+BOX
 box.com
 www.box.com
 app.box.com
@@ -339,15 +241,11 @@ www.box.net
 box-test.com
 edit.boxlocalhost.com
 *.boxlocalhost.com
-
-API SERVICES
 api.box.com
 upload.box.com
 upload.app.box.com
 upload.ent.box.com
 upload.box.net
-
-CONTENT DELIVERY
 dl.boxcloud.com
 *.boxcloud.com
 public.boxcloud.com
@@ -391,18 +289,12 @@ cdn18.boxcdn.net
 cdn19.boxcdn.net
 cdn20.boxcdn.net
 e3.boxcdn.net
-
-CAPTCHA
 captcha.boxcdn.net
 images-captcha.boxcdn.net
 newassets-captcha.boxcdn.net
 reportapi-captcha.boxcdn.net
-
-TELEMETRY
 analytics.box.com
 client-log.box.com
-
-ADDITIONAL SERVICES
 assets.box.com
 blog.box.com
 community.box.com
@@ -414,45 +306,29 @@ liveapi-cached.yext.com
 liveapi.yext.com
 realtimeanalytics.yext.com
 
-
-🔴 MEGA — COMPLETE BLOCKLIST
-----------------------------
-CORE SERVICES
+MEGA
 mega.nz
 mega.io
 mega.co.nz
-
-API SERVICES
 g.api.mega.co.nz
 eu.api.mega.co.nz
 reqstat.api.mega.co.nz
-
-CONTENT DELIVERY
 *.megausercontent.com
 cms.mega.nz
 eu.static.mega.co.nz
 *.userstorage.mega.co.nz
 g.static.mega.co.nz
 g.cdn1.mega.co.nz
-
-NAMESERVERS
 nslu1.mega.co.nz
 nslu2.mega.co.nz
 nsnl1.mega.co.nz
 nsnl2.mega.co.nz
-
-DEVELOPER
 code.developers.mega.co.nz
 
-
-🔴 PCLOUD — COMPLETE BLOCKLIST
-------------------------------
-CORE SERVICES
+PCLOUD
 pcloud.com
 my.pcloud.com
 docs.pcloud.com
-
-API SERVICES
 api.pcloud.com
 eapi.pcloud.com
 bapi.pcloud.com
@@ -465,52 +341,32 @@ api6.pcloud.com
 api7.pcloud.com
 binapi.pcloud.com
 bineapi.pcloud.com
-
-CONTENT DELIVERY
 filelink.pcloud.com
 
-
-🔴 MEDIAFIRE — COMPLETE BLOCKLIST
----------------------------------
-CORE SERVICES
+MEDIAFIRE
 mediafire.com
 www.mediafire.com
 app.mediafire.com
 www1.mediafire.com
 www2.mediafire.com
-
-CONTENT DELIVERY
 download*.mediafire.com
 *.mfcache.com
 static.mediafire.com
 
-
-🔴 4SHARED — COMPLETE BLOCKLIST
--------------------------------
-CORE SERVICES
+4SHARED
 4shared.com
 www.4shared.com
 search.4shared.com
 upload.4shared.com
-
-API SERVICES
 api.4shared.com
-
-CONTENT DELIVERY
 dc*.4shared.com
 *.4s.io
 dc439.4s.io
 
-🔴 BACKBLAZE B2 — COMPLETE BLOCKLIST
-------------------------------------
-CORE SERVICES
+BACKBLAZE B2
 backblaze.com
 backblazeb2.com
-
-API SERVICES
 api.backblazeb2.com
-
-STORAGE ENDPOINTS
 f000.backblazeb2.com
 f001.backblazeb2.com
 f002.backblazeb2.com
@@ -528,28 +384,18 @@ s3.us-west-004.backblazeb2.com
 s3.us-east-005.backblazeb2.com
 s3.eu-central-003.backblazeb2.com
 
-
-🔴 BACKBLAZE COMPUTER BACKUP — COMPLETE BLOCKLIST
--------------------------------------------------
-CORE SERVICES
+BACKBLAZE COMPUTER BACKUP
 backblaze.com
 www.backblaze.com
 secure.backblaze.com
 help.backblaze.com
-
-BACKUP SERVERS
 *.backblaze.com
 ca*.backblaze.com
 
-
-🔴 WASABI — COMPLETE BLOCKLIST
-------------------------------
-CORE SERVICES
+WASABI
 wasabi.com
 console.wasabisys.com
 status.wasabi.com
-
-STORAGE ENDPOINTS
 s3.wasabisys.com
 *.wasabisys.com
 s3.us-east-1.wasabisys.com
@@ -572,25 +418,18 @@ s3.ap-southeast-2.wasabisys.com
 s3.me-central-1.wasabisys.com
 s3.ap-south-1.wasabisys.com
 s3.ap-northeast-1-ntt.wasabisys.com
-
-API SERVICES
 iam.wasabisys.com
 sts.wasabisys.com
 wacm.wasabisys.com
 partner.wasabisys.com
 
-
-🔴 EGNYTE — COMPLETE BLOCKLIST
-------------------------------
-CORE SERVICES
+EGNYTE
 egnyte.com
 *.egnyte.com
 developers.egnyte.com
 eu.egnyte.com
 egnyte.io
 qa-egnyte.com
-
-CDN / AUTH
 egnytecdn.com
 *.egnytecdn.com
 egnyte-cdn.com
@@ -598,10 +437,7 @@ egnytecloud.com
 auth.egnyte.com
 signin.egnyte.com
 
-
-🔴 IDRIVE — COMPLETE BLOCKLIST
-------------------------------
-CORE SERVICES
+IDRIVE
 idrive.com
 idrivee2.com
 idrivee2-1.com
@@ -613,42 +449,26 @@ www.idrivee2.com
 backup.idrive.com
 media.idrive.com
 evault.idriveonlinebackup.com
-
-API ENDPOINTS
 api.idrivee2.com
 console.idrivee2.com
-
-REGIONAL STORAGE ENDPOINTS
 storage-iad3a.cloud.verizon.com
 storage-ams1a.cloud.verizon.com
 storage-ushaa.cloud.verizon.com
 *.edgedrive.com
 
-
-🔴 VERIZON CLOUD — COMPLETE BLOCKLIST
--------------------------------------
-CORE SERVICES
+VERIZON CLOUD
 verizoncloud.com
 my.cloud.verizon.com
-
-API ENDPOINTS
 cloudapis.verizon.com
 thingspace.verizon.com
 core.thingspace.verizon.com
-
-STORAGE ENDPOINTS
 storage-iad3a.cloud.verizon.com
 storage-ams1a.cloud.verizon.com
 storage-ushaa.cloud.verizon.com
-
-LEGACY MESSAGING (NO LONGER SUPPORTED 2025)
 vtext.com
 vzwpix.com
 
-
-🛡️ NEXTCLOUD — SELF-HOSTED
----------------------------
-PUBLIC INSTANCES
+NEXTCLOUD
 nextcloud.com
 apps.nextcloud.com
 cloud.nextcloud.com
@@ -660,12 +480,9 @@ push-notifications.nextcloud.com
 lookup.nextcloud.com
 lookup-v2.nextcloud.com
 
-
-🛡️ OWNCLOUD — SELF-HOSTED
---------------------------
-PUBLIC INSTANCES
+OWNCLOUD
 owncloud.com
-owncloud.online (DISCONTINUED)
+owncloud.online
 owncloud.dev
 doc.owncloud.com
 marketplace.owncloud.com
@@ -675,13 +492,10 @@ www.owncloud.com
 owncloud.org
 kiteworks.com
 
-
-🛡️ SEAFILE — SELF-HOSTED
--------------------------
-PUBLIC INSTANCES
+SEAFILE
 seafile.com
 cloud.seafile.com
-seacloud.cc (CLOSED - Registration closed ~2020)
+seacloud.cc
 download.seafile.com
 seafile-api.readme.io
 manual.seafile.com
@@ -690,13 +504,7 @@ forum.seafile.com
 seatable.io
 *.seatable.io
 
-
-🛡️ ZERO-KNOWLEDGE (E2EE - PRIVACY-FOCUSED)
--------------------------------------------
-
 PROTONDRIVE (Switzerland - E2EE)
---------------------------------
-CORE SERVICES
 drive.proton.me
 proton.me
 api.protonmail.com
@@ -713,8 +521,6 @@ protonmail.ch
 *.protonweb.com
 pmecdn.protonweb.com
 lumo.proton.me
-
-API ENDPOINTS
 drive-api.proton.me
 mail-api.proton.me
 pass-api.proton.me
@@ -722,21 +528,14 @@ verify-api.proton.me
 vpn-api.proton.me
 account-api.proton.me
 calendar-api.proton.me
-
-STORAGE
 zrh-storage.proton.me
-
-DNS/STATUS
 ns1.proton.me
 ns2.proton.me
 ns3.proton.me
 reports.proton.me
 status.proton.me
 
-
 TRESORIT (Switzerland/Hungary - E2EE)
--------------------------------------
-CORE SERVICES
 tresorit.com
 web.tresorit.com
 *.tresorit.io
@@ -761,33 +560,24 @@ branding.tresoritusercontent.com
 tresoritusercontent.azurewebsites.net
 cdn.tresorit.com
 installer.tresorit.com
-
-CDN / AZURE
 az579219.vo.msecnd.net
 webclient-cdn-v2.azureedge.net
 brandingstorage.azureedge.net
 webclient-cdn.azureedge.net
 northeurope-0.in.applicationinsights.azure.com
 northeurope-2.in.applicationinsights.azure.com
-
-INTEGRATIONS
 google.ext.tresorit.com
 ext-google-cdn.tresorit.com
 m365.ext.tresorit.com
 ext-m365-cdn.tresorit.com
 teams.ext.tresorit.com
 ext-teams-cdn.tresorit.com
-
-AZURE STORAGE (File Storage Pattern)
 filestorage00.blob.core.windows.net
 filestorage00-internetrouting.blob.core.windows.net
 filestorage00-microsoftrouting.blob.core.windows.net
-*.blob.core.windows.net (filestorage00–99 pattern)
-
+*.blob.core.windows.net
 
 SYNC.COM (Canada - E2EE)
-------------------------
-CORE SERVICES
 sync.com
 cp.sync.com
 api.sync.com
@@ -801,24 +591,16 @@ help.sync.com
 blog.sync.com
 status.sync.com
 
-
 ICEDRIVE (E2EE)
----------------
-CORE SERVICES
 icedrive.net
 api.icedrive.net
 docs.icedrive.net
 
-
 FILEN (E2EE)
-------------
-CORE SERVICES
 filen.io
 gateway.filen.io
 docs.filen.io
 docs.cli.filen.io
-
-INGEST ENDPOINTS
 ingest.filen.io
 ingest.filen.net
 ingest.filen-1.net
@@ -827,8 +609,6 @@ ingest.filen-3.net
 ingest.filen-4.net
 ingest.filen-5.net
 ingest.filen-6.net
-
-EGEST ENDPOINTS
 egest.filen.io
 egest.filen.net
 egest.filen-1.net
@@ -838,10 +618,7 @@ egest.filen-4.net
 egest.filen-5.net
 egest.filen-6.net
 
-
 INTERNXT (Spain - E2EE)
------------------------
-CORE SERVICES
 internxt.com
 drive.internxt.com
 api.internxt.com
@@ -854,18 +631,13 @@ news.internxt.com
 antivirus.internxt.com
 cleaner.internxt.com
 status.internxt.com
-
-API / STORAGE
 gateway.api.internxt.com
 storage.internxt.com
 bridge.internxt.com
 s3.internxt.com
 eu-west-1.internxt.com
 
-
-🔴 DRIME (France - E2EE)
-------------------------
-CORE SERVICES
+DRIME (France - E2EE)
 drime.cloud
 app.drime.cloud
 support.drime.cloud
@@ -874,14 +646,9 @@ cli.drime.cloud
 *.drime.cloud
 api.drime.cloud
 storage.drime.cloud
-
-STATIC/CDN
 framerusercontent.com
 
-
-🔴 KDRIVE by INFOMANIAK (Switzerland)
--------------------------------------
-CORE SERVICES
+KDRIVE by INFOMANIAK (Switzerland)
 kdrive.infomaniak.com
 drive.infomaniak.com
 manager.infomaniak.com
@@ -892,22 +659,15 @@ etik.infomaniak.com
 collaborative.infomaniak.com
 swiss-backup.infomaniak.com
 news.infomaniak.com
-
-WEBDAV/SYNC
 connect.drive.infomaniak.com
 *.connect.kdrive.infomaniak.com
 sync.infomaniak.com
 config.infomaniak.com
-
-API/AUTH
 developer.infomaniak.com
 api.infomaniak.com
 keystone.pub1.infomaniak.cloud
 
-
-🔴 KOOFR (Slovenia)
--------------------
-CORE SERVICES
+KOOFR (Slovenia)
 koofr.eu
 app.koofr.net
 koofr.net
@@ -916,23 +676,16 @@ storage.koofr.net
 cdn.koofr.net
 rclone.koofr.net
 
-
-🔴 JOTTACLOUD (Norway)
-----------------------
-CORE SERVICES
+JOTTACLOUD (Norway)
 jottacloud.com
 www.jottacloud.com
 docs.jottacloud.com
-
-API/JFS
 jfs.jottacloud.com
 www.jottacloud.com/jfs
 api.jottacloud.com
 id.jottacloud.com
 login.jottacloud.com
 stats.jottacloud.com
-
-WHITE LABEL BRANDS
 getsky.no
 elkjopcloud.no
 elgiganten.se
@@ -944,26 +697,16 @@ telicloud.no
 pluscloud.no
 nextgentel.no
 
-
-🔴 OPENDRIVE (USA)
-------------------
-CORE SERVICES
+OPENDRIVE (USA)
 opendrive.com
 www.opendrive.com
 od.lk
-
-API ENDPOINTS
 web.opendrive.com
 ai2.opendrive.com
 api.opendrive.com
-
-DOWNLOAD/CDN
 dl.opendrive.com
 
-
-🔴 TERABOX (Japan/Flextech Inc.)
---------------------------------
-CORE SERVICES
+TERABOX (Japan/Flextech Inc.)
 terabox.com
 www.terabox.com
 blog.terabox.com
@@ -994,21 +737,14 @@ terabox.fun
 terabox.link
 teraboxlink.com
 teraboxurl.com
-
-API/CDN
 ymg-api.terabox.com
 c-jp.terabox.com
 d.terabox.com
 nrd.terabox.com
 pc-client.terabox.com
-
-PARENT COMPANY
 flextech-official.com
 
-
-🔴 DEGOO (Sweden)
------------------
-CORE SERVICES
+DEGOO (Sweden)
 degoo.com
 www.degoo.com
 app.degoo.com
@@ -1016,26 +752,18 @@ api.degoo.com
 cdn.degoo.com
 storage.degoo.com
 
-
-🔴 BLOMP (USA)
---------------
-CORE SERVICES
+BLOMP (USA)
 blomp.com
 www.blomp.com
 www9.blomp.com
 dashboard.blomp.com
-
-API/AUTH
 authenticate.blomp.com
 authenticate.ain.net
 api.blomp.com
 storage.blomp.com
 *.ain.net
 
-
-🔴 ZOOLZ / BIGMIND (UK/Genie9)
-------------------------------
-CORE SERVICES
+ZOOLZ / BIGMIND (UK/Genie9)
 zoolz.com
 www.zoolz.com
 bigmind.genie9.com
@@ -1048,24 +776,16 @@ storage.genie9.com
 api.genie9.com
 *.genie9.com
 
-
-🔴 SPIDEROAK ONE (USA)
-----------------------
-CORE SERVICES
+SPIDEROAK ONE (USA)
 spideroak.com
 www.spideroak.com
 spideroak.support
 storage.spideroak.com
 sync.spideroak.com
 hive.spideroak.com
-
-API ENDPOINTS
 api.spideroak.com
 
-
-🔴 CARBONITE (USA/OpenText)
----------------------------
-CORE SERVICES
+CARBONITE (USA/OpenText)
 carbonite.com
 www.carbonite.com
 support.carbonite.com
@@ -1074,15 +794,10 @@ carboniteserver.com
 opentext.com
 api.carbonite.com
 members.carbonite.com
-
-VAULT/BACKUP ENDPOINTS
 *.mysecuredatavault.com
 red-*.mysecuredatavault.com
 
-
-🔴 LIVEDRIVE (UK/j2 Global)
----------------------------
-CORE SERVICES
+LIVEDRIVE (UK/j2 Global)
 livedrive.com
 www.livedrive.com
 api.livedrive.com
@@ -1093,13 +808,7 @@ storage.livedrive.com
 *.j2global.com
 j2global.com
 
-
-🔴 CHINESE CLOUD SERVICES
--------------------------
-
 BAIDU CLOUD (Baidu Pan)
------------------------
-CORE SERVICES
 pan.baidu.com
 yun.baidu.com
 pcs.baidu.com
@@ -1116,25 +825,17 @@ bce.baidu.com
 nj02cmcc.baidupcs.com
 nj02ct.baidupcs.com
 nj02un.baidupcs.com
-
-CDN
 lx.cdn.baidupcs.com
 *.cdn.baidupcs.com
 
-
 TENCENT WEIYUN
---------------
-CORE SERVICES
 weiyun.com
 www.weiyun.com
 njc-download.weiyun.com
 www.weiyun.com/disk/index-en.html
 dldir1.qq.com
 
-
 ALIBABA CLOUD DRIVE (Alipan)
-----------------------------
-CORE SERVICES
 aliyundrive.com
 www.aliyundrive.com
 www.alipan.com
@@ -1150,10 +851,7 @@ gw.api.alipan.com
 openapi.alipan.com
 *.alipan.com
 
-
 360 CLOUD
----------
-CORE SERVICES
 yunpan.360.cn
 eyun.360.cn
 login.360.cn
@@ -1167,13 +865,7 @@ safe.360.cn
 cloud.360.cn
 i.360.cn
 
-
-🔴 REGIONAL CLOUD SERVICES
---------------------------
-
 YANDEX DISK (Russia)
---------------------
-CORE SERVICES
 disk.yandex.com
 disk.yandex.ru
 downloader.disk.yandex.ru
@@ -1196,13 +888,8 @@ id.yandex.ru
 uploader.disk.yandex.net
 downloader.disk.yandex.net
 
-
 MAIL.RU CLOUD (Russia / VK)
----------------------------
-CORE SERVICES
 cloud.mail.ru
-
-UPLOAD/CONTENT
 cloclo21-upload.cloud.mail.ru
 cloclo4.cldmail.ru
 cloclo*.datacloudmail.ru
@@ -1218,10 +905,7 @@ hb.bizmrg.com
 *.mcs.mail.ru
 vk.com
 
-
 NAVER MYBOX (South Korea)
--------------------------
-CORE SERVICES
 mybox.naver.com
 nid.naver.com
 help.naver.com
@@ -1234,10 +918,7 @@ nstatic.net
 ndrive.naver.com
 static.nid.naver.com
 
-
 HIVENET (Switzerland)
----------------------
-CORE SERVICES
 hivenet.com
 hivedisk.com
 help.hivenet.com
