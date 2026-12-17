@@ -5706,6 +5706,7 @@ analytics.hollywoodlife.com
 analytics.homebank.ro
 analytics.homes.com
 analytics.hottopic.com
+analytics.iatitools.com
 analytics.id.amazongames.com
 analytics.idfnet.net
 analytics.ifanrusercontent.com
@@ -16319,6 +16320,7 @@ gm99.com
 gmetrics.getbeamer.com
 gml-grp.com
 gmmhlk.techstar.ro
+gmn.gloo.com
 gmnameplate.actonservice.com
 gmodmp.jp
 gmossp-sp.jp
@@ -26289,6 +26291,7 @@ mincharge.com
 mindfulgem.com
 mindtake.com
 mine.nahnoji.cz
+minedcoins.com
 mineinvoice.com
 minerad.com
 minero.cc
@@ -26714,6 +26717,7 @@ muddlingthroughcode.com
 mugapi.lazzarionline.com
 muhttw.spotlightstores.com
 mujjrh.stylenanda.com
+muleoutlaw.com
 multicounter.de
 multimedia.netplusentremont.ch
 munchkin.marketo.net
@@ -29756,6 +29760,7 @@ px-intl.ucweb.com
 px.derstandard.at
 px.dmp.zaloapp.com
 px.effirst.com
+px.f4pz.com
 px.marchex.io
 px.mountain.com
 px.owneriq.net
@@ -30432,6 +30437,7 @@ remixbistro.com
 remixslot.com
 remnkv.doda.jp
 remote.carte-gr.total.fr
+remoterange.com
 removeads.workers.dev
 remp-beam.golem.de
 remp.nv.ua
@@ -46138,6 +46144,7 @@ wellness.palomarhealth.org
 wellscopy.com
 welt-der-links.de
 wemqip.misli.com
+wentasunder.com
 weoccn.bonito.pl
 wepany.tripbeat.com
 wernerelectric.actonservice.com
