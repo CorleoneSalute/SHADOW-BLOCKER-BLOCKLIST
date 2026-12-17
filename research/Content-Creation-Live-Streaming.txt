@@ -587,6 +587,8 @@ biliintl.com
 bilicdn1.com
 bilibili.tv
 bilibili.us
+
+
 NIMO TV
 nimo.tv
 www.nimo.tv
@@ -627,32 +629,8 @@ help.airmeet.com
 *.edge.sd-rtn.com
 *.daily.co
 *.wss.daily.co
-prod-ks.pluot.blue
-stun.cloudflare.com
-global.stun.twilio.com
-turn.cloudflare.com
-*.turn.twilio.com
-*.litix.io
-*.mux.com
-*.firebaseio.com
-*.firebasedatabase.app
-*.sentry.io
-*.cloudfront.net
-*.newrelic.com
-*.nr-data.net
-*.appcues.com
-*.appcues.net
-*.freshchat.com
-*.unpkg.com
-*.jsdelivr.net
-*.giphy.com
-*.noembed.com
-*.symbl.ai
 airmeet-files.s3.ap-south-1.amazonaws.com
 airmeet-images.s3.ap-south-1.amazonaws.com
-content-hub-content-library.s3.ap-south-1.amazonaws.com
-prod-eu-west-1-images.s3.eu-west-1.amazonaws.com
-prod-us-west-2-images.s3.us-west-2.amazonaws.com
 
 CVENT
 
