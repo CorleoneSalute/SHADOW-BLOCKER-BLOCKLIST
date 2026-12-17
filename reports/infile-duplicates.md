@@ -1,6 +1,6 @@
 # In-File Duplicate Domain Report
 
-Generated: 2026-12-17 20:16 UTC
+Generated: 2026-12-17 20:25 UTC
 
 Domains that appear more than once within the SAME category
 file - usually a copy-paste mistake in a large file. The build
@@ -12,7 +12,7 @@ identical (same case, same trailing "!" flag). "no" means they
 differ - worth a closer look, since a mismatched "!" flag
 changes which tier the domain ends up in.
 
-10 duplicate domain(s) found across 2 file(s):
+6 duplicate domain(s) found across 1 file(s):
 
 ## AD-Network
 
@@ -24,13 +24,4 @@ changes which tier the domain ends up in.
 | novaads.io | 3618, 4122 | yes |
 | maxsa648.website | 3949, 3951 | yes |
 | maxthu741.site | 3950, 3952 | yes |
-
-## Betting
-
-| Domain | Lines | Exact match |
-|---|---|---|
-| analytics.888casino.com | 168, 176 | yes |
-| analytics.api.536baywin.com | 645, 721 | yes |
-| sentry.api.536baywin.com | 646, 722 | yes |
-| site-analytics.api.536baywin.com | 647, 723 | yes |
 
