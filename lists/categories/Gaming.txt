@@ -122,6 +122,7 @@ ecsv2.roblox.com ! # ⚠️ Blocking may cause Roblox client configuration failu
 abtesting.roblox.com
 ads.roblox.com
 analytics.roblox.com
+realtime-signalr.roblox.com
 
 # GOG GALAXY
 insights-collector.gog.com
