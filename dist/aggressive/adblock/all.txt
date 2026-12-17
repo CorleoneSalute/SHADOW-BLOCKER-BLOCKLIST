@@ -1,7 +1,7 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12302
-# Generated: 2026-12-16 (UTC) - auto-generated, do not edit by hand
+# Total domains: 12303
+# Generated: 2026-12-17 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -410,6 +410,7 @@
 ||adbreaks.yieldlab.net^
 ||adbrix.ai^
 ||adbucks.com^
+||adbunny.io^
 ||adc3-launch.adcolony.com^
 ||adcanny.com^
 ||adcannybid.com^

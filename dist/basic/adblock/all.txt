@@ -1,7 +1,7 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11793
-# Generated: 2026-12-16 (UTC) - auto-generated, do not edit by hand
+# Total domains: 11794
+# Generated: 2026-12-17 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -387,6 +387,7 @@
 ||adbreaks.yieldlab.net^
 ||adbrix.ai^
 ||adbucks.com^
+||adbunny.io^
 ||adc3-launch.adcolony.com^
 ||adcanny.com^
 ||adcannybid.com^
