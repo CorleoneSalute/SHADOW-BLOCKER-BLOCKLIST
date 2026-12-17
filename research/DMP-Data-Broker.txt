@@ -1,8 +1,6 @@
 DATA BROKERS & DMP RESEARCH LIST
 
-🔴  DATA BROKERS  &  DMP
-
-ACXIOM  (Largest consumer data broker)
+ACXIOM
 acxiom.com
 acxiom.net
 acxiom.uk
@@ -23,7 +21,7 @@ abilitec.acxiom.com
 identitylink.acxiom.com
 t.acxiom-online.com
 
-EXPERIAN  (Credit bureau + data broker — Marketing Services)
+EXPERIAN
 experian.com
 experian.co.uk
 experian.de
@@ -49,7 +47,7 @@ api-sandbox.experian.com
 eccmp.com
 ats.eccmp.com
 
-EPSILON  (Publicis — loyalty program data & audience cooperative)
+EPSILON
 epsilon.com
 epsilon.co.uk
 epsilon.de
@@ -67,7 +65,7 @@ publishersupport.conversantmedia.com
 abacus.epsilon.com
 agilityone.epsilon.com
 
-ORACLE DATA CLOUD  (BlueKai DMP — behavioral tracking)
+ORACLE DATA CLOUD
 bluekai.com
 bkrtx.com
 tags.bluekai.com
@@ -83,7 +81,7 @@ datalogix.com
 api.datalogix.com
 pixel.datalogix.com
 
-LOTAME  (DMP)
+LOTAME
 lotame.com
 lotame.io
 api.lotame.com
@@ -109,7 +107,7 @@ bcp.st.crwdcntrl.net
 c.st.ltmsphrcl.net
 ts.crwdcntrl.net
 
-EYEOTA  (Audience data)
+EYEOTA
 eyeota.net
 eyeota.com
 ps.eyeota.net
@@ -117,7 +115,7 @@ api.eyeota.net
 match.eyeota.net
 sync.eyeota.net
 
-TRANSUNION  (TruAudience + Neustar)
+TRANSUNION
 transunion.com
 transunioninteractive.com
 truoptik.com
@@ -135,7 +133,7 @@ cdn.neustar.biz
 home.neustar
 onboarding.neustar.biz
 
-EQUIFAX  (Credit bureau + data broker)
+EQUIFAX
 equifax.com
 equifax.co.uk
 equifax.ca
@@ -149,7 +147,7 @@ developer.equifax.com
 workforce.equifax.com
 equifaxsecurity2017.com
 
-L2 POLITICAL  (Voter data)
+L2 POLITICAL
 l2political.com
 l2inc.com
 l2datamapping.com
@@ -163,12 +161,12 @@ aristotleinternational.com
 votermapping.com
 integrityid.com
 
-WILAND  (Direct marketing data)
+WILAND
 wiland.com
 api.wiland.com
 platform.wiland.com
 
-MERKLE  (Dentsu Aegis — marketing data broker)
+MERKLE
 merkle.com
 merkleinc.com
 api.merkle.com
@@ -179,7 +177,7 @@ dentsu.com
 m1.merkle.com
 4cite.com
 
-BOMBORA  (B2B intent data)
+BOMBORA
 bombora.com
 api.bombora.com
 app.bombora.com
@@ -189,7 +187,7 @@ insights.bombora.com
 tag.bombora.com
 netfactor.com
 
-ZOOMINFO  (B2B profiling)
+ZOOMINFO
 zoominfo.com
 zoom.info
 discoverorg.com
@@ -206,7 +204,7 @@ formcomplete.zoominfo.com
 tech-docs-library.zoominfo.com
 clickagy.com
 
-CLEARBIT  (Email → Full Profile — HubSpot Breeze Intelligence)
+CLEARBIT
 clearbit.com
 api.clearbit.com
 reveal.clearbit.com
@@ -223,7 +221,7 @@ person-stream.clearbit.com
 stream.clearbit.com
 d2ojpxxtu63wzl.cloudfront.net
 
-FULLCONTACT  (Identity resolution — Ziff Davis)
+FULLCONTACT
 fullcontact.com
 api.fullcontact.com
 app.fullcontact.com
@@ -237,8 +235,8 @@ tag.fullcontact.com
 cr.fullcontact.com
 streme.fullcontact.com
 ziffmedia.com
-TOWERDATA / ATDATA  (Email append services)
 
+TOWERDATA / ATDATA
 towerdata.com
 rapleaf.com
 api.towerdata.com
@@ -246,7 +244,7 @@ intelligence.towerdata.com
 atdata.com
 api.atdata.com
 
-INFUTOR  (Data enhancement)
+INFUTOR
 infutor.com
 api.infutor.com
 data.infutor.com
@@ -254,22 +252,22 @@ apidocs.infutor.com
 batchdocs.infutor.com
 sedt.infutor.com
 
-STIRISTA  (B2B/B2C data)
+STIRISTA
 stirista.com
 api.stirista.com
 docs.stirista.com
 app.stirista.com
 
-TAPAD  (Cross-device tracking — Experian)
+TAPAD
 tapad.com
 api.tapad.com
 tapestry.tapad.com
 
-ANALYTICS IQ  (Behavioral predictions)
+ANALYTICS IQ
 analytics-iq.com
 api.analytics-iq.com
 
-PERMUTIVE  (DMP)
+PERMUTIVE
 permutive.com
 permutive.net
 permutive.app
@@ -281,7 +279,7 @@ amp.permutive.app
 edge.permutive.app
 support.permutive.com
 
-DUN & BRADSTREET  (B2B data)
+DUN & BRADSTREET
 dnb.com
 direct.dnb.com
 plus.dnb.com
@@ -305,7 +303,7 @@ nielsen.com
 nlsndirect.com
 mrpdata.net
 
-DATA AXLE  ( Infogroup)
+DATA AXLE  (Infogroup)
 data-axle.com
 infogroup.com
 exactdata.com
@@ -317,7 +315,7 @@ salesgenie.com
 listgiant.com
 adstradata.com
 
-NAVEGG  (LATAM DMP Leader)
+NAVEGG
 navegg.com
 navegg.net
 navegg.com.br
@@ -351,7 +349,7 @@ asapp.navdmp.com
 musr.navdmp.com
 vht.navdmp.com
 
-THROTLE  (Identity resolution)
+THROTLE
 throtle.io
 CORELOGIC → COTALITY  (Property & financial data — Mart 2025 rebrand)
 corelogic.com
@@ -359,9 +357,7 @@ cotality.com
 dataquick.com
 teletrack.com
 
-🟠  MOBILE DATA BROKER'LAR  (Location Tracking)
-
-FACTUAL / FOURSQUARE  (Movement SDK)
+FACTUAL / FOURSQUARE
 factual.com
 foursquare.com
 foursquare-fabric.com
@@ -378,7 +374,7 @@ location.foursquare.com
 studio.foursquare.com
 docs.foursquare.com
 
-SAFEGRAPH  (50M+ POI)
+SAFEGRAPH
 safegraph.com
 safegraph.io
 api.safegraph.com
@@ -388,19 +384,20 @@ mobility.safegraph.com
 placekey.io
 openlocalte.io
 
-CUEBIQ  (Location intelligence)
+CUEBIQ
 cuebiq.com
 cuebiq.it
 api.cuebiq.com
 sdk.cuebiq.com
 events.cuebiq.com
 help.cuebiq.com
+
 MOBILEWALLA  (FTC Restricted in December 2024)
 mobilewalla.com
 api.mobilewalla.com
 sdk.mobilewalla.com
 
-ADSQUARE  (70M POI — 26 countries)
+ADSQUARE
 adsquare.com
 api.adsquare.com
 help.adsquare.com
@@ -408,7 +405,7 @@ exchange.adsquare.com
 rtb.adsquare.com
 match.adsquare.com
 
-PLACED  (Foursquare-owned — 2019 acquired from Snap)
+PLACED  (Foursquare)
 placed.com
 
 UBIMO → VERICAST  (Quotient Technology)
@@ -416,7 +413,7 @@ ubimo.com
 api.ubimo.com
 vericast.com
 
-VERVE GROUP  (Location + AdCel + Smaato + PubNative)
+VERVE GROUP
 verve.com
 vervemobile.com
 vrvm.com
@@ -441,7 +438,7 @@ gravyanalytics.com
 api.gravyanalytics.com
 venntel.com
 
-❌ X-MODE SOCIAL → OUTLOGIC  (FTC Restricted in April 2024)
+X-MODE SOCIAL → OUTLOGIC  (FTC Restricted in April 2024)
 xmode.io
 xmode.com
 outlogic.io
