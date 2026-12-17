@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12303
+# Total domains: 12304
 # Generated: 2026-12-17 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -8717,6 +8717,7 @@ realdefen.se
 realdefense.com
 realeus24.com
 realnetworks.com
+realtime-signalr.roblox.com
 realtime.adikteev.com
 realtime.luckyorange.com
 realtime.remerge.io

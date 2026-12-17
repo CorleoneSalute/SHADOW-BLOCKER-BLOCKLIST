@@ -1,6 +1,6 @@
 # ============================================================
 # GAMING BLOCKLIST - BASIC
-# Total domains: 145
+# Total domains: 146
 # Generated: 2026-12-17 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -98,6 +98,7 @@
 ||orbit-telemetry.ubi.com^
 ||overseauspider.yuanshen.com^
 ||prod.log.uswdc01.shadow.tech^
+||realtime-signalr.roblox.com^
 ||rsg.sc.omtrdc.net^
 ||rum.battle.net^
 ||sa.telemetry.sgp.pvp.net^

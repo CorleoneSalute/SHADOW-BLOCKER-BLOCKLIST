@@ -1,6 +1,6 @@
 # ============================================================
 # GAMING BLOCKLIST - AGGRESSIVE
-# Total domains: 151
+# Total domains: 152
 # Generated: 2026-12-17 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -100,6 +100,7 @@ orbit-telemetry.ubi.com
 overseauspider.yuanshen.com
 personalisation-slackbot.val.sgp.pvp.net
 prod.log.uswdc01.shadow.tech
+realtime-signalr.roblox.com
 receive-lp1.dg.srv.nintendo.net
 receive-lp1.er.srv.nintendo.net
 receive.p01.lp1.dg.srv.nintendo.net

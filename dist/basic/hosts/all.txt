@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11794
+# Total domains: 11795
 # Generated: 2026-12-17 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -8351,6 +8351,7 @@
 0.0.0.0 realdefense.com
 0.0.0.0 realeus24.com
 0.0.0.0 realnetworks.com
+0.0.0.0 realtime-signalr.roblox.com
 0.0.0.0 realtime.adikteev.com
 0.0.0.0 realtime.luckyorange.com
 0.0.0.0 realtime.remerge.io
