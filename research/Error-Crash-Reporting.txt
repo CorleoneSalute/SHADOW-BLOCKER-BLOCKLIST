@@ -1,6 +1,6 @@
 ERROR TRACKING & CRASH REPORTING RESEARCH LIST
 
-SENTRY — 27 domains
+SENTRY
 sentry.io
 sentry.com
 us.sentry.io
@@ -27,7 +27,8 @@ blog.sentry.io
 getsentry.com
 app.getsentry.com
 docs.getsentry.com
-ROLLBAR — 7 domains
+
+ROLLBAR
 rollbar.com
 api.rollbar.com
 d37gvrvc0wt4s1.cloudfront.net
@@ -35,7 +36,8 @@ cdn.rollbar.com
 rum.rollbar.com
 www.rollbar.com
 items.rollbar.com
-BUGSNAG — 18 domains
+
+BUGSNAG
 bugsnag.com
 api.bugsnag.com
 notify.bugsnag.com
@@ -54,7 +56,8 @@ upload.bugsnag.com
 upload.bugsnag.smartbear.com
 api.bugsnag.smartbear.com
 app.bugsnag.smartbear.com
-AIRBRAKE — 9 domains
+
+AIRBRAKE
 airbrake.io
 api.airbrake.io
 www.airbrake.io
@@ -64,7 +67,8 @@ status.airbrake.io
 blog.airbrake.io
 notifier-configs.airbrake.io
 ssljscdn.airbrake.io
-RAYGUN — 10 domains
+
+RAYGUN
 raygun.com
 raygun.io
 api.raygun.io
@@ -75,7 +79,8 @@ rum.raygun.io
 pulse.raygun.com
 www.raygun.com
 app.raygun.io
-HONEYBADGER — 8 domains
+
+HONEYBADGER
 honeybadger.io
 api.honeybadger.io
 js.honeybadger.io
@@ -84,7 +89,8 @@ www.honeybadger.io
 eu-api.honeybadger.io
 app.honeybadger.io
 eu-app.honeybadger.io
-TRACKJS — 9 domains
+
+TRACKJS
 trackjs.com
 usage.trackjs.com
 cdn.trackjs.com
@@ -94,17 +100,20 @@ capture.trackjs.com
 fault.trackjs.com
 releases.trackjs.com
 errors.trackjs.com
-APPSIGNAL — 5 domains
+
+APPSIGNAL
 appsignal.com
 push.appsignal.com
 www.appsignal.com
 api.appsignal.com
 appsignal-endpoint.net
-ELMAH.IO — 3 domains
+
+ELMAH.IO
 elmah.io
 api.elmah.io
 www.elmah.io
-BACKTRACE — 8 domains
+
+BACKTRACE
 backtrace.io
 api.backtrace.io
 submit.backtrace.io
@@ -113,13 +122,15 @@ www.backtrace.io
 *.sp.backtrace.io
 unreal.backtrace.io
 backtrace.sp.backtrace.io
-EXCEPTIONLESS — 5 domains
+
+EXCEPTIONLESS
 exceptionless.com
 collector.exceptionless.io
 api.exceptionless.io
 www.exceptionless.com
 heartbeat.exceptionless.io
-INSTABUG (NOW LUCIQ) — 9 domains
+
+INSTABUG (LUCIQ)
 instabug.com
 api.instabug.com
 dashboard.instabug.com
@@ -129,7 +140,8 @@ luciq.ai
 api.luciq.ai
 docs.luciq.ai
 app.luciq.ai
-FIREBASE CRASHLYTICS — 15 domains
+
+FIREBASE CRASHLYTICS
 firebasecrashlytics.googleapis.com
 crashlyticsreports-pa.googleapis.com
 firebase-settings.crashlytics.com
@@ -145,7 +157,8 @@ firebaseremoteconfig.googleapis.com
 firebasecrashlyticssymbols.googleapis.com
 app-measurement.com
 firebaseio.com
-BUGFENDER — 11 domains
+
+BUGFENDER
 bugfender.com
 www.bugfender.com
 app.bugfender.com
@@ -157,7 +170,8 @@ support.bugfender.com
 status.bugfender.com
 blog.bugfender.com
 ips.bugfender.com
-BUGSEE — 11 domains
+
+BUGSEE
 bugsee.com
 www.bugsee.com
 app.bugsee.com
@@ -169,7 +183,8 @@ support.bugsee.com
 status.bugsee.com
 blog.bugsee.com
 ips.bugsee.com
-BUGSPLAT — 7 domains
+
+BUGSPLAT
 bugsplat.com
 www.bugsplat.com
 app.bugsplat.com
@@ -177,7 +192,8 @@ api.bugsplat.com
 download.bugsplat.com
 docs.bugsplat.com
 changelog.bugsplat.com
-GLITCHTIP — 6 domains
+
+GLITCHTIP
 glitchtip.com
 www.glitchtip.com
 app.glitchtip.com
