@@ -1,7 +1,7 @@
 # ============================================================
 # AD NETWORK BLOCKLIST - AGGRESSIVE
-# Total domains: 2717
-# Generated: 2026-12-17 (UTC) - auto-generated, do not edit by hand
+# Total domains: 2718
+# Generated: 2026-12-18 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -203,6 +203,7 @@
 ||admaster.com.cn^
 ||admaven.com^
 ||admax.com.tr^
+||admax.space^
 ||admaxserver.com^
 ||admedia.com^
 ||admedia.network^
