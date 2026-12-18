@@ -1,7 +1,7 @@
 AD NETWORK BLOCKLIST 
 
 # Total domains: 2718
-# Total platforms: 500
+# Total platforms: 501
 # Last update: 2026/12/18
 # Note: trailing "!" marks a domain as aggressive-only
 
@@ -4162,3 +4162,10 @@ adbunny.io
 # admax.space
 
 admax.space
+
+# AdMax
+
+admax.website
+admax.bg
+admax.ro
+admax.agency
