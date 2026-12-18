@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12305
+# Total domains: 12309
 # Generated: 2026-12-18 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -537,8 +537,12 @@
 ||admaster.co^
 ||admaster.com.cn^
 ||admaven.com^
+||admax.agency^
+||admax.bg^
 ||admax.com.tr^
+||admax.ro^
 ||admax.space^
+||admax.website^
 ||admaxserver.com^
 ||admedia.com^
 ||admedia.network^
