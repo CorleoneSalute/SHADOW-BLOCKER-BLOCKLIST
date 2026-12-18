@@ -1,11 +1,13 @@
 # ============================================================
 # CDN EDGE NETWORK BLOCKLIST - BASIC
-# Total domains: 101
+# Total domains: 105
 # Generated: 2026-12-18 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
 2fa-analytics.medianova.com
+ad.cloudflare.net
+ad.truffled.lol.cdn.cloudflare.net
 adilisik-analytics.medianova.com
 ads.cdn.live
 adverster.b-cdn.net
@@ -62,12 +64,14 @@ inveon-analytics.medianova.com
 koctas-analytics.medianova.com
 koton-analytics.medianova.com
 kuveytturk-analytics.medianova.com
+log.pro.c01.kr.cdn.cloudflare.net
 logging-report-api.bunny.net
 logging-report.bunny.net
 logging.bunnycdn.com
 ltana1o4-analytics.medianova.com
 medianova-analytics.medianova.com
 metric.edgekey.net
+metrics.links.gointospace.app.cdn.cloudflare.net
 mkk-monitoring.medianova.com
 mnwp2-analytics.medianova.com
 mnwp5-analytics.medianova.com

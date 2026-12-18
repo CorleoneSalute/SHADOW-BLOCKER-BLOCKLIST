@@ -1,11 +1,13 @@
 # ============================================================
 # CDN EDGE NETWORK BLOCKLIST - AGGRESSIVE
-# Total domains: 103
+# Total domains: 107
 # Generated: 2026-12-18 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
 0.0.0.0 2fa-analytics.medianova.com
+0.0.0.0 ad.cloudflare.net
+0.0.0.0 ad.truffled.lol.cdn.cloudflare.net
 0.0.0.0 adilisik-analytics.medianova.com
 0.0.0.0 ads.cdn.live
 0.0.0.0 adverster.b-cdn.net
@@ -64,12 +66,14 @@
 0.0.0.0 koctas-analytics.medianova.com
 0.0.0.0 koton-analytics.medianova.com
 0.0.0.0 kuveytturk-analytics.medianova.com
+0.0.0.0 log.pro.c01.kr.cdn.cloudflare.net
 0.0.0.0 logging-report-api.bunny.net
 0.0.0.0 logging-report.bunny.net
 0.0.0.0 logging.bunnycdn.com
 0.0.0.0 ltana1o4-analytics.medianova.com
 0.0.0.0 medianova-analytics.medianova.com
 0.0.0.0 metric.edgekey.net
+0.0.0.0 metrics.links.gointospace.app.cdn.cloudflare.net
 0.0.0.0 mkk-monitoring.medianova.com
 0.0.0.0 mnwp2-analytics.medianova.com
 0.0.0.0 mnwp5-analytics.medianova.com

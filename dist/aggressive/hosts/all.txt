@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12313
+# Total domains: 12317
 # Generated: 2026-12-18 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -280,6 +280,7 @@
 0.0.0.0 ad.betou.bet.br
 0.0.0.0 ad.cdn.pandora.xiaomi.com
 0.0.0.0 ad.click.g.doubleclick.net
+0.0.0.0 ad.cloudflare.net
 0.0.0.0 ad.com
 0.0.0.0 ad.cookpad.com
 0.0.0.0 ad.cookpad.jp
@@ -347,6 +348,7 @@
 0.0.0.0 ad.thefacebook.com
 0.0.0.0 ad.tiktokv.com
 0.0.0.0 ad.tiktokv.us
+0.0.0.0 ad.truffled.lol.cdn.cloudflare.net
 0.0.0.0 ad.vbet.com
 0.0.0.0 ad.vera.bet.br
 0.0.0.0 ad.volna-vpn.sbs
@@ -6577,6 +6579,7 @@
 0.0.0.0 log.pinterest.com.eg
 0.0.0.0 log.pre.gitlab.net
 0.0.0.0 log.prezi.com
+0.0.0.0 log.pro.c01.kr.cdn.cloudflare.net
 0.0.0.0 log.pt.xiaomi.com
 0.0.0.0 log.quantserve.com
 0.0.0.0 log.reddit.com
@@ -7286,6 +7289,7 @@
 0.0.0.0 metrics.lensa-ai.com
 0.0.0.0 metrics.libbyapp.com
 0.0.0.0 metrics.lider-bet.com
+0.0.0.0 metrics.links.gointospace.app.cdn.cloudflare.net
 0.0.0.0 metrics.logitech.com
 0.0.0.0 metrics.luna.amazon.com
 0.0.0.0 metrics.lyft.com
