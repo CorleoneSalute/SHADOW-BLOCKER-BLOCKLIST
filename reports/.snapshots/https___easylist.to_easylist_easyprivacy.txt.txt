@@ -8044,6 +8044,7 @@ beagle.prod.tda.link
 beam.mjhlifesciences.com
 beam.telex.hu
 beamanalytics.b-cdn.net
+beamboons.com
 beampulse.com
 beamvolcano.com
 beancontrol.com
@@ -8312,6 +8313,7 @@ blinks.outcomes4me.com
 blinkstest.mindoktor.se
 blip.bizrate.com
 blisscalendar.com
+blissfulbackyard.com
 blissfulcrescendo.com
 blissfullagoon.com
 blisspointmedia.com
@@ -9800,6 +9802,7 @@ cloudmetrics.xenforo.com
 cloudninefresh.com
 cloudtracer101.com
 cloudwp.io
+clovehall.com
 cloverkeys.com
 cloverleaf.infor.com
 clp-mms.cloudpro.co.uk
