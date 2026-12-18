@@ -1,6 +1,6 @@
 # ============================================================
 # FILE HOSTING BLOCKLIST - BASIC
-# Total domains: 61
+# Total domains: 63
 # Generated: 2026-12-18 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -16,6 +16,8 @@
 0.0.0.0 advert.uloz.to
 0.0.0.0 advertape.net
 0.0.0.0 advertisertape.com
+0.0.0.0 affiliate.powvideo.xyz
+0.0.0.0 affiliates.powvideo.xyz
 0.0.0.0 analytics.filefactory.com
 0.0.0.0 analytics.joxi.ru
 0.0.0.0 analytics.oogly.io

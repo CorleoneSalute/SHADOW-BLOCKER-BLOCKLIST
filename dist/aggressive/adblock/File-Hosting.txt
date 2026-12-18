@@ -1,6 +1,6 @@
 # ============================================================
 # FILE HOSTING BLOCKLIST - AGGRESSIVE
-# Total domains: 63
+# Total domains: 65
 # Generated: 2026-12-18 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -16,6 +16,8 @@
 ||advert.uloz.to^
 ||advertape.net^
 ||advertisertape.com^
+||affiliate.powvideo.xyz^
+||affiliates.powvideo.xyz^
 ||analytics.filefactory.com^
 ||analytics.joxi.ru^
 ||analytics.oogly.io^

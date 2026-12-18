@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11800
+# Total domains: 11802
 # Generated: 2026-12-18 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1319,7 +1319,9 @@
 0.0.0.0 afcyhf.com
 0.0.0.0 aff.stake.com
 0.0.0.0 affilae.com
+0.0.0.0 affiliate.powvideo.xyz
 0.0.0.0 affiliate.tiktok.com
+0.0.0.0 affiliates.powvideo.xyz
 0.0.0.0 affpaying.com
 0.0.0.0 afftrk.findoctave.com
 0.0.0.0 agenciamads.com

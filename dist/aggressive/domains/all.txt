@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12309
+# Total domains: 12311
 # Generated: 2026-12-18 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1364,7 +1364,9 @@ afb.accuweather.com
 afcyhf.com
 aff.stake.com
 affilae.com
+affiliate.powvideo.xyz
 affiliate.tiktok.com
+affiliates.powvideo.xyz
 affpaying.com
 afftrk.findoctave.com
 agenciamads.com
