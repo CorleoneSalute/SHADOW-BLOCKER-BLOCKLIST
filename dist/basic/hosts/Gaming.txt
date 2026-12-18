@@ -1,6 +1,6 @@
 # ============================================================
 # GAMING BLOCKLIST - BASIC
-# Total domains: 146
+# Total domains: 148
 # Generated: 2026-12-18 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -88,6 +88,7 @@
 0.0.0.0 metrics.kaizen.nvidia.com
 0.0.0.0 metrics.luna.amazon.com
 0.0.0.0 metrics.ol.epicgames.com
+0.0.0.0 metrics.player-val.eu
 0.0.0.0 metrics.riotgames.com
 0.0.0.0 metrics.roblox.com
 0.0.0.0 metrics.shadow.tech
@@ -103,6 +104,7 @@
 0.0.0.0 rum.battle.net
 0.0.0.0 sa.telemetry.sgp.pvp.net
 0.0.0.0 sentry.highscore.com
+0.0.0.0 sentry.player-val.eu
 0.0.0.0 smetrics.aem.playstation.com
 0.0.0.0 smetrics.eu.playstation.com
 0.0.0.0 smetrics.nintendo.com

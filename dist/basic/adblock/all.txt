@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11802
+# Total domains: 11804
 # Generated: 2026-12-18 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -7042,6 +7042,7 @@
 ||metrics.piano.io^
 ||metrics.picsart.com^
 ||metrics.pixlr.com^
+||metrics.player-val.eu^
 ||metrics.playhugelottos.com^
 ||metrics.playit.pk^
 ||metrics.plex.tv^
@@ -9093,6 +9094,7 @@
 ||sentry.minddoc.com^
 ||sentry.payop.com^
 ||sentry.platform24.tv^
+||sentry.player-val.eu^
 ||sentry.predict.fun^
 ||sentry.prequel.app^
 ||sentry.privadovpn.com^
