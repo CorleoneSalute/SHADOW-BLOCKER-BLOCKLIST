@@ -1,7 +1,6 @@
 TWO-FACTOR AUTH (2FA) APPS RESEARCH LIST
 
 Authy (Twilio)
-
 api.authy.com
 dial.authy.com
 authy.com
@@ -23,7 +22,6 @@ security.twilio.com
 analytics.authy.com
 
 Google Authenticator
-
 googleapis.com
 accounts.google.com
 gstatic.com
@@ -34,7 +32,6 @@ firebaseauth.googleapis.com
 identitytoolkit.googleapis.com
 
 Microsoft Authenticator
-
 login.microsoftonline.com
 api.microsoftonline.com
 account.microsoft.com
@@ -56,7 +53,6 @@ device.login.microsoftonline.com
 autologon.microsoftazuread-sso.com 
 
 Duo Mobile (Cisco)
-
 duosecurity.com
 duo.com
 api.duosecurity.com
@@ -78,7 +74,6 @@ analytics.duosecurity.com
 telemetry.duosecurity.com
 
 Ente Auth
-
 ente.io
 auth.ente.io
 api.ente.io
@@ -94,18 +89,15 @@ public.ente.io
 ghcr.io/ente-io/server 
 
 Aegis Authenticator
-
 github.com/beemdevelopment/Aegis
 getaegis.app
 beemdevelopment.github.io
 
 Raivo OTP
-
 github.com/raivo-otp/ios-application
 raivo-otp.com
 
 andOTP [DISCONTINUED - 2021-2022]
-
 github.com/andOTP/andOTP
 
 FreeOTP
@@ -121,7 +113,6 @@ OTP Auth (iOS)
 github.com/mattrubin/Authenticator
 
 Stratum (Authenticator Pro)
-
 stratumauth.com
 www.stratumauth.com
 github.com/stratumauth
@@ -133,7 +124,6 @@ github.com/stratumauth/website
 apt.izzysoft.de/fdroid/index/apk/com.stratumauth.app
 
 2FAS
-
 2fas.com
 github.com/twofas
 support.2fas.com
@@ -143,11 +133,9 @@ storage.2fas.com
 browser.2fas.com 
 
 Step Two
-
 steptwo.app
 
 Bitwarden Authenticator
-
 bitwarden.com
 bitwarden.net
 bitwarden.eu
@@ -184,7 +172,6 @@ charts.bitwarden.com
 github.com/bitwarden
 
 Proton Authenticator
-
 proton.me
 account.proton.me
 api.proton.me
@@ -202,7 +189,6 @@ proton.me/support
 proton.me/blog
 
 LastPass Authenticator
-
 lastpass.com
 lastpass.eu
 accounts.lastpass.com
@@ -219,23 +205,19 @@ authentication.logmeininc.com
 github.com/lastpass
 
 Authman
-
 authman.simular.co
 simular.co
 github.com/simular/authman-app
 github.com/simular/authman-server
 
 Sentinel 2FA
-
 getsentinel.io
 
-WinAuth ✅ [DISCONTINUED - 2017]
-
+WinAuth [DISCONTINUED - 2017]
 winauth.github.io
 github.com/winauth/winauth
 
 Daito Authenticator
-
 daito.io
 daito.one
 www.daito.io
@@ -245,7 +227,6 @@ mobile.daito.io
 elster-intelligence.com 
 
 SAASPASS
-
 saaspass.com
 www.saaspass.com
 developers.saaspass.com
@@ -254,7 +235,6 @@ app.saaspass.com
 enterprise.saaspass.com
 
 Protectimus
-
 protectimus.com
 www.protectimus.com
 service.protectimus.com 
@@ -263,14 +243,12 @@ protectimus.com/integrations
 protectimus.com/guides
 
 TOTP Authenticator (BinaryBoot)
-
 binaryboot.com
 www.binaryboot.com
 binaryboot.com/extension/connect
 binaryboot.com/totp-authenticator
 
 2Stable Authenticator App
-
 2stable.com
 authenticator.2stable.com
 help.2stable.com
@@ -278,7 +256,6 @@ help.2stable.com
 github.com/2stable
 
 YubiKey (Yubico)
-
 yubico.com
 yubico.net
 api.yubico.com
@@ -303,12 +280,11 @@ github.com/Yubico
 Yubico Authenticator (Hardware-supported app)
 
 Google Titan Security Key
-
 store.google.com
+
 NO app - hardware only
 
 SoloKeys
-
 solokeys.com
 solokeys.net
 github.com/solokeys
@@ -316,7 +292,6 @@ update.solokeys.com
 docs.solokeys.dev
 
 OnlyKey
-
 onlykey.io
 crp.to
 github.com/trustcrypto
@@ -325,7 +300,6 @@ docs.crp.to
 docs.onlykey.io
 
 Nitrokey
-
 nitrokey.com
 nitrokey.net
 api.nitrokey.com
@@ -335,14 +309,12 @@ nethsmdemo.nitrokey.com
 shop.nitrokey.com
 
 Thetis
-
 thetis.io
 ewbm.com
 shop.thetis.io 
 support.thetis.io 
 
 Token2
-
 token2.com
 token2.net
 token2.swiss
@@ -350,7 +322,6 @@ download.token2.com
 shop.token2.com
 
 Feitian
-
 ftsafe.com
 ftsafe.us
 fido.ftsafe.com
@@ -359,7 +330,6 @@ support.ftsafe.com
 shop.ftsafe.us 
 
 HyperFIDO
-
 hypersecu.com
 shop.hypersecu.com 
 support.hypersecu.com 
@@ -367,7 +337,6 @@ support.hypersecu.com
 Apple Keychain 2FA (iOS 15+)
 
 Built-in to iOS/macOS:
-
 icloud.com
 icloud-content.com
 apple.com
@@ -378,7 +347,6 @@ setup.icloud.com
 Google Password Manager 2FA (Android)
 
 Built-in to Chrome/Android:
-
 passwords.google.com
 google.com
 secretmanager.googleapis.com
@@ -404,7 +372,6 @@ authy.com
 PASSKEY / FIDO2 SERVICES
 
 Passkeys.dev
-
 passkeys.dev
 webauthn.io
 webauthn.me
@@ -412,7 +379,6 @@ fidoalliance.org
 webauthn.guide
 
 Hanko
-
 hanko.io
 github.com/teamhanko
 api.hanko.io
@@ -425,7 +391,6 @@ app.hanko.io
 cdn.hanko.io 
 
 Corbado
-
 corbado.com
 api.corbado.com
 *.corbado.com
