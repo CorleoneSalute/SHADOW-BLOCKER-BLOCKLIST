@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12317
+# Total domains: 12318
 # Generated: 2026-12-18 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -329,6 +329,7 @@
 ||ad.nettvservices.com^
 ||ad.nextlgsdp.com^
 ||ad.offers-ua.vbet.com^
+||ad.partners.paysafecard.com^
 ||ad.picr.de^
 ||ad.playstation.net^
 ||ad.plus^

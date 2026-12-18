@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11808
+# Total domains: 11809
 # Generated: 2026-12-18 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -308,6 +308,7 @@
 0.0.0.0 ad.nettvservices.com
 0.0.0.0 ad.nextlgsdp.com
 0.0.0.0 ad.offers-ua.vbet.com
+0.0.0.0 ad.partners.paysafecard.com
 0.0.0.0 ad.picr.de
 0.0.0.0 ad.playstation.net
 0.0.0.0 ad.plus

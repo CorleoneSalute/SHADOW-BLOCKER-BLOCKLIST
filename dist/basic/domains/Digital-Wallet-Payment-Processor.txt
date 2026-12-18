@@ -1,11 +1,12 @@
 # ============================================================
 # DIGITAL WALLET PAYMENT PROCESSOR BLOCKLIST - BASIC
-# Total domains: 92
+# Total domains: 93
 # Generated: 2026-12-18 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
 ad.alipay.com
+ad.partners.paysafecard.com
 ads.alipay.com
 ads.kakaopay.com
 ads.paytm.com
