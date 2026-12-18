@@ -96,3 +96,8 @@ tracking.redehost.com.br
 # Vidzflow
 
 analytics2.vidzflow.com
+
+# Powvideo
+
+affiliate.powvideo.xyz
+affiliates.powvideo.xyz
