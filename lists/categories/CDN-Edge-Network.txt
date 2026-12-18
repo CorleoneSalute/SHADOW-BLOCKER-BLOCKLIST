@@ -7,6 +7,10 @@
 # CLOUDFLARE
 cloudflareinsights.com
 static.cloudflareinsights.com
+ad.cloudflare.net
+ad.truffled.lol.cdn.cloudflare.net
+log.pro.c01.kr.cdn.cloudflare.net
+metrics.links.gointospace.app.cdn.cloudflare.net
 
 # AKAMAI
 track.akamai.com
