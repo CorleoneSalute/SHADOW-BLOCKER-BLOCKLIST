@@ -2139,53 +2139,6 @@
 
 ---
 
-## 🔴 DRM TECHNOLOGY PROVIDERS
-
-**Arxan**
-- arxan.com
-
-Embedded in executable
-
-**VMProtect**
-- vmprotect.com
-
-Local protection
-
-**Themida**
-- oreans.com
-
-Local protection
-
-**Enigma Protector**
-- enigmaprotector.com
-- www.enigmaprotector.com
-- enigma-x.com
-- forum.enigmaprotector.com
-
-**TAGES / SolidShield (LEGACY)**
-- solidshield.com
-- tages.fr
-
-**GameShield IronWrap**
-- gameshield.com
-- www.gameshield.com
-- yummy.net
-- www.yummy.net
-
-**SecuROM (LEGACY – DEPRECATED)**
-- securom.com
-- securom.net
-- securomactivation.com
-
-**SafeDisc (LEGACY – DEPRECATED)**
-- macrovision.com
-
-**Starforce (LEGACY)**
-- star-force.com
-- activation.star-force.com
-
----
-
 ## 🟠 GAME STORE AGGREGATORS
 
 **GG.deals**
