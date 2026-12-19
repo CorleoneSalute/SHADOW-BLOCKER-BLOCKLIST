@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11825
+# Total domains: 11826
 # Generated: 2026-12-19 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -4845,6 +4845,7 @@
 0.0.0.0 event-api.xiaosuanyun.com
 0.0.0.0 event-console.xiaosuanyun.com
 0.0.0.0 event-tracking.samsung.com
+0.0.0.0 event-tracking.volcbiz.com.bytedns1.com
 0.0.0.0 event.appsflyer.com
 0.0.0.0 event.bestfreecdn.com
 0.0.0.0 event.bidmachine.io

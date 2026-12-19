@@ -1,6 +1,6 @@
 # ============================================================
 # SOCIAL MEDIA BLOCKLIST - AGGRESSIVE
-# Total domains: 843
+# Total domains: 844
 # Generated: 2026-12-19 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -199,6 +199,7 @@
 0.0.0.0 errors.lynda.com
 0.0.0.0 errors.reddit.com
 0.0.0.0 eu-west-1.dc.ads.linkedin.com
+0.0.0.0 event-tracking.volcbiz.com.bytedns1.com
 0.0.0.0 events-v2.redditmedia.com
 0.0.0.0 events.bsky.app
 0.0.0.0 events.reddit.com
