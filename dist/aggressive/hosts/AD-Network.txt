@@ -1,7 +1,7 @@
 # ============================================================
 # AD NETWORK BLOCKLIST - AGGRESSIVE
-# Total domains: 2722
-# Generated: 2026-12-18 (UTC) - auto-generated, do not edit by hand
+# Total domains: 2729
+# Generated: 2026-12-19 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -463,6 +463,7 @@
 0.0.0.0 adviser.se
 0.0.0.0 advoxel.com
 0.0.0.0 advredir.com
+0.0.0.0 advsense.info
 0.0.0.0 advservert.com
 0.0.0.0 adwatch.in
 0.0.0.0 adwatchmedia.com
@@ -1799,6 +1800,7 @@
 0.0.0.0 outcome-api.ironsrc.com
 0.0.0.0 outcome-ssp.supersonicads.com
 0.0.0.0 outcome.supersonicads.com
+0.0.0.0 oveeo.com
 0.0.0.0 p.teads.tv
 0.0.0.0 p.xad.com
 0.0.0.0 p.yieldlab.net
@@ -1895,6 +1897,7 @@
 0.0.0.0 ploxtar.com
 0.0.0.0 plurielmediacenter.com
 0.0.0.0 pmc-reporting.criteo.net
+0.0.0.0 polatads.com
 0.0.0.0 popadpartners.com
 0.0.0.0 popup.taboola.com
 0.0.0.0 post.update.criteo.com
@@ -2025,6 +2028,7 @@
 0.0.0.0 rt.gsspat.jp
 0.0.0.0 rtb-adingenious.com
 0.0.0.0 rtb-eu.admaster.cc
+0.0.0.0 rtb-oveeo.com
 0.0.0.0 rtb-sg.admaster.cc
 0.0.0.0 rtb-us.admaster.cc
 0.0.0.0 rtb.adblade.com
@@ -2207,6 +2211,7 @@
 0.0.0.0 sslwidget.criteo.com
 0.0.0.0 ssmaad.net
 0.0.0.0 ssp-bidder.criteo.net
+0.0.0.0 ssp-oveeo.com
 0.0.0.0 ssp-sync.bfmio.com
 0.0.0.0 ssp-sync.criteo.com
 0.0.0.0 ssp.adtelligent.com
@@ -2463,6 +2468,8 @@
 0.0.0.0 ts.amazon-adsystem.com
 0.0.0.0 tsr-cdn.taboola.com
 0.0.0.0 ttddnnss.com
+0.0.0.0 tube-hosting.com
+0.0.0.0 tube-server.com
 0.0.0.0 turbotraff.com
 0.0.0.0 turn.com
 0.0.0.0 tv.springserve.com

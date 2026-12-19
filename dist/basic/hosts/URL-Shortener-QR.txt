@@ -1,7 +1,7 @@
 # ============================================================
 # URL SHORTENER QR BLOCKLIST - BASIC
 # Total domains: 282
-# Generated: 2026-12-18 (UTC) - auto-generated, do not edit by hand
+# Generated: 2026-12-19 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 

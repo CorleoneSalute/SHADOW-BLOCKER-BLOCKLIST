@@ -1,7 +1,7 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11809
-# Generated: 2026-12-18 (UTC) - auto-generated, do not edit by hand
+# Total domains: 11816
+# Generated: 2026-12-19 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -1240,6 +1240,7 @@
 0.0.0.0 advisor-analytics.ouraring.com
 0.0.0.0 advoxel.com
 0.0.0.0 advredir.com
+0.0.0.0 advsense.info
 0.0.0.0 advservert.com
 0.0.0.0 adwatch.in
 0.0.0.0 adwatchmedia.com
@@ -7805,6 +7806,7 @@
 0.0.0.0 outpersonals.com
 0.0.0.0 outspot-ash.op-mobile.opera.com
 0.0.0.0 outspot2-ams.adx.opera.com
+0.0.0.0 oveeo.com
 0.0.0.0 overseauspider.yuanshen.com
 0.0.0.0 owl.opera.com
 0.0.0.0 ox-d.wetransfer.com
@@ -8123,6 +8125,7 @@
 0.0.0.0 point-ads.line-apps.com
 0.0.0.0 pointstone.com
 0.0.0.0 poker.track.zynga.com
+0.0.0.0 polatads.com
 0.0.0.0 popadpartners.com
 0.0.0.0 popcon.debian.org
 0.0.0.0 popcon.ubuntu.com
@@ -8527,6 +8530,7 @@
 0.0.0.0 rtb-eu.admaster.cc
 0.0.0.0 rtb-eu.linkedin.com
 0.0.0.0 rtb-otv.linkedin.com
+0.0.0.0 rtb-oveeo.com
 0.0.0.0 rtb-rubicon.hk.cn.criteo.com
 0.0.0.0 rtb-sg.admaster.cc
 0.0.0.0 rtb-ssl.hk.cn.criteo.com
@@ -9520,6 +9524,7 @@
 0.0.0.0 ssmaad.net
 0.0.0.0 ssp-adx.ads.heytapmobi.com
 0.0.0.0 ssp-bidder.criteo.net
+0.0.0.0 ssp-oveeo.com
 0.0.0.0 ssp-sync.bfmio.com
 0.0.0.0 ssp-sync.criteo.com
 0.0.0.0 ssp.ad.xiaomi.com
@@ -10999,6 +11004,8 @@
 0.0.0.0 tsr-cdn.taboola.com
 0.0.0.0 tt.omtrdc.net
 0.0.0.0 ttddnnss.com
+0.0.0.0 tube-hosting.com
+0.0.0.0 tube-server.com
 0.0.0.0 tuijian.baidu.com
 0.0.0.0 tuisong.baidu.com
 0.0.0.0 tune-up.com

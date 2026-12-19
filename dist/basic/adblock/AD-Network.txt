@@ -1,7 +1,7 @@
 # ============================================================
 # AD NETWORK BLOCKLIST - BASIC
-# Total domains: 2712
-# Generated: 2026-12-18 (UTC) - auto-generated, do not edit by hand
+# Total domains: 2719
+# Generated: 2026-12-19 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -462,6 +462,7 @@
 ||adviser.se^
 ||advoxel.com^
 ||advredir.com^
+||advsense.info^
 ||advservert.com^
 ||adwatch.in^
 ||adwatchmedia.com^
@@ -1792,6 +1793,7 @@
 ||outcome-api.ironsrc.com^
 ||outcome-ssp.supersonicads.com^
 ||outcome.supersonicads.com^
+||oveeo.com^
 ||p.teads.tv^
 ||p.xad.com^
 ||p.yieldlab.net^
@@ -1888,6 +1890,7 @@
 ||ploxtar.com^
 ||plurielmediacenter.com^
 ||pmc-reporting.criteo.net^
+||polatads.com^
 ||popadpartners.com^
 ||popup.taboola.com^
 ||post.update.criteo.com^
@@ -2018,6 +2021,7 @@
 ||rt.gsspat.jp^
 ||rtb-adingenious.com^
 ||rtb-eu.admaster.cc^
+||rtb-oveeo.com^
 ||rtb-sg.admaster.cc^
 ||rtb-us.admaster.cc^
 ||rtb.adblade.com^
@@ -2200,6 +2204,7 @@
 ||sslwidget.criteo.com^
 ||ssmaad.net^
 ||ssp-bidder.criteo.net^
+||ssp-oveeo.com^
 ||ssp-sync.bfmio.com^
 ||ssp-sync.criteo.com^
 ||ssp.adtelligent.com^
@@ -2455,6 +2460,8 @@
 ||ts.amazon-adsystem.com^
 ||tsr-cdn.taboola.com^
 ||ttddnnss.com^
+||tube-hosting.com^
+||tube-server.com^
 ||turbotraff.com^
 ||turn.com^
 ||tv.springserve.com^

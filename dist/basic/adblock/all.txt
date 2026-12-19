@@ -1,7 +1,7 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11809
-# Generated: 2026-12-18 (UTC) - auto-generated, do not edit by hand
+# Total domains: 11816
+# Generated: 2026-12-19 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -1240,6 +1240,7 @@
 ||advisor-analytics.ouraring.com^
 ||advoxel.com^
 ||advredir.com^
+||advsense.info^
 ||advservert.com^
 ||adwatch.in^
 ||adwatchmedia.com^
@@ -7805,6 +7806,7 @@
 ||outpersonals.com^
 ||outspot-ash.op-mobile.opera.com^
 ||outspot2-ams.adx.opera.com^
+||oveeo.com^
 ||overseauspider.yuanshen.com^
 ||owl.opera.com^
 ||ox-d.wetransfer.com^
@@ -8123,6 +8125,7 @@
 ||point-ads.line-apps.com^
 ||pointstone.com^
 ||poker.track.zynga.com^
+||polatads.com^
 ||popadpartners.com^
 ||popcon.debian.org^
 ||popcon.ubuntu.com^
@@ -8527,6 +8530,7 @@
 ||rtb-eu.admaster.cc^
 ||rtb-eu.linkedin.com^
 ||rtb-otv.linkedin.com^
+||rtb-oveeo.com^
 ||rtb-rubicon.hk.cn.criteo.com^
 ||rtb-sg.admaster.cc^
 ||rtb-ssl.hk.cn.criteo.com^
@@ -9520,6 +9524,7 @@
 ||ssmaad.net^
 ||ssp-adx.ads.heytapmobi.com^
 ||ssp-bidder.criteo.net^
+||ssp-oveeo.com^
 ||ssp-sync.bfmio.com^
 ||ssp-sync.criteo.com^
 ||ssp.ad.xiaomi.com^
@@ -10999,6 +11004,8 @@
 ||tsr-cdn.taboola.com^
 ||tt.omtrdc.net^
 ||ttddnnss.com^
+||tube-hosting.com^
+||tube-server.com^
 ||tuijian.baidu.com^
 ||tuisong.baidu.com^
 ||tune-up.com^
