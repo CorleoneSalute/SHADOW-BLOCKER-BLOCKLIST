@@ -1,7 +1,7 @@
 AD NETWORK BLOCKLIST 
 
 # Total domains: 2722
-# Total platforms: 501
+# Total platforms: 504
 # Last update: 2026/12/18
 # Note: trailing "!" marks a domain as aggressive-only
 
@@ -4169,3 +4169,19 @@ admax.website
 admax.bg
 admax.ro
 admax.agency
+
+# Oveeo (The Digital Advertising Group LLC)
+
+oveeo.com
+rtb-oveeo.com
+ssp-oveeo.com
+
+# advsense.info ⚠️ malicious/SPAM
+
+advsense.info
+
+# tube-hosting.com
+
+tube-hosting.com
+tube-server.com
+polatads.com
