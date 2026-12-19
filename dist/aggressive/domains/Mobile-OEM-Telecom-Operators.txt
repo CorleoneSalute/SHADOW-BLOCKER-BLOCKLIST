@@ -1,6 +1,6 @@
 # ============================================================
 # MOBILE OEM TELECOM OPERATORS BLOCKLIST - AGGRESSIVE
-# Total domains: 1181
+# Total domains: 1182
 # Generated: 2026-12-19 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -602,6 +602,7 @@ log-drru.platform.hihonorcloud.com
 log-eap-in.coloros.com
 log-eap-sg.coloros.com
 log-eap.coloros.com
+log-sg.nbjoy.com.eo.dnse0.com
 log.ad.xiaomi.com
 log.ahagamecenter.com
 log.avlyun.sec.intl.miui.com

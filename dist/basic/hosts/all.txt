@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11826
+# Total domains: 11827
 # Generated: 2026-12-19 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -6235,6 +6235,7 @@
 0.0.0.0 log-phx.tiktokv.com
 0.0.0.0 log-ru.tiktokv.com
 0.0.0.0 log-sdk.gifshow.com
+0.0.0.0 log-sg.nbjoy.com.eo.dnse0.com
 0.0.0.0 log-smart.lenovo.com
 0.0.0.0 log-snowtest.us.v2.customers.biocatch.com
 0.0.0.0 log-snssdk.tiktokv-us.com

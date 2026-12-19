@@ -1,6 +1,6 @@
 # ============================================================
 # MOBILE OEM TELECOM OPERATORS BLOCKLIST - BASIC
-# Total domains: 1130
+# Total domains: 1131
 # Generated: 2026-12-19 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -565,6 +565,7 @@ log-drru.platform.hihonorcloud.com
 log-eap-in.coloros.com
 log-eap-sg.coloros.com
 log-eap.coloros.com
+log-sg.nbjoy.com.eo.dnse0.com
 log.ad.xiaomi.com
 log.ahagamecenter.com
 log.avlyun.sec.intl.miui.com
