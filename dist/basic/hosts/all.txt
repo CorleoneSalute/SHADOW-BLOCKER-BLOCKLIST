@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11827
+# Total domains: 11828
 # Generated: 2026-12-19 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -11015,6 +11015,7 @@
 0.0.0.0 tsr-cdn.taboola.com
 0.0.0.0 tt.omtrdc.net
 0.0.0.0 ttddnnss.com
+0.0.0.0 ttdl-ads.b-cdn.net
 0.0.0.0 tube-hosting.com
 0.0.0.0 tube-server.com
 0.0.0.0 tuijian.baidu.com

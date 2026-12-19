@@ -1,6 +1,6 @@
 # ============================================================
 # CDN EDGE NETWORK BLOCKLIST - BASIC
-# Total domains: 106
+# Total domains: 107
 # Generated: 2026-12-19 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -106,6 +106,7 @@ timezone2-analytics.medianova.com
 track.akamai.com
 trendyol-analytics.medianova.com
 trendyol-go-analytics.medianova.com
+ttdl-ads.b-cdn.net
 user-metrics-3.bunnycdn.com
 user-metrics.bunnycdn.com
 waf-metrics.bunnycdn.com

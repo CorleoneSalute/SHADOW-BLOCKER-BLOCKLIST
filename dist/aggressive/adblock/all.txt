@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12336
+# Total domains: 12337
 # Generated: 2026-12-19 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -11475,6 +11475,7 @@
 ||tsr-cdn.taboola.com^
 ||tt.omtrdc.net^
 ||ttddnnss.com^
+||ttdl-ads.b-cdn.net^
 ||ttdns2.com^
 ||ttdns3.com^
 ||tube-hosting.com^
