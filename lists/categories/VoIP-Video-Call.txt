@@ -63,6 +63,7 @@ analytics.8x8.com
 analytics-portal.8x8.com
 analytics-fe-np01-iad.8x8.com
 analytics-fe-p01-iad.8x8.com
+analytics-fe-p01-iad.8x8.com.cdn.cloudflare.net
 
 # DIALPAD
 analytics.dialpad.com
