@@ -1,7 +1,7 @@
 # BETTING BLOCKLIST
 
 # Total domains: 438
-# Total platforms: 125
+# Total platforms: 127
 # Last update: 2026/12/13
 # Note: trailing "!" marks a domain as aggressive-only
 
@@ -739,3 +739,12 @@ stat.nv136.casino
 # Odibets
 
 tracking-api.apps.odibets.com
+
+# Playbet
+
+trk.playbet.net
+trk.supabets.co.za
+
+# TopBet
+
+track.topbet.co.za
