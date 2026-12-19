@@ -667,58 +667,6 @@
 - linksyssmartwifi.com
 
 ################################################################################
-# 🖥️ PERIPHERAL SOFTWARE
-################################################################################
-
-## HyperX NGENUITY
-- hyperx.com
-- ngenuity.hyperx.com
-
-## Elgato / Stream Deck
-- streamdeck.elgato.com
-- marketplace.elgato.com
-- account.elgato.com
-
-## BenQ Display Pilot
-- displaypilot.benq.com
-- update.benq.com
-- support.benq.com
-
-## AVerMedia RECentral
-- gamerzone.avermedia.com
-- update.avermedia.com
-
-## Roccat Swarm
-- cloud.roccat.org
-- support.roccat.com
-
-## Cooler Master MasterPlus
-- masterplus.coolermaster.com
-
-## Sapphire TriXX
-- sapphiretech.com
-- download.sapphiretech.com
-- software.sapphiretech.com
-
-## Zotac FireStorm
-- zotac.com
-- hkftp.zotac.com
-- download.zotac.com
-
-## PowerColor Devil Zone
-- powercolor.com
-- devilclub.powercolor.com
-- download.powercolor.com
-
-## G.Skill TZLC
-- gskill.com
-- download.gskill.com
-
-## Pulsar Gaming Gear
-- pulsargaminggear.com
-- update.pulsargaminggear.com
-
-################################################################################
 # 🏎️ SIM RACING / CONTROLLER SOFTWARE
 ################################################################################
 
