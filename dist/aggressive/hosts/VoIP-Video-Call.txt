@@ -1,6 +1,6 @@
 # ============================================================
 # VOIP VIDEO CALL BLOCKLIST - AGGRESSIVE
-# Total domains: 58
+# Total domains: 59
 # Generated: 2026-12-19 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -11,6 +11,7 @@
 0.0.0.0 analytics-fe-np01-iad.8x8.com
 0.0.0.0 analytics-fe-np01-iad.8x8.com.cdn.cloudflare.net
 0.0.0.0 analytics-fe-p01-iad.8x8.com
+0.0.0.0 analytics-fe-p01-iad.8x8.com.cdn.cloudflare.net
 0.0.0.0 analytics-int.webex.com
 0.0.0.0 analytics-portal.8x8.com
 0.0.0.0 analytics.8x8.com

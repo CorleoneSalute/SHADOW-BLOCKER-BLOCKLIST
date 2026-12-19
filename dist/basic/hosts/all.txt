@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11823
+# Total domains: 11824
 # Generated: 2026-12-19 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1562,6 +1562,7 @@
 0.0.0.0 analytics-fe-np01-iad.8x8.com
 0.0.0.0 analytics-fe-np01-iad.8x8.com.cdn.cloudflare.net
 0.0.0.0 analytics-fe-p01-iad.8x8.com
+0.0.0.0 analytics-fe-p01-iad.8x8.com.cdn.cloudflare.net
 0.0.0.0 analytics-gateway.th.owhealth.com
 0.0.0.0 analytics-i18n.tiktok.com
 0.0.0.0 analytics-ie.tiktokw.eu
