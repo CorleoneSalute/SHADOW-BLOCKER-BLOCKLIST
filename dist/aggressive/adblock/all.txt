@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12325
+# Total domains: 12329
 # Generated: 2026-12-19 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1833,6 +1833,7 @@
 ||analytics.cohostpodcasting.com^
 ||analytics.coinout.com^
 ||analytics.commons.earth^
+||analytics.commonspirit.org^
 ||analytics.comply.gig.com^
 ||analytics.connectwise.com^
 ||analytics.conviva.com^
@@ -4435,6 +4436,7 @@
 ||data.conviva.com^
 ||data.d.xiaomi.net^
 ||data.districtm.io^
+||data.e.mycare.commonspirit.org^
 ||data.fetch.com^
 ||data.hicloud.com^
 ||data.inscape.tv^
@@ -4456,6 +4458,7 @@
 ||data.sec.miui.com^
 ||data.start.io^
 ||data.t.fanatics.com^
+||data.t.mycare.commonspirit.org^
 ||data.teads.tv^
 ||data.vungle.com^
 ||data.xiaoqiang.d.xiaomi.net^
@@ -7511,6 +7514,7 @@
 ||mkt2.photobucket.com^
 ||mkt3.photobucket.com^
 ||mktad.cn^
+||mktg.e.mycare.commonspirit.org^
 ||ml.adikteev.com^
 ||ml.remerge.io^
 ||mlflow.friendfinderinc.com^

@@ -1,6 +1,6 @@
 # ============================================================
 # TELEHEALTH DIGITAL HEALTH BLOCKLIST - BASIC
-# Total domains: 88
+# Total domains: 92
 # Generated: 2026-12-19 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -18,6 +18,7 @@
 0.0.0.0 analytics.bask.health
 0.0.0.0 analytics.ca.visitnow.org
 0.0.0.0 analytics.carbonhealth.com
+0.0.0.0 analytics.commonspirit.org
 0.0.0.0 analytics.cvshealth.com
 0.0.0.0 analytics.diabetes-m.com
 0.0.0.0 analytics.doctorbox.de
@@ -41,6 +42,8 @@
 0.0.0.0 app-analytics.carbonhealth.com
 0.0.0.0 cmxanalytics.cvshealth.com
 0.0.0.0 collect.sutterhealth.org
+0.0.0.0 data.e.mycare.commonspirit.org
+0.0.0.0 data.t.mycare.commonspirit.org
 0.0.0.0 digital-perf-metrics.cvshealth.com
 0.0.0.0 events.data.teladoc.com
 0.0.0.0 fp.curology.com
@@ -65,6 +68,7 @@
 0.0.0.0 metrics.herself-health.com
 0.0.0.0 metrics.plushcare.com
 0.0.0.0 metrics.wellnessosteo.com.au
+0.0.0.0 mktg.e.mycare.commonspirit.org
 0.0.0.0 origin-metrics-east.cvshealth.com
 0.0.0.0 origin-metrics-west.cvshealth.com
 0.0.0.0 origin-pt-metrics-east.cvshealth.com
