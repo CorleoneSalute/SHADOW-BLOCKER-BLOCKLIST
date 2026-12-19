@@ -30,6 +30,7 @@ logging-report.bunny.net
 rum-metrics.bunny.net
 adverster.b-cdn.net
 chendo-sentry.b-cdn.net
+choob-analytics.b-cdn.net
 
 # cdn.live
 
