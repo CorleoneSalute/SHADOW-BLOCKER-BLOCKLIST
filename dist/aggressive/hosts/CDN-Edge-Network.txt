@@ -1,6 +1,6 @@
 # ============================================================
 # CDN EDGE NETWORK BLOCKLIST - AGGRESSIVE
-# Total domains: 107
+# Total domains: 108
 # Generated: 2026-12-19 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -36,6 +36,7 @@
 0.0.0.0 cftest34-analytics.medianova.com
 0.0.0.0 charter-analytics.medianova.com
 0.0.0.0 chendo-sentry.b-cdn.net
+0.0.0.0 choob-analytics.b-cdn.net
 0.0.0.0 cloudflareinsights.com
 0.0.0.0 dani-analytics.medianova.com
 0.0.0.0 dqwdqwdwqdqwq-analytics.medianova.com

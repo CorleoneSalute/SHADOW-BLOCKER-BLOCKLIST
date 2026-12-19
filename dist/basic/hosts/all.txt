@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11824
+# Total domains: 11825
 # Generated: 2026-12-19 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -3699,6 +3699,7 @@
 0.0.0.0 chi2only.outbrain.com
 0.0.0.0 chinnica.net
 0.0.0.0 chocolateplatform.com
+0.0.0.0 choob-analytics.b-cdn.net
 0.0.0.0 choto.click
 0.0.0.0 chromereporting-pa.googleapis.com
 0.0.0.0 churn.adikteev.com

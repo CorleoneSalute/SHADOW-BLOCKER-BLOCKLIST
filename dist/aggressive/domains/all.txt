@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12333
+# Total domains: 12334
 # Generated: 2026-12-19 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -3801,6 +3801,7 @@ cheqzone.com
 chi2only.outbrain.com
 chinnica.net
 chocolateplatform.com
+choob-analytics.b-cdn.net
 choto.click
 chromereporting-pa.googleapis.com
 churn.adikteev.com
