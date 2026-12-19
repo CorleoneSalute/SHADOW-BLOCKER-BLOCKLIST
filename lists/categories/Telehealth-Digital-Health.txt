@@ -213,3 +213,10 @@ metrics.herself-health.com
 # Fertility LifeLines™, EMD Serono
 
 smetrics.fertilitylifelines.com
+
+# Dignity Health
+
+analytics.commonspirit.org
+data.e.mycare.commonspirit.org
+data.t.mycare.commonspirit.org
+mktg.e.mycare.commonspirit.org
