@@ -42,10 +42,6 @@ backup.signal.org
 config.signal.org
 uptime.signal.org
 europe-west1-signal-cdn-reflector.cloudfunctions.net
-whispersystems.org
-*.whispersystems.org
-textsecure-service.whispersystems.org
-whispersystems-textsecure-attachments.s3.amazonaws.com
 
 THREEMA
 threema.ch
@@ -82,17 +78,6 @@ sessionapp.org
 seed.getsession.org
 storage.getsession.org
 file.getsession.org
-public.loki.foundation
-storage.seed1.loki.network
-storage.seed2.loki.network
-storage.seed3.loki.network
-imaginary.stream
-oxen.io
-*.oxen.io
-quictest.oxen.io
-lokinet.org
-*.lokinet.org
-seed.lokinet.org
 
 ELEMENT / MATRIX
 matrix.org
@@ -134,9 +119,6 @@ status.element.io
 integrations.element.io
 etherpad.integrations.element.io
 meet.element.io
-api.maptiler.com
-*.elb.eu-central-1.amazonaws.com
-k8s-core-coreingr-*.elb.eu-central-1.amazonaws.com
 
 WIRE
 wire.com
@@ -215,9 +197,6 @@ bootstrap.jami.net
 turn.jami.net
 jami.biz
 *.jami.biz
-savoirfairelinux.com
-*.savoirfairelinux.com
-ring.cx
 
 TOX
 tox.chat
@@ -225,9 +204,6 @@ tox.chat
 nodes.tox.chat
 wiki.tox.chat
 download.tox.chat
-toktok.ltd
-*.toktok.ltd
-toxbootstrap.org
 
 RICOCHET REFRESH
 ricochetrefresh.net
@@ -273,9 +249,6 @@ mailbox.org
 turn.delta.chat
 chatmail.org
 *.chatmail.org
-webxdc.org
-*.webxdc.org
-mov.im
 
 OLVID
 olvid.io
@@ -287,8 +260,6 @@ keycloak.olvid.io
 static.olvid.io
 configuration.olvid.io
 support.olvid.io
-*.eu-west-3.amazonaws.com
-*.eu-central-1.amazonaws.com
 
 MESH (Technitium)
 mesh.im
@@ -551,17 +522,6 @@ ns01.viberdns.com
 ns02.viberdns.com
 ns03.viberdns.com
 ns04.viberdns.com
-dns1.p09.nsone.net
-dns2.p09.nsone.net
-dns3.p09.nsone.net
-dns4.p09.nsone.net
-*.cloudfront.net
-*.akamai.net
-d2jlvwphuziop7.cloudfront.net
-rakuten.com
-*.rakuten.com
-rakuten.co.jp
-*.rakuten.co.jp
 
 LINE
 line.me
@@ -631,65 +591,6 @@ nelo2-col.linecorp.com
 dl-obs.official.line.naver.jp
 dl.stickershop.line.naver.jp
 
-WECHAT
-wechat.com
-*.wechat.com
-weixin.com
-*.weixin.com
-weixin.qq.com
-*.weixin.qq.com
-weixin.qq.com.cn
-weixinbridge.com
-wx.qq.com
-wx2.qq.com
-wx3.qq.com
-wx4.qq.com
-wx5.qq.com
-wx6.qq.com
-wx7.qq.com
-wx8.qq.com
-wx10.qq.com
-wx13.qq.com
-wx14.qq.com
-wx15.qq.com
-wx16.qq.com
-wx19.qq.com
-wx22.qq.com
-wx23.qq.com
-wx24.qq.com
-wx26.qq.com
-wx28.qq.com
-wx29.qq.com
-wx30.qq.com
-wxs.qq.com
-api.weixin.qq.com
-login.weixin.qq.com
-open.weixin.qq.com
-mp.weixin.qq.com
-developers.weixin.qq.com
-channels.weixin.qq.com
-res.wx.qq.com
-mmbiz.qpic.cn
-mmsns.qpic.cn
-cmmsns.qpic.cn
-vweixinthumb.tc.qq.com
-servicewechat.com
-*.servicewechat.com
-qpic.cn
-*.qpic.cn
-qlogo.cn
-*.qlogo.cn
-gtimg.com
-*.gtimg.com
-gtimg.cn
-*.gtimg.cn
-work.weixin.qq.com
-qyapi.weixin.qq.com
-wechatpay.cn
-file.api.weixin.qq.com
-tencentcloud.com
-*.tencentcloud.com
-
 KAKAOTALK
 kakao.com
 *.kakao.com
@@ -715,59 +616,10 @@ lk.kakaocdn.net
 scrap.kakaocdn.net
 adns1.kakao.com
 adns2.kakao.com
-daum.net
-*.daum.net
-kakao.net
-kakaopay.com
-kakaobank.com
-kakaopage.com
 kakaoi.io
 *.kakaoi.io
 kakao.io
 *.kakao.io
-
-QQ (TENCENT)
-qq.com
-*.qq.com
-qq.com.cn
-*.qq.com.cn
-im.qq.com
-imqq.com
-qzone.qq.com
-qun.qq.com
-mail.qq.com
-exmail.qq.com
-ptlogin2.qq.com
-ssl.zc.qq.com
-qqmail.com
-vip.qq.com
-game.qq.com
-dldir1.qq.com
-qq.com.tlivecdn.com
-ossweb-img.qq.com
-appimg1.qq.com
-gtimg.com
-*.gtimg.com
-gtimg.cn
-*.gtimg.cn
-qlogo.cn
-*.qlogo.cn
-news.qq.com
-music.qq.com
-qqgame.qq.com
-mobile.qq.com
-pay.qq.com
-app.qq.com
-photo.qq.com
-player.qq.com
-piao.qq.com
-discuz.qq.com
-bbs.now.qq.com
-tencentcloud.com
-*.tencentcloud.com
-cloud.tencent.com
-openapi.tencentyun.com
-openapi.sparta.html5.qq.com
 
 SLACK
 slack.com
@@ -910,8 +762,6 @@ help.troopmessenger.com
 login.troopmessenger.com
 api.troopmessenger.com
 releases.troopmessenger.com
-fcm.googleapis.com
-tvishaltd.com
 
 BEEPER
 beeper.com
@@ -924,17 +774,6 @@ hungryserv.beeper.com
 blog.beeper.com
 help.beeper.com
 developers.beeper.com
-mau.fi
-*.mau.fi
-matrix.org
-*.matrix.org
-federationtester.matrix.org
-automattic.com
-wordpress.com
-*.wordpress.com
-tumblr.com
-pocketcasts.com
-texts.com
 
 XX MESSENGER / HAVEN
 xx.network
@@ -956,7 +795,6 @@ messagenius.com
 www.messagenius.com
 api.messagenius.com
 app.messagenius.com
-tvishaltd.com
 
 FACEBOOK MESSENGER
 messenger.com
@@ -969,15 +807,12 @@ b-api.facebook.com
 orcart.facebook.com
 edge-*.facebook.com
 star.c10r.facebook.com
-privacy.facebook.com
-support.facebook.com
 *.fbcdn.net
 scontent-*.xx.fbcdn.net
 fbcdn-dragon-a.akamaihd.net
 fbcdn-profile-a.akamaihd.net
 fbexternal-a.akamaihd.net
 fbstatic-a.akamaihd.net
-*.cloudfront.net
 facebook.com
 *.facebook.com
 
@@ -999,8 +834,6 @@ preview.groupme.com
 s.groupme.com
 powerup.groupme.com
 d2xk3mdboeujlo.cloudfront.net
-privacy.microsoft.com
-support.microsoft.com
 
 KIK
 kik.com
@@ -1018,8 +851,6 @@ cdn.kik.com
 media.kik.com
 push.kik.com
 upload.kik.com
-talk1110an.kik.com:5223
-*.cloudfront.net
 
 VOXER
 voxer.com
@@ -1069,11 +900,6 @@ ingress-prod-calling.wickr.us-gov-west-1.amazonaws.com
 register.wickr.us-gov-west-1.amazonaws.com
 admin.wickr.us-gov-west-1.amazonaws.com
 admin.messaging.wickr.us-gov-west-1.amazonaws.com
-cognito-identity.us-gov-west-1.amazonaws.com
-kinesis.us-gov-west-1.amazonaws.com
-s3.us-gov-west-1.amazonaws.com
-s3-fips.us-gov-west-1.amazonaws.com
-s3.amazonaws.com
 
 NETSFERE
 netsfere.com
@@ -1089,11 +915,6 @@ web.netsfere.com
 help.netsfere.com
 app.netsfere.com
 securemeet.netsfere.com
-infinite-convergence.com
-*.infinite-convergence.com
-infiniteconvergence.com
-*.azurewebsites.net
-*.windows.net
 
 DUST (CYBER DUST)
 usedust.com
