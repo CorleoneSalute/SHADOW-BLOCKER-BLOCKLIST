@@ -1127,6 +1127,7 @@ tracking.vivo.com
 vhs.wwstat.com
 vhs.wwstat.com.ctdns.cn
 vhs.wwstat.com.eo.dnse0.com
+log-sg.nbjoy.com.eo.dnse0.com
 vhs.wwstat.com.eo.unicomcdn.com.cn
 xn--ex-adreq-asa-c5b.vivoglobal.com !
 xn-ex-adreq-asa-c5b.vivoglobal.com
