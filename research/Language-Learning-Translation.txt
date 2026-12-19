@@ -1,31 +1,9 @@
-========================================
-🌍 LANGUAGE LEARNING & TRANSLATION APPS RESEARCH LIST
-========================================
+LANGUAGE LEARNING & TRANSLATION APPS RESEARCH LIST
 
-========================================
-🔴 CORE SERVICES
-========================================
-
-=== GOOGLE TRANSLATE ===
+GOOGLE TRANSLATE
 translate.google.com
 translate.googleapis.com
 translation.googleapis.com
-clients1.google.com
-clients2.google.com
-clients3.google.com
-clients4.google.com
-clients5.google.com
-clients6.google.com
-mtalk.google.com
-mobile-gtalk.l.google.com
-alt1-mtalk.google.com
-alt2-mtalk.google.com
-alt3-mtalk.google.com
-alt4-mtalk.google.com
-alt5-mtalk.google.com
-alt6-mtalk.google.com
-alt7-mtalk.google.com
-alt8-mtalk.google.com
 translation-api.googleapis.com
 translate-pa.googleapis.com
 android.clients.google.com
@@ -39,7 +17,7 @@ translate.googleapis.com/translate_a/single
 translation.googleapis.com/language/translate/v2
 eu1.api.segmentapis.com
 
-=== MICROSOFT TRANSLATOR ===
+MICROSOFT TRANSLATOR
 translator.microsoft.com
 www.translator.microsoft.com
 api.microsofttranslator.com
@@ -57,7 +35,7 @@ chinanorth2.stt.speech.azure.cn
 *.cognitiveservices.azure.cn
 chinanorth2.api.cognitive.azure.cn
 
-=== BAIDU TRANSLATE ===
+BAIDU TRANSLATE
 fanyi.baidu.com
 translate.baidu.com
 api.fanyi.baidu.com
@@ -67,11 +45,10 @@ app.fanyi.baidu.com
 fanyi-cdn.baidu.com
 fanyi.bdstatic.com
 
-=== YANDEX TRANSLATE ===
+YANDEX TRANSLATE
 translate.yandex.com
 translate.yandex.ru
 translate.yandex.net
-z5h64q92x9.net
 api.translate.yandex.net
 dictionary.yandex.net
 mobile.translate.yandex.ru
@@ -83,7 +60,7 @@ yandex.cloud/services/translate
 cloud.yandex.com
 cloud.yandex.ru
 
-=== DEEPL ===
+DEEPL
 deepl.com
 www.deepl.com
 www2.deepl.com
@@ -137,7 +114,7 @@ api.deepl.com/v2/*
 api-free.deepl.com/v2/*
 api.deepl.com/v3/*
 
-=== DUOLINGO ===
+DUOLINGO
 duolingo.com
 www.duolingo.com
 duolingo.cn
@@ -220,7 +197,7 @@ ads-api.duolingo.com
 analytics.vpc.duolingo.com
 metrics.duolingo.com
 
-=== BABBEL ===
+BABBEL
 babbel.com
 www.babbel.com
 api.babbel.com
@@ -253,7 +230,7 @@ api.jointoucan.com
 babbelforbusiness.com
 www.babbelforbusiness.com
 
-=== ROSETTA STONE ===
+ROSETTA STONE
 rosettastone.com
 www.rosettastone.com
 api.rosettastone.com
@@ -281,7 +258,7 @@ rosettastoneenterprise.com
 www.rosettastoneenterprise.com
 tellmemore.com
 
-=== HELLOTALK ===
+HELLOTALK
 hellotalk.com
 www.hellotalk.com
 api.hellotalk.com
@@ -296,7 +273,7 @@ creators.hellotalk.com
 hellotalk8.com
 www.hellotalk8.com
 
-=== TANDEM ===
+TANDEM
 tandem.net
 www.tandem.net
 api.tandem.net
@@ -309,7 +286,7 @@ analytics.tandem.net
 blog.tandem.net
 tandem.zendesk.com
 
-=== REVERSO ===
+REVERSO
 reverso.net
 www.reverso.net
 context.reverso.net
@@ -328,7 +305,7 @@ compte.reverso.net
 fleex.tv
 www.fleex.tv
 
-=== MEMRISE ===
+MEMRISE
 memrise.com
 www.memrise.com
 api.memrise.com
@@ -342,7 +319,7 @@ blog.memrise.com
 analytics.memrise.com
 www.memrise.com/api/1.0/*
 
-=== BUSUU ===
+BUSUU
 busuu.com
 www.busuu.com
 api.busuu.com
@@ -357,7 +334,7 @@ help.busuu.com
 business.busuu.com
 about.busuu.com
 
-=== LINGODEER ===
+LINGODEER
 lingodeer.com
 www.lingodeer.com
 api.lingodeer.com
@@ -367,7 +344,7 @@ cdn.lingodeer.com
 assets.lingodeer.com
 analytics.lingodeer.com
 
-=== ITALKI ===
+ITALKI
 italki.com
 www.italki.com
 api.italki.com
@@ -408,7 +385,7 @@ i.italki.com
 cfjump.italki.com
 us.italki.com
 
-=== LINGVIST ===
+LINGVIST
 lingvist.com
 www.lingvist.com
 lingvist.io
@@ -419,7 +396,7 @@ analytics.lingvist.com
 blog.lingvist.com
 help.lingvist.com
 
-=== MANGO LANGUAGES ===
+MANGO LANGUAGES
 mangolanguages.com
 www.mangolanguages.com
 api.mangolanguages.com
@@ -433,7 +410,7 @@ support.mangolanguages.com
 blog.mangolanguages.com
 resources.mangolanguages.com
 
-=== PIMSLEUR ===
+PIMSLEUR
 pimsleur.com
 www.pimsleur.com
 api.pimsleur.com
@@ -456,7 +433,7 @@ schools.pimsleur.com
 holos.pimsleur.com
 subscription.pimsleur.com
 
-=== MONDLY ===
+MONDLY
 mondly.com
 www.mondly.com
 api.mondly.com
@@ -471,7 +448,7 @@ vr.mondly.com
 atistudios.com
 www.atistudios.com
 
-=== DROPS / LANGUAGE DROPS ===
+DROPS / LANGUAGE DROPS
 languagedrops.com
 www.languagedrops.com
 api.languagedrops.com
@@ -482,7 +459,7 @@ kids.languagedrops.com
 blog.languagedrops.com
 help.languagedrops.com
 
-=== CLOZEMASTER ===
+CLOZEMASTER
 clozemaster.com
 www.clozemaster.com
 api.clozemaster.com
@@ -492,14 +469,14 @@ forum.clozemaster.com
 docs.clozemaster.com
 blog.clozemaster.com
 
-=== BEELINGUAPP ===
+BEELINGUAPP
 beelinguapp.com
 www.beelinguapp.com
 api.beelinguapp.com
 cdn.beelinguapp.com
 analytics.beelinguapp.com
 
-=== LINGODA ===
+LINGODA
 lingoda.com
 www.lingoda.com
 api.lingoda.com
@@ -515,7 +492,7 @@ business.lingoda.com
 status.lingoda.com
 press.lingoda.com
 
-=== PREPLY ===
+PREPLY
 preply.com
 www.preply.com
 api.preply.com
@@ -531,7 +508,7 @@ termsofuse.preply.com
 business.preply.com
 careers.preply.com
 
-=== VERBLING ===
+VERBLING
 verbling.com
 www.verbling.com
 api.verbling.com
@@ -540,7 +517,7 @@ cdn.verbling.com
 analytics.verbling.com
 support.verbling.com
 
-=== CAMBLY ===
+CAMBLY
 cambly.com
 www.cambly.com
 api.cambly.com
@@ -554,7 +531,7 @@ studentsupport.cambly.com
 tutorsupport.cambly.com
 camblyenglish.zendesk.com
 
-=== LINGQ ===
+LINGQ
 lingq.com
 www.lingq.com
 api.lingq.com
@@ -577,7 +554,7 @@ lingqcentral-nl.lingq.com
 www.lingq.com/apidocs/
 www.lingq.com/apidocs/api-1.0.html
 
-=== FLUENTU ===
+FLUENTU
 fluentu.com
 www.fluentu.com
 api.fluentu.com
@@ -588,7 +565,7 @@ help.fluentu.com
 fluentu.com/pricing
 fluentu.com/*/home
 
-=== YABLA ===
+YABLA
 yabla.com
 www.yabla.com
 english.yabla.com
@@ -601,7 +578,7 @@ api.yabla.com
 cdn.yabla.com
 analytics.yabla.com
 
-=== SPEECHLING ===
+SPEECHLING
 speechling.com
 www.speechling.com
 api.speechling.com
@@ -611,7 +588,7 @@ analytics.speechling.com
 blog.speechling.com
 help.speechling.com
 
-=== GLOSSIKA ===
+GLOSSIKA
 glossika.com
 www.glossika.com
 api.glossika.com
@@ -623,7 +600,7 @@ ai.glossika.com
 blog.glossika.com
 help.glossika.com
 
-=== ROCKET LANGUAGES ===
+ROCKET LANGUAGES
 rocketlanguages.com
 www.rocketlanguages.com
 api.rocketlanguages.com
@@ -631,7 +608,7 @@ members.rocketlanguages.com
 cdn.rocketlanguages.com
 analytics.rocketlanguages.com
 
-=== TRANSPARENT LANGUAGE ===
+TRANSPARENT LANGUAGE
 transparent.com
 www.transparent.com
 api.transparent.com
@@ -644,25 +621,21 @@ login.transparent.com
 cl-150.transparent.com
 app.transparent.com
 
-=== PALTECA ===
+PALTECA
 palteca.com
 www.palteca.com
 api.palteca.com
 cdn.palteca.com
 analytics.palteca.com
 
-========================================
- TRANSLATION EXTENSIONS & TOOLS
-========================================
-
-=== IMTRANSLATOR ===
+IMTRANSLATOR
 imtranslator.net
 www.imtranslator.net
 api.imtranslator.net
 analytics.imtranslator.net
 about.imtranslator.net
 
-=== MATE TRANSLATE (Gikken) ===
+MATE TRANSLATE
 gikken.co
 www.gikken.co
 api.gikken.co
@@ -671,27 +644,27 @@ analytics.gikken.co
 matetranslate.com
 gikken.co/mate-translate/
 
-=== LINGUEE / DEEPL DICTIONARY ===
+LINGUEE / DEEPL DICTIONARY
 linguee.com
 www.linguee.com
 api.linguee.com
 cdn.linguee.com
 analytics.linguee.com
 
-=== WORDREFERENCE ===  ⚠️ API Closed (2025)
+WORDREFERENCE
 wordreference.com
 www.wordreference.com
 api.wordreference.com
 cdn.wordreference.com
 analytics.wordreference.com
 
-=== DICT.CC ===  ⚠️ No API
+DICT.CC
 dict.cc
 www.dict.cc
 api.dict.cc
 cdn.dict.cc
 
-=== CAMBRIDGE DICTIONARY ===
+CAMBRIDGE DICTIONARY
 dictionary.cambridge.org
 www.dictionary.cambridge.org
 cambridge.org
@@ -701,11 +674,7 @@ dictionaryblog.cambridge.org
 static.cambridge.org
 dictionary.cambridge.org/media
 
-========================================
-🎙️ PRONUNCIATION & SPEECH TOOLS
-========================================
-
-=== FORVO ===
+FORVO
 forvo.com
 www.forvo.com
 m.forvo.com
@@ -719,14 +688,14 @@ cdn.forvo.com
 analytics.forvo.com
 blog.forvo.com
 
-=== RHINOSPIKE ===
+RHINOSPIKE
 rhinospike.com
 www.rhinospike.com
 audio.rhinospike.com
 api.rhinospike.com
 requests.rhinospike.com
 
-=== ELSA SPEAK ===
+ELSA SPEAK
 elsanow.io
 elsaspeak.com
 www.elsaspeak.com
@@ -740,7 +709,7 @@ speechanalyzer.elsaspeak.com
 careers.elsaspeak.com
 api-external-doc.elsanow.co
 
-=== SPEECHACE ===
+SPEECHACE
 speechace.com
 www.speechace.com
 api.speechace.com
@@ -750,34 +719,30 @@ api.speechace.co
 api-docs.speechace.com
 shop.speechace.com
 
-========================================
-👶 KIDS & EDUCATION PLATFORMS
-========================================
-
-=== DUOLINGO ABC ===
+DUOLINGO ABC
 duolingoabc.com
 www.duolingoabc.com
 api.duolingoabc.com
 cdn.duolingoabc.com
 
-=== GUS ON THE GO ===
+GUS ON THE GO
 gusonthego.com
 www.gusonthego.com
 api.gusonthego.com
 
-=== LITTLE PIM ===
+LITTLE PIM
 littlepim.com
 www.littlepim.com
 api.littlepim.com
 cdn.littlepim.com
 
-=== MUZZY BBC ===
+MUZZY BBC
 muzzybbc.com
 www.muzzybbc.com
 early-advantage.com
 growingmindsmedia.com
 
-=== LINGOKIDS ===
+LINGOKIDS
 lingokids.com
 www.lingokids.com
 api.lingokids.com
@@ -790,34 +755,30 @@ shop.lingokids.com
 store.lingokids.com
 schools.lingokids.com
 
-=== STUDYCAT (FUN ENGLISH) ===
+STUDYCAT
 studycat.com
 www.studycat.com
 funenglish.studycat.com
 api.studycat.com
 
-=== BUDDY.AI ===
+BUDDY.AI
 buddy.ai
 mybuddy.ai
 
-========================================
-🌏 CHINESE LANGUAGE SPECIFIC
-========================================
-
-=== CHINESESKILL ===
+CHINESESKILL
 chineseskill.com
 www.chineseskill.com
 api.chineseskill.com
 cdn.chineseskill.com
 
-=== HELLOCHINESE ===
+HELLOCHINESE
 hellochinese.cc
 www.hellochinese.cc
 api.hellochinese.cc
 cdn.hellochinese.cc
 analytics.hellochinese.cc
 
-=== SKRITTER ===
+SKRITTER
 skritter.com
 www.skritter.com
 api.skritter.com
@@ -829,18 +790,14 @@ blog2.skritter.com
 forum.skritter.com
 legacy.skritter.cn
 
-=== PLECO ===
+PLECO
 pleco.com
 www.pleco.com
 plecoforums.com
 cdn.pleco.com
 forum.pleco.com
 
-========================================
-🇯🇵 JAPANESE LANGUAGE SPECIFIC
-========================================
-
-=== WANIKANI ===
+WANIKANI
 wanikani.com
 www.wanikani.com
 api.wanikani.com
@@ -852,14 +809,14 @@ api.wanikani.com/v2/*
 tofugu.com
 www.tofugu.com
 
-=== BUNPRO ===  ⚠️ NO PUBLIC API
+BUNPRO
 bunpro.jp
 www.bunpro.jp
 api.bunpro.jp
 cdn.bunpro.jp
 community.bunpro.jp
 
-=== JAPANESEPOD101 / INNOVATIVE LANGUAGE ===  ⚠️ NO PUBLIC API
+JAPANESEPOD101 / INNOVATIVE LANGUAGE
 japanesepod101.com
 www.japanesepod101.com
 api.japanesepod101.com
@@ -900,15 +857,11 @@ turkishclass101.com
 languagepod101.com
 survivalphrases.com
 
-=== TOFUGU ===
+TOFUGU
 tofugu.com
 www.tofugu.com
 
-========================================
-🇰🇷 KOREAN LANGUAGE SPECIFIC
-========================================
-
-=== KOREANCLASS101 ===
+KOREANCLASS101
 koreanclass101.com
 www.koreanclass101.com
 api.koreanclass101.com
@@ -917,11 +870,11 @@ innovativelanguage.com
 cdn.innovativelanguage.com
 support.innovativelanguage.com
 
-=== HOW TO STUDY KOREAN ===
+HOW TO STUDY KOREAN
 howtostudykorean.com
 www.howtostudykorean.com
 
-=== TALK TO ME IN KOREAN ===
+TALK TO ME IN KOREAN
 talktomeinkorean.com
 www.talktomeinkorean.com
 mykoreanstore.com
@@ -929,32 +882,24 @@ api.talktomeinkorean.com
 courses.talktomeinkorean.com
 brand.talktomeinkorean.com
 
-========================================
-🇸🇦 ARABIC LANGUAGE SPECIFIC
-========================================
-
-=== ARABICPOD101 ===
+ARABICPOD101
 arabicpod101.com
 www.arabicpod101.com
 api.arabicpod101.com
 innovativelanguage.com
 cdn.innovativelanguage.com
 
-=== MADINAH ARABIC ===
+MADINAH ARABIC
 lqtoronto.com
 www.lqtoronto.com
 
-========================================
-📺 SUBTITLE & MEDIA LEARNING
-========================================
-
-=== LANGUAGE LEARNING WITH NETFLIX ===
+LANGUAGE LEARNING WITH NETFLIX
 languagelearningwithnetflix.com
 www.languagelearningwithnetflix.com
 api.languagelearningwithnetflix.com
 forum.languagelearningwithnetflix.com
 
-=== LANGUAGE REACTOR (dioco.io) ===
+LANGUAGE REACTOR
 languagereactor.com
 www.languagereactor.com
 api.languagereactor.com
@@ -970,11 +915,7 @@ cache-us.dioco.io
 cache-eu.dioco.io
 cache-asia.dioco.io
 
-========================================
-🎧 LISTENING COMPREHENSION
-========================================
-
-=== NEWS IN SLOW (Multiple Languages) ===
+NEWS IN SLOW
 newsinslow.com
 newsinslowspanish.com
 newsinslowfrench.com
@@ -986,11 +927,7 @@ linguistica360.com
 www.linguistica360.com
 api.newsinslowspanish.com
 
-========================================
-✍️ GRAMMAR TOOLS
-========================================
-
-=== LANGUAGETOOL ===
+LANGUAGETOOL
 languagetool.org
 www.languagetool.org
 api.languagetool.org
@@ -1003,34 +940,26 @@ community.languagetool.org
 forum.languagetool.org
 languagetool.org/http-api/swagger-ui/
 
-========================================
-📖 READING COMPREHENSION
-========================================
-
-=== READLANG ===  
+READLANG
 readlang.com
 www.readlang.com
 api.readlang.com
 readlang.com/api
 
-=== LINGUA.LY ===  
+LINGUA.LY
 lingua.ly
 www.lingua.ly
 
-========================================
-🗣️ LANGUAGE EXCHANGE & SOCIAL
-========================================
-
-=== CONVERSATIONEXCHANGE ===  
+CONVERSATIONEXCHANGE
 conversationexchange.com
 www.conversationexchange.com
 
-=== POLYGLOT CLUB ===  
+POLYGLOT CLUB
 polyglotclub.com
 www.polyglotclub.com
 api.polyglotclub.com
 
-=== SPEAKY ===
+SPEAKY
 speaky.com
 www.speaky.com
 api.speaky.com
@@ -1039,20 +968,16 @@ cdn.speaky.com
 analytics.speaky.com
 web.speaky.com
 
-=== MYLANGUAGEEXCHANGE ===  
+MYLANGUAGEEXCHANGE
 mylanguageexchange.com
 www.mylanguageexchange.com
 
-=== BILINGUA ===  
+BILINGUA
 getbilingua.com
 bilingua.io
 api.bilingua.io
 
-========================================
-💼 BUSINESS & PROFESSIONAL
-========================================
-
-=== VOXY ===
+VOXY
 voxy.com
 www.voxy.com
 api.voxy.com
@@ -1069,17 +994,13 @@ status.voxy.com
 fluentify.com
 www.fluentify.com
 
-========================================
-AI-POWERED LANGUAGE LEARNING APPS (2024-2025)
-========================================
-
-=== TALKPAL ===
+TALKPAL
 talkpal.ai
 www.talkpal.ai
 app.talkpal.ai
 cdn.talkpal.ai
 
-=== LANGUA / LANGUATALK ===
+LANGUA / LANGUATALK
 languatalk.com
 www.languatalk.com
 support.languatalk.com
@@ -1087,20 +1008,20 @@ teachers.languatalk.com
 cdn.languatalk.com
 api.languatalk.com
 
-=== PINGO AI ===
+PINGO AI
 pingo.ai
 mypingoai.com
 www.mypingoai.com
 api.pingo.ai
 cdn.pingo.ai
 
-=== CHATTERBUG ===
+CHATTERBUG
 chatterbug.com
 www.chatterbug.com
 api.chatterbug.com
 cdn.chatterbug.com
 
-=== GYMGLISH / AIMIGO ===
+GYMGLISH / AIMIGO
 gymglish.com
 www.gymglish.com
 gymglish.fr
@@ -1128,13 +1049,13 @@ thewordofthemonth.com
 vatefaireconjuguer.com
 allezvousfaireconjuguer.com
 
-=== LINGUTOWN ===
+LINGUTOWN
 lingu.town
 www.lingu.town
 oceanfloatmobile.com
 www.oceanfloatmobile.com
 
-=== SPEAKPAL ===
+SPEAKPAL
 speakpal.ai
 www.speakpal.ai
 talk.speakpal.ai
@@ -1146,24 +1067,24 @@ speakpal.xyz
 api.speakpal.ai
 cdn.speakpal.ai
 
-=== COPYCAT CAFE (French Together) ===
+COPYCAT CAFE
 copycatcafe.com
 www.copycatcafe.com
 help.copycatcafe.com
 
-=== HEYLAMA ===
+HEYLAMA
 heylama.com
 www.heylama.com
 cdn.heylama.com
 api.heylama.com
 
-=== TUTOR LILY ===
+TUTOR LILY
 tutorlily.com
 www.tutorlily.com
 cdn.tutorlily.com
 api.tutorlily.com
 
-=== LOORA AI ===
+LOORA AI
 loora.com
 www.loora.com
 loora.ai
@@ -1173,23 +1094,23 @@ enterprise.loora.com
 cdn.loora.com
 api.loora.com
 
-=== KIPPY AI ===
+KIPPY AI
 kippy.ai
 www.kippy.ai
 api.kippy.ai
 
-=== PRAKTIKA ===
+PRAKTIKA
 praktika.ai
 www.praktika.ai
 api.praktika.ai
 cdn.praktika.ai
 blog.praktika.ai
 
-=== ANDY ENGLISH BOT ===
+ANDY ENGLISH BOT
 andychatbot.com
 andy-app.com
 
-=== SPEAK ===
+SPEAK
 speak.com
 www.speak.com
 usespeak.com
@@ -1199,18 +1120,18 @@ cdn.speak.com
 blog.speak.com
 careers.speak.com
 
-=== HABLO ===
+HABLO
 hablo.pro
 www.hablo.pro
 
-=== TOKO ===
+TOKO
 tokotutor.com
 www.tokotutor.com
 terms.tokotutor.com
 api.tokotutor.com
 cdn.tokotutor.com
 
-=== JUMPSPEAK ===
+JUMPSPEAK
 jumpspeak.com
 www.jumpspeak.com
 help.jumpspeak.com
@@ -1218,18 +1139,18 @@ api.jumpspeak.com
 cdn.jumpspeak.com
 community.jumpspeak.com
 
-=== TEACHER AI ===
+TEACHER AI
 yourteacher.ai
 www.yourteacher.ai
 api.yourteacher.ai
 cdn.yourteacher.ai
 
-=== MIDOO AI ===
+MIDOO AI
 midoo.ai
 www.midoo.ai
 api.midoo.ai
 
-=== LING APP ===
+LING APP
 ling-app.com
 www.ling-app.com
 help.ling-app.com
@@ -1237,14 +1158,14 @@ blog.ling-app.com
 cdn.ling-app.com
 api.ling-app.com
 
-=== UNIVERBAL ===
+UNIVERBAL
 univerbal.app
 www.univerbal.app
 blog.univerbal.app
 api.univerbal.app
 cdn.univerbal.app
 
-=== MOSALINGUA ===
+MOSALINGUA
 mosalingua.com
 www.mosalingua.com
 academy.mosalingua.com
@@ -1252,13 +1173,13 @@ blog.mosalingua.com
 cdn.mosalingua.com
 api.mosalingua.com
 
-=== GLIGLISH ===
+GLIGLISH
 gliglish.com
 www.gliglish.com
 api.gliglish.com
 cdn.gliglish.com
 
-=== LINGOPIE ===
+LINGOPIE
 lingopie.com
 www.lingopie.com
 help.lingopie.com
@@ -1266,33 +1187,33 @@ kids.lingopie.com
 api.lingopie.com
 cdn.lingopie.com
 
-=== JOLII ===
+JOLII
 jolii.ai
 www.jolii.ai
 api.jolii.ai
 cdn.jolii.ai
 
-=== NAITLY ===
+NAITLY
 naitly.co
 www.naitly.co
 api.naitly.co
 cdn.naitly.co
 
-=== TAALHAMMER ===
+TAALHAMMER
 taalhammer.com
 www.taalhammer.com
 cdn.taalhammer.com
 api.taalhammer.com
 analytics.taalhammer.com
 
-=== ABBLINO ===
+ABBLINO
 abblino.com
 www.abblino.com
 business.abblino.com
 cdn.abblino.com
 api.abblino.com
 
-=== MAKESYOUFLUENT ===
+MAKESYOUFLUENT
 makesyoufluent.com
 www.makesyoufluent.com
 webapp.makesyoufluent.com
@@ -1301,7 +1222,7 @@ cdn.makesyoufluent.com
 api.makesyoufluent.com
 analytics.makesyoufluent.com
 
-=== EGGBUN EDUCATION ===
+EGGBUN EDUCATION
 eggbun-edu.com
 www.eggbun-edu.com
 web.eggbun.net
@@ -1311,17 +1232,13 @@ cdn.eggbun.net
 api.eggbun-edu.com
 api.eggbun.net
 
-=== LANGOTALK ===
+LANGOTALK
 langotalk.org
 www.langotalk.org
 api.langotalk.org
 cdn.langotalk.org
 
-========================================
- INNOVATIVE LEARNING METHODS
-========================================
-
-=== FLUENT FOREVER ===
+FLUENT FOREVER
 fluent-forever.com
 www.fluent-forever.com
 app.fluent-forever.com
@@ -1331,10 +1248,10 @@ blog.fluent-forever.com
 help.fluent-forever.com
 fluentforeverbook.com
 
-=== REFOLD ===  
+REFOLD
 refold.la
 www.refold.la
 
-=== ANTIMOON ===  
+ANTIMOON
 antimoon.com
 www.antimoon.com
