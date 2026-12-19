@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12329
+# Total domains: 12332
 # Generated: 2026-12-19 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -11025,6 +11025,7 @@
 0.0.0.0 track.te.eu.panasonic.com
 0.0.0.0 track.tiara.daum.net
 0.0.0.0 track.tidio.com
+0.0.0.0 track.topbet.co.za
 0.0.0.0 track.topcashback.com
 0.0.0.0 track.tr.eu.panasonic.com
 0.0.0.0 track.trafficguard.ai
@@ -11440,9 +11441,11 @@
 0.0.0.0 trk.orange.pl
 0.0.0.0 trk.pinnacle.com
 0.0.0.0 trk.pinterest.com
+0.0.0.0 trk.playbet.net
 0.0.0.0 trk.ppcprotect.com
 0.0.0.0 trk.pvolve.com
 0.0.0.0 trk.sender.stripchat.com
+0.0.0.0 trk.supabets.co.za
 0.0.0.0 trk.trx.vimeo.com
 0.0.0.0 trk.vera.bet.br
 0.0.0.0 trk.vetapet.com

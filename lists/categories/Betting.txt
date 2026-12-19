@@ -1,8 +1,8 @@
 # BETTING BLOCKLIST
 
-# Total domains: 438
+# Total domains: 441
 # Total platforms: 127
-# Last update: 2026/12/13
+# Last update: 2026/12/19
 # Note: trailing "!" marks a domain as aggressive-only
 
 # DraftKings

@@ -1,6 +1,6 @@
 # ============================================================
 # BETTING BLOCKLIST - BASIC
-# Total domains: 429
+# Total domains: 432
 # Generated: 2026-12-19 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -373,6 +373,7 @@ track.mayhem.cbssports.com
 track.plotx.io
 track.poker.zynga.com
 track.sunbet.it
+track.topbet.co.za
 track.vbet.am
 track.vbet.co.uk
 track.vbet.com
@@ -415,6 +416,8 @@ trk.cassino.bet.br
 trk.firstbet.co.za
 trk.jackpota.com
 trk.pinnacle.com
+trk.playbet.net
+trk.supabets.co.za
 trk.vera.bet.br
 ua.ggpoker.com
 ua.intelligence.bigfishgames.com

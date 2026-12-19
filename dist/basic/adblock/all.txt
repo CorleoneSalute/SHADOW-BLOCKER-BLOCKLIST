@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11820
+# Total domains: 11823
 # Generated: 2026-12-19 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -10569,6 +10569,7 @@
 ||track.te.eu.panasonic.com^
 ||track.tiara.daum.net^
 ||track.tidio.com^
+||track.topbet.co.za^
 ||track.topcashback.com^
 ||track.tr.eu.panasonic.com^
 ||track.trafficguard.ai^
@@ -10980,9 +10981,11 @@
 ||trk.orange.pl^
 ||trk.pinnacle.com^
 ||trk.pinterest.com^
+||trk.playbet.net^
 ||trk.ppcprotect.com^
 ||trk.pvolve.com^
 ||trk.sender.stripchat.com^
+||trk.supabets.co.za^
 ||trk.trx.vimeo.com^
 ||trk.vera.bet.br^
 ||trk.vetapet.com^
