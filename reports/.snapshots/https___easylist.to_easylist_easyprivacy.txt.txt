@@ -5482,6 +5482,7 @@ analytics-stamp.confi.com.vc
 analytics-static.ugc.bazaarvoice.com
 analytics-tracker.thescore.com
 analytics-tracking.meetup.com
+analytics-v2.eip.telegraph.co.uk
 analytics-wcms.joins.net
 analytics-zone-1.api.leadfamly.com
 analytics.163.com
@@ -8111,6 +8112,7 @@ best-top.de
 best-top.ro
 bestboundary.com
 bestbuy.actonservice.com
+bestcaradvice.com
 bestclimbers.net
 bestcoffeemachine.net
 bestcontactform.com
@@ -10890,6 +10892,7 @@ cruntn.receno.com
 crvayw.kagunosato.com
 crwdcntrl.net
 cryo.socialblade.com
+cryptcal.com
 crypticgenius.com
 crypto-coins.com
 crypto-coins.info
@@ -11412,6 +11415,7 @@ dapperdiscussion.com
 dapxl.com
 darkartsyoga.com
 darklinear.net
+darkmeteor.com
 darngavel.com
 dart.onjoyri.de
 dash.getsitecontrol.com
@@ -12218,6 +12222,7 @@ delete.atea.fi
 deleteme.intuit.com
 delicatecascade.com
 deliciousducks.com
+deliciousrev.com
 delidatax.net
 delikoko.openapp.link
 deliveroo.com
@@ -12973,6 +12978,7 @@ dqsfil.pikolinos.com
 dr6vcclmzwk74.cloudfront.net
 dragcal.com
 dragonbats.com
+dragonlace.net
 dragontamer.net
 drainpaste.com
 dramajib.com
