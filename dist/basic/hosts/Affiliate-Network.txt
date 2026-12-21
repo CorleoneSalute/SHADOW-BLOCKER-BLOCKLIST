@@ -1,6 +1,6 @@
 # ============================================================
 # AFFILIATE NETWORK BLOCKLIST - BASIC
-# Total domains: 177
+# Total domains: 178
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -126,6 +126,7 @@
 0.0.0.0 toroadvertising.com
 0.0.0.0 toroadvertisingmedia.com
 0.0.0.0 tqlkg.com
+0.0.0.0 track-global.cj.akadns.net
 0.0.0.0 track.cj.com
 0.0.0.0 track.clickbooth.com
 0.0.0.0 track.commissionfactory.com

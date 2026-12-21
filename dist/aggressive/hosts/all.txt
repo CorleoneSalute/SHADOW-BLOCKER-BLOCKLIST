@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12413
+# Total domains: 12414
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -10932,6 +10932,7 @@
 0.0.0.0 track-aws.m.ridewithvia.com
 0.0.0.0 track-dr.risk.lexisnexis.com
 0.0.0.0 track-eu.adformnet.akadns.net
+0.0.0.0 track-global.cj.akadns.net
 0.0.0.0 track-integration.gojek.com
 0.0.0.0 track-marketing.coins.ph
 0.0.0.0 track-transactional.picks.cbssports.com

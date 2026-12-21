@@ -1,7 +1,7 @@
 # AFFILIATE NETWORK BLOCKLIST
 
-# Total domains: 177
-# Last update: 2026/12/08
+# Total domains: 178
+# Last update: 2026/12/21
 # Note: trailing "!" marks a domain as aggressive-only
 
 # CJ AFFILIATE

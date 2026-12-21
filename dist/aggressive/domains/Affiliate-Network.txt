@@ -1,6 +1,6 @@
 # ============================================================
 # AFFILIATE NETWORK BLOCKLIST - AGGRESSIVE
-# Total domains: 177
+# Total domains: 178
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -126,6 +126,7 @@ tkqlhce.com
 toroadvertising.com
 toroadvertisingmedia.com
 tqlkg.com
+track-global.cj.akadns.net
 track.cj.com
 track.clickbooth.com
 track.commissionfactory.com

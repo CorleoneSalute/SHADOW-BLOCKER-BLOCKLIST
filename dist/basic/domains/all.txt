@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11902
+# Total domains: 11903
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -10474,6 +10474,7 @@ track-apollo.teleport.varjo.com
 track-aws.m.ridewithvia.com
 track-dr.risk.lexisnexis.com
 track-eu.adformnet.akadns.net
+track-global.cj.akadns.net
 track-integration.gojek.com
 track-marketing.coins.ph
 track-transactional.picks.cbssports.com
