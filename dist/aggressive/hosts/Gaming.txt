@@ -1,6 +1,6 @@
 # ============================================================
 # GAMING BLOCKLIST - AGGRESSIVE
-# Total domains: 155
+# Total domains: 156
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -54,6 +54,7 @@
 0.0.0.0 bugly.pub.amer.wr.pvp.net
 0.0.0.0 client-telemetry.roblox.com
 0.0.0.0 clk.ubi.com
+0.0.0.0 common-sentry-api.mihoyo.com
 0.0.0.0 cross-promote-cdn.weplayer.cc
 0.0.0.0 cross-promote-sdk.weplayer.cc
 0.0.0.0 crosspromotion.weplayer.cc

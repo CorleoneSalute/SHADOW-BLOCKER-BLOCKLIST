@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11885
+# Total domains: 11886
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -4052,6 +4052,7 @@
 0.0.0.0 combostruct.com
 0.0.0.0 commandersact.com
 0.0.0.0 commerce.sovrn.com
+0.0.0.0 common-sentry-api.mihoyo.com
 0.0.0.0 community.brightdata.com
 0.0.0.0 companinons.site
 0.0.0.0 compitfast.com
