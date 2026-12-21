@@ -10,6 +10,7 @@ analytics.untappd.com
 mixpanel.untappd.com
 segment.untappd.com
 telemetry.untappd.com
+tracking.marketing.untappd.com
 
 # VIVINO
 analytics-pbl.vivino.com
