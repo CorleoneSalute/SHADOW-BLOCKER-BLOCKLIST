@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12395
+# Total domains: 12396
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -5046,6 +5046,7 @@
 0.0.0.0 event-reg.yamaha.com
 0.0.0.0 event-tracking.samsung.com
 0.0.0.0 event-tracking.volcbiz.com.bytedns1.com
+0.0.0.0 event.api.sp-int.km.playstation.net
 0.0.0.0 event.appsflyer.com
 0.0.0.0 event.asrock.com
 0.0.0.0 event.asus.com

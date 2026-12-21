@@ -1,6 +1,6 @@
 # ============================================================
 # GAMING BLOCKLIST - AGGRESSIVE
-# Total domains: 156
+# Total domains: 157
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -67,6 +67,7 @@ digdag.rb-prod.v2.analytics.mng.nintendo.net
 errorservice.metrics.ea.com
 eu.telemetry.h5.wildrift.leagueoflegends.com
 eu.telemetry.sgp.pvp.net
+event.api.sp-int.km.playstation.net
 events.telemetry.data.nvidia.com
 galaxy-log.gog.com
 insights-collector.gog.com

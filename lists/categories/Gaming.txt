@@ -1,6 +1,6 @@
 # GAMING BLOCKLIST 
 
-# Total domains: 156
+# Total domains: 157
 # Last update: 2026/12/21
 # Note: trailing "!" marks a domain as aggressive-only
 
