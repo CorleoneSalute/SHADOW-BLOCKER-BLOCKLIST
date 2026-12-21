@@ -34,6 +34,7 @@ mixpanel.cdn.viber.com
 data-events.cdn.viber.com
 data-event-proxy.viber.com
 ads.viber.com
+ad-tracker.viber.com
 ads.cdn.viber.com
 ads-d.viber.com
 ads-d.integration.viber.com
