@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12391
+# Total domains: 12393
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -3555,6 +3555,7 @@
 ||callback.adikteev.com^
 ||callback.remerge.io^
 ||callstats.io^
+||callya-tracking.vodafone.de^
 ||camden.logs.roku.com^
 ||cams.com^
 ||caneddir.com^
@@ -4031,6 +4032,7 @@
 ||collect.contentsquare.net^
 ||collect.evergage.com^
 ||collect.ficfun.com^
+||collect.groupmartech.vodafone.com^
 ||collect.in.lyra.com^
 ||collect.kugou.com^
 ||collect.mindbodyonline.com^

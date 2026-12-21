@@ -1,6 +1,6 @@
 # ============================================================
 # MOBILE OEM TELECOM OPERATORS BLOCKLIST - AGGRESSIVE
-# Total domains: 1182
+# Total domains: 1184
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -238,6 +238,7 @@ br-p.vivoglobal.com
 br-st-sl.vivoglobal.com
 bugreport.pt.xiaomi.com
 bugreport.xiaomi.net
+callya-tracking.vodafone.de
 car-app-sentry.d.xiaomi.net
 car-app-sentry.pt.xiaomi.net
 cc.ad.intl.xiaomi.com
@@ -286,6 +287,7 @@ co-ort-stsdk.vivoglobal.com
 co-pnrt-stsdk.vivoglobal.com
 co-st-sl.vivoglobal.com
 co-stsdk.vivoglobal.com
+collect.groupmartech.vodafone.com
 collect.vodafone.de
 collecte-mobile.orange.fr
 collector.boutique.orange.fr

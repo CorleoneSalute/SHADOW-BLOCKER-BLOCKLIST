@@ -1,7 +1,7 @@
 # Mobile OEM & Telecom Operators Blocklist
 
-# Total domains: 1182
-# Last update: 2026/12/19
+# Total domains: 1184
+# Last update: 2026/12/21
 # Note: trailing "!" marks a domain as aggressive-only
 
 ## SAMSUNG (218 domain)

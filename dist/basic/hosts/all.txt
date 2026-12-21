@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11882
+# Total domains: 11884
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -3465,6 +3465,7 @@
 0.0.0.0 call.me.sel.sony.com
 0.0.0.0 callback.adikteev.com
 0.0.0.0 callback.remerge.io
+0.0.0.0 callya-tracking.vodafone.de
 0.0.0.0 camden.logs.roku.com
 0.0.0.0 cams.com
 0.0.0.0 caneddir.com
@@ -3925,6 +3926,7 @@
 0.0.0.0 collect.contentsquare.net
 0.0.0.0 collect.evergage.com
 0.0.0.0 collect.ficfun.com
+0.0.0.0 collect.groupmartech.vodafone.com
 0.0.0.0 collect.in.lyra.com
 0.0.0.0 collect.kugou.com
 0.0.0.0 collect.mindbodyonline.com
