@@ -296,6 +296,16 @@ collector.pokerstars.pt
 collector.pokerstars.es
 collector.pokerstars.be
 collector.pokerstars.gr
+sgtm.pokerstars.be
+sgtm.pokerstars.eu
+sgtm.pokerstars.fr
+sgtm.pokerstars.gr
+sgtm.pokerstars.it
+sgtm.pokerstars.net
+sgtm.pokerstars.pt
+sgtm.pokerstars.ro
+sgtm.pokerstars.uk
+sgtm.pokerstarsnj.com
 
 # Replay Poker
 gtm.replaypoker.com
