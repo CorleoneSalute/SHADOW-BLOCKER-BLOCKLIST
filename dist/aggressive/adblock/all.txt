@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12447
+# Total domains: 12454
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -2103,6 +2103,7 @@
 ||analytics.loopcloud.com^
 ||analytics.lotto247.com^
 ||analytics.loudly.com^
+||analytics.lucky-hunter.com^
 ||analytics.luckyslots.net^
 ||analytics.luna.amazon.com^
 ||analytics.lww.com^
@@ -6154,6 +6155,7 @@
 ||info.geo.op-mobile.opera.com^
 ||info.geo2.op-mobile.opera.com^
 ||info.lgsmartad.com^
+||info.uat.redcasino.com^
 ||infoevent.startappservice.com^
 ||infoflowpb.android.shouji.sogou.com^
 ||infopade.com^
@@ -6550,6 +6552,7 @@
 ||log-api.pangolin-sdk-toutiao.com^
 ||log-boot.tiktokv.com^
 ||log-center.transsion.com^
+||log-click.redcasino.com^
 ||log-collector.svctr.zynga.com^
 ||log-config.samsungacr.com^
 ||log-dr19-normal-alisg.tiktokv.com^
@@ -11632,7 +11635,11 @@
 ||ua8.ggpoker.com^
 ||ua9.ggpoker.com^
 ||uapi-ads.realmemobile.com^
+||uat.666casino.com^
+||uat.kingcasino.com^
+||uat.mrluck.com^
 ||uat.neds.com.au^
+||uat2.dreamjackpot.com^
 ||uba.huaweicloud.com^
 ||ubacollect-drcn.cloud.dbankcloud.cn^
 ||ubimo.com^

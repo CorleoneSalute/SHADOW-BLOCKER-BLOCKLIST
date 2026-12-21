@@ -1,6 +1,6 @@
 # ============================================================
 # BETTING BLOCKLIST - AGGRESSIVE
-# Total domains: 478
+# Total domains: 485
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -122,6 +122,7 @@ analytics.grandesloterias.com
 analytics.hardrock.com
 analytics.lnw.com
 analytics.lotto247.com
+analytics.lucky-hunter.com
 analytics.luckyslots.net
 analytics.megawinslots.com
 analytics.metawin.us
@@ -227,12 +228,14 @@ gtm.ua9.ggpoker.com
 hads.huuuge.net
 hc-tracking.huuuge.net
 hmid.bfge.bigfishgames.com
+info.uat.redcasino.com
 jetluck.bet
 jetluck.com
 jetluck.top
 laslucaads-util.scientificgames.com
 laslucaads.scientificgames.com
 load.t.paniplay.com
+log-click.redcasino.com
 log-collector.svctr.zynga.com
 log.betdaq.com
 log.espn.com
@@ -477,7 +480,11 @@ ua6.ggpoker.com
 ua7.ggpoker.com
 ua8.ggpoker.com
 ua9.ggpoker.com
+uat.666casino.com
+uat.kingcasino.com
+uat.mrluck.com
 uat.neds.com.au
+uat2.dreamjackpot.com
 webanalytics.sportingbet.com
 woanalytics.gsn.com
 xtracker.polymarket.com

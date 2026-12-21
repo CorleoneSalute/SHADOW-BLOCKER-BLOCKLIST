@@ -1,6 +1,6 @@
 # ============================================================
 # BETTING BLOCKLIST - BASIC
-# Total domains: 469
+# Total domains: 476
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -121,6 +121,7 @@
 0.0.0.0 analytics.hardrock.com
 0.0.0.0 analytics.lnw.com
 0.0.0.0 analytics.lotto247.com
+0.0.0.0 analytics.lucky-hunter.com
 0.0.0.0 analytics.luckyslots.net
 0.0.0.0 analytics.megawinslots.com
 0.0.0.0 analytics.metawin.us
@@ -225,12 +226,14 @@
 0.0.0.0 hads.huuuge.net
 0.0.0.0 hc-tracking.huuuge.net
 0.0.0.0 hmid.bfge.bigfishgames.com
+0.0.0.0 info.uat.redcasino.com
 0.0.0.0 jetluck.bet
 0.0.0.0 jetluck.com
 0.0.0.0 jetluck.top
 0.0.0.0 laslucaads-util.scientificgames.com
 0.0.0.0 laslucaads.scientificgames.com
 0.0.0.0 load.t.paniplay.com
+0.0.0.0 log-click.redcasino.com
 0.0.0.0 log-collector.svctr.zynga.com
 0.0.0.0 log.betdaq.com
 0.0.0.0 log.espn.com
@@ -468,7 +471,11 @@
 0.0.0.0 ua7.ggpoker.com
 0.0.0.0 ua8.ggpoker.com
 0.0.0.0 ua9.ggpoker.com
+0.0.0.0 uat.666casino.com
+0.0.0.0 uat.kingcasino.com
+0.0.0.0 uat.mrluck.com
 0.0.0.0 uat.neds.com.au
+0.0.0.0 uat2.dreamjackpot.com
 0.0.0.0 webanalytics.sportingbet.com
 0.0.0.0 woanalytics.gsn.com
 0.0.0.0 xtracker.polymarket.com

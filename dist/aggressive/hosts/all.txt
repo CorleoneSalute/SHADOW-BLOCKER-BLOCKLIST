@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12447
+# Total domains: 12454
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -2103,6 +2103,7 @@
 0.0.0.0 analytics.loopcloud.com
 0.0.0.0 analytics.lotto247.com
 0.0.0.0 analytics.loudly.com
+0.0.0.0 analytics.lucky-hunter.com
 0.0.0.0 analytics.luckyslots.net
 0.0.0.0 analytics.luna.amazon.com
 0.0.0.0 analytics.lww.com
@@ -6154,6 +6155,7 @@
 0.0.0.0 info.geo.op-mobile.opera.com
 0.0.0.0 info.geo2.op-mobile.opera.com
 0.0.0.0 info.lgsmartad.com
+0.0.0.0 info.uat.redcasino.com
 0.0.0.0 infoevent.startappservice.com
 0.0.0.0 infoflowpb.android.shouji.sogou.com
 0.0.0.0 infopade.com
@@ -6550,6 +6552,7 @@
 0.0.0.0 log-api.pangolin-sdk-toutiao.com
 0.0.0.0 log-boot.tiktokv.com
 0.0.0.0 log-center.transsion.com
+0.0.0.0 log-click.redcasino.com
 0.0.0.0 log-collector.svctr.zynga.com
 0.0.0.0 log-config.samsungacr.com
 0.0.0.0 log-dr19-normal-alisg.tiktokv.com
@@ -11632,7 +11635,11 @@
 0.0.0.0 ua8.ggpoker.com
 0.0.0.0 ua9.ggpoker.com
 0.0.0.0 uapi-ads.realmemobile.com
+0.0.0.0 uat.666casino.com
+0.0.0.0 uat.kingcasino.com
+0.0.0.0 uat.mrluck.com
 0.0.0.0 uat.neds.com.au
+0.0.0.0 uat2.dreamjackpot.com
 0.0.0.0 uba.huaweicloud.com
 0.0.0.0 ubacollect-drcn.cloud.dbankcloud.cn
 0.0.0.0 ubimo.com
