@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12365
+# Total domains: 12368
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -314,6 +314,7 @@
 ||ad.iqiyi.com^
 ||ad.javmost.com^
 ||ad.jp.dell.com^
+||ad.lemon.cchan.tv^
 ||ad.lenovo.com.cn^
 ||ad.lgappstv.com^
 ||ad.lgsmartad.com^
@@ -2065,6 +2066,7 @@
 ||analytics.lastpass.com^
 ||analytics.lc.cx^
 ||analytics.learn.nvidia.com^
+||analytics.lemon.cchan.tv^
 ||analytics.lenovo.com^
 ||analytics.leonardo.ai^
 ||analytics.letsenhance.io^
@@ -6993,6 +6995,7 @@
 ||matomo.audacityteam.org^
 ||matomo.daysy.me^
 ||matomo.garmin.com^
+||matomo.lemon.cchan.tv^
 ||matomo.samsungsdibs.at^
 ||matomo.shadow.tech^
 ||matomo.vsgitvpn.com^

@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11856
+# Total domains: 11859
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -293,6 +293,7 @@ ad.iq
 ad.iqiyi.com
 ad.javmost.com
 ad.jp.dell.com
+ad.lemon.cchan.tv
 ad.lenovo.com.cn
 ad.lgappstv.com
 ad.lgsmartad.com
@@ -2014,6 +2015,7 @@ analytics.languagedrops.com
 analytics.lastpass.com
 analytics.lc.cx
 analytics.learn.nvidia.com
+analytics.lemon.cchan.tv
 analytics.lenovo.com
 analytics.leonardo.ai
 analytics.letsenhance.io
@@ -6705,6 +6707,7 @@ matomo-tracking.vsgitvpn.com
 matomo.audacityteam.org
 matomo.daysy.me
 matomo.garmin.com
+matomo.lemon.cchan.tv
 matomo.samsungsdibs.at
 matomo.shadow.tech
 matomo.vsgitvpn.com

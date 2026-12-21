@@ -1,6 +1,6 @@
 # ============================================================
 # VIDEO STREAMING BLOCKLIST - AGGRESSIVE
-# Total domains: 563
+# Total domains: 566
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -32,6 +32,7 @@ ad.9tv.co.il
 ad.aniu.tv
 ad.cp68.ott.cibntv.net
 ad.iqiyi.com
+ad.lemon.cchan.tv
 ad.mobile.youku.com
 adgen-cdn.connatix.com
 adgen.connatix.com
@@ -125,6 +126,7 @@ analytics.jobs.netflix.net
 analytics.jwplayer.com
 analytics.kaltura.com
 analytics.kidoodle.tv
+analytics.lemon.cchan.tv
 analytics.max.com
 analytics.mcp.bitmovin.com
 analytics.means.tv
@@ -323,6 +325,7 @@ logs.netflix.com
 logs.of.tv
 lstat.youku.com
 marketing.mgtv.net
+matomo.lemon.cchan.tv
 metric.brightcove.com
 metrics-freedommedia.platform24.tv
 metrics-service.prod.netflix.net
