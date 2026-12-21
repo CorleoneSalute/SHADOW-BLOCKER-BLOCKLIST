@@ -43,6 +43,7 @@ android.bugly.wr.pvp.net
 # HOYOVERSE / MIHOYO
 log-upload.mihoyo.com
 log-upload-os.mihoyo.com
+common-sentry-api.mihoyo.com
 log-upload.hoyoverse.com
 log-upload-os.hoyoverse.com
 overseauspider.yuanshen.com
