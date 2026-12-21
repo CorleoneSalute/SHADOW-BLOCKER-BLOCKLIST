@@ -1,6 +1,6 @@
 # ============================================================
 # BETTING BLOCKLIST - AGGRESSIVE
-# Total domains: 443
+# Total domains: 445
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -30,6 +30,8 @@
 0.0.0.0 ads.betfair.com.au
 0.0.0.0 ads.betou.bet.br
 0.0.0.0 ads.bing.vera.bet.br
+0.0.0.0 ads.brazino777.com
+0.0.0.0 ads.brazino777.mx
 0.0.0.0 ads.casinofriday.com
 0.0.0.0 ads.mrgreen.com
 0.0.0.0 ads.oddschecker.com
