@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11889
+# Total domains: 11890
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -8441,6 +8441,7 @@
 0.0.0.0 recorder.sessionrewind.com
 0.0.0.0 recording.crazyegg.com
 0.0.0.0 redcarpat.com
+0.0.0.0 redcity-sentry.xiaohongshu.com.edgesuite.net
 0.0.0.0 redirect.applovin.com
 0.0.0.0 redirect.ligatus.com
 0.0.0.0 redirect.pandora.xiaomi.com

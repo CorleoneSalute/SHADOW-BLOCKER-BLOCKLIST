@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12400
+# Total domains: 12401
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -8827,6 +8827,7 @@
 ||recording.crazyegg.com^
 ||redbutton-adproxy-lb-prod.redbutton.de^
 ||redcarpat.com^
+||redcity-sentry.xiaohongshu.com.edgesuite.net^
 ||redirect.applovin.com^
 ||redirect.ligatus.com^
 ||redirect.pandora.xiaomi.com^

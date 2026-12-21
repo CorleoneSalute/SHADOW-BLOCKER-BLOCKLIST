@@ -1,6 +1,6 @@
 # ============================================================
 # SOCIAL MEDIA BLOCKLIST - BASIC
-# Total domains: 811
+# Total domains: 812
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -540,6 +540,7 @@ px.jobs.linkedin.com
 px.srvcs.tumblr.com
 px4.ads.linkedin-ei.com
 px4.ads.linkedin.com
+redcity-sentry.xiaohongshu.com.edgesuite.net
 rlog.9gag.com
 rtb-eu.linkedin.com
 rtb-otv.linkedin.com
