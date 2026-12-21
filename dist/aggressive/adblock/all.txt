@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12417
+# Total domains: 12418
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -11325,6 +11325,7 @@
 ||tracking.livechatinc.com^
 ||tracking.loopcloud.com^
 ||tracking.malaysiancupid.com^
+||tracking.marketing.untappd.com^
 ||tracking.mbmtw.garena.com^
 ||tracking.meitu.com^
 ||tracking.mexicancupid.com^

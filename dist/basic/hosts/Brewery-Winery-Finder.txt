@@ -1,6 +1,6 @@
 # ============================================================
 # BREWERY WINERY FINDER BLOCKLIST - BASIC
-# Total domains: 23
+# Total domains: 24
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -22,6 +22,7 @@
 0.0.0.0 segment.vivino.com
 0.0.0.0 telemetry.untappd.com
 0.0.0.0 telemetry.vivino.com
+0.0.0.0 tracking.marketing.untappd.com
 0.0.0.0 tracking.newsletter.vivino.com
 0.0.0.0 tracking.vivino.com
 0.0.0.0 trk.vivino.com

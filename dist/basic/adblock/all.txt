@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11906
+# Total domains: 11907
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -10866,6 +10866,7 @@
 ||tracking.livechatinc.com^
 ||tracking.loopcloud.com^
 ||tracking.malaysiancupid.com^
+||tracking.marketing.untappd.com^
 ||tracking.mbmtw.garena.com^
 ||tracking.meitu.com^
 ||tracking.mexicancupid.com^

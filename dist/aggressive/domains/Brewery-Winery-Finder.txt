@@ -1,6 +1,6 @@
 # ============================================================
 # BREWERY WINERY FINDER BLOCKLIST - AGGRESSIVE
-# Total domains: 23
+# Total domains: 24
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -22,6 +22,7 @@ segment.untappd.com
 segment.vivino.com
 telemetry.untappd.com
 telemetry.vivino.com
+tracking.marketing.untappd.com
 tracking.newsletter.vivino.com
 tracking.vivino.com
 trk.vivino.com
