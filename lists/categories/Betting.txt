@@ -1,7 +1,7 @@
 # BETTING BLOCKLIST
 
 # Total domains: 478
-# Total platforms: 133
+# Total platforms: 135
 # Last update: 2026/12/21
 # Note: trailing "!" marks a domain as aggressive-only
 
@@ -808,3 +808,16 @@ analytics.partycasino.com
 # DAZN Bet (DZBT Limited / DZBT Operations Ltd)
 
 track.daznbet.com
+
+# Jupiter Gaming Limited
+
+uat.666casino.com
+uat.kingcasino.com
+uat2.dreamjackpot.com
+log-click.redcasino.com
+uat.mrluck.com
+info.uat.redcasino.com
+
+# N1 Interactive Ltd
+
+analytics.lucky-hunter.com
