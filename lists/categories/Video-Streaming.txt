@@ -696,6 +696,20 @@ ad.lemon.cchan.tv
 analytics.lemon.cchan.tv
 matomo.lemon.cchan.tv
 
+Fox Corporation (Fox Media LLC)
+
+analytics.nova.fox.com
+collect-tel.fox.com
+fng-ads.fox.com
+track.ses.fox.com
+analytics.nova.foxtv.com
+woanalytics.foxtv.com
+advertising.foxsports.com
+analytics.nova.foxsports.com
+smetrics.foxbusiness.com
+smetrics.tmz.com
+metrics.foxsports.com.au
+
 # ============================================================
 # SPORT STREAMING
 # ============================================================
