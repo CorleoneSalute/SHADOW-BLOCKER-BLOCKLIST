@@ -36,6 +36,7 @@ metrics.telemetry.data.nvidia.com
 metrics.teleport.nvidia.com !
 metrics.kaizen.nvidia.com
 telemetry.data.nvidia.com
+geo-location-api.gx.nvidia.com !
 
 # AMD Software / Ryzen Master
 telemetry.amd.com
