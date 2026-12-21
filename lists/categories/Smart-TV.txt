@@ -313,6 +313,11 @@ usage-eu-fy2022.myhomescreen.tv
 collect-jp-fy2017.myhomescreen.tv
 collect-jp-fy2020.myhomescreen.tv
 collect-jp-fy2021.myhomescreen.tv
+collect-jp-fy2016.myhomescreen.tv
+collect-jp-fy2015.myhomescreen.tv
+collect-jp-fy2018.myhomescreen.tv
+collect-jp-fy2019.myhomescreen.tv
+collect-jp-fy2022.myhomescreen.tv
 vindicosuite.com
 x2.vindicosuite.com
 
