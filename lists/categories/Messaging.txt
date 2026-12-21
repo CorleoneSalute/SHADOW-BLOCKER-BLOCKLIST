@@ -55,6 +55,7 @@ logstash-deployment-tracking.linecorp.com
 a.line.me
 lineman-ads.line.me
 analytics-conomi.line.me
+lcp-logs.line.me
 
 # Mattermost
 telemetry.mattermost.com
