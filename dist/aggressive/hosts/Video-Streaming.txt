@@ -1,6 +1,6 @@
 # ============================================================
 # VIDEO STREAMING BLOCKLIST - AGGRESSIVE
-# Total domains: 566
+# Total domains: 577
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -76,6 +76,7 @@
 0.0.0.0 adserver9.conspyre.tv
 0.0.0.0 adserverlong.conspyre.tv
 0.0.0.0 adtrack.hulu.com
+0.0.0.0 advertising.foxsports.com
 0.0.0.0 advertising.netflix.com
 0.0.0.0 alerts.conviva.com
 0.0.0.0 alerts.youbora.com
@@ -140,6 +141,9 @@
 0.0.0.0 analytics.netflix.net
 0.0.0.0 analytics.nicovideo.jp
 0.0.0.0 analytics.noggin.com
+0.0.0.0 analytics.nova.fox.com
+0.0.0.0 analytics.nova.foxsports.com
+0.0.0.0 analytics.nova.foxtv.com
 0.0.0.0 analytics.paramountplus.com
 0.0.0.0 analytics.parsely.com
 0.0.0.0 analytics.pbskids.org
@@ -199,6 +203,7 @@
 0.0.0.0 channels-metrics.primevideo.com
 0.0.0.0 chartbeat.com
 0.0.0.0 chartbeat.net
+0.0.0.0 collect-tel.fox.com
 0.0.0.0 collect.blissdrama.tv
 0.0.0.0 collect.bz.mgtv.com
 0.0.0.0 collect.bz.mgtv.net
@@ -266,6 +271,7 @@
 0.0.0.0 experiments.hulu.com
 0.0.0.0 experiments.netflix.com
 0.0.0.0 fluid-player-analytics.sky.it
+0.0.0.0 fng-ads.fox.com
 0.0.0.0 fp-analytics.hotstar.com
 0.0.0.0 fs-logging.recommend.fod.fujitv.co.jp
 0.0.0.0 gallery-metrics.api.brightcove.com
@@ -347,6 +353,7 @@
 0.0.0.0 metrics.discoveryplus.com
 0.0.0.0 metrics.disneyplus.com
 0.0.0.0 metrics.espn.com
+0.0.0.0 metrics.foxsports.com.au
 0.0.0.0 metrics.fubo.tv
 0.0.0.0 metrics.globo.com
 0.0.0.0 metrics.haier.platform24.tv
@@ -471,7 +478,9 @@
 0.0.0.0 sgtm.sky.it
 0.0.0.0 smartplugin.youbora.com
 0.0.0.0 smetrics.airtv.net
+0.0.0.0 smetrics.foxbusiness.com
 0.0.0.0 smetrics.help.hulu.com
+0.0.0.0 smetrics.tmz.com
 0.0.0.0 smetrics.tv2.dk
 0.0.0.0 sp.justwatch.com
 0.0.0.0 sports-analytics.paramountplus.com
@@ -522,6 +531,7 @@
 0.0.0.0 track.netflix.com
 0.0.0.0 track.netogo.tv
 0.0.0.0 track.parsely.com
+0.0.0.0 track.ses.fox.com
 0.0.0.0 tracking.hbomax.com
 0.0.0.0 tracking.hulu.com
 0.0.0.0 tracking.ib48440.noreply.dishtv.in
@@ -567,6 +577,7 @@
 0.0.0.0 videoshakers.com
 0.0.0.0 vizio.adsmeasurement.com
 0.0.0.0 vod-cm-ad-08-18.video.globo.com
+0.0.0.0 woanalytics.foxtv.com
 0.0.0.0 xmerr.log.mgtv.com
 0.0.0.0 youbora.com
 0.0.0.0 youboranqs01.com

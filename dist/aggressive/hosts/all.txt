@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12368
+# Total domains: 12379
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1258,6 +1258,7 @@
 0.0.0.0 advertising.att.com
 0.0.0.0 advertising.com
 0.0.0.0 advertising.dailymotion.com
+0.0.0.0 advertising.foxsports.com
 0.0.0.0 advertising.netflix.com
 0.0.0.0 advertising.oath.com
 0.0.0.0 advertising.pandora.com
@@ -2173,6 +2174,9 @@
 0.0.0.0 analytics.nordvpn.com
 0.0.0.0 analytics.noteclearly.com
 0.0.0.0 analytics.notify.elsevier.com
+0.0.0.0 analytics.nova.fox.com
+0.0.0.0 analytics.nova.foxsports.com
+0.0.0.0 analytics.nova.foxtv.com
 0.0.0.0 analytics.ns1.ff.avast.com
 0.0.0.0 analytics.nubia.com
 0.0.0.0 analytics.nvidiagrid.net
@@ -3995,6 +3999,7 @@
 0.0.0.0 collect-jp-fy2020.myhomescreen.tv
 0.0.0.0 collect-jp-fy2021.myhomescreen.tv
 0.0.0.0 collect-kamp.kakao.com
+0.0.0.0 collect-tel.fox.com
 0.0.0.0 collect-us-fy2014.myhomescreen.tv
 0.0.0.0 collect-us-fy2015.myhomescreen.tv
 0.0.0.0 collect-us-fy2016.myhomescreen.tv
@@ -5413,6 +5418,7 @@
 0.0.0.0 fmetrics.fetish.com
 0.0.0.0 fmtrack1.fractal.id
 0.0.0.0 fn.us.metricscdn2.eu.veri-das.com
+0.0.0.0 fng-ads.fox.com
 0.0.0.0 footprints.intel.com
 0.0.0.0 foreigngirlfriend.com
 0.0.0.0 foreignpb.android.shouji.sogou.com
@@ -7271,6 +7277,7 @@
 0.0.0.0 metrics.fetch.com
 0.0.0.0 metrics.fitbit.com
 0.0.0.0 metrics.flo.health
+0.0.0.0 metrics.foxsports.com.au
 0.0.0.0 metrics.fpjs.io
 0.0.0.0 metrics.fr-00alma0.g0.extusgov.infra.webex.com
 0.0.0.0 metrics.freedownloadmanager.org
@@ -9842,6 +9849,7 @@
 0.0.0.0 smetrics.eu.playstation.com
 0.0.0.0 smetrics.evernorth.com
 0.0.0.0 smetrics.fertilitylifelines.com
+0.0.0.0 smetrics.foxbusiness.com
 0.0.0.0 smetrics.help.hulu.com
 0.0.0.0 smetrics.lww.com
 0.0.0.0 smetrics.majestic.co.uk
@@ -9870,6 +9878,7 @@
 0.0.0.0 smetrics.teambeachbody.com
 0.0.0.0 smetrics.three.co.uk
 0.0.0.0 smetrics.ticketmaster.de
+0.0.0.0 smetrics.tmz.com
 0.0.0.0 smetrics.totalwine.com
 0.0.0.0 smetrics.tv2.dk
 0.0.0.0 smetrics.ubi.com
@@ -11042,6 +11051,7 @@
 0.0.0.0 track.romanticai.com
 0.0.0.0 track.salt.security
 0.0.0.0 track.selectmedia.asia
+0.0.0.0 track.ses.fox.com
 0.0.0.0 track.shemale-club.com
 0.0.0.0 track.simplyrecipes.com
 0.0.0.0 track.smaato.net
@@ -12059,6 +12069,7 @@
 0.0.0.0 wntrlv.com
 0.0.0.0 wntulv.com
 0.0.0.0 wnturl.com
+0.0.0.0 woanalytics.foxtv.com
 0.0.0.0 woanalytics.gsn.com
 0.0.0.0 woolog-us.wooclap.com
 0.0.0.0 woolog.wooclap.com

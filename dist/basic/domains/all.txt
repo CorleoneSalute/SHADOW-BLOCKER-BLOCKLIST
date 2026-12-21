@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11859
+# Total domains: 11870
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1215,6 +1215,7 @@ advertising.apple.com
 advertising.att.com
 advertising.com
 advertising.dailymotion.com
+advertising.foxsports.com
 advertising.netflix.com
 advertising.oath.com
 advertising.roku.com
@@ -2122,6 +2123,9 @@ analytics.nordpass.com
 analytics.nordvpn.com
 analytics.noteclearly.com
 analytics.notify.elsevier.com
+analytics.nova.fox.com
+analytics.nova.foxsports.com
+analytics.nova.foxtv.com
 analytics.ns1.ff.avast.com
 analytics.nubia.com
 analytics.nvidiagrid.net
@@ -3889,6 +3893,7 @@ collect-jp-fy2017.myhomescreen.tv
 collect-jp-fy2020.myhomescreen.tv
 collect-jp-fy2021.myhomescreen.tv
 collect-kamp.kakao.com
+collect-tel.fox.com
 collect-us-fy2014.myhomescreen.tv
 collect-us-fy2015.myhomescreen.tv
 collect-us-fy2016.myhomescreen.tv
@@ -5226,6 +5231,7 @@ fmax13.lol
 fmetrics.fetish.com
 fmtrack1.fractal.id
 fn.us.metricscdn2.eu.veri-das.com
+fng-ads.fox.com
 footprints.intel.com
 foreigngirlfriend.com
 foreignpb.android.shouji.sogou.com
@@ -6983,6 +6989,7 @@ metrics.fe2.apple-dns.net
 metrics.fetch.com
 metrics.fitbit.com
 metrics.flo.health
+metrics.foxsports.com.au
 metrics.fpjs.io
 metrics.fr-00alma0.g0.extusgov.infra.webex.com
 metrics.freedownloadmanager.org
@@ -9432,6 +9439,7 @@ smetrics.enterprise.com
 smetrics.eu.playstation.com
 smetrics.evernorth.com
 smetrics.fertilitylifelines.com
+smetrics.foxbusiness.com
 smetrics.help.hulu.com
 smetrics.lww.com
 smetrics.majestic.co.uk
@@ -9460,6 +9468,7 @@ smetrics.tab.com.au
 smetrics.teambeachbody.com
 smetrics.three.co.uk
 smetrics.ticketmaster.de
+smetrics.tmz.com
 smetrics.totalwine.com
 smetrics.tv2.dk
 smetrics.ubi.com
@@ -10586,6 +10595,7 @@ track.risk.lexisnexis.com
 track.romanticai.com
 track.salt.security
 track.selectmedia.asia
+track.ses.fox.com
 track.shemale-club.com
 track.simplyrecipes.com
 track.smaato.net
@@ -11565,6 +11575,7 @@ wms-na.amazon-adsystem.com
 wntrlv.com
 wntulv.com
 wnturl.com
+woanalytics.foxtv.com
 woanalytics.gsn.com
 woolog-us.wooclap.com
 woolog.wooclap.com

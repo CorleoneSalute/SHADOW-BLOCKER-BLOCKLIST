@@ -1,6 +1,6 @@
 # ============================================================
 # VIDEO STREAMING BLOCKLIST - AGGRESSIVE
-# Total domains: 566
+# Total domains: 577
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -76,6 +76,7 @@
 ||adserver9.conspyre.tv^
 ||adserverlong.conspyre.tv^
 ||adtrack.hulu.com^
+||advertising.foxsports.com^
 ||advertising.netflix.com^
 ||alerts.conviva.com^
 ||alerts.youbora.com^
@@ -140,6 +141,9 @@
 ||analytics.netflix.net^
 ||analytics.nicovideo.jp^
 ||analytics.noggin.com^
+||analytics.nova.fox.com^
+||analytics.nova.foxsports.com^
+||analytics.nova.foxtv.com^
 ||analytics.paramountplus.com^
 ||analytics.parsely.com^
 ||analytics.pbskids.org^
@@ -199,6 +203,7 @@
 ||channels-metrics.primevideo.com^
 ||chartbeat.com^
 ||chartbeat.net^
+||collect-tel.fox.com^
 ||collect.blissdrama.tv^
 ||collect.bz.mgtv.com^
 ||collect.bz.mgtv.net^
@@ -266,6 +271,7 @@
 ||experiments.hulu.com^
 ||experiments.netflix.com^
 ||fluid-player-analytics.sky.it^
+||fng-ads.fox.com^
 ||fp-analytics.hotstar.com^
 ||fs-logging.recommend.fod.fujitv.co.jp^
 ||gallery-metrics.api.brightcove.com^
@@ -347,6 +353,7 @@
 ||metrics.discoveryplus.com^
 ||metrics.disneyplus.com^
 ||metrics.espn.com^
+||metrics.foxsports.com.au^
 ||metrics.fubo.tv^
 ||metrics.globo.com^
 ||metrics.haier.platform24.tv^
@@ -471,7 +478,9 @@
 ||sgtm.sky.it^
 ||smartplugin.youbora.com^
 ||smetrics.airtv.net^
+||smetrics.foxbusiness.com^
 ||smetrics.help.hulu.com^
+||smetrics.tmz.com^
 ||smetrics.tv2.dk^
 ||sp.justwatch.com^
 ||sports-analytics.paramountplus.com^
@@ -522,6 +531,7 @@
 ||track.netflix.com^
 ||track.netogo.tv^
 ||track.parsely.com^
+||track.ses.fox.com^
 ||tracking.hbomax.com^
 ||tracking.hulu.com^
 ||tracking.ib48440.noreply.dishtv.in^
@@ -567,6 +577,7 @@
 ||videoshakers.com^
 ||vizio.adsmeasurement.com^
 ||vod-cm-ad-08-18.video.globo.com^
+||woanalytics.foxtv.com^
 ||xmerr.log.mgtv.com^
 ||youbora.com^
 ||youboranqs01.com^
