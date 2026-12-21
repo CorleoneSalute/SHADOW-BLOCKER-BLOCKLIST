@@ -203,3 +203,4 @@ telemetry.nahimic.com
 # Monster Notebook
 
 analytics.monsternotebook.com.tr
+analytics.monsternotebook.eu
