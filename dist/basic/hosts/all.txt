@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11835
+# Total domains: 11838
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -3469,6 +3469,7 @@
 0.0.0.0 cast.telaria.com
 0.0.0.0 casualient.com
 0.0.0.0 cat.us5.us.criteo.com
+0.0.0.0 cb-cdn.com
 0.0.0.0 cb.ligatus.com
 0.0.0.0 cbsi.demdex.net
 0.0.0.0 cbsinteractive.hb.omtrdc.net
@@ -6579,6 +6580,8 @@
 0.0.0.0 looker.ourritual.com
 0.0.0.0 looker.zipcar.com
 0.0.0.0 looplik.com
+0.0.0.0 loopme.com
+0.0.0.0 loopme.me
 0.0.0.0 lopoteam.com
 0.0.0.0 loriwithinfamily.com
 0.0.0.0 lotame.io

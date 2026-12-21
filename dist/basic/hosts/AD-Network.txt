@@ -1,6 +1,6 @@
 # ============================================================
 # AD NETWORK BLOCKLIST - BASIC
-# Total domains: 2719
+# Total domains: 2722
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -911,6 +911,7 @@
 0.0.0.0 cas.criteo.com
 0.0.0.0 cast.telaria.com
 0.0.0.0 cat.us5.us.criteo.com
+0.0.0.0 cb-cdn.com
 0.0.0.0 cb.ligatus.com
 0.0.0.0 cc.adingo.jp
 0.0.0.0 cdn-adn-https.rayjump.com
@@ -1588,6 +1589,8 @@
 0.0.0.0 logs.ironsrc.mobi
 0.0.0.0 logs.yieldmo.com
 0.0.0.0 looplik.com
+0.0.0.0 loopme.com
+0.0.0.0 loopme.me
 0.0.0.0 loxitdat.com
 0.0.0.0 lp.adskeeper.com
 0.0.0.0 lp.mgid.com

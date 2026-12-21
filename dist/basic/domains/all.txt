@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11835
+# Total domains: 11838
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -3469,6 +3469,7 @@ cash4links.co
 cast.telaria.com
 casualient.com
 cat.us5.us.criteo.com
+cb-cdn.com
 cb.ligatus.com
 cbsi.demdex.net
 cbsinteractive.hb.omtrdc.net
@@ -6579,6 +6580,8 @@ looker.digital-science.com
 looker.ourritual.com
 looker.zipcar.com
 looplik.com
+loopme.com
+loopme.me
 lopoteam.com
 loriwithinfamily.com
 lotame.io
