@@ -1,6 +1,6 @@
 # ============================================================
 # CDN EDGE NETWORK BLOCKLIST - AGGRESSIVE
-# Total domains: 109
+# Total domains: 110
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -85,6 +85,7 @@
 ||pazarama-analytics.medianova.com^
 ||penti-analytics.medianova.com^
 ||piwik-8734.kxcdn.com^
+||pixel-tracking.b-cdn.net^
 ||proj-e-analytics.medianova.com^
 ||pronet-analytics.medianova.com^
 ||qwdqdqwd-analytics.medianova.com^

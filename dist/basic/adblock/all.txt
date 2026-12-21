@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11888
+# Total domains: 11889
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -8064,6 +8064,7 @@
 ||pixel-config.reddit.com^
 ||pixel-eu.zetaglobal.com^
 ||pixel-static.spotify.com^
+||pixel-tracking.b-cdn.net^
 ||pixel-us.zetaglobal.com^
 ||pixel.33across.com^
 ||pixel.3lift.com^

@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12399
+# Total domains: 12400
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -8401,6 +8401,7 @@
 0.0.0.0 pixel-config.reddit.com
 0.0.0.0 pixel-eu.zetaglobal.com
 0.0.0.0 pixel-static.spotify.com
+0.0.0.0 pixel-tracking.b-cdn.net
 0.0.0.0 pixel-us.zetaglobal.com
 0.0.0.0 pixel.33across.com
 0.0.0.0 pixel.3lift.com
