@@ -93,6 +93,7 @@ track.researchrabbit.ai
 # CONSENSUS
 track.consensus.app
 www.track.consensus.app
+track.k8s.consensus.app
 
 # SCİSPACE
 sentry.scispace.com
