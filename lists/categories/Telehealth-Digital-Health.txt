@@ -220,3 +220,8 @@ analytics.commonspirit.org
 data.e.mycare.commonspirit.org
 data.t.mycare.commonspirit.org
 mktg.e.mycare.commonspirit.org
+
+
+# Huckleberry
+
+analytics.huckleberrycare.com
