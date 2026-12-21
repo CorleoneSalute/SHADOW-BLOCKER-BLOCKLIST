@@ -1,6 +1,6 @@
 # ============================================================
 # VIDEO STREAMING BLOCKLIST - BASIC
-# Total domains: 529
+# Total domains: 530
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -138,6 +138,7 @@ analytics.noggin.com
 analytics.nova.fox.com
 analytics.nova.foxsports.com
 analytics.nova.foxtv.com
+analytics.nova.foxweather.com
 analytics.paramountplus.com
 analytics.parsely.com
 analytics.pbskids.org

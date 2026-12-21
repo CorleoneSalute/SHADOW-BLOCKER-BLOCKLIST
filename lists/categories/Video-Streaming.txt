@@ -1,6 +1,6 @@
 # Video Streaming Blocklist
 
-# Total domains: 577
+# Total domains: 578
 # Last update: 2026/12/21
 # Note: trailing "!" marks a domain as aggressive-only
 

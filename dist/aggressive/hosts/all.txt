@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12379
+# Total domains: 12380
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -2177,6 +2177,7 @@
 0.0.0.0 analytics.nova.fox.com
 0.0.0.0 analytics.nova.foxsports.com
 0.0.0.0 analytics.nova.foxtv.com
+0.0.0.0 analytics.nova.foxweather.com
 0.0.0.0 analytics.ns1.ff.avast.com
 0.0.0.0 analytics.nubia.com
 0.0.0.0 analytics.nvidiagrid.net

@@ -1,6 +1,6 @@
 # ============================================================
 # VIDEO STREAMING BLOCKLIST - AGGRESSIVE
-# Total domains: 577
+# Total domains: 578
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -144,6 +144,7 @@
 0.0.0.0 analytics.nova.fox.com
 0.0.0.0 analytics.nova.foxsports.com
 0.0.0.0 analytics.nova.foxtv.com
+0.0.0.0 analytics.nova.foxweather.com
 0.0.0.0 analytics.paramountplus.com
 0.0.0.0 analytics.parsely.com
 0.0.0.0 analytics.pbskids.org
