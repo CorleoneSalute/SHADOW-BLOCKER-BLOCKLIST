@@ -1,6 +1,6 @@
 AD NETWORK BLOCKLIST 
 
-# Total domains: 2732
+# Total domains: 2753
 # Total platforms: 508
 # Last update: 2026/12/21
 # Note: trailing "!" marks a domain as aggressive-only

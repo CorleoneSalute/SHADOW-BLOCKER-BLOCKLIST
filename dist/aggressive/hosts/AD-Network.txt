@@ -1,6 +1,6 @@
 # ============================================================
 # AD NETWORK BLOCKLIST - AGGRESSIVE
-# Total domains: 2732
+# Total domains: 2753
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -147,6 +147,7 @@
 0.0.0.0 adform.com
 0.0.0.0 adform.net
 0.0.0.0 adforyounews.com
+0.0.0.0 adframesrc.com
 0.0.0.0 adfusion.pl
 0.0.0.0 adgebra.co
 0.0.0.0 adgebra.in
@@ -254,7 +255,9 @@
 0.0.0.0 adprime.com
 0.0.0.0 adprimehealth.com
 0.0.0.0 adprimemedia.com
+0.0.0.0 adprofex.com
 0.0.0.0 adprofit.se
+0.0.0.0 adprofy.com
 0.0.0.0 adprudence.com
 0.0.0.0 adptrck.com
 0.0.0.0 adpx-b-cdn.net
@@ -314,6 +317,8 @@
 0.0.0.0 ads.verve.com
 0.0.0.0 ads.yieldmo.com
 0.0.0.0 ads1-adnow.com
+0.0.0.0 ads2.bid
+0.0.0.0 ads28.org
 0.0.0.0 ads3-adnow.com
 0.0.0.0 ads30.adcolony.com
 0.0.0.0 ads33.adtelligent.com
@@ -414,6 +419,7 @@
 0.0.0.0 adswad.com
 0.0.0.0 adswizz.com
 0.0.0.0 adsxpress.de
+0.0.0.0 adsync.global
 0.0.0.0 adsync.in
 0.0.0.0 adsyncmedia.com
 0.0.0.0 adsyncmedia.in
@@ -766,6 +772,7 @@
 0.0.0.0 assets.strossle.com
 0.0.0.0 assets.sublimeskinz.com
 0.0.0.0 assets.taboola.com
+0.0.0.0 asyads28.mobi
 0.0.0.0 at-us-east.amazon-adsystem.com
 0.0.0.0 atiads.com
 0.0.0.0 atiads.tv
@@ -1198,7 +1205,13 @@
 0.0.0.0 e-planning.net
 0.0.0.0 e.ligatus.com
 0.0.0.0 e.qq.com
+0.0.0.0 easyads28.biz
+0.0.0.0 easyads28.com
+0.0.0.0 easyads28.info
 0.0.0.0 easyads28.mobi
+0.0.0.0 easyads28.net
+0.0.0.0 easyads28.org
+0.0.0.0 easyads28.us
 0.0.0.0 eb2.3lift.com
 0.0.0.0 edc.adform.net
 0.0.0.0 edge.quantserve.com
@@ -1219,6 +1232,7 @@
 0.0.0.0 eqikeji.com
 0.0.0.0 equativ.com
 0.0.0.0 erohub.com
+0.0.0.0 esasyads28.mobi
 0.0.0.0 eskimi.com
 0.0.0.0 esp.rtbhouse.com
 0.0.0.0 et-gcp.33across.com
@@ -1260,6 +1274,7 @@
 0.0.0.0 events3alt.adcolony.com
 0.0.0.0 everestads.net
 0.0.0.0 everesttech.net
+0.0.0.0 ewasyads28.mobi
 0.0.0.0 exapi-apac.rubiconproject.com
 0.0.0.0 exapi-eu.rubiconproject.com
 0.0.0.0 exapi-us-east.rubiconproject.com
@@ -2088,6 +2103,7 @@
 0.0.0.0 sandflos.com
 0.0.0.0 santaads.com
 0.0.0.0 santils.com
+0.0.0.0 sasyads28.mobi
 0.0.0.0 satellite.plista.com
 0.0.0.0 sb.quantserve.com
 0.0.0.0 sbc.connectad.io
@@ -2120,6 +2136,7 @@
 0.0.0.0 sdkopmetrics-us.dsp-api.moloco.com
 0.0.0.0 sdmixer.net
 0.0.0.0 search.spotxchange.com
+0.0.0.0 seasyads28.mobi
 0.0.0.0 secure.33across.com
 0.0.0.0 secure.dianomi.com
 0.0.0.0 secure.quantserve.com
@@ -2426,6 +2443,7 @@
 0.0.0.0 track.speakol.com
 0.0.0.0 track.start.io
 0.0.0.0 track.u.send.microad.jp
+0.0.0.0 track.usa-memoryhealth.com
 0.0.0.0 track.yieldlab.net
 0.0.0.0 track.zergnet.com
 0.0.0.0 track2.adition.com
@@ -2503,6 +2521,7 @@
 0.0.0.0 us.adswizz.com
 0.0.0.0 us.dianomi.com
 0.0.0.0 us01.rayjump.com
+0.0.0.0 usa-memoryhealth.com
 0.0.0.0 use-tor.adsrvr.org
 0.0.0.0 use.unrulymedia.com
 0.0.0.0 usedirect.adsrvr.org
@@ -2600,11 +2619,13 @@
 0.0.0.0 vyom.co.in
 0.0.0.0 w.ligatus.com
 0.0.0.0 wadmixer.net
+0.0.0.0 wasyads28.mobi
 0.0.0.0 watwait.com
 0.0.0.0 wave.outbrain.com
 0.0.0.0 wd.adcolony.com
 0.0.0.0 wdmixer.net
 0.0.0.0 wearecontext.com
+0.0.0.0 weasyads28.mobi
 0.0.0.0 web.adblade.com
 0.0.0.0 web3ads.ai
 0.0.0.0 web3ads.net

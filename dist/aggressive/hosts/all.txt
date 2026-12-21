@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12419
+# Total domains: 12439
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -459,6 +459,7 @@
 0.0.0.0 adform.net
 0.0.0.0 adforyounews.com
 0.0.0.0 adfox.yandex.com
+0.0.0.0 adframesrc.com
 0.0.0.0 adfusion.pl
 0.0.0.0 adgebra.co
 0.0.0.0 adgebra.in
@@ -622,6 +623,7 @@
 0.0.0.0 adprimemedia.com
 0.0.0.0 adprofex.com
 0.0.0.0 adprofit.se
+0.0.0.0 adprofy.com
 0.0.0.0 adprudence.com
 0.0.0.0 adptrck.com
 0.0.0.0 adpump.com
@@ -980,10 +982,12 @@
 0.0.0.0 ads16-normal-useastred.tiktokw.eu
 0.0.0.0 ads2.ads.pof.com
 0.0.0.0 ads2.anura.io
+0.0.0.0 ads2.bid
 0.0.0.0 ads2.javmost.com
 0.0.0.0 ads2.reddit.com
 0.0.0.0 ads2.speedbit.com
 0.0.0.0 ads2.watchporn.to
+0.0.0.0 ads28.org
 0.0.0.0 ads3-adnow.com
 0.0.0.0 ads3.cj.sina.com.cn
 0.0.0.0 ads3.javmost.com
@@ -1178,6 +1182,7 @@
 0.0.0.0 adswizz.com
 0.0.0.0 adsxpress.de
 0.0.0.0 adsymptotic.com
+0.0.0.0 adsync.global
 0.0.0.0 adsync.in
 0.0.0.0 adsync.vodafone.com.eg
 0.0.0.0 adsyncmedia.com
@@ -3108,6 +3113,7 @@
 0.0.0.0 assetsconfigcdn.org
 0.0.0.0 astat.bugly.cros.wr.pvp.net
 0.0.0.0 astat.bugly.pub.amer.wr.pvp.net
+0.0.0.0 asyads28.mobi
 0.0.0.0 async-px.dynamicyield.com
 0.0.0.0 at-info-lgsmartad-com.aws-prd.net
 0.0.0.0 at-rdx2-lgtvsdp-com.aws-prd.net
@@ -4864,7 +4870,13 @@
 0.0.0.0 earnapp.com
 0.0.0.0 easeware.com
 0.0.0.0 easyad.360.cn
+0.0.0.0 easyads28.biz
+0.0.0.0 easyads28.com
+0.0.0.0 easyads28.info
 0.0.0.0 easyads28.mobi
+0.0.0.0 easyads28.net
+0.0.0.0 easyads28.org
+0.0.0.0 easyads28.us
 0.0.0.0 easyclean.fun
 0.0.0.0 eb2.3lift.com
 0.0.0.0 eba-analytics.medianova.com
@@ -4978,6 +4990,7 @@
 0.0.0.0 es-logger.bdp.roku.com
 0.0.0.0 es-logs.tidio.co
 0.0.0.0 es.reimageplus.com
+0.0.0.0 esasyads28.mobi
 0.0.0.0 eskimi.com
 0.0.0.0 esp-m.aptrinsic.com
 0.0.0.0 esp.aptrinsic.com
@@ -5194,6 +5207,7 @@
 0.0.0.0 evolterr.com
 0.0.0.0 evs.sgmt.loom.com
 0.0.0.0 evs.web-trk.zola.com
+0.0.0.0 ewasyads28.mobi
 0.0.0.0 ewtracking.elsevier.com
 0.0.0.0 ex-adreq-asia.vivoglobal.com
 0.0.0.0 ex-adreq-in.vivoglobal.com
@@ -9348,6 +9362,7 @@
 0.0.0.0 santils.com
 0.0.0.0 sapi.ads.oppomobile.com
 0.0.0.0 sardine.ai
+0.0.0.0 sasyads28.mobi
 0.0.0.0 satellite.plista.com
 0.0.0.0 sb.quantserve.com
 0.0.0.0 sb.scorecardresearch.com
@@ -9448,6 +9463,7 @@
 0.0.0.0 searchads.apple.com.edgesuite.net
 0.0.0.0 searchads.lb-apple.com.akadns.net
 0.0.0.0 searchmarketing.yahoo.com
+0.0.0.0 seasyads28.mobi
 0.0.0.0 sebit-analytics.medianova.com
 0.0.0.0 secure-eu.imrworldwide.com
 0.0.0.0 secure-system-services.com
@@ -11112,6 +11128,7 @@
 0.0.0.0 track.trafficguard.ai
 0.0.0.0 track.u.send.microad.jp
 0.0.0.0 track.underarmour.com
+0.0.0.0 track.usa-memoryhealth.com
 0.0.0.0 track.useepay.com
 0.0.0.0 track.vanceai.com
 0.0.0.0 track.vbet.am
@@ -11726,6 +11743,7 @@
 0.0.0.0 us.tracker.parrot.sh
 0.0.0.0 us.uxcam.com
 0.0.0.0 us01.rayjump.com
+0.0.0.0 usa-memoryhealth.com
 0.0.0.0 usage-eu-fy2014.myhomescreen.tv
 0.0.0.0 usage-eu-fy2015.myhomescreen.tv
 0.0.0.0 usage-eu-fy2016.myhomescreen.tv
@@ -11979,6 +11997,7 @@
 0.0.0.0 wantubad.com
 0.0.0.0 wanturlove.com
 0.0.0.0 warrantystar.com
+0.0.0.0 wasyads28.mobi
 0.0.0.0 watchadsontape.com
 0.0.0.0 watwait.com
 0.0.0.0 wave.outbrain.com
@@ -11986,6 +12005,7 @@
 0.0.0.0 wd.adcolony.com
 0.0.0.0 wdmixer.net
 0.0.0.0 wearecontext.com
+0.0.0.0 weasyads28.mobi
 0.0.0.0 weather-analytics-events.apple.com
 0.0.0.0 weather-analytics-events.news.apple-dns.net
 0.0.0.0 weather-analytics-events.news.apple.com

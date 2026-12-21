@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12419
+# Total domains: 12439
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -459,6 +459,7 @@
 ||adform.net^
 ||adforyounews.com^
 ||adfox.yandex.com^
+||adframesrc.com^
 ||adfusion.pl^
 ||adgebra.co^
 ||adgebra.in^
@@ -622,6 +623,7 @@
 ||adprimemedia.com^
 ||adprofex.com^
 ||adprofit.se^
+||adprofy.com^
 ||adprudence.com^
 ||adptrck.com^
 ||adpump.com^
@@ -980,10 +982,12 @@
 ||ads16-normal-useastred.tiktokw.eu^
 ||ads2.ads.pof.com^
 ||ads2.anura.io^
+||ads2.bid^
 ||ads2.javmost.com^
 ||ads2.reddit.com^
 ||ads2.speedbit.com^
 ||ads2.watchporn.to^
+||ads28.org^
 ||ads3-adnow.com^
 ||ads3.cj.sina.com.cn^
 ||ads3.javmost.com^
@@ -1178,6 +1182,7 @@
 ||adswizz.com^
 ||adsxpress.de^
 ||adsymptotic.com^
+||adsync.global^
 ||adsync.in^
 ||adsync.vodafone.com.eg^
 ||adsyncmedia.com^
@@ -3108,6 +3113,7 @@
 ||assetsconfigcdn.org^
 ||astat.bugly.cros.wr.pvp.net^
 ||astat.bugly.pub.amer.wr.pvp.net^
+||asyads28.mobi^
 ||async-px.dynamicyield.com^
 ||at-info-lgsmartad-com.aws-prd.net^
 ||at-rdx2-lgtvsdp-com.aws-prd.net^
@@ -4864,7 +4870,13 @@
 ||earnapp.com^
 ||easeware.com^
 ||easyad.360.cn^
+||easyads28.biz^
+||easyads28.com^
+||easyads28.info^
 ||easyads28.mobi^
+||easyads28.net^
+||easyads28.org^
+||easyads28.us^
 ||easyclean.fun^
 ||eb2.3lift.com^
 ||eba-analytics.medianova.com^
@@ -4978,6 +4990,7 @@
 ||es-logger.bdp.roku.com^
 ||es-logs.tidio.co^
 ||es.reimageplus.com^
+||esasyads28.mobi^
 ||eskimi.com^
 ||esp-m.aptrinsic.com^
 ||esp.aptrinsic.com^
@@ -5194,6 +5207,7 @@
 ||evolterr.com^
 ||evs.sgmt.loom.com^
 ||evs.web-trk.zola.com^
+||ewasyads28.mobi^
 ||ewtracking.elsevier.com^
 ||ex-adreq-asia.vivoglobal.com^
 ||ex-adreq-in.vivoglobal.com^
@@ -9348,6 +9362,7 @@
 ||santils.com^
 ||sapi.ads.oppomobile.com^
 ||sardine.ai^
+||sasyads28.mobi^
 ||satellite.plista.com^
 ||sb.quantserve.com^
 ||sb.scorecardresearch.com^
@@ -9448,6 +9463,7 @@
 ||searchads.apple.com.edgesuite.net^
 ||searchads.lb-apple.com.akadns.net^
 ||searchmarketing.yahoo.com^
+||seasyads28.mobi^
 ||sebit-analytics.medianova.com^
 ||secure-eu.imrworldwide.com^
 ||secure-system-services.com^
@@ -11112,6 +11128,7 @@
 ||track.trafficguard.ai^
 ||track.u.send.microad.jp^
 ||track.underarmour.com^
+||track.usa-memoryhealth.com^
 ||track.useepay.com^
 ||track.vanceai.com^
 ||track.vbet.am^
@@ -11726,6 +11743,7 @@
 ||us.tracker.parrot.sh^
 ||us.uxcam.com^
 ||us01.rayjump.com^
+||usa-memoryhealth.com^
 ||usage-eu-fy2014.myhomescreen.tv^
 ||usage-eu-fy2015.myhomescreen.tv^
 ||usage-eu-fy2016.myhomescreen.tv^
@@ -11979,6 +11997,7 @@
 ||wantubad.com^
 ||wanturlove.com^
 ||warrantystar.com^
+||wasyads28.mobi^
 ||watchadsontape.com^
 ||watwait.com^
 ||wave.outbrain.com^
@@ -11986,6 +12005,7 @@
 ||wd.adcolony.com^
 ||wdmixer.net^
 ||wearecontext.com^
+||weasyads28.mobi^
 ||weather-analytics-events.apple.com^
 ||weather-analytics-events.news.apple-dns.net^
 ||weather-analytics-events.news.apple.com^

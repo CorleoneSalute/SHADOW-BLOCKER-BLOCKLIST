@@ -1,6 +1,6 @@
 # ============================================================
 # AD NETWORK BLOCKLIST - AGGRESSIVE
-# Total domains: 2732
+# Total domains: 2753
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -147,6 +147,7 @@
 ||adform.com^
 ||adform.net^
 ||adforyounews.com^
+||adframesrc.com^
 ||adfusion.pl^
 ||adgebra.co^
 ||adgebra.in^
@@ -254,7 +255,9 @@
 ||adprime.com^
 ||adprimehealth.com^
 ||adprimemedia.com^
+||adprofex.com^
 ||adprofit.se^
+||adprofy.com^
 ||adprudence.com^
 ||adptrck.com^
 ||adpx-b-cdn.net^
@@ -314,6 +317,8 @@
 ||ads.verve.com^
 ||ads.yieldmo.com^
 ||ads1-adnow.com^
+||ads2.bid^
+||ads28.org^
 ||ads3-adnow.com^
 ||ads30.adcolony.com^
 ||ads33.adtelligent.com^
@@ -414,6 +419,7 @@
 ||adswad.com^
 ||adswizz.com^
 ||adsxpress.de^
+||adsync.global^
 ||adsync.in^
 ||adsyncmedia.com^
 ||adsyncmedia.in^
@@ -766,6 +772,7 @@
 ||assets.strossle.com^
 ||assets.sublimeskinz.com^
 ||assets.taboola.com^
+||asyads28.mobi^
 ||at-us-east.amazon-adsystem.com^
 ||atiads.com^
 ||atiads.tv^
@@ -1198,7 +1205,13 @@
 ||e-planning.net^
 ||e.ligatus.com^
 ||e.qq.com^
+||easyads28.biz^
+||easyads28.com^
+||easyads28.info^
 ||easyads28.mobi^
+||easyads28.net^
+||easyads28.org^
+||easyads28.us^
 ||eb2.3lift.com^
 ||edc.adform.net^
 ||edge.quantserve.com^
@@ -1219,6 +1232,7 @@
 ||eqikeji.com^
 ||equativ.com^
 ||erohub.com^
+||esasyads28.mobi^
 ||eskimi.com^
 ||esp.rtbhouse.com^
 ||et-gcp.33across.com^
@@ -1260,6 +1274,7 @@
 ||events3alt.adcolony.com^
 ||everestads.net^
 ||everesttech.net^
+||ewasyads28.mobi^
 ||exapi-apac.rubiconproject.com^
 ||exapi-eu.rubiconproject.com^
 ||exapi-us-east.rubiconproject.com^
@@ -2088,6 +2103,7 @@
 ||sandflos.com^
 ||santaads.com^
 ||santils.com^
+||sasyads28.mobi^
 ||satellite.plista.com^
 ||sb.quantserve.com^
 ||sbc.connectad.io^
@@ -2120,6 +2136,7 @@
 ||sdkopmetrics-us.dsp-api.moloco.com^
 ||sdmixer.net^
 ||search.spotxchange.com^
+||seasyads28.mobi^
 ||secure.33across.com^
 ||secure.dianomi.com^
 ||secure.quantserve.com^
@@ -2426,6 +2443,7 @@
 ||track.speakol.com^
 ||track.start.io^
 ||track.u.send.microad.jp^
+||track.usa-memoryhealth.com^
 ||track.yieldlab.net^
 ||track.zergnet.com^
 ||track2.adition.com^
@@ -2503,6 +2521,7 @@
 ||us.adswizz.com^
 ||us.dianomi.com^
 ||us01.rayjump.com^
+||usa-memoryhealth.com^
 ||use-tor.adsrvr.org^
 ||use.unrulymedia.com^
 ||usedirect.adsrvr.org^
@@ -2600,11 +2619,13 @@
 ||vyom.co.in^
 ||w.ligatus.com^
 ||wadmixer.net^
+||wasyads28.mobi^
 ||watwait.com^
 ||wave.outbrain.com^
 ||wd.adcolony.com^
 ||wdmixer.net^
 ||wearecontext.com^
+||weasyads28.mobi^
 ||web.adblade.com^
 ||web3ads.ai^
 ||web3ads.net^
