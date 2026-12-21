@@ -19,6 +19,7 @@ telemetry.capitaloneshopping.com
 # RetailMeNot
 analytics.retailmenot.com
 smetrics.retailmenot.com
+track.discover.retailmenot.com
 
 # SimplyCodes
 analytics.simplycodes.com
