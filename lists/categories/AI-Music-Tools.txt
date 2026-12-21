@@ -1,6 +1,6 @@
 # AI Music Generation & Tool Blocklist
 
-# Total domains: 83
+# Total domains: 84
 # Last update: 2026/12/21
 # Note: trailing "!" marks a domain as aggressive-only
 

@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11876
+# Total domains: 11877
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -3673,6 +3673,7 @@ cdn.yieldmo.com
 cdn.zergnet.com
 cdn.zetaglobal.com
 cdn.zipy.ai
+cdn2-segment.landr.com
 cdn2.bidstack.com
 cdn2.teads.tv
 cdn77.playadserver.com

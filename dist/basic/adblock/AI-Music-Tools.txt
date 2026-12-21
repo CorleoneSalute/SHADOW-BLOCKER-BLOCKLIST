@@ -1,6 +1,6 @@
 # ============================================================
 # AI MUSIC TOOLS BLOCKLIST - BASIC
-# Total domains: 82
+# Total domains: 83
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -47,6 +47,7 @@
 ||analyticsapi.aiva.ai^
 ||api-segment.landr.com^
 ||bemobtrcks.lalal.ai^
+||cdn2-segment.landr.com^
 ||metrics.add.app^
 ||metrics.boomy.com^
 ||metrics.brain.fm^

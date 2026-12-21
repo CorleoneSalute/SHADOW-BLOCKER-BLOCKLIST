@@ -1,6 +1,6 @@
 # ============================================================
 # AI MUSIC TOOLS BLOCKLIST - AGGRESSIVE
-# Total domains: 83
+# Total domains: 84
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -47,6 +47,7 @@
 0.0.0.0 analyticsapi.aiva.ai
 0.0.0.0 api-segment.landr.com
 0.0.0.0 bemobtrcks.lalal.ai
+0.0.0.0 cdn2-segment.landr.com
 0.0.0.0 event-reg.yamaha.com
 0.0.0.0 metrics.add.app
 0.0.0.0 metrics.boomy.com
