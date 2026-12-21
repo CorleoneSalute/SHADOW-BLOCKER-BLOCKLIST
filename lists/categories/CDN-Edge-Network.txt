@@ -1,6 +1,6 @@
 # CDN & Edge Network Blocklist
 
-# Total domains: 110
+# Total domains: 114
 # Last update: 2026/12/21
 # Note: trailing "!" marks a domain as aggressive-only
 

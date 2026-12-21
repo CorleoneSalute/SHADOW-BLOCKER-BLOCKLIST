@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12454
+# Total domains: 12458
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1934,6 +1934,7 @@
 0.0.0.0 analytics.evebyglow.com
 0.0.0.0 analytics.eventim.com
 0.0.0.0 analytics.evernote.com
+0.0.0.0 analytics.evgcdn.net
 0.0.0.0 analytics.evidation.com
 0.0.0.0 analytics.expressvpn.com
 0.0.0.0 analytics.faceapp.io
@@ -2688,6 +2689,7 @@
 0.0.0.0 api-logging.bunnycdn.com
 0.0.0.0 api-logging.hulu.com
 0.0.0.0 api-logging.netflix.com
+0.0.0.0 api-logs-box.evgcdn.net
 0.0.0.0 api-metrica.yandex.com
 0.0.0.0 api-metrics.infra.alto.com
 0.0.0.0 api-metrika.yandex.com
@@ -6164,6 +6166,7 @@
 0.0.0.0 ingest-lr.com
 0.0.0.0 ingest.fullstory.com
 0.0.0.0 ingest.logrocket.io
+0.0.0.0 ingest.logs.evgcdn.net
 0.0.0.0 ingest.logz.medianova.com
 0.0.0.0 ingest.openreplay.com
 0.0.0.0 ingest.sessionstack.com
@@ -11182,6 +11185,7 @@
 0.0.0.0 tracker.core.ac.uk
 0.0.0.0 tracker.data.radioplayer.org
 0.0.0.0 tracker.doodstream.com
+0.0.0.0 tracker.evgcdn.net
 0.0.0.0 tracker.gaana.com
 0.0.0.0 tracker.getsbet.ro
 0.0.0.0 tracker.gnome.org

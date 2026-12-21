@@ -1,6 +1,6 @@
 # ============================================================
 # CDN EDGE NETWORK BLOCKLIST - BASIC
-# Total domains: 108
+# Total domains: 112
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -18,8 +18,10 @@
 0.0.0.0 analytics-multicdn-demo-analytics.medianova.com
 0.0.0.0 analytics-new.medianova.com
 0.0.0.0 analytics.edgekey.net
+0.0.0.0 analytics.evgcdn.net
 0.0.0.0 analytics.medianova.com
 0.0.0.0 api-logging.bunnycdn.com
+0.0.0.0 api-logs-box.evgcdn.net
 0.0.0.0 arabamcom-analytics.medianova.com
 0.0.0.0 asdasfamanas-analytics.medianova.com
 0.0.0.0 automation-analytics.medianova.com
@@ -60,6 +62,7 @@
 0.0.0.0 getir-finans-analytics.medianova.com
 0.0.0.0 iammerino-analytics.medianova.com
 0.0.0.0 ikea-analytics.medianova.com
+0.0.0.0 ingest.logs.evgcdn.net
 0.0.0.0 ingest.logz.medianova.com
 0.0.0.0 inveon-analytics.medianova.com
 0.0.0.0 koctas-analytics.medianova.com
@@ -105,6 +108,7 @@
 0.0.0.0 teknosa-analytics.medianova.com
 0.0.0.0 timezone2-analytics.medianova.com
 0.0.0.0 track.akamai.com
+0.0.0.0 tracker.evgcdn.net
 0.0.0.0 trendyol-analytics.medianova.com
 0.0.0.0 trendyol-go-analytics.medianova.com
 0.0.0.0 ttdl-ads.b-cdn.net

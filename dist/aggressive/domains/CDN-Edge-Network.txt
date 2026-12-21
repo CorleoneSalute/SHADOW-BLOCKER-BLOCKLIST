@@ -1,6 +1,6 @@
 # ============================================================
 # CDN EDGE NETWORK BLOCKLIST - AGGRESSIVE
-# Total domains: 110
+# Total domains: 114
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -18,8 +18,10 @@ analytics-5900.kxcdn.com
 analytics-multicdn-demo-analytics.medianova.com
 analytics-new.medianova.com
 analytics.edgekey.net
+analytics.evgcdn.net
 analytics.medianova.com
 api-logging.bunnycdn.com
+api-logs-box.evgcdn.net
 arabamcom-analytics.medianova.com
 asdasfamanas-analytics.medianova.com
 automation-analytics.medianova.com
@@ -62,6 +64,7 @@ fibabank-web-analytics.medianova.com
 getir-finans-analytics.medianova.com
 iammerino-analytics.medianova.com
 ikea-analytics.medianova.com
+ingest.logs.evgcdn.net
 ingest.logz.medianova.com
 inveon-analytics.medianova.com
 koctas-analytics.medianova.com
@@ -107,6 +110,7 @@ teka-analytics.medianova.com
 teknosa-analytics.medianova.com
 timezone2-analytics.medianova.com
 track.akamai.com
+tracker.evgcdn.net
 trendyol-analytics.medianova.com
 trendyol-go-analytics.medianova.com
 ttdl-ads.b-cdn.net
