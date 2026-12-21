@@ -1,6 +1,6 @@
 # ============================================================
 # BETTING BLOCKLIST - BASIC
-# Total domains: 436
+# Total domains: 441
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -218,6 +218,7 @@
 ||jetluck.top^
 ||laslucaads-util.scientificgames.com^
 ||laslucaads.scientificgames.com^
+||load.t.paniplay.com^
 ||log-collector.svctr.zynga.com^
 ||log.betdaq.com^
 ||log.espn.com^
@@ -353,6 +354,10 @@
 ||stats.wowvegas.com^
 ||stats.zynga.com^
 ||ststfstats.megawinslots.com^
+||t.catraplay.com^
+||t.doradobet.com^
+||t.ecuabet.com^
+||t.paniplay.com^
 ||tl-log.thelotter.us^
 ||tmp-pixel.888.com^
 ||track-transactional.picks.cbssports.com^

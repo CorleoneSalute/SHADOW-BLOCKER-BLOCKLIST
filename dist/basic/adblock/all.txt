@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11839
+# Total domains: 11844
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -6181,6 +6181,7 @@
 ||lmy.de^
 ||lnk.do^
 ||lnkd.demdex.net^
+||load.t.paniplay.com^
 ||lobyms.com^
 ||localad.naver.com^
 ||locate-x.com^
@@ -9913,13 +9914,17 @@
 ||t.appsflyer.com^
 ||t.appsflyersdk.com^
 ||t.campaign.adobe.tv2.dk^
+||t.catraplay.com^
 ||t.cfjump.com^
 ||t.clarity.ms^
 ||t.collect.sutterhealth.org^
 ||t.contentsquare.net^
+||t.doradobet.com^
+||t.ecuabet.com^
 ||t.gumgum.com^
 ||t.helloklarity.com^
 ||t.microad.jp^
+||t.paniplay.com^
 ||t.picsart.com^
 ||t.primis.tech^
 ||t.pt.xiaomi.com^

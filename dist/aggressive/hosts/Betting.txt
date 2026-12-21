@@ -1,6 +1,6 @@
 # ============================================================
 # BETTING BLOCKLIST - AGGRESSIVE
-# Total domains: 445
+# Total domains: 450
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -220,6 +220,7 @@
 0.0.0.0 jetluck.top
 0.0.0.0 laslucaads-util.scientificgames.com
 0.0.0.0 laslucaads.scientificgames.com
+0.0.0.0 load.t.paniplay.com
 0.0.0.0 log-collector.svctr.zynga.com
 0.0.0.0 log.betdaq.com
 0.0.0.0 log.espn.com
@@ -362,6 +363,10 @@
 0.0.0.0 stats.wowvegas.com
 0.0.0.0 stats.zynga.com
 0.0.0.0 ststfstats.megawinslots.com
+0.0.0.0 t.catraplay.com
+0.0.0.0 t.doradobet.com
+0.0.0.0 t.ecuabet.com
+0.0.0.0 t.paniplay.com
 0.0.0.0 tl-log.thelotter.us
 0.0.0.0 tmp-pixel.888.com
 0.0.0.0 track-transactional.picks.cbssports.com

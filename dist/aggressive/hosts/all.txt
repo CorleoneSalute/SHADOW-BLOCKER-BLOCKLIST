@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12348
+# Total domains: 12353
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -6465,6 +6465,7 @@
 0.0.0.0 lmy.de
 0.0.0.0 lnk.do
 0.0.0.0 lnkd.demdex.net
+0.0.0.0 load.t.paniplay.com
 0.0.0.0 lobyms.com
 0.0.0.0 localad.naver.com
 0.0.0.0 locate-x.com
@@ -10351,13 +10352,17 @@
 0.0.0.0 t.appsflyer.com
 0.0.0.0 t.appsflyersdk.com
 0.0.0.0 t.campaign.adobe.tv2.dk
+0.0.0.0 t.catraplay.com
 0.0.0.0 t.cfjump.com
 0.0.0.0 t.clarity.ms
 0.0.0.0 t.collect.sutterhealth.org
 0.0.0.0 t.contentsquare.net
+0.0.0.0 t.doradobet.com
+0.0.0.0 t.ecuabet.com
 0.0.0.0 t.gumgum.com
 0.0.0.0 t.helloklarity.com
 0.0.0.0 t.microad.jp
+0.0.0.0 t.paniplay.com
 0.0.0.0 t.picsart.com
 0.0.0.0 t.primis.tech
 0.0.0.0 t.pt.xiaomi.com
