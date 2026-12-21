@@ -216,3 +216,7 @@ adv.gin.freefiremobile.com
 
 sentry.player-val.eu
 metrics.player-val.eu
+
+ATLauncher
+
+analytics.atlauncher.com
