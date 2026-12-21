@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11901
+# Total domains: 11902
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -9663,6 +9663,7 @@ stat.sogou.com
 stat.tiara.g.daum.net
 stat.tiara.kakao.com
 stat.v.baidu.com
+stat.vbet.co.uk
 stat.vbet.ua
 stat.wup.huya.com
 stat.xiaomi.com

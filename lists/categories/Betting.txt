@@ -1,6 +1,6 @@
 # BETTING BLOCKLIST
 
-# Total domains: 472
+# Total domains: 473
 # Total platforms: 131
 # Last update: 2026/12/21
 # Note: trailing "!" marks a domain as aggressive-only

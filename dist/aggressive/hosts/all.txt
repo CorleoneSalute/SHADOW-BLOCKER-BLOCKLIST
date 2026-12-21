@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12412
+# Total domains: 12413
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -10085,6 +10085,7 @@
 0.0.0.0 stat.tiara.kakao.com
 0.0.0.0 stat.tiara.kakaopay.com
 0.0.0.0 stat.v.baidu.com
+0.0.0.0 stat.vbet.co.uk
 0.0.0.0 stat.vbet.ua
 0.0.0.0 stat.wup.huya.com
 0.0.0.0 stat.xiaomi.com
