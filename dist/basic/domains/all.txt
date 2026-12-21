@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11877
+# Total domains: 11882
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -3896,9 +3896,14 @@ collect-eu-fy2019.myhomescreen.tv
 collect-eu-fy2020.myhomescreen.tv
 collect-eu-fy2021.myhomescreen.tv
 collect-eu-fy2022.myhomescreen.tv
+collect-jp-fy2015.myhomescreen.tv
+collect-jp-fy2016.myhomescreen.tv
 collect-jp-fy2017.myhomescreen.tv
+collect-jp-fy2018.myhomescreen.tv
+collect-jp-fy2019.myhomescreen.tv
 collect-jp-fy2020.myhomescreen.tv
 collect-jp-fy2021.myhomescreen.tv
+collect-jp-fy2022.myhomescreen.tv
 collect-kamp.kakao.com
 collect-tel.fox.com
 collect-us-fy2014.myhomescreen.tv
