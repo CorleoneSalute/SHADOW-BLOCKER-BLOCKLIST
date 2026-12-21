@@ -79,6 +79,7 @@ metrics.murf.ai
 analytics.landr.com
 metrics.landr.com
 telemetry.landr.com
+api-segment.landr.com
 
 ## EMASTERED / IZOTOPE
 analytics.emastered.com
