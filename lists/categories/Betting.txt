@@ -748,3 +748,8 @@ trk.supabets.co.za
 # TopBet
 
 track.topbet.co.za
+
+# Bet360
+
+ads.bet360.win
+reporting-service.production.bet360.ci
