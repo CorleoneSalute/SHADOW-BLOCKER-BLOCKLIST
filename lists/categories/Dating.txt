@@ -365,3 +365,7 @@ fmetrics.fetish.com
 # DaTech ApS
 
 analytics.sugardaters.com
+
+# Ruby Corp. (Avid Life Media)
+
+marketing-affiliates.rubylife.com
