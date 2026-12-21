@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12340
+# Total domains: 12342
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -749,6 +749,7 @@ ads.avast.com
 ads.azerion.com
 ads.babbel.com
 ads.baidu.com
+ads.bet360.win
 ads.beta.roku.com
 ads.betdasorte.bet.br
 ads.betfair.com
@@ -8827,6 +8828,7 @@ report-uri.baidu.com
 report.appmetrica.yango.com
 report.gras.samsungdm.com
 report.n.xiaomi.com
+reporting-service.production.bet360.ci
 reporting.360yield.com
 reporting.fluct.jp
 reporting.fyber.com

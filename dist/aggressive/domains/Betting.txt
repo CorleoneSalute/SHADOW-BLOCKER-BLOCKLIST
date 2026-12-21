@@ -1,6 +1,6 @@
 # ============================================================
 # BETTING BLOCKLIST - AGGRESSIVE
-# Total domains: 441
+# Total domains: 443
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -24,6 +24,7 @@ adimages.go.com
 adjust.stats.zynga.com
 ads.7k.bet.br
 ads.affiliateclub.com
+ads.bet360.win
 ads.betdasorte.bet.br
 ads.betfair.com
 ads.betfair.com.au
@@ -266,6 +267,7 @@ pxl.sweepnext.com
 r.ads.zynga.com
 ramble.bash-analytics.gsngames.com
 register.collector.scopely.io
+reporting-service.production.bet360.ci
 rover.bash-analytics.gsngames.com
 rtb.stats.zynga.com
 rtrack.lonestarcasino.com

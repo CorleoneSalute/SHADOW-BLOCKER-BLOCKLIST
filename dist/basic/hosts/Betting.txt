@@ -1,6 +1,6 @@
 # ============================================================
 # BETTING BLOCKLIST - BASIC
-# Total domains: 432
+# Total domains: 434
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -23,6 +23,7 @@
 0.0.0.0 adjust.stats.zynga.com
 0.0.0.0 ads.7k.bet.br
 0.0.0.0 ads.affiliateclub.com
+0.0.0.0 ads.bet360.win
 0.0.0.0 ads.betdasorte.bet.br
 0.0.0.0 ads.betfair.com
 0.0.0.0 ads.betfair.com.au
@@ -257,6 +258,7 @@
 0.0.0.0 r.ads.zynga.com
 0.0.0.0 ramble.bash-analytics.gsngames.com
 0.0.0.0 register.collector.scopely.io
+0.0.0.0 reporting-service.production.bet360.ci
 0.0.0.0 rover.bash-analytics.gsngames.com
 0.0.0.0 rtb.stats.zynga.com
 0.0.0.0 rtrack.lonestarcasino.com
