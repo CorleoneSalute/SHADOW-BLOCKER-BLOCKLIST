@@ -1,6 +1,6 @@
 # ============================================================
 # TELEHEALTH DIGITAL HEALTH BLOCKLIST - AGGRESSIVE
-# Total domains: 96
+# Total domains: 98
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -88,6 +88,8 @@
 0.0.0.0 smetrics.evernorth.com
 0.0.0.0 smetrics.fertilitylifelines.com
 0.0.0.0 smetrics.mdlive.com
+0.0.0.0 ssgtm.natu.care
+0.0.0.0 ssgtm.natu.shop
 0.0.0.0 t.collect.sutterhealth.org
 0.0.0.0 t.tags.sutterhealth.org
 0.0.0.0 tags.sutterhealth.org
