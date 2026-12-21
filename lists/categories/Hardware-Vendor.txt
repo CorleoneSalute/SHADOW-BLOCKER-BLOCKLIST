@@ -1,6 +1,6 @@
 # HARDWARE VENDOR BLOCKLIST
 
-# Total domains: 164
+# Total domains: 165
 # Last update: 2026/12/21
 # Note: trailing "!" marks a domain as aggressive-only
 

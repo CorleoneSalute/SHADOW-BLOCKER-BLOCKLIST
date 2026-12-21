@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12396
+# Total domains: 12397
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -5597,6 +5597,7 @@
 ||geniex.com^
 ||geo-dra.platform.hicloud.com^
 ||geo-drcn.platform.hicloud.com^
+||geo-location-api.gx.nvidia.com^
 ||geo-surf.com^
 ||geo.ads.brave.com^
 ||geo.ads.bravesoftware.com^

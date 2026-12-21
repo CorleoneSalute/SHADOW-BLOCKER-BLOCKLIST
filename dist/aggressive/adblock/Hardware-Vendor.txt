@@ -1,6 +1,6 @@
 # ============================================================
 # HARDWARE VENDOR BLOCKLIST - AGGRESSIVE
-# Total domains: 164
+# Total domains: 165
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -91,6 +91,7 @@
 ||events.telemetry.data.nvidia.cn^
 ||events.telemetry.data.nvidia.com^
 ||footprints.intel.com^
+||geo-location-api.gx.nvidia.com^
 ||geologgera1.geodell.dell.com^
 ||geologgeran.us.dell.com^
 ||geologgerbn.us.dell.com^
