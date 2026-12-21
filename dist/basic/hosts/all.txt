@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11890
+# Total domains: 11891
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -8686,6 +8686,7 @@
 0.0.0.0 rtlog22-normal-useast1a.tiktokv.com
 0.0.0.0 rtlog22-normal-useast2a.tiktokv.com
 0.0.0.0 rtlog22-normal.tiktokv.com
+0.0.0.0 rtlog3-applog.amemv.com
 0.0.0.0 rtlog31-normal-alisg.tiktokv.com
 0.0.0.0 rtlog31-normal-useast1a.tiktokv.com
 0.0.0.0 rtlog31-normal-useast2a.tiktokv.com

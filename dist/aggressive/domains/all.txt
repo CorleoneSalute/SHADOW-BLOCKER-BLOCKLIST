@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12401
+# Total domains: 12402
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -9078,6 +9078,7 @@ rtlog22-normal-alisg.tiktokv.com
 rtlog22-normal-useast1a.tiktokv.com
 rtlog22-normal-useast2a.tiktokv.com
 rtlog22-normal.tiktokv.com
+rtlog3-applog.amemv.com
 rtlog31-normal-alisg.tiktokv.com
 rtlog31-normal-useast1a.tiktokv.com
 rtlog31-normal-useast2a.tiktokv.com
