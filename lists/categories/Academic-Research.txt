@@ -116,6 +116,7 @@ analytics-old.openaire.eu
 analytics.openaire.eu
 beta.analytics.openaire.eu
 web-analytics.openaire.eu
+analytics-prod.openaire.eu
 
 # SCİELO
 analytics.scielo.org
