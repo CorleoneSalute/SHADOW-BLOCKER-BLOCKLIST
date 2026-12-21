@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11887
+# Total domains: 11888
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -6247,6 +6247,7 @@
 ||log-api.oceanengine.com^
 ||log-api.pangolin-sdk-toutiao.com^
 ||log-boot.tiktokv.com^
+||log-center.transsion.com^
 ||log-collector.svctr.zynga.com^
 ||log-config.samsungacr.com^
 ||log-dr19-normal-alisg.tiktokv.com^
