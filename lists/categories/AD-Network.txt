@@ -1,7 +1,7 @@
 AD NETWORK BLOCKLIST 
 
 # Total domains: 2732
-# Total platforms: 504
+# Total platforms: 508
 # Last update: 2026/12/21
 # Note: trailing "!" marks a domain as aggressive-only
 
@@ -4192,3 +4192,37 @@ loopme.com
 loopme.me
 chartboost.com
 cb-cdn.com
+
+# ADSync
+
+adsync.global
+
+# easyads28.mobi ⚠️ adware/PUA network
+
+easyads28.mobi
+easyads28.com
+easyads28.net
+easyads28.org
+easyads28.info
+easyads28.biz
+easyads28.us
+asyads28.mobi
+wasyads28.mobi
+ewasyads28.mobi
+weasyads28.mobi
+sasyads28.mobi
+esasyads28.mobi
+seasyads28.mobi
+ads28.org
+
+# AdProfy
+
+adprofy.com
+adprofex.com
+adframesrc.com
+ads2.bid
+
+# usa-memoryhealth.com ⚠️ fake news/adware
+
+usa-memoryhealth.com
+track.usa-memoryhealth.com
