@@ -567,6 +567,7 @@ track.vbet.am
 crash.vbetaffiliates.com
 crash.vbettr.com
 track.vbettr.com
+stat.vbet.co.uk
 
 # Starzbet
 
