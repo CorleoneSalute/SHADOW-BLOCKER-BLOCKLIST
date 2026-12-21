@@ -1,7 +1,7 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12337
-# Generated: 2026-12-19 (UTC) - auto-generated, do not edit by hand
+# Total domains: 12338
+# Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -255,6 +255,7 @@
 0.0.0.0 ad-tech-windev.weather.com
 0.0.0.0 ad-trace.lenovomm.com
 0.0.0.0 ad-track.jp
+0.0.0.0 ad-track.videoplus.cc
 0.0.0.0 ad-vanced.eu
 0.0.0.0 ad-vanced.media
 0.0.0.0 ad-visedigital.com

@@ -1,7 +1,7 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11828
-# Generated: 2026-12-19 (UTC) - auto-generated, do not edit by hand
+# Total domains: 11829
+# Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -235,6 +235,7 @@
 ||ad-tech-windev.weather.com^
 ||ad-trace.lenovomm.com^
 ||ad-track.jp^
+||ad-track.videoplus.cc^
 ||ad-vanced.eu^
 ||ad-vanced.media^
 ||ad-visedigital.com^
