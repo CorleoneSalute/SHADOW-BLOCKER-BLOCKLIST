@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11903
+# Total domains: 11904
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -10539,6 +10539,7 @@
 0.0.0.0 track.ctx.app.danharris.com
 0.0.0.0 track.datemyage.com
 0.0.0.0 track.dianomi.com
+0.0.0.0 track.discover.retailmenot.com
 0.0.0.0 track.ebsco.com
 0.0.0.0 track.ecomms.mdlive.com
 0.0.0.0 track.ecomms.mdlivetechnology.com

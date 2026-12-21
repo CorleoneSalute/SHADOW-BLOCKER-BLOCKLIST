@@ -1,6 +1,6 @@
 # ============================================================
 # PRICE COUPON BLOCKLIST - BASIC
-# Total domains: 28
+# Total domains: 29
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -21,6 +21,7 @@ smetrics.retailmenot.com
 telemetry.capitaloneshopping.com
 telemetry.joinhoney.com
 track.capitaloneshopping.com
+track.discover.retailmenot.com
 track.topcashback.com
 tracking.befrugal.com
 tracking.cently.com
