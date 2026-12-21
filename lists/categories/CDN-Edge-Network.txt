@@ -137,3 +137,10 @@ rum30.a.trbcdn.net
 
 analytics-5900.kxcdn.com
 piwik-8734.kxcdn.com
+
+# EVG Corporation (Everest Global JSC, Hanoi)
+
+analytics.evgcdn.net
+api-logs-box.evgcdn.net
+ingest.logs.evgcdn.net
+tracker.evgcdn.net
