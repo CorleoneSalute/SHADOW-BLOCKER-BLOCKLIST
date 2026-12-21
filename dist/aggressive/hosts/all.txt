@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12444
+# Total domains: 12445
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -2025,6 +2025,7 @@
 0.0.0.0 analytics.hp.com
 0.0.0.0 analytics.hptouchpoint.com
 0.0.0.0 analytics.hubhopper.com
+0.0.0.0 analytics.huckleberrycare.com
 0.0.0.0 analytics.hulu.com
 0.0.0.0 analytics.hungryroot.com
 0.0.0.0 analytics.hyperx.com
