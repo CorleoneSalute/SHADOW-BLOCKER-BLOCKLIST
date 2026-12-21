@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12459
+# Total domains: 12460
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -7009,6 +7009,7 @@
 0.0.0.0 market.epom.com
 0.0.0.0 marketgid.com
 0.0.0.0 marketgid.net
+0.0.0.0 marketing-affiliates.rubylife.com
 0.0.0.0 marketing-tracker.babbel.com
 0.0.0.0 marketing.ad.xiaomi.com
 0.0.0.0 marketing.ai.xiaomi.com

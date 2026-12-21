@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11948
+# Total domains: 11949
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -6719,6 +6719,7 @@
 ||market.epom.com^
 ||marketgid.com^
 ||marketgid.net^
+||marketing-affiliates.rubylife.com^
 ||marketing-tracker.babbel.com^
 ||marketing.ad.xiaomi.com^
 ||marketing.ai.xiaomi.com^

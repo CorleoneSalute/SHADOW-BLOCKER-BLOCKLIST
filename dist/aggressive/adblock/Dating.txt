@@ -1,6 +1,6 @@
 # ============================================================
 # DATING BLOCKLIST - AGGRESSIVE
-# Total domains: 296
+# Total domains: 297
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -116,6 +116,7 @@
 ||lobyms.com^
 ||loveaholics.com^
 ||mamflirt.com^
+||marketing-affiliates.rubylife.com^
 ||matchanalytics.com^
 ||matchmeets.com^
 ||mates.com^
