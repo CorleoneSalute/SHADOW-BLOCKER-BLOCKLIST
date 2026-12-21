@@ -1,6 +1,6 @@
 # ============================================================
 # SOCIAL MEDIA BLOCKLIST - AGGRESSIVE
-# Total domains: 844
+# Total domains: 845
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -178,6 +178,7 @@ click.learn.ads.snapchat.com
 client.ad.sina.com.cn
 clientmetrics.twitter.com
 cloud.learn.ads.snapchat.com
+collect.reddit.com
 collector-ops.twitter.com
 collector.reddit.com
 connect.facebook.com

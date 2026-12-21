@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11884
+# Total domains: 11885
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -3933,6 +3933,7 @@
 0.0.0.0 collect.myhomescreen.tv
 0.0.0.0 collect.napster.com
 0.0.0.0 collect.passfort.com
+0.0.0.0 collect.reddit.com
 0.0.0.0 collect.skrill.com
 0.0.0.0 collect.springer.com
 0.0.0.0 collect.springernature.com

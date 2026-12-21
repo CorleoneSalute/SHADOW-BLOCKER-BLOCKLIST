@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12393
+# Total domains: 12394
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -4039,6 +4039,7 @@
 ||collect.myhomescreen.tv^
 ||collect.napster.com^
 ||collect.passfort.com^
+||collect.reddit.com^
 ||collect.skrill.com^
 ||collect.springer.com^
 ||collect.springernature.com^
