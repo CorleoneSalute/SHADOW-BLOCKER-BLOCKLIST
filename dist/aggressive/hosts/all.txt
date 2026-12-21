@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12402
+# Total domains: 12412
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -9714,7 +9714,17 @@
 0.0.0.0 sgtm.nurx.com
 0.0.0.0 sgtm.pinkcupid.com
 0.0.0.0 sgtm.planetwin365.it
+0.0.0.0 sgtm.pokerstars.be
 0.0.0.0 sgtm.pokerstars.de
+0.0.0.0 sgtm.pokerstars.eu
+0.0.0.0 sgtm.pokerstars.fr
+0.0.0.0 sgtm.pokerstars.gr
+0.0.0.0 sgtm.pokerstars.it
+0.0.0.0 sgtm.pokerstars.net
+0.0.0.0 sgtm.pokerstars.pt
+0.0.0.0 sgtm.pokerstars.ro
+0.0.0.0 sgtm.pokerstars.uk
+0.0.0.0 sgtm.pokerstarsnj.com
 0.0.0.0 sgtm.ponuka.canalplus.com
 0.0.0.0 sgtm.silverlove.com
 0.0.0.0 sgtm.singaporelovelinks.com

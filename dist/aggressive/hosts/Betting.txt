@@ -1,6 +1,6 @@
 # ============================================================
 # BETTING BLOCKLIST - AGGRESSIVE
-# Total domains: 462
+# Total domains: 472
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -314,7 +314,17 @@
 0.0.0.0 sgtm.cassino.bet.br
 0.0.0.0 sgtm.hollandcasino.nl
 0.0.0.0 sgtm.planetwin365.it
+0.0.0.0 sgtm.pokerstars.be
 0.0.0.0 sgtm.pokerstars.de
+0.0.0.0 sgtm.pokerstars.eu
+0.0.0.0 sgtm.pokerstars.fr
+0.0.0.0 sgtm.pokerstars.gr
+0.0.0.0 sgtm.pokerstars.it
+0.0.0.0 sgtm.pokerstars.net
+0.0.0.0 sgtm.pokerstars.pt
+0.0.0.0 sgtm.pokerstars.ro
+0.0.0.0 sgtm.pokerstars.uk
+0.0.0.0 sgtm.pokerstarsnj.com
 0.0.0.0 sgtm.unionbet.com
 0.0.0.0 sgtm.vera.bet.br
 0.0.0.0 site-analytics.api.236zlot.com

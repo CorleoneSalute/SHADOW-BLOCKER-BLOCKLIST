@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11891
+# Total domains: 11901
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -9307,7 +9307,17 @@
 ||sgtm.nurx.com^
 ||sgtm.pinkcupid.com^
 ||sgtm.planetwin365.it^
+||sgtm.pokerstars.be^
 ||sgtm.pokerstars.de^
+||sgtm.pokerstars.eu^
+||sgtm.pokerstars.fr^
+||sgtm.pokerstars.gr^
+||sgtm.pokerstars.it^
+||sgtm.pokerstars.net^
+||sgtm.pokerstars.pt^
+||sgtm.pokerstars.ro^
+||sgtm.pokerstars.uk^
+||sgtm.pokerstarsnj.com^
 ||sgtm.ponuka.canalplus.com^
 ||sgtm.silverlove.com^
 ||sgtm.singaporelovelinks.com^
