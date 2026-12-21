@@ -690,6 +690,12 @@ tr.servicesclients.canalplus.ch
 ads-2.videoshakers.tv
 videoshakers.com
 
+# C Channel Corporation (C Channel 株式会社)
+
+ad.lemon.cchan.tv
+analytics.lemon.cchan.tv
+matomo.lemon.cchan.tv
+
 # ============================================================
 # SPORT STREAMING
 # ============================================================
