@@ -342,6 +342,7 @@ log0-misc-alinc2.amemv.com
 log3-misc-lq.amemv.com
 log5-misc-lq.amemv.com
 log5-misc.amemv.com
+rtlog3-applog.amemv.com
 ```
 
 **tiktokv.com rtlog* (Real-Time Log)** (46 domain)
