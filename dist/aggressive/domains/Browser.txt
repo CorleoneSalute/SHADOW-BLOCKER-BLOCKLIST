@@ -1,6 +1,6 @@
 # ============================================================
 # BROWSER BLOCKLIST - AGGRESSIVE
-# Total domains: 399
+# Total domains: 400
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -113,6 +113,7 @@ apiv2.userloc.location.yahoo.com
 app.tracker.yandex.com
 appads.baidu.com
 application-logs-disk-production.s3-private.mds.yandex.net
+application-logs-telemost-production.s3-private.mds.yandex.net
 appmetrica.yandex.com
 appmetrica.yandex.com.tr
 appmetrika.yandex.com

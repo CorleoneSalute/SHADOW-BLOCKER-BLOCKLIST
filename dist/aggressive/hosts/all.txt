@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12384
+# Total domains: 12385
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -2993,6 +2993,7 @@
 0.0.0.0 applemediaservices.com
 0.0.0.0 apples-analytics.pad.squareup.com
 0.0.0.0 application-logs-disk-production.s3-private.mds.yandex.net
+0.0.0.0 application-logs-telemost-production.s3-private.mds.yandex.net
 0.0.0.0 applinking.market.xiaomi.com
 0.0.0.0 applog.bolt.eu
 0.0.0.0 applog.linguee.com

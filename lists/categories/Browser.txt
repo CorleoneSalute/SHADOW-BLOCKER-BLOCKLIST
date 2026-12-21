@@ -1,7 +1,7 @@
 # BROWSER APPS DNS BLOCKLIST
 
-# Total domains: 399
-# Last update: 2026/12/11
+# Total domains: 400
+# Last update: 2026/12/21
 # Note: trailing "!" marks a domain as aggressive-only
 
 # GOOGLE / CHROME
