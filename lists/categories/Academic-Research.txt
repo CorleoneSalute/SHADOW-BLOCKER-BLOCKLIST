@@ -1,6 +1,6 @@
 # Academic Research Blocklist
 
-# Total domains: 73
+# Total domains: 74
 # Last update: 2026/12/21
 # Note: trailing "!" marks a domain as aggressive-only
 

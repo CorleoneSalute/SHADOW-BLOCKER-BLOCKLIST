@@ -1,6 +1,6 @@
 # ============================================================
 # ACADEMIC RESEARCH BLOCKLIST - BASIC
-# Total domains: 68
+# Total domains: 69
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -63,6 +63,7 @@
 0.0.0.0 trac.eprints.org
 0.0.0.0 track.consensus.app
 0.0.0.0 track.ebsco.com
+0.0.0.0 track.k8s.consensus.app
 0.0.0.0 track.researchrabbit.ai
 0.0.0.0 tracker.core.ac.uk
 0.0.0.0 trackworld-model-1.apps.allenai.org

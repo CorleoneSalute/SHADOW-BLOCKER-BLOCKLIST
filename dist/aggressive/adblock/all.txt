@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12416
+# Total domains: 12417
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -11032,6 +11032,7 @@
 ||track.infomaniak.com^
 ||track.joinsprouthealth.com^
 ||track.joturl.com^
+||track.k8s.consensus.app^
 ||track.kajabi.com^
 ||track.kakao.com^
 ||track.kindara.com^

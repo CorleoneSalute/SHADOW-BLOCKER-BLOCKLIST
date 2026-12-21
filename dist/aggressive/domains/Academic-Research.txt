@@ -1,6 +1,6 @@
 # ============================================================
 # ACADEMIC RESEARCH BLOCKLIST - AGGRESSIVE
-# Total domains: 73
+# Total domains: 74
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -68,6 +68,7 @@ trac.eprints-hosting.org
 trac.eprints.org
 track.consensus.app
 track.ebsco.com
+track.k8s.consensus.app
 track.researchrabbit.ai
 tracker.core.ac.uk
 trackworld-model-1.apps.allenai.org
