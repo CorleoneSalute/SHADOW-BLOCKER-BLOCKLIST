@@ -1,7 +1,7 @@
 # BETTING BLOCKLIST
 
 # Total domains: 473
-# Total platforms: 131
+# Total platforms: 133
 # Last update: 2026/12/21
 # Note: trailing "!" marks a domain as aggressive-only
 
@@ -794,3 +794,17 @@ analytics.888casino.ca
 analytics.888sport.ca
 analytics.atlauncher.com
 analytics.888poker.ro
+
+# Entain
+
+webanalytics.sportingbet.com
+analytics.bwin.com
+adpay.eurobet.it
+smetrics.eurobet.it
+uat.neds.com.au
+stats.sts.pl
+analytics.partycasino.com
+
+# DAZN Bet (DZBT Limited / DZBT Operations Ltd)
+
+track.daznbet.com
