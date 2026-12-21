@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12381
+# Total domains: 12382
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -256,6 +256,7 @@
 ||ad-trace.lenovomm.com^
 ||ad-track.jp^
 ||ad-track.videoplus.cc^
+||ad-tracker.viber.com^
 ||ad-vanced.eu^
 ||ad-vanced.media^
 ||ad-visedigital.com^

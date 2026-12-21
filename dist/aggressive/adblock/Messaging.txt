@@ -1,12 +1,13 @@
 # ============================================================
 # MESSAGING BLOCKLIST - AGGRESSIVE
-# Total domains: 49
+# Total domains: 50
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
 ||a.line.me^
 ||ad-feedback.line-apps.com^
+||ad-tracker.viber.com^
 ||ads-billing-discord-com.s3.amazonaws.com^
 ||ads-billing-discord.s3.amazonaws.com^
 ||ads-billing.discord.com.s3.amazonaws.com^
