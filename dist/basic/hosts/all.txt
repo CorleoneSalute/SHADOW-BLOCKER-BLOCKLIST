@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11886
+# Total domains: 11887
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -6143,6 +6143,7 @@
 0.0.0.0 lbs-samsung.swypeconnect.com
 0.0.0.0 lc.chat
 0.0.0.0 lc.stats.avast.com
+0.0.0.0 lcp-logs.line.me
 0.0.0.0 lcs.di.runestone.samsung.com
 0.0.0.0 lduhtrp.net
 0.0.0.0 learncyber.brightdata.com

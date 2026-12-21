@@ -1,6 +1,6 @@
 # ============================================================
 # MESSAGING BLOCKLIST - AGGRESSIVE
-# Total domains: 50
+# Total domains: 51
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -35,6 +35,7 @@ graph.whatsapp.com
 graph.whatsapp.net
 idt-bkn63f-mu4tw6ra.loc-tr-tr.chk-webapp.res-ok.dur-0.v1.dc-telemetry.net
 lap-click.tr.line.me
+lcp-logs.line.me
 lineman-ads.line.me
 logstash-deployment-tracking.linecorp.com
 matterlytics.com
