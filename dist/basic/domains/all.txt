@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11871
+# Total domains: 11872
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -2082,6 +2082,7 @@ analytics.moises.ai
 analytics.mondly.com
 analytics.moneysms.co
 analytics.monsternotebook.com.tr
+analytics.monsternotebook.eu
 analytics.moodsapp.com
 analytics.moovit.com
 analytics.motorola.com

@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12380
+# Total domains: 12381
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -2133,6 +2133,7 @@
 0.0.0.0 analytics.mondly.com
 0.0.0.0 analytics.moneysms.co
 0.0.0.0 analytics.monsternotebook.com.tr
+0.0.0.0 analytics.monsternotebook.eu
 0.0.0.0 analytics.moodsapp.com
 0.0.0.0 analytics.moovit.com
 0.0.0.0 analytics.motorola.com
