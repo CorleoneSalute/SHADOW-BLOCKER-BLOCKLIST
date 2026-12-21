@@ -16,6 +16,7 @@ appsflyer.flo.health
 branch.flo.health
 amplitude.flo.health
 relay.flo.health
+tr.flo.health
 analytics-gateway.th.owhealth.com
 crashes.infra.owhealth.com
 crashes.owhealth.com
