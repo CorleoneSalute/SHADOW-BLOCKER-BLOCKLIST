@@ -1,6 +1,6 @@
 # ============================================================
 # PUSH NOTIFICATION BLOCKLIST - AGGRESSIVE
-# Total domains: 90
+# Total domains: 92
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -77,6 +77,8 @@
 ||onclicka.com^
 ||onclickad.com^
 ||partners.house^
+||popin.cc^
+||popincdn.com^
 ||post-log.pushwoosh.com^
 ||publishers.ad-maven.com^
 ||push.house^

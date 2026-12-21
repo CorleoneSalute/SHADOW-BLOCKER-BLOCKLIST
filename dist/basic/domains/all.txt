@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11947
+# Total domains: 11948
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -8209,6 +8209,7 @@ popadpartners.com
 popcon.debian.org
 popcon.ubuntu.com
 popin.cc
+popincdn.com
 popup.taboola.com
 portfolio.adikteev.com
 post-log.pushwoosh.com

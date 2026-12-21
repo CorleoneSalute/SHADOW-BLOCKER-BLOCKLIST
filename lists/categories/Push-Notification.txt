@@ -1,7 +1,7 @@
 # PUSH NOTIFICATION BLOCKLIST
 
-# Total domains: 90
-# Last update: 2026/12/15
+# Total domains: 92
+# Last update: 2026/12/21
 # Note: trailing "!" marks a domain as aggressive-only
 
 # OneSignal

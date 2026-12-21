@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12458
+# Total domains: 12459
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -8557,6 +8557,7 @@
 0.0.0.0 popcon.debian.org
 0.0.0.0 popcon.ubuntu.com
 0.0.0.0 popin.cc
+0.0.0.0 popincdn.com
 0.0.0.0 popularpays.com
 0.0.0.0 popup.taboola.com
 0.0.0.0 portfolio.adikteev.com
