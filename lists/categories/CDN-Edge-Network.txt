@@ -32,6 +32,7 @@ adverster.b-cdn.net
 chendo-sentry.b-cdn.net
 choob-analytics.b-cdn.net
 ttdl-ads.b-cdn.net
+pixel-tracking.b-cdn.net
 
 # cdn.live
 
