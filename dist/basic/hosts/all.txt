@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11838
+# Total domains: 11839
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -11313,6 +11313,7 @@
 0.0.0.0 victoriametrics-europe-west1.live.pci.ravelin.com
 0.0.0.0 victoriametrics-us-central1.live.pci.ravelin.com
 0.0.0.0 victoriametrics-us-east4.f.pci.ravelin.com
+0.0.0.0 victoriametrics.integration.headspace.com
 0.0.0.0 vid-io-iad.springserve.com
 0.0.0.0 vid.selectmedia.asia
 0.0.0.0 vid.springserve.com

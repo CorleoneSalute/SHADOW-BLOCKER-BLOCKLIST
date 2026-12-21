@@ -1,6 +1,6 @@
 # ============================================================
 # MENTAL HEALTH BLOCKLIST - BASIC
-# Total domains: 34
+# Total domains: 35
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -39,3 +39,4 @@ track.ctx.app.danharris.com
 track.headway.co
 track.lyrahealth.com
 tracker.lyrahealth.com
+victoriametrics.integration.headspace.com
