@@ -1,6 +1,6 @@
 # ============================================================
 # BETTING BLOCKLIST - BASIC
-# Total domains: 451
+# Total domains: 453
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -78,6 +78,7 @@
 0.0.0.0 analytics.888poker.es
 0.0.0.0 analytics.888poker.it
 0.0.0.0 analytics.888poker.nl
+0.0.0.0 analytics.888poker.ro
 0.0.0.0 analytics.888sport.ca
 0.0.0.0 analytics.api.22solobet.com
 0.0.0.0 analytics.api.236zlot.com
@@ -105,6 +106,7 @@
 0.0.0.0 analytics.api.solobet.com
 0.0.0.0 analytics.api.starzbet.com
 0.0.0.0 analytics.aristocrat.com
+0.0.0.0 analytics.atlauncher.com
 0.0.0.0 analytics.bagelcode.com
 0.0.0.0 analytics.bigfishgames.com
 0.0.0.0 analytics.bilyoner.com

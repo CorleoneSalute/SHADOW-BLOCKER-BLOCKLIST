@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11854
+# Total domains: 11856
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1632,6 +1632,7 @@
 0.0.0.0 analytics.888poker.es
 0.0.0.0 analytics.888poker.it
 0.0.0.0 analytics.888poker.nl
+0.0.0.0 analytics.888poker.ro
 0.0.0.0 analytics.888sport.ca
 0.0.0.0 analytics.8x8.com
 0.0.0.0 analytics.abema.tv
@@ -1701,6 +1702,7 @@
 0.0.0.0 analytics.asus.com.cn
 0.0.0.0 analytics.async.mdlive.com
 0.0.0.0 analytics.athan.com
+0.0.0.0 analytics.atlauncher.com
 0.0.0.0 analytics.att.com
 0.0.0.0 analytics.audioboom.com
 0.0.0.0 analytics.audionamix.com

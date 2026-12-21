@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12363
+# Total domains: 12365
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1683,6 +1683,7 @@
 ||analytics.888poker.es^
 ||analytics.888poker.it^
 ||analytics.888poker.nl^
+||analytics.888poker.ro^
 ||analytics.888sport.ca^
 ||analytics.8x8.com^
 ||analytics.abema.tv^
@@ -1752,6 +1753,7 @@
 ||analytics.asus.com.cn^
 ||analytics.async.mdlive.com^
 ||analytics.athan.com^
+||analytics.atlauncher.com^
 ||analytics.att.com^
 ||analytics.audioboom.com^
 ||analytics.audionamix.com^
