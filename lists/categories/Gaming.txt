@@ -95,6 +95,7 @@ telemetry-config.playstation.com ! # ⚠️ PSN SDK configuration error - risk o
 a.ad.playstation.net
 ad.playstation.net
 analytics.playstation.net
+event.api.sp-int.km.playstation.net !
 
 # NINTENDO SWITCH
 analytics.store-jp.nintendo.com
