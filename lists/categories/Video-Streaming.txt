@@ -709,6 +709,7 @@ analytics.nova.foxsports.com
 smetrics.foxbusiness.com
 smetrics.tmz.com
 metrics.foxsports.com.au
+analytics.nova.foxweather.com
 
 # ============================================================
 # SPORT STREAMING
