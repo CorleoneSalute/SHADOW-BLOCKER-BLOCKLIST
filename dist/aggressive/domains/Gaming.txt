@@ -1,6 +1,6 @@
 # ============================================================
 # GAMING BLOCKLIST - AGGRESSIVE
-# Total domains: 154
+# Total domains: 155
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -20,6 +20,7 @@ adv.fg.freefiremobile.com
 adv.gin.freefiremobile.com
 adv.wfpj.freefiremobile.com
 advertise.faceit.com
+analytics.atlauncher.com
 analytics.blacknut.com
 analytics.boosteroid.com
 analytics.epicgames.com

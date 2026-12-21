@@ -1,7 +1,7 @@
 # GAMING BLOCKLIST 
 
-# Total domains: 154
-# Last update: 2026/12/18
+# Total domains: 155
+# Last update: 2026/12/21
 # Note: trailing "!" marks a domain as aggressive-only
 
 # RIOT GAMES
