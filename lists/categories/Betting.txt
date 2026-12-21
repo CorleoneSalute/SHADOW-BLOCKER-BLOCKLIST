@@ -753,3 +753,8 @@ track.topbet.co.za
 
 ads.bet360.win
 reporting-service.production.bet360.ci
+
+# Brazino777
+
+ads.brazino777.mx
+ads.brazino777.com
