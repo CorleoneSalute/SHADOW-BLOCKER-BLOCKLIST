@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12383
+# Total domains: 12384
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -2690,6 +2690,7 @@
 0.0.0.0 api-s2s.taboola.com
 0.0.0.0 api-samsung.swypeconnect.com
 0.0.0.0 api-searchads.apple.com
+0.0.0.0 api-segment.landr.com
 0.0.0.0 api-taboola.com
 0.0.0.0 api-us.adikteev.com
 0.0.0.0 api-us.mouseflow.com
