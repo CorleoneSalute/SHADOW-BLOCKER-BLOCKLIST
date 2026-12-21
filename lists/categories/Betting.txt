@@ -781,3 +781,5 @@ analytics.888poker.nl
 analytics.888.ca
 analytics.888casino.ca
 analytics.888sport.ca
+analytics.atlauncher.com
+analytics.888poker.ro
