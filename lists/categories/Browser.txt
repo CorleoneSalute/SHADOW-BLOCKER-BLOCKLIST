@@ -372,6 +372,7 @@ mobile-feedback.yandex.com.tr
 reklam.yandex.com.tr
 personalization.yandex.com.tr !
 events.plus.yandex.net
+application-logs-telemost-production.s3-private.mds.yandex.net
 
 # VIVALDI
 telemetry.vivaldi.com
