@@ -1,6 +1,6 @@
 # ============================================================
 # BETTING BLOCKLIST - AGGRESSIVE
-# Total domains: 473
+# Total domains: 478
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -22,6 +22,7 @@
 0.0.0.0 adimages.gns.go.com
 0.0.0.0 adimages.go.com
 0.0.0.0 adjust.stats.zynga.com
+0.0.0.0 adpay.eurobet.it
 0.0.0.0 ads.7k.bet.br
 0.0.0.0 ads.affiliateclub.com
 0.0.0.0 ads.bet360.win
@@ -354,6 +355,7 @@
 0.0.0.0 skybetcasino.fr
 0.0.0.0 smetrics.blackjack.com
 0.0.0.0 smetrics.casino.org
+0.0.0.0 smetrics.eurobet.it
 0.0.0.0 smetrics.replaypoker.com
 0.0.0.0 smetrics.sportsbet.com.au
 0.0.0.0 smetrics.tab.com.au
@@ -382,6 +384,7 @@
 0.0.0.0 stats.metawin.us
 0.0.0.0 stats.pokerist.com
 0.0.0.0 stats.productmadness.com
+0.0.0.0 stats.sts.pl
 0.0.0.0 stats.wowvegas.com
 0.0.0.0 stats.zynga.com
 0.0.0.0 ststfstats.megawinslots.com
@@ -402,6 +405,7 @@
 0.0.0.0 track.cbssports.com
 0.0.0.0 track.chalkboard.io
 0.0.0.0 track.collegefb.cbssports.com
+0.0.0.0 track.daznbet.com
 0.0.0.0 track.fantasy.cbssports.com
 0.0.0.0 track.football.cbssports.com
 0.0.0.0 track.hockey.cbssports.com
@@ -473,6 +477,7 @@
 0.0.0.0 ua7.ggpoker.com
 0.0.0.0 ua8.ggpoker.com
 0.0.0.0 ua9.ggpoker.com
+0.0.0.0 uat.neds.com.au
 0.0.0.0 webanalytics.sportingbet.com
 0.0.0.0 woanalytics.gsn.com
 0.0.0.0 xtracker.polymarket.com

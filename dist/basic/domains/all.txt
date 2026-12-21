@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11928
+# Total domains: 11933
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -582,6 +582,7 @@ adobestats.io
 adobetag.com
 adoperator.com
 adpatrof.com
+adpay.eurobet.it
 adperio.com
 adplatform.apple.com
 adplayer.pro
@@ -9484,6 +9485,7 @@ smetrics.elsevier.com
 smetrics.engineeringvillage.com
 smetrics.enterprise.com
 smetrics.eu.playstation.com
+smetrics.eurobet.it
 smetrics.evernorth.com
 smetrics.fertilitylifelines.com
 smetrics.foxbusiness.com
@@ -9808,6 +9810,7 @@ stats.sfu.mega.co.nz
 stats.shouldianswer.net
 stats.speedbit.com
 stats.stronglifts.com
+stats.sts.pl
 stats.subscribestar.adult
 stats.superrare.com
 stats.surfshark.com
@@ -10555,6 +10558,7 @@ track.cpamatica.com
 track.crazyegg.com
 track.ctx.app.danharris.com
 track.datemyage.com
+track.daznbet.com
 track.dianomi.com
 track.discover.retailmenot.com
 track.ebsco.com
@@ -11161,6 +11165,7 @@ ua7.ggpoker.com
 ua8.ggpoker.com
 ua9.ggpoker.com
 uapi-ads.realmemobile.com
+uat.neds.com.au
 uba.huaweicloud.com
 ubacollect-drcn.cloud.dbankcloud.cn
 ubuntu-report.canonical.com

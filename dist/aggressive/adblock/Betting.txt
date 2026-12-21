@@ -1,6 +1,6 @@
 # ============================================================
 # BETTING BLOCKLIST - AGGRESSIVE
-# Total domains: 473
+# Total domains: 478
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -22,6 +22,7 @@
 ||adimages.gns.go.com^
 ||adimages.go.com^
 ||adjust.stats.zynga.com^
+||adpay.eurobet.it^
 ||ads.7k.bet.br^
 ||ads.affiliateclub.com^
 ||ads.bet360.win^
@@ -354,6 +355,7 @@
 ||skybetcasino.fr^
 ||smetrics.blackjack.com^
 ||smetrics.casino.org^
+||smetrics.eurobet.it^
 ||smetrics.replaypoker.com^
 ||smetrics.sportsbet.com.au^
 ||smetrics.tab.com.au^
@@ -382,6 +384,7 @@
 ||stats.metawin.us^
 ||stats.pokerist.com^
 ||stats.productmadness.com^
+||stats.sts.pl^
 ||stats.wowvegas.com^
 ||stats.zynga.com^
 ||ststfstats.megawinslots.com^
@@ -402,6 +405,7 @@
 ||track.cbssports.com^
 ||track.chalkboard.io^
 ||track.collegefb.cbssports.com^
+||track.daznbet.com^
 ||track.fantasy.cbssports.com^
 ||track.football.cbssports.com^
 ||track.hockey.cbssports.com^
@@ -473,6 +477,7 @@
 ||ua7.ggpoker.com^
 ||ua8.ggpoker.com^
 ||ua9.ggpoker.com^
+||uat.neds.com.au^
 ||webanalytics.sportingbet.com^
 ||woanalytics.gsn.com^
 ||xtracker.polymarket.com^
