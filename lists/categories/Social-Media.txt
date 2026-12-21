@@ -1010,6 +1010,7 @@ ads-splash-i2.xhscdn.com
 ads-splash-v1.xhscdn.com
 ads-splash-v2.xhscdn.com
 ads.rednote.com
+redcity-sentry.xiaohongshu.com.edgesuite.net
 
 ## AGGRESSIVE LIST (24 domain)
 
