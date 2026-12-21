@@ -1,7 +1,7 @@
 # BETTING BLOCKLIST
 
 # Total domains: 450
-# Total platforms: 130
+# Total platforms: 131
 # Last update: 2026/12/21
 # Note: trailing "!" marks a domain as aggressive-only
 
@@ -181,6 +181,7 @@ analyticspoker.888.pt
 analyticspt.888.pt
 analytics.888.es
 analytics.888.dk
+analytics.888.it
 
 # TAB / Tabcorp
 smetrics.tab.com.au
@@ -766,3 +767,17 @@ t.ecuabet.com
 load.t.paniplay.com
 t.paniplay.com
 t.catraplay.com
+
+# 888poker
+
+analytics.888poker.com
+ua.888poker.com
+analytics.888poker.ca
+analytics.888poker.de
+analytics.888poker.es
+analytics.888poker.it
+analytics.888poker.dk
+analytics.888poker.nl
+analytics.888.ca
+analytics.888casino.ca
+analytics.888sport.ca
