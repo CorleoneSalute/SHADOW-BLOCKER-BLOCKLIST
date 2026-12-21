@@ -685,6 +685,11 @@ tr.contact.canalplus.fr
 tr.servicesclients.canalplus.fr
 tr.servicesclients.canalplus.ch
 
+# Videoshakers
+
+ads-2.videoshakers.tv
+videoshakers.com
+
 # ============================================================
 # SPORT STREAMING
 # ============================================================
