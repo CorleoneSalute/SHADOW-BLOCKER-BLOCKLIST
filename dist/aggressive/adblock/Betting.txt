@@ -1,6 +1,6 @@
 # ============================================================
 # BETTING BLOCKLIST - AGGRESSIVE
-# Total domains: 450
+# Total domains: 460
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -63,14 +63,23 @@
 ||analytics-v2.thalesmarket.io^
 ||analytics-worker.robin.markets^
 ||analytics.777.com^
+||analytics.888.ca^
 ||analytics.888.com^
 ||analytics.888.dk^
 ||analytics.888.es^
+||analytics.888.it^
 ||analytics.888.pt^
+||analytics.888casino.ca^
 ||analytics.888casino.com^
 ||analytics.888casino.it^
+||analytics.888poker.ca^
 ||analytics.888poker.com^
 ||analytics.888poker.de^
+||analytics.888poker.dk^
+||analytics.888poker.es^
+||analytics.888poker.it^
+||analytics.888poker.nl^
+||analytics.888sport.ca^
 ||analytics.api.22solobet.com^
 ||analytics.api.236zlot.com^
 ||analytics.api.29solobet.com^
@@ -437,6 +446,7 @@
 ||trk.playbet.net^
 ||trk.supabets.co.za^
 ||trk.vera.bet.br^
+||ua.888poker.com^
 ||ua.ggpoker.com^
 ||ua.intelligence.bigfishgames.com^
 ||ua.vbet.com^
