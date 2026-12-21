@@ -1,6 +1,6 @@
 # ============================================================
 # PERIOD REPRODUCTIVE HEALTH BLOCKLIST - BASIC
-# Total domains: 67
+# Total domains: 68
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -58,6 +58,7 @@ telemetry.clue.app
 telemetry.flo.health
 telemetry.glow.co
 telemetry.naturalcycles.com
+tr.flo.health
 track.fertilityfriend.com
 track.flo.health
 track.glow.co
