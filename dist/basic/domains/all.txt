@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11873
+# Total domains: 11874
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1596,6 +1596,7 @@ analytics-portal.8x8.com
 analytics-preview.nokia.com
 analytics-primary.trulioo.com
 analytics-prod-gcp.ff.avast.com
+analytics-prod.openaire.eu
 analytics-pub.pokerist.com
 analytics-report.idwall.co
 analytics-ru.tiktok.com
