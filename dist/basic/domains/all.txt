@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11829
+# Total domains: 11831
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -609,6 +609,7 @@ adrokt.com
 adroll.com
 adrta.com
 adru.net
+ads-2.videoshakers.tv
 ads-adplify.com
 ads-adsmagic.in
 ads-aka-us-east-1.delivery.roku.com
@@ -11350,6 +11351,7 @@ videoevents.outbrain.com
 videoexternalapi.outbrain.com
 videohub.tv
 videoplaza.tv
+videoshakers.com
 vids.3lift.com
 vidstat.taboola.com
 vidstatb.taboola.com

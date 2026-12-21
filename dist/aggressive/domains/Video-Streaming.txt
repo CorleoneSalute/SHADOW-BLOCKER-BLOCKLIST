@@ -1,6 +1,6 @@
 # ============================================================
 # VIDEO STREAMING BLOCKLIST - AGGRESSIVE
-# Total domains: 561
+# Total domains: 563
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -36,6 +36,7 @@ ad.mobile.youku.com
 adgen-cdn.connatix.com
 adgen.connatix.com
 adinsights.netflix.net
+ads-2.videoshakers.tv
 ads-fa-darwin.hulu.com
 ads-v-darwin.hulu.com
 ads.aplus.pptv.com
@@ -560,6 +561,7 @@ video-ping.chartbeat.net
 video-player-metrics.amazon.com
 video-verification.pixalate.com
 video.chartbeat.com
+videoshakers.com
 vizio.adsmeasurement.com
 vod-cm-ad-08-18.video.globo.com
 xmerr.log.mgtv.com

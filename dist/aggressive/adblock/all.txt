@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12338
+# Total domains: 12340
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -635,6 +635,7 @@
 ||adroll.com^
 ||adrta.com^
 ||adru.net^
+||ads-2.videoshakers.tv^
 ||ads-adplify.com^
 ||ads-adsmagic.in^
 ||ads-aka-us-east-1.delivery.roku.com^
@@ -11838,6 +11839,7 @@
 ||videoexternalapi.outbrain.com^
 ||videohub.tv^
 ||videoplaza.tv^
+||videoshakers.com^
 ||vids.3lift.com^
 ||vidstat.taboola.com^
 ||vidstatb.taboola.com^
