@@ -138,5 +138,9 @@ ssp.coinis.com
 ap.coinis.com
 
 # BizonAds
-
 bizonads.com
+
+# popIn Inc. (popIn 株式会社)
+
+popin.cc
+popincdn.com
