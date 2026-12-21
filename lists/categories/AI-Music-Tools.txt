@@ -80,6 +80,7 @@ analytics.landr.com
 metrics.landr.com
 telemetry.landr.com
 api-segment.landr.com
+cdn2-segment.landr.com
 
 ## EMASTERED / IZOTOPE
 analytics.emastered.com
