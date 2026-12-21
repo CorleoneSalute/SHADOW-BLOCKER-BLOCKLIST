@@ -1216,6 +1216,7 @@ activity.ahagamecenter.com !
 ad.minigame.vip
 ahagamecenter.com !
 analytics.transsion.com
+log-center.transsion.com
 api.eagllwin.com
 bosslog.geniex.com
 eagllwin.com
