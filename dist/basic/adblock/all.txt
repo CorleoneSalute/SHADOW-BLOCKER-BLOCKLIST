@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11904
+# Total domains: 11905
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -10554,6 +10554,7 @@
 ||track.foxlyme.com^
 ||track.frameplay.gg^
 ||track.g.trafficguard.ai^
+||track.getonce.com^
 ||track.gift.wine.com^
 ||track.gifting.wine.com^
 ||track.gingersoftware.com^

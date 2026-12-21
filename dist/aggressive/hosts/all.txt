@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12415
+# Total domains: 12416
 # Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -11012,6 +11012,7 @@
 0.0.0.0 track.foxlyme.com
 0.0.0.0 track.frameplay.gg
 0.0.0.0 track.g.trafficguard.ai
+0.0.0.0 track.getonce.com
 0.0.0.0 track.gift.wine.com
 0.0.0.0 track.gifting.wine.com
 0.0.0.0 track.gingersoftware.com
