@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11950
+# Total domains: 11951
 # Generated: 2026-12-22 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -2401,6 +2401,7 @@
 ||analytics.tv.apple.com^
 ||analytics.tving.com^
 ||analytics.twitch.tv^
+||analytics.twitter.com^
 ||analytics.uber.com^
 ||analytics.ubuntu.com^
 ||analytics.udio.com^

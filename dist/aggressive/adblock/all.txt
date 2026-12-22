@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12461
+# Total domains: 12462
 # Generated: 2026-12-22 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -2453,6 +2453,7 @@
 ||analytics.tv.apple.com^
 ||analytics.tving.com^
 ||analytics.twitch.tv^
+||analytics.twitter.com^
 ||analytics.uber.com^
 ||analytics.ubuntu.com^
 ||analytics.udio.com^

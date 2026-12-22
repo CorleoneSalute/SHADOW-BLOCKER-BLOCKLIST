@@ -1,6 +1,6 @@
 # ============================================================
 # SOCIAL MEDIA BLOCKLIST - AGGRESSIVE
-# Total domains: 847
+# Total domains: 848
 # Generated: 2026-12-22 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -142,6 +142,7 @@ analytics.snssdk.com.bytedns1.com
 analytics.tiktok.com
 analytics.tiktokb.com
 analytics.tiktokv.com
+analytics.twitter.com
 analytics.us.tiktok.com
 analytics.vk.ru
 analytics.x.com
