@@ -767,6 +767,7 @@ collector-ops.twitter.com
 mobilefeedback.twitter.com
 static.ads.twitter.com
 telemetry.twitter.com
+analytics.twitter.com
 tellapart.com
 ```
 
