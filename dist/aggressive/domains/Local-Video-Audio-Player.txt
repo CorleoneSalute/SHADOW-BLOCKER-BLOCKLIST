@@ -1,7 +1,7 @@
 # ============================================================
 # LOCAL VIDEO AUDIO PLAYER BLOCKLIST - AGGRESSIVE
 # Total domains: 47
-# Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
+# Generated: 2026-12-22 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 

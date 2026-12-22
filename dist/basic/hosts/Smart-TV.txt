@@ -1,7 +1,7 @@
 # ============================================================
 # SMART TV BLOCKLIST - BASIC
-# Total domains: 547
-# Generated: 2026-12-21 (UTC) - auto-generated, do not edit by hand
+# Total domains: 548
+# Generated: 2026-12-22 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -484,6 +484,7 @@
 0.0.0.0 track.te.eu.panasonic.com
 0.0.0.0 track.tr.eu.panasonic.com
 0.0.0.0 tracker-server.high-cdn.com
+0.0.0.0 tracking-vss.vidaahub.com
 0.0.0.0 tracksrv.zdf.de
 0.0.0.0 tups-ads.eww.panasonic.com
 0.0.0.0 tv2k9ad.nettvservices.com
