@@ -30,6 +30,7 @@ crash-reports.owncloud.com
 
 # TRESORIT
 log.tresorit.com
+metrics.tresorit.com
 
 # JOTTACLOUD
 stats.jottacloud.com
