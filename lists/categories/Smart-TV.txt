@@ -246,6 +246,7 @@ metrics.hisensetv.com
 stats.hisensetv.com
 abtest-tv.vidaahub.com !
 rsc-ads.vidaahub.com !
+tracking-vss.vidaahub.com
 recommend-ui-as.vidaahub.com !
 recommend-ui-ee.vidaahub.com !
 recommend-ui-eu.vidaahub.com !
