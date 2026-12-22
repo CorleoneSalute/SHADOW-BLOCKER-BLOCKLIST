@@ -1,6 +1,6 @@
 # ============================================================
 # AD NETWORK BLOCKLIST - BASIC
-# Total domains: 2743
+# Total domains: 2751
 # Generated: 2026-12-22 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -375,6 +375,7 @@
 ||adskeeper.co.uk^
 ||adskeeper.com^
 ||adskeeper.net^
+||adskpak.com^
 ||adslinkers.com^
 ||adsmagic.in^
 ||adsmarket.com^
@@ -1209,6 +1210,7 @@
 ||easyads28.org^
 ||easyads28.us^
 ||eb2.3lift.com^
+||eclick.vn^
 ||edc.adform.net^
 ||edge.quantserve.com^
 ||editors.dt07.net^
@@ -1533,6 +1535,7 @@
 ||ironsrc.com^
 ||ironsrc.mobi^
 ||isnssdk.com^
+||itdsmr.com^
 ||j.ligatus.com^
 ||j.microad.jp^
 ||jadserve.postrelease.com^
@@ -2190,6 +2193,8 @@
 ||smallads.com.br^
 ||smart.admaven.com^
 ||smartad-apac.bidder.taboola.com^
+||smartads.in^
+||smartads.tech^
 ||smartadserver.com^
 ||smartadserver.fr^
 ||smartadserver.net^
@@ -2364,6 +2369,8 @@
 ||tencentads.net^
 ||tencentadx.com^
 ||tenxads.com^
+||teqblaze.com^
+||teqblaze.io^
 ||test.admixer.co.kr^
 ||theadexp.com^
 ||theadsbox.com^
@@ -2477,6 +2484,7 @@
 ||triplelift.com^
 ||triplelift.net^
 ||trk.helios.ligatus.com^
+||tronads.io^
 ||trx.hitarget.ai^
 ||ts.amazon-adsystem.com^
 ||tsr-cdn.taboola.com^

@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11952
+# Total domains: 11960
 # Generated: 2026-12-22 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1081,6 +1081,7 @@
 ||adskeeper.co.uk^
 ||adskeeper.com^
 ||adskeeper.net^
+||adskpak.com^
 ||adsl.watchporn.to^
 ||adsld.link^
 ||adslinkers.com^
@@ -4745,6 +4746,7 @@
 ||ec.log.mgtv.com^
 ||ecleneue.com^
 ||eclick.baidu.com^
+||eclick.vn^
 ||ect-analytics.line-apps.com^
 ||edc.adform.net^
 ||edge.browser-fp.production.linktr.ee^
@@ -6024,6 +6026,7 @@
 ||it-rdx2-lgtvsdp-com.aws-prd.net^
 ||itag.ads.linkedin.com^
 ||italianfriendfinder.com^
+||itdsmr.com^
 ||items.rollbar.com^
 ||ity.im^
 ||ivononic.com^
@@ -9466,6 +9469,8 @@
 ||smallads.com.br^
 ||smart.admaven.com^
 ||smartad-apac.bidder.taboola.com^
+||smartads.in^
+||smartads.tech^
 ||smartadserver.com^
 ||smartadserver.fr^
 ||smartadserver.net^
@@ -10343,6 +10348,8 @@
 ||tencentads.net^
 ||tencentadx.com^
 ||tenxads.com^
+||teqblaze.com^
+||teqblaze.io^
 ||test-tips.shouji.sogou.com^
 ||test.ad.intl.xiaomi.com^
 ||test.ad.xiaomi.com^
@@ -11116,6 +11123,7 @@
 ||trkapi.impact.com^
 ||trkapi2.impact.com^
 ||trkcfg.impact.com^
+||tronads.io^
 ||truoptik.com^
 ||trx.hitarget.ai^
 ||ts.amazon-adsystem.com^

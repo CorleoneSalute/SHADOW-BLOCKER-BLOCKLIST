@@ -1,6 +1,6 @@
 # ============================================================
 # AD NETWORK BLOCKLIST - AGGRESSIVE
-# Total domains: 2753
+# Total domains: 2761
 # Generated: 2026-12-22 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -376,6 +376,7 @@ adsimpact.nl
 adskeeper.co.uk
 adskeeper.com
 adskeeper.net
+adskpak.com
 adslinkers.com
 adsmagic.in
 adsmarket.com
@@ -1213,6 +1214,7 @@ easyads28.net
 easyads28.org
 easyads28.us
 eb2.3lift.com
+eclick.vn
 edc.adform.net
 edge.quantserve.com
 editors.dt07.net
@@ -1539,6 +1541,7 @@ irondeux.com
 ironsrc.com
 ironsrc.mobi
 isnssdk.com
+itdsmr.com
 j.ligatus.com
 j.microad.jp
 jadserve.postrelease.com
@@ -2197,6 +2200,8 @@ small-news.xyz
 smallads.com.br
 smart.admaven.com
 smartad-apac.bidder.taboola.com
+smartads.in
+smartads.tech
 smartadserver.com
 smartadserver.fr
 smartadserver.net
@@ -2372,6 +2377,8 @@ tencentads.com
 tencentads.net
 tencentadx.com
 tenxads.com
+teqblaze.com
+teqblaze.io
 test.admixer.co.kr
 theadexp.com
 theadsbox.com
@@ -2485,6 +2492,7 @@ tribalfusion.com
 triplelift.com
 triplelift.net
 trk.helios.ligatus.com
+tronads.io
 trx.hitarget.ai
 ts.amazon-adsystem.com
 tsr-cdn.taboola.com

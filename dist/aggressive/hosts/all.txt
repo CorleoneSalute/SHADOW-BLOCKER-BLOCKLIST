@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12463
+# Total domains: 12471
 # Generated: 2026-12-22 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1122,6 +1122,7 @@
 0.0.0.0 adskeeper.co.uk
 0.0.0.0 adskeeper.com
 0.0.0.0 adskeeper.net
+0.0.0.0 adskpak.com
 0.0.0.0 adsl.watchporn.to
 0.0.0.0 adsld.link
 0.0.0.0 adslinkers.com
@@ -4893,6 +4894,7 @@
 0.0.0.0 eccmp.com
 0.0.0.0 ecleneue.com
 0.0.0.0 eclick.baidu.com
+0.0.0.0 eclick.vn
 0.0.0.0 ect-analytics.line-apps.com
 0.0.0.0 edc.adform.net
 0.0.0.0 edge.adobedc.net
@@ -6289,6 +6291,7 @@
 0.0.0.0 it-rdx2-lgtvsdp-com.aws-prd.net
 0.0.0.0 itag.ads.linkedin.com
 0.0.0.0 italianfriendfinder.com
+0.0.0.0 itdsmr.com
 0.0.0.0 items.rollbar.com
 0.0.0.0 ity.im
 0.0.0.0 ivononic.com
@@ -9878,6 +9881,8 @@
 0.0.0.0 smallads.com.br
 0.0.0.0 smart.admaven.com
 0.0.0.0 smartad-apac.bidder.taboola.com
+0.0.0.0 smartads.in
+0.0.0.0 smartads.tech
 0.0.0.0 smartadserver.com
 0.0.0.0 smartadserver.fr
 0.0.0.0 smartadserver.net
@@ -10794,6 +10799,8 @@
 0.0.0.0 tencentads.net
 0.0.0.0 tencentadx.com
 0.0.0.0 tenxads.com
+0.0.0.0 teqblaze.com
+0.0.0.0 teqblaze.io
 0.0.0.0 test-tips.shouji.sogou.com
 0.0.0.0 test.ad.intl.xiaomi.com
 0.0.0.0 test.ad.xiaomi.com
@@ -11578,6 +11585,7 @@
 0.0.0.0 trkapi.impact.com
 0.0.0.0 trkapi2.impact.com
 0.0.0.0 trkcfg.impact.com
+0.0.0.0 tronads.io
 0.0.0.0 truoptik.com
 0.0.0.0 trx.hitarget.ai
 0.0.0.0 ts.amazon-adsystem.com
