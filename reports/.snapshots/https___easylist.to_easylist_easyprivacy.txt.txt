@@ -5994,6 +5994,7 @@ analytics.tufos.com.br
 analytics.turk.pro
 analytics.turnertv.com
 analytics.tver.jp
+analytics.twitter.com
 analytics.ubs.com
 analytics.uhhospitals.org
 analytics.underarmour.com
@@ -7533,6 +7534,7 @@ authorinsights.com
 authsmtp.happ.social
 auto-ping.com
 autoaffiliatenetwork.com
+autoanew.com
 autoappearancetraining.com
 autoaudience.com
 autoid.com
@@ -7550,6 +7552,7 @@ automizely-analytics.com
 automotive-business.vodafone.com
 automotive.autodeskcommunications.com
 automotive.balluff.com
+autoowns.com
 autoscout24.de
 autovista-fi.autovistagroup.com
 autovista-fr.autovistagroup.com
@@ -7919,6 +7922,7 @@ banks.adpinfo.com
 banner.appsflyersdk.com
 bannerave.com
 banstat.nadavi.net
+banyanweb.com
 bapages.carte-gr.total.fr
 baptisttop1000.com
 baqend.com
@@ -8352,6 +8356,7 @@ blogtraffic.de
 blogtw.net
 bloomreach.co
 bloomsend.com
+bloomsfair.com
 blsoof.wirwinzer.de
 blue-rocket.actonservice.com
 blue.nbc4i.com
@@ -8464,6 +8469,7 @@ boomerang.com.au
 boomerang.dell.com
 boostbehavior.com
 booster.osnova.io
+boosterfunnel.com
 bopmkf.lolahome.es
 boqufs.2nn.jp
 boredcrown.com
@@ -10197,6 +10203,7 @@ community.axiscapital.com
 community.chpw.org
 community.fusesource.com
 community.keeperz.app
+commzen.com
 company-target.com
 compare.easyviaggio.com
 compare.easyviajar.com
@@ -13523,6 +13530,7 @@ education.moodybible.org
 education.ricoh.ch
 education.ricoh.fr
 education.velocify.com
+educationbyte.com
 educationcar.com
 educationlink.clear360.com
 educontinua.javeriana.edu.co
@@ -15268,6 +15276,7 @@ fl5dpe.oui.sncf
 flagcounter.com
 flaghit.com
 flags.es
+flagsflyforever.com
 flakyfeast.com
 flameuncle.com
 flare-analytics.com
@@ -26072,6 +26081,7 @@ metrics.travelodge.com
 metrics.trendmicro.co.jp
 metrics.trendmicro.com
 metrics.trendyol.com
+metrics.tresorit.com
 metrics.trovix.com
 metrics.trucker.com
 metrics.tryg.dk
