@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11951
+# Total domains: 11952
 # Generated: 2026-12-22 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -7183,6 +7183,7 @@
 0.0.0.0 metrics.ticketmaster.de
 0.0.0.0 metrics.toluna.com
 0.0.0.0 metrics.trento.suse.com
+0.0.0.0 metrics.tresorit.com
 0.0.0.0 metrics.trillonario.com
 0.0.0.0 metrics.tubitv.com
 0.0.0.0 metrics.tunnelbear.com
