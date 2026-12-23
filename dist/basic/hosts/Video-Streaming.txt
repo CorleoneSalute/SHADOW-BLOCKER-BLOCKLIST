@@ -1,6 +1,6 @@
 # ============================================================
 # VIDEO STREAMING BLOCKLIST - BASIC
-# Total domains: 530
+# Total domains: 531
 # Generated: 2026-12-23 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -311,6 +311,7 @@
 0.0.0.0 lstat.youku.com
 0.0.0.0 marketing.mgtv.net
 0.0.0.0 matomo.lemon.cchan.tv
+0.0.0.0 matomoktv.kartina.tv
 0.0.0.0 metric.brightcove.com
 0.0.0.0 metrics-freedommedia.platform24.tv
 0.0.0.0 metrics-service.prod.netflix.net

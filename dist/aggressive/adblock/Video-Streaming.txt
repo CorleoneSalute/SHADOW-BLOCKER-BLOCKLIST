@@ -1,6 +1,6 @@
 # ============================================================
 # VIDEO STREAMING BLOCKLIST - AGGRESSIVE
-# Total domains: 578
+# Total domains: 579
 # Generated: 2026-12-23 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -333,6 +333,7 @@
 ||lstat.youku.com^
 ||marketing.mgtv.net^
 ||matomo.lemon.cchan.tv^
+||matomoktv.kartina.tv^
 ||metric.brightcove.com^
 ||metrics-freedommedia.platform24.tv^
 ||metrics-service.prod.netflix.net^

@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11977
+# Total domains: 11978
 # Generated: 2026-12-23 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -6773,6 +6773,7 @@
 0.0.0.0 matomo.shadow.tech
 0.0.0.0 matomo.vsgitvpn.com
 0.0.0.0 matomo.whaletv.com
+0.0.0.0 matomoktv.kartina.tv
 0.0.0.0 matrix.api.ad.xiaomi.com
 0.0.0.0 matterlytics.com
 0.0.0.0 mavinads.com
