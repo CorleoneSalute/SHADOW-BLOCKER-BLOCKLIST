@@ -1,6 +1,6 @@
 # ============================================================
 # VIDEO STREAMING BLOCKLIST - AGGRESSIVE
-# Total domains: 579
+# Total domains: 580
 # Generated: 2026-12-23 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -379,6 +379,7 @@
 0.0.0.0 metrics.piano.io
 0.0.0.0 metrics.plex.tv
 0.0.0.0 metrics.pluto.tv
+0.0.0.0 metrics.prod.netflix.net
 0.0.0.0 metrics.skyshowtime.com
 0.0.0.0 metrics.stage.platform24.tv
 0.0.0.0 metrics.stan.com.au

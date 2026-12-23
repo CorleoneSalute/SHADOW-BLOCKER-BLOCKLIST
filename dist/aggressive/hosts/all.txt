@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12494
+# Total domains: 12495
 # Generated: 2026-12-23 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -7445,6 +7445,7 @@
 0.0.0.0 metrics.prisma-ai.com
 0.0.0.0 metrics.privateinternetaccess.com
 0.0.0.0 metrics.prizerebel.com
+0.0.0.0 metrics.prod.netflix.net
 0.0.0.0 metrics.proxyriders.com
 0.0.0.0 metrics.qa.max.weather.com
 0.0.0.0 metrics.qira.lenovo.com

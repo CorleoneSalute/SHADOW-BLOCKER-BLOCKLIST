@@ -1,6 +1,6 @@
 # ============================================================
 # VIDEO STREAMING BLOCKLIST - BASIC
-# Total domains: 531
+# Total domains: 532
 # Generated: 2026-12-23 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -357,6 +357,7 @@
 ||metrics.piano.io^
 ||metrics.plex.tv^
 ||metrics.pluto.tv^
+||metrics.prod.netflix.net^
 ||metrics.skyshowtime.com^
 ||metrics.stage.platform24.tv^
 ||metrics.stan.com.au^

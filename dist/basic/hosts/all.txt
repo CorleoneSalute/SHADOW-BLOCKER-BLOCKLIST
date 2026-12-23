@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11978
+# Total domains: 11979
 # Generated: 2026-12-23 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -7152,6 +7152,7 @@
 0.0.0.0 metrics.prisma-ai.com
 0.0.0.0 metrics.privateinternetaccess.com
 0.0.0.0 metrics.prizerebel.com
+0.0.0.0 metrics.prod.netflix.net
 0.0.0.0 metrics.proxyriders.com
 0.0.0.0 metrics.qa.max.weather.com
 0.0.0.0 metrics.qira.lenovo.com
