@@ -9,6 +9,10 @@ analytics.myfitnesspal.com
 tracking.myfitnesspal.com
 ads.myfitnesspal.com
 
+# Yazio
+
+yazio-analytics.com
+
 # Strava
 analytics.strava.com
 tracing-collector.strava.com
