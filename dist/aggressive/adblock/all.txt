@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12495
+# Total domains: 12496
 # Generated: 2026-12-23 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -10956,6 +10956,7 @@
 ||tr-p.vivoglobal.com^
 ||tr-pnrt-stsdk.vivoglobal.com^
 ||tr-prt-stsdk.vivoglobal.com^
+||tr-shadow.snapchat.com^
 ||tr-st-sl.vivoglobal.com^
 ||tr-st-sysupgrade.vivoglobal.com^
 ||tr-stsdk.vivoglobal.com^

@@ -1,6 +1,6 @@
 # ============================================================
 # SOCIAL MEDIA BLOCKLIST - AGGRESSIVE
-# Total domains: 848
+# Total domains: 849
 # Generated: 2026-12-23 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -787,6 +787,7 @@
 0.0.0.0 tns-sec-log-useast2a.tiktokv.com
 0.0.0.0 tobapplog.snssdk.com
 0.0.0.0 toblog.snssdk.com
+0.0.0.0 tr-shadow.snapchat.com
 0.0.0.0 tr.snap.com
 0.0.0.0 tr.snapchat.com
 0.0.0.0 tr2.snapchat.com
