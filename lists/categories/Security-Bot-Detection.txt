@@ -179,3 +179,11 @@ issuetracker.bitninja.io
 tracking.bitninja.io
 nodemetrics.wallarm.com
 telemetry.stytch.com
+
+# Alloy
+
+track.alloy.com
+stats.alloy.net !
+events-riad.alloycdn.net !
+events-riad.s.alloycdn.net !
+events-smg.alloycdn.net !
