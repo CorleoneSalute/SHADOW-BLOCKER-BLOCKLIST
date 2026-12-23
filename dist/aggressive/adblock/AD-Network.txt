@@ -1,6 +1,6 @@
 # ============================================================
 # AD NETWORK BLOCKLIST - AGGRESSIVE
-# Total domains: 2761
+# Total domains: 2770
 # Generated: 2026-12-23 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -72,6 +72,7 @@
 ||ad-sys.com^
 ||ad-tag.eu^
 ||ad-tag.inner-active.mobi^
+||ad-tech.jp^
 ||ad-track.jp^
 ||ad-vanced.eu^
 ||ad-vanced.media^
@@ -393,6 +394,7 @@
 ||adsorb.io^
 ||adspace.adskeeper.com^
 ||adspaceagency.com^
+||adspage.click^
 ||adspdrive.com^
 ||adspirit.de^
 ||adspirit.net^
@@ -464,6 +466,9 @@
 ||advertiser-api.revcontent.com^
 ||advertising.com^
 ||advertising.yahooinc.com^
+||advertix.biz^
+||advertix.co^
+||advertix.de^
 ||advertserve.com^
 ||advertsnetwork.com^
 ||advertstream.com^
@@ -594,6 +599,7 @@
 ||akamai-res1.applovin.com^
 ||akamai.vungle-cdn.vungle.com^
 ||akedo.gg^
+||akuma.moe^
 ||alldcs.outbrain.org^
 ||alphaads-group.com^
 ||alphaadsdigital.com^
@@ -1123,6 +1129,7 @@
 ||dataservice.ipinyou.com^
 ||datax.yahoo.com^
 ||dataxonline.yahoo.com^
+||ddos-guard.net^
 ||de.rayjump.com^
 ||de01.rayjump.com^
 ||decenterads.com^
@@ -1792,6 +1799,7 @@
 ||omnitagjs.com^
 ||onclasrv.com^
 ||onclickads.net^
+||one-new-message.com^
 ||onegg.site^
 ||open-api.pangleglobal.com^
 ||open.rubiconproject.com^
@@ -2645,6 +2653,7 @@
 ||webads.us^
 ||webview.unityads.unity3d.com^
 ||wedare.pl^
+||weirdopt.com^
 ||wf.taboola.com^
 ||whileem.com^
 ||widerplanet.com^

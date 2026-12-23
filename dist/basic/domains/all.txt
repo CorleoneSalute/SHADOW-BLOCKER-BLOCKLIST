@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11961
+# Total domains: 11970
 # Generated: 2026-12-23 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -233,6 +233,7 @@ ad-sys.com
 ad-tag.eu
 ad-tag.inner-active.mobi
 ad-tech-windev.weather.com
+ad-tech.jp
 ad-trace.lenovomm.com
 ad-track.jp
 ad-track.videoplus.cc
@@ -1106,6 +1107,7 @@ adspa-uat.acer.com
 adspa.acer.com
 adspace.adskeeper.com
 adspaceagency.com
+adspage.click
 adspdrive.com
 adspecs.oath.com
 adspecs.yahoo.com
@@ -1240,6 +1242,9 @@ advertising.yahooinc.com
 advertising.yandex.com.tr
 advertisingcentral.yahoo.com
 advertisinginsights.yahoo.com
+advertix.biz
+advertix.co
+advertix.de
 advertserve.com
 advertsnetwork.com
 advertstream.com
@@ -1460,6 +1465,7 @@ akamai-res1.applovin.com
 akamai.vungle-cdn.vungle.com
 akedo.gg
 akstat.io
+akuma.moe
 al-info-lgsmartad-com.aws-prd.net
 al-rdx2-lgtvsdp-com.aws-prd.net
 alerts.conviva.com
@@ -4449,6 +4455,7 @@ dco.remerge.io
 dco.retargeter.com
 dco.zetaglobal.com
 ddf.di.atlas.samsung.com
+ddos-guard.net
 de-analytics.ringcentral.com
 de-gdpr-err-up.vivoglobal.com
 de-info-lgsmartad-com.aws-prd.net
@@ -7785,6 +7792,7 @@ onclasrv.com
 onclicka.com
 onclickad.com
 onclickads.net
+one-new-message.com
 oneaudience.com
 onegg.site
 onenetanalytics-sit.vodafone.pt
@@ -11600,6 +11608,7 @@ webwww.traces.highscore.com
 wedare.pl
 weeklyad.petsmart.com
 weighted.logs.roku.com
+weirdopt.com
 welcome.supp0v3.com
 wf.taboola.com
 whale-tracker.nftgo.io

@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11961
+# Total domains: 11970
 # Generated: 2026-12-23 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -233,6 +233,7 @@
 0.0.0.0 ad-tag.eu
 0.0.0.0 ad-tag.inner-active.mobi
 0.0.0.0 ad-tech-windev.weather.com
+0.0.0.0 ad-tech.jp
 0.0.0.0 ad-trace.lenovomm.com
 0.0.0.0 ad-track.jp
 0.0.0.0 ad-track.videoplus.cc
@@ -1106,6 +1107,7 @@
 0.0.0.0 adspa.acer.com
 0.0.0.0 adspace.adskeeper.com
 0.0.0.0 adspaceagency.com
+0.0.0.0 adspage.click
 0.0.0.0 adspdrive.com
 0.0.0.0 adspecs.oath.com
 0.0.0.0 adspecs.yahoo.com
@@ -1240,6 +1242,9 @@
 0.0.0.0 advertising.yandex.com.tr
 0.0.0.0 advertisingcentral.yahoo.com
 0.0.0.0 advertisinginsights.yahoo.com
+0.0.0.0 advertix.biz
+0.0.0.0 advertix.co
+0.0.0.0 advertix.de
 0.0.0.0 advertserve.com
 0.0.0.0 advertsnetwork.com
 0.0.0.0 advertstream.com
@@ -1460,6 +1465,7 @@
 0.0.0.0 akamai.vungle-cdn.vungle.com
 0.0.0.0 akedo.gg
 0.0.0.0 akstat.io
+0.0.0.0 akuma.moe
 0.0.0.0 al-info-lgsmartad-com.aws-prd.net
 0.0.0.0 al-rdx2-lgtvsdp-com.aws-prd.net
 0.0.0.0 alerts.conviva.com
@@ -4449,6 +4455,7 @@
 0.0.0.0 dco.retargeter.com
 0.0.0.0 dco.zetaglobal.com
 0.0.0.0 ddf.di.atlas.samsung.com
+0.0.0.0 ddos-guard.net
 0.0.0.0 de-analytics.ringcentral.com
 0.0.0.0 de-gdpr-err-up.vivoglobal.com
 0.0.0.0 de-info-lgsmartad-com.aws-prd.net
@@ -7785,6 +7792,7 @@
 0.0.0.0 onclicka.com
 0.0.0.0 onclickad.com
 0.0.0.0 onclickads.net
+0.0.0.0 one-new-message.com
 0.0.0.0 oneaudience.com
 0.0.0.0 onegg.site
 0.0.0.0 onenetanalytics-sit.vodafone.pt
@@ -11600,6 +11608,7 @@
 0.0.0.0 wedare.pl
 0.0.0.0 weeklyad.petsmart.com
 0.0.0.0 weighted.logs.roku.com
+0.0.0.0 weirdopt.com
 0.0.0.0 welcome.supp0v3.com
 0.0.0.0 wf.taboola.com
 0.0.0.0 whale-tracker.nftgo.io

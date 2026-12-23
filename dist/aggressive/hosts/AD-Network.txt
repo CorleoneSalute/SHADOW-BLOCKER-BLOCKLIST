@@ -1,6 +1,6 @@
 # ============================================================
 # AD NETWORK BLOCKLIST - AGGRESSIVE
-# Total domains: 2761
+# Total domains: 2770
 # Generated: 2026-12-23 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -72,6 +72,7 @@
 0.0.0.0 ad-sys.com
 0.0.0.0 ad-tag.eu
 0.0.0.0 ad-tag.inner-active.mobi
+0.0.0.0 ad-tech.jp
 0.0.0.0 ad-track.jp
 0.0.0.0 ad-vanced.eu
 0.0.0.0 ad-vanced.media
@@ -393,6 +394,7 @@
 0.0.0.0 adsorb.io
 0.0.0.0 adspace.adskeeper.com
 0.0.0.0 adspaceagency.com
+0.0.0.0 adspage.click
 0.0.0.0 adspdrive.com
 0.0.0.0 adspirit.de
 0.0.0.0 adspirit.net
@@ -464,6 +466,9 @@
 0.0.0.0 advertiser-api.revcontent.com
 0.0.0.0 advertising.com
 0.0.0.0 advertising.yahooinc.com
+0.0.0.0 advertix.biz
+0.0.0.0 advertix.co
+0.0.0.0 advertix.de
 0.0.0.0 advertserve.com
 0.0.0.0 advertsnetwork.com
 0.0.0.0 advertstream.com
@@ -594,6 +599,7 @@
 0.0.0.0 akamai-res1.applovin.com
 0.0.0.0 akamai.vungle-cdn.vungle.com
 0.0.0.0 akedo.gg
+0.0.0.0 akuma.moe
 0.0.0.0 alldcs.outbrain.org
 0.0.0.0 alphaads-group.com
 0.0.0.0 alphaadsdigital.com
@@ -1123,6 +1129,7 @@
 0.0.0.0 dataservice.ipinyou.com
 0.0.0.0 datax.yahoo.com
 0.0.0.0 dataxonline.yahoo.com
+0.0.0.0 ddos-guard.net
 0.0.0.0 de.rayjump.com
 0.0.0.0 de01.rayjump.com
 0.0.0.0 decenterads.com
@@ -1792,6 +1799,7 @@
 0.0.0.0 omnitagjs.com
 0.0.0.0 onclasrv.com
 0.0.0.0 onclickads.net
+0.0.0.0 one-new-message.com
 0.0.0.0 onegg.site
 0.0.0.0 open-api.pangleglobal.com
 0.0.0.0 open.rubiconproject.com
@@ -2645,6 +2653,7 @@
 0.0.0.0 webads.us
 0.0.0.0 webview.unityads.unity3d.com
 0.0.0.0 wedare.pl
+0.0.0.0 weirdopt.com
 0.0.0.0 wf.taboola.com
 0.0.0.0 whileem.com
 0.0.0.0 widerplanet.com
