@@ -193,6 +193,7 @@ games.analytics.netflix.net
 metrics-service.prod.netflix.net
 analytics.jobs.netflix.net
 analytics.netflix.net
+metrics.prod.netflix.net
 pcp-live-metrics-service.netflix.com
 
 # AMAZON PRIME
