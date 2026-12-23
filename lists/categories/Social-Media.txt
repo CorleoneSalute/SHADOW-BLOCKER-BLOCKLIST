@@ -783,6 +783,7 @@ adsapi3.snapchat.com
 adsapimus.snapchat.com
 adsapisam.snapchat.com
 analytics.snapchat.com
+tr-shadow.snapchat.com
 app-analytics-v2.snapchat.com
 app-analytics.snapchat.com
 app-analytics2.snapchat.com
