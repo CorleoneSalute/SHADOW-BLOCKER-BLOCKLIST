@@ -68,3 +68,7 @@ beacon.us-master.gladly.chat
 beacon.us-1.gladly.chat
 beacon.us-uat.gladly.chat
 analytics.gladly.qa
+
+# OneAI（株式会社OneAI / 日商卓一智能科技股份有限公司
+
+log.chichat.tech
