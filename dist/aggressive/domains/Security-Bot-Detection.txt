@@ -1,6 +1,6 @@
 # ============================================================
 # SECURITY BOT DETECTION BLOCKLIST - AGGRESSIVE
-# Total domains: 111
+# Total domains: 116
 # Generated: 2026-12-23 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -43,6 +43,9 @@ detector.geoedge.com
 device.maxmind.com
 deviceinf.com
 eu.api.fpjs.io
+events-riad.alloycdn.net
+events-riad.s.alloycdn.net
+events-smg.alloycdn.net
 events.cheq.ai
 fingerprintjs.com
 fingerprintjs.net
@@ -99,8 +102,10 @@ seon.io
 signifyd.com
 splunk-analytics.accertify.com
 static.cloudflareinsights.com
+stats.alloy.net
 telemetry.stytch.com
 test0ads.anura.io
+track.alloy.com
 track.g.trafficguard.ai
 track.salt.security
 track.trafficguard.ai

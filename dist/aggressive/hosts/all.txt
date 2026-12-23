@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12483
+# Total domains: 12488
 # Generated: 2026-12-23 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -5129,7 +5129,10 @@
 0.0.0.0 events-dre.op.dbankcloud.com
 0.0.0.0 events-dre.op.hicloud.com
 0.0.0.0 events-lon1.gfe.nvidia.com
+0.0.0.0 events-riad.alloycdn.net
+0.0.0.0 events-riad.s.alloycdn.net
 0.0.0.0 events-service.coinbase.com
+0.0.0.0 events-smg.alloycdn.net
 0.0.0.0 events-ssc.33across.com
 0.0.0.0 events-stream.remerge.io
 0.0.0.0 events-v2.redditmedia.com
@@ -10185,6 +10188,7 @@
 0.0.0.0 stats-and-reports.booksy.com
 0.0.0.0 stats-go.bestfreecdn.com
 0.0.0.0 stats.adultswim.com
+0.0.0.0 stats.alloy.net
 0.0.0.0 stats.apps.allenai.org
 0.0.0.0 stats.appsflyer.com
 0.0.0.0 stats.avast.com
@@ -11004,6 +11008,7 @@
 0.0.0.0 track.afun.bet.br
 0.0.0.0 track.aitype.com
 0.0.0.0 track.akamai.com
+0.0.0.0 track.alloy.com
 0.0.0.0 track.amolatina.com
 0.0.0.0 track.anastasiadate.com
 0.0.0.0 track.aniview.com

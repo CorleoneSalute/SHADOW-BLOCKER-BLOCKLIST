@@ -1,7 +1,7 @@
 SECURITY & BOT DETECTION BLOCKLIST
 
-# Total domains: 111
-# Last update: 2026/09/20
+# Total domains: 116
+# Last update: 2026/12/23
 
 # FingerprintJS / Fingerprint.com
 fingerprintjs.com

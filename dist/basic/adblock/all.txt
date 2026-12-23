@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11971
+# Total domains: 11972
 # Generated: 2026-12-23 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -10546,6 +10546,7 @@
 ||track.afun.bet.br^
 ||track.aitype.com^
 ||track.akamai.com^
+||track.alloy.com^
 ||track.amolatina.com^
 ||track.anastasiadate.com^
 ||track.aniview.com^

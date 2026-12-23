@@ -1,6 +1,6 @@
 # ============================================================
 # SECURITY BOT DETECTION BLOCKLIST - BASIC
-# Total domains: 86
+# Total domains: 87
 # Generated: 2026-12-23 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -78,6 +78,7 @@
 0.0.0.0 static.cloudflareinsights.com
 0.0.0.0 telemetry.stytch.com
 0.0.0.0 test0ads.anura.io
+0.0.0.0 track.alloy.com
 0.0.0.0 track.g.trafficguard.ai
 0.0.0.0 track.salt.security
 0.0.0.0 track.trafficguard.ai
