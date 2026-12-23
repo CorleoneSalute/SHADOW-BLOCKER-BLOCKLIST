@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12488
+# Total domains: 12490
 # Generated: 2026-12-23 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -7274,6 +7274,7 @@ metrics.betinasia.com
 metrics.binge.com.au
 metrics.bitdefender.com
 metrics.bitmovin.com
+metrics.biz2byte.com
 metrics.booksy.com
 metrics.boomy.com
 metrics.brain.fm
@@ -7441,6 +7442,7 @@ metrics.presonus.com
 metrics.prisma-ai.com
 metrics.privateinternetaccess.com
 metrics.prizerebel.com
+metrics.proxyriders.com
 metrics.qa.max.weather.com
 metrics.qira.lenovo.com
 metrics.razer.com

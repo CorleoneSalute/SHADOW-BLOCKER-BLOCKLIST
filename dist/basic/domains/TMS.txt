@@ -1,11 +1,13 @@
 # ============================================================
 # TMS BLOCKLIST - BASIC
-# Total domains: 6
+# Total domains: 8
 # Generated: 2026-12-23 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
 commandersact.com
+metrics.biz2byte.com
+metrics.proxyriders.com
 tagcommander.com
 tealium.com
 tealium.hs.llnwd.net

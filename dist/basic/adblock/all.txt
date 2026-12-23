@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11972
+# Total domains: 11974
 # Generated: 2026-12-23 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -6981,6 +6981,7 @@
 ||metrics.binge.com.au^
 ||metrics.bitdefender.com^
 ||metrics.bitmovin.com^
+||metrics.biz2byte.com^
 ||metrics.booksy.com^
 ||metrics.boomy.com^
 ||metrics.brain.fm^
@@ -7148,6 +7149,7 @@
 ||metrics.prisma-ai.com^
 ||metrics.privateinternetaccess.com^
 ||metrics.prizerebel.com^
+||metrics.proxyriders.com^
 ||metrics.qa.max.weather.com^
 ||metrics.qira.lenovo.com^
 ||metrics.razer.com^

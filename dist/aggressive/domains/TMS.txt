@@ -1,6 +1,6 @@
 # ============================================================
 # TMS BLOCKLIST - AGGRESSIVE
-# Total domains: 12
+# Total domains: 14
 # Generated: 2026-12-23 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -8,6 +8,8 @@
 commandersact.com
 ensighten.com
 googletagmanager.com
+metrics.biz2byte.com
+metrics.proxyriders.com
 tagassistant.google.com
 tagcommander.com
 tagmanager.google.com
