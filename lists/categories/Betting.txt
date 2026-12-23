@@ -1,7 +1,7 @@
 # BETTING BLOCKLIST
 
 # Total domains: 485
-# Total platforms: 135
+# Total platforms: 136
 # Last update: 2026/12/21
 # Note: trailing "!" marks a domain as aggressive-only
 
@@ -821,3 +821,9 @@ info.uat.redcasino.com
 # N1 Interactive Ltd
 
 analytics.lucky-hunter.com
+
+Parimatch (TОО БК PM Бет)
+
+event.parimatch.kz
+uat.parimatch.kz
+adpool.parimatch.tj
