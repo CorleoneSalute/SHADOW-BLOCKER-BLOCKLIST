@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11974
+# Total domains: 11977
 # Generated: 2026-12-23 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -590,6 +590,7 @@
 0.0.0.0 adplayer.videoplaza.tv
 0.0.0.0 adplify.com
 0.0.0.0 adpointrtb.com
+0.0.0.0 adpool.parimatch.tj
 0.0.0.0 adpopcorn.com
 0.0.0.0 adportal.io
 0.0.0.0 adportal.net
@@ -4926,6 +4927,7 @@
 0.0.0.0 event.mi.com
 0.0.0.0 event.msi.com
 0.0.0.0 event.outbrain.com
+0.0.0.0 event.parimatch.kz
 0.0.0.0 event.platform.tunein.com
 0.0.0.0 event.realme.com
 0.0.0.0 event.sxyprn.co
@@ -11204,6 +11206,7 @@
 0.0.0.0 uat.kingcasino.com
 0.0.0.0 uat.mrluck.com
 0.0.0.0 uat.neds.com.au
+0.0.0.0 uat.parimatch.kz
 0.0.0.0 uat2.dreamjackpot.com
 0.0.0.0 uba.huaweicloud.com
 0.0.0.0 ubacollect-drcn.cloud.dbankcloud.cn

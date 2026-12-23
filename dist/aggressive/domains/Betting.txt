@@ -1,6 +1,6 @@
 # ============================================================
 # BETTING BLOCKLIST - AGGRESSIVE
-# Total domains: 485
+# Total domains: 488
 # Generated: 2026-12-23 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -23,6 +23,7 @@ adimages.gns.go.com
 adimages.go.com
 adjust.stats.zynga.com
 adpay.eurobet.it
+adpool.parimatch.tj
 ads.7k.bet.br
 ads.affiliateclub.com
 ads.bet360.win
@@ -193,6 +194,7 @@ emea-analytics.lnw.com
 endisbet.com
 etlogs.fantrax.com
 event.collector.scopely.io
+event.parimatch.kz
 events-service.coinbase.com
 fhc-event.fhcasino.com
 fhc-event2.fhcasino.com
@@ -484,6 +486,7 @@ uat.666casino.com
 uat.kingcasino.com
 uat.mrluck.com
 uat.neds.com.au
+uat.parimatch.kz
 uat2.dreamjackpot.com
 webanalytics.sportingbet.com
 woanalytics.gsn.com

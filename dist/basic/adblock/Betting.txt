@@ -1,6 +1,6 @@
 # ============================================================
 # BETTING BLOCKLIST - BASIC
-# Total domains: 476
+# Total domains: 479
 # Generated: 2026-12-23 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -22,6 +22,7 @@
 ||adimages.go.com^
 ||adjust.stats.zynga.com^
 ||adpay.eurobet.it^
+||adpool.parimatch.tj^
 ||ads.7k.bet.br^
 ||ads.affiliateclub.com^
 ||ads.bet360.win^
@@ -192,6 +193,7 @@
 ||endisbet.com^
 ||etlogs.fantrax.com^
 ||event.collector.scopely.io^
+||event.parimatch.kz^
 ||fhc-event.fhcasino.com^
 ||fhc-event2.fhcasino.com^
 ||fid-br.ggpoker.com^
@@ -475,6 +477,7 @@
 ||uat.kingcasino.com^
 ||uat.mrluck.com^
 ||uat.neds.com.au^
+||uat.parimatch.kz^
 ||uat2.dreamjackpot.com^
 ||webanalytics.sportingbet.com^
 ||woanalytics.gsn.com^

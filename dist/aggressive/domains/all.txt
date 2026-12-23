@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12490
+# Total domains: 12493
 # Generated: 2026-12-23 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -616,6 +616,7 @@ adplayer.pro
 adplayer.videoplaza.tv
 adplify.com
 adpointrtb.com
+adpool.parimatch.tj
 adpopcorn.com
 adportal.io
 adportal.net
@@ -5089,6 +5090,7 @@ event.mackeeper.com
 event.mi.com
 event.msi.com
 event.outbrain.com
+event.parimatch.kz
 event.platform.tunein.com
 event.realme.com
 event.sxyprn.co
@@ -11673,6 +11675,7 @@ uat.666casino.com
 uat.kingcasino.com
 uat.mrluck.com
 uat.neds.com.au
+uat.parimatch.kz
 uat2.dreamjackpot.com
 uba.huaweicloud.com
 ubacollect-drcn.cloud.dbankcloud.cn
