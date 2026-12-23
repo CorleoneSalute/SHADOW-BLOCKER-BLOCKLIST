@@ -711,6 +711,10 @@ smetrics.tmz.com
 metrics.foxsports.com.au
 analytics.nova.foxweather.com
 
+# Kartina Digital GmbH
+
+matomoktv.kartina.tv
+
 # ============================================================
 # SPORT STREAMING
 # ============================================================
