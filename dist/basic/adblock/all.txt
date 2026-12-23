@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11970
+# Total domains: 11971
 # Generated: 2026-12-23 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -6338,6 +6338,7 @@
 ||log.buymeacoffee.com^
 ||log.byteoversea.com^
 ||log.carlcare.com^
+||log.chichat.tech^
 ||log.chinesedrama.com^
 ||log.cookieyes.com^
 ||log.core.cloud.vewd.com^

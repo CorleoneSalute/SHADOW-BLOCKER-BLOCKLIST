@@ -1,7 +1,7 @@
 # LIVE CHAT & ENGAGEMENT BLOCKLIST
 
-# Total domains: 38
-# Last update: 2026/12/16
+# Total domains: 39
+# Last update: 2026/12/23
 # Note: trailing "!" marks a domain as aggressive-only
 
 # INTERCOM

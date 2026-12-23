@@ -1,6 +1,6 @@
 # ============================================================
 # LIVE CHAT ENGAGEMENT BLOCKLIST - AGGRESSIVE
-# Total domains: 38
+# Total domains: 39
 # Generated: 2026-12-23 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -27,6 +27,7 @@ beaconapi.helpscout.net
 es-logs.tidio.co
 frontend-telemetry.intercom.io
 intercom-reporting.com
+log.chichat.tech
 log.olark.com
 log1.olark.com
 logs-api.zenvia.com
