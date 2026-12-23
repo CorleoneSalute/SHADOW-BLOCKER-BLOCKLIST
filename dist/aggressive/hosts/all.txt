@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12482
+# Total domains: 12483
 # Generated: 2026-12-23 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -11078,6 +11078,7 @@
 0.0.0.0 track.helloclue.com
 0.0.0.0 track.hellofresh.com
 0.0.0.0 track.heyrecipe.com
+0.0.0.0 track.hg.healthgrades.com
 0.0.0.0 track.hockey.cbssports.com
 0.0.0.0 track.infomaniak.com
 0.0.0.0 track.joinsprouthealth.com
