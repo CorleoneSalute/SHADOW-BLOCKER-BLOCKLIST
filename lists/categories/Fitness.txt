@@ -1,7 +1,7 @@
 # Fitness Blocklist
 
-# Total domains: 41
-# Last update: 2026/12/11
+# Total domains: 42
+# Last update: 2026/12/23
 # Note: trailing "!" marks a domain as aggressive-only
 
 # MyFitnessPal

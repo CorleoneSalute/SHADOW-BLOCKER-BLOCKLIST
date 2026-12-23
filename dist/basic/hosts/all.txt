@@ -1,7 +1,7 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11960
-# Generated: 2026-12-22 (UTC) - auto-generated, do not edit by hand
+# Total domains: 11961
+# Generated: 2026-12-23 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -11872,6 +11872,7 @@
 0.0.0.0 yandexmetrica.com
 0.0.0.0 yaso.su
 0.0.0.0 yatas-analytics.medianova.com
+0.0.0.0 yazio-analytics.com
 0.0.0.0 yceml.net
 0.0.0.0 ycerac.com
 0.0.0.0 yektanet.com
