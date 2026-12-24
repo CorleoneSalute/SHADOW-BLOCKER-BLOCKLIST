@@ -1,11 +1,7 @@
 Screen Sharing & Presentation Tools Research List
 
-Presentation / Slide Tools
-
-1. Prezi
-
+Prezi
 prezi.com
-
 www.prezi.com
 assets.prezi.com
 assets.cdn01.prezi.com
@@ -59,10 +55,8 @@ info.prezi.com
 hello.prezi.com   
 create.prezi.com   
 
-2. Visme
-
+Visme
 visme.co
-
 www.visme.co
 app.visme.co
 dashboard.visme.co
@@ -72,17 +66,13 @@ assets.visme.co
 static.visme.co
 support.visme.co
 
-3. Haiku Deck
-
+Haiku Deck
 haikudeck.com
-
 www.haikudeck.com
 app.haikudeck.com
 
-4. Genially
-
+Genially
 genially.com
-
 www.genially.com
 app.genially.com
 api.genially.com
@@ -90,19 +80,15 @@ cdn.genially.com
 view.genially.com
 embed.genially.com
 
-5. Beautiful.ai
-
+Beautiful.ai
 beautiful.ai
-
 www.beautiful.ai
 app.beautiful.ai
 api.beautiful.ai
 cdn.beautiful.ai
 
-6. Pitch
-
+Pitch
 pitch.com
-
 www.pitch.com
 analytics-airflow.analytics.pitch.com
 analytics-airbyte.analytics.pitch.com
@@ -112,10 +98,8 @@ cdn.pitch.com
 assets.pitch.com
 auth.pitch.com
 
-7. Gamma
-
+Gamma
 gamma.app
-
 www.gamma.app
 events.api.gamma.app
 app.gamma.app
@@ -124,20 +108,14 @@ cdn.gamma.app
 public-api.gamma.app  
 developers.gamma.app  
 
-8. SlideDog
-
+SlideDog
 slidedog.com
-
 www.slidedog.com
 app.slidedog.com
 api.slidedog.com
 
-Interactive Presentation / Audience Engagement
-
-9. Mentimeter
-
+Mentimeter
 mentimeter.com
-
 www.mentimeter.com
 menti.com
 www.menti.com
@@ -150,52 +128,30 @@ realtime.ably.mentimeter.com
 help.mentimeter.com
 academy.mentimeter.com
 developer.mentimeter.com
-*.ably.io   
-rest.ably.io   
-realtime.ably.io  
-a.ably-realtime.com   
-b.ably-realtime.com  
-c.ably-realtime.com   
-d.ably-realtime.com   
-e.ably-realtime.com   
-internet-up.ably-realtime.com   
-ws-up.ably-realtime.com   
-*.intercom.io  
 
-10. Slido
-
+Slido
 slido.com
-
 sli.do
 status.slido.com
 community.slido.com
-blog.slido.com
-log-api.newrelic.com
-log-api.eu.newrelic.com
-*.sentry.io   
+blog.slido.com   
 
-11. Poll Everywhere
-
+Poll Everywhere
 polleverywhere.com
-
 www.polleverywhere.com
 pollev.com
 www.pollev.com
 api.polleverywhere.com
 
-12. AhaSlides
-
+AhaSlides
 ahaslides.com
-
 www.ahaslides.com
 app.ahaslides.com
 api.ahaslides.com
 cdn.ahaslides.com
 
-13. Wooclap
-
+Wooclap
 wooclap.com
-
 www.wooclap.com
 agentes-de-ia.wooclap.com
 agenti-ia.wooclap.com
@@ -333,121 +289,70 @@ wootrack-wooflash.production.eks.wooclap.com
 wootrack.production.eks.wooclap.com
 www.staging.wooclap.com
 api.wooclap.com
-cdn.wooclap.com
-*.ably.io  
-rest.ably.io  
-realtime.ably.io  
-a.ably-realtime.com   
-b.ably-realtime.com 
-c.ably-realtime.com   
-d.ably-realtime.com  
-e.ably-realtime.com   
-internet-up.ably-realtime.com  
+cdn.wooclap.com  
 
-14. Vevox
-
+Vevox
 vevox.com
-
 www.vevox.com
 app.vevox.com
 api.vevox.com
 
-15. ClassPoint
-
+ClassPoint
 classpoint.io
-
 www.classpoint.io
 th.classpoint.io
 app.classpoint.io
 api.classpoint.io
-inknoe.com
-tc.inknoe.com   
-*.inknoe.com   
-trust.inknoe.com   
 status.classpoint.io   
 
-16. Beekast
-
+Beekast
 beekast.com
-
 www.beekast.com
 app.beekast.com
 api.beekast.com
 cdn.beekast.com
 my.beekast.com  
-statics.beekastcontent.net   
-settings.crisp.chat   
-image.crisp.chat   
-client.relay.crisp.chat   
-client.crisp.chat   
+statics.beekastcontent.net
 
-17. Slides With Friends
-
+Slides With Friends
 slideswithfriends.com
-
 www.slideswithfriends.com
- eot.slideswithfriends.com
+eot.slideswithfriends.com
 app.slideswithfriends.com
 
-Screen Sharing
-
-18. Screenleap
-
+Screenleap
 screenleap.com
-
 *.screenleap.com
 integration.screenleap.com
 api.screenleap.com
 d2e4kn0wu3avrd.cloudfront.net
 
-19. Join.me
-
+Join.me
 join.me
-
 www.join.me
-api.join.me
-logmein.com   
-*.logmein.com   
+api.join.me   
 
-20. ShowMyPC
-
+ShowMyPC
 showmypc.com
-
 www.showmypc.com
 
-21. Mikogo
-
+Mikogo
 mikogo.com
-
 www.mikogo.com
 app.mikogo.com
 
-22. Dead Simple Screen Sharing
-
+Dead Simple Screen Sharing
 deadsimplescreensharing.com
-
 www.deadsimplescreensharing.com
 
-Webinar / Live Presentation
-
-23. Livestorm
-
+Livestorm
 livestorm.co
-
 *.livestorm.co
 livestorm.io
 *.livestorm.io
 app.livestorm.co
 ws.livestorm.co
 plugins-ws.livestorm.co
-tokbox.com
-*.tokbox.com
-opentok.com
-*.opentok.com
-intercom.io
-*.intercom.io
-live-video.net
-*.live-video.net
 livestorm-events.com
 livestormevents.com
 livestormemails.com
@@ -455,78 +360,49 @@ livestorminvites.com
 livestorm-team.com
 livestorm.intercom-mail.com
 
-24. Demio
-
+Demio
 demio.com
-
 www.demio.com
 signaling.stream.demio.com
 websockets.demio.com
 websockets-channel.demio.com
 event.demio.com
-static.opentok.com
-enterprise.opentok.com
-api.opentok.com
-anvil.opentok.com
-hlg.tokbox.com
-*.opentok.com
-*.tokbox.com
-*.vonage.com
 
-25. ClickMeeting
-
+ClickMeeting
 clickmeeting.com
-
 *.clickmeeting.com
-stat-cdn.com
-*.stat-cdn.com
 knowledge.clickmeeting.com
 account-panel.clickmeeting.com
 dev.clickmeeting.com
 status.clickmeeting.com
 blog.clickmeeting.com
 
-26. Adobe Connect
-
+Adobe Connect
 adobeconnect.com
-
 *.adobeconnect.com
 track.adobeconnect.com
 monitor.adobeconnect.com
 feedback.adobeconnect.com
 webrtc.adobeconnect.com
 *.webrtc.adobeconnect.com
-crl3.digicert.com
-crl4.digicert.com
-ocsp.digicert.com
 
-27. BigBlueButton
-
+BigBlueButton
 bigbluebutton.org
-
 *.bigbluebutton.org
 blindsidenetworks.com
 *.blindsidenetworks.com
 demo.bigbluebutton.org
 
-28. Cloudpresenter
-
+Cloudpresenter
 cloudpresenter.com
-
 www.cloudpresenter.com
 app.cloudpresenter.com
 api.cloudpresenter.com
 
-29. AnyMeeting
-
+AnyMeeting
 anymeeting.com
-
 www.anymeeting.com
 firelogs.anymeeting.com
-intermedia.net
-*.intermedia.net
-
-Async Video Presentation
 
 30. Loom
 
