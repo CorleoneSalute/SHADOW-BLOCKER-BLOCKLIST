@@ -361,23 +361,6 @@
 - adobeid.com
 - adobelogin.com
 
-**Microsoft Lens (Office Lens):**
-- microsoft.com
-- office.com
-- onedrive.com
-- office365.com
-- microsoftonline.com
-- windows.net
-- azure.com
-
-**Google Drive Scan:**
-- google.com
-- drive.google.com
-- docs.google.com
-- googleapis.com
-- gstatic.com
-- googleusercontent.com
-
 **CamScanner**
 ⚠️ Banned in India — security/privacy concerns
 - camscanner.com
