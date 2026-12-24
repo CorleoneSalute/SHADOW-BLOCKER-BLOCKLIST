@@ -1,6 +1,6 @@
 # ============================================================
 # AD NETWORK BLOCKLIST - AGGRESSIVE
-# Total domains: 2770
+# Total domains: 2781
 # Generated: 2026-12-24 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1361,6 +1361,7 @@ genieessp.jp
 getadlib.com
 getadplify.in
 getads.ru
+getavid.ai
 getmyads24.com
 getpublica.com
 global.adform.net
@@ -1661,6 +1662,7 @@ maxsun435.online
 maxthu741.site
 maxv.lol
 maxwe241.site
+md03trk.com
 measurement-api.criteo.com
 media-news.xyz
 media.admob.com
@@ -1988,6 +1990,7 @@ px.adswizz.com
 px.sharethrough.com
 qadmixer.net
 qdmixer.net
+qnah18trk.com
 quantserve.com
 r.applovin.com
 r.ligatus.com
@@ -2183,6 +2186,7 @@ sg.rayjump.com
 sg01.rayjump.com
 sgsnssdk.com
 sh.adingo.jp
+sh320trk.com
 share.ntv.io
 sharethrough.com
 sharethrough.net
@@ -2219,6 +2223,7 @@ smartnews-ads.com
 smartyads.com
 snapmobile.asia
 snapmobile.hk
+sneh10trk.com
 snssdk.com
 soloway.ru
 sonobi.com
@@ -2299,6 +2304,8 @@ stx.sharethrough.com
 sublime.xyz
 sublimeskinz.com
 successwe.site
+suebiads.com
+suebiadvertising.com
 sumax43.autos
 sumilet.com
 supersonicads.com
@@ -2469,6 +2476,8 @@ tracker-use.ortb.net
 tracking.bidstack.com
 tracking.cp.ligatus.com
 tracking.fyber.com
+tracking.suebiads.com
+tracking.suebiadvertising.com
 tracking.supersonicads.com
 tracking.taboola.com
 tracking.tapjoy.com
@@ -2505,6 +2514,7 @@ trx.hitarget.ai
 ts.amazon-adsystem.com
 tsr-cdn.taboola.com
 ttddnnss.com
+ttm1ptrk.com
 tube-hosting.com
 tube-server.com
 turbotraff.com
@@ -2770,6 +2780,7 @@ zefr.com
 zefrdata.com
 zemanta.com
 zemanta.outbrain.com
+zendroptrk.com
 zergnet.com
 zoly.tech
 zoomd.com

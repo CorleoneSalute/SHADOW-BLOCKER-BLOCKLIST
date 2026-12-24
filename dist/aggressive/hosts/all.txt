@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12497
+# Total domains: 12508
 # Generated: 2026-12-24 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -5649,6 +5649,7 @@
 0.0.0.0 getadlib.com
 0.0.0.0 getadplify.in
 0.0.0.0 getads.ru
+0.0.0.0 getavid.ai
 0.0.0.0 getingeprod.planning-analytics.ibmcloud.com
 0.0.0.0 getir-finans-analytics.medianova.com
 0.0.0.0 getiton.com
@@ -7116,6 +7117,7 @@
 0.0.0.0 mcs16-normal-ycru.tiktok.com
 0.0.0.0 mcsafebox.com
 0.0.0.0 mcstb.anyevonline.com
+0.0.0.0 md03trk.com
 0.0.0.0 mdm-sentry-win.cz.avg.com
 0.0.0.0 mdm-sentry.cz.avg.com
 0.0.0.0 mdm-sentry.us.avg.com
@@ -8764,6 +8766,7 @@
 0.0.0.0 qksz.net
 0.0.0.0 qlik.analytics.weather.com
 0.0.0.0 qmds-dev-samsung.com
+0.0.0.0 qnah18trk.com
 0.0.0.0 qpidaffiliate.com
 0.0.0.0 qrco.de
 0.0.0.0 qstanalytics.lenovo.com
@@ -9792,6 +9795,7 @@
 0.0.0.0 sgtmlab.getonce.com
 0.0.0.0 sgw-analytics.panasonic.com
 0.0.0.0 sh.adingo.jp
+0.0.0.0 sh320trk.com
 0.0.0.0 shagaholic.com
 0.0.0.0 shanhutech.cn
 0.0.0.0 share.ntv.io
@@ -9986,6 +9990,7 @@
 0.0.0.0 snapads.com
 0.0.0.0 snapmobile.asia
 0.0.0.0 snapmobile.hk
+0.0.0.0 sneh10trk.com
 0.0.0.0 snippets.cdn.mozilla.net
 0.0.0.0 snlstu.com
 0.0.0.0 snow-track.playtika.com
@@ -10358,6 +10363,8 @@
 0.0.0.0 sublimeskinz.com
 0.0.0.0 submit.backtrace.io
 0.0.0.0 successwe.site
+0.0.0.0 suebiads.com
+0.0.0.0 suebiadvertising.com
 0.0.0.0 sugarland.logs.roku.com
 0.0.0.0 sugartech-analytics.medianova.com
 0.0.0.0 sumax43.autos
@@ -11474,6 +11481,8 @@
 0.0.0.0 tracking.sportsbet.com.au.edgekey.net
 0.0.0.0 tracking.stubhub.com
 0.0.0.0 tracking.styleseat.com
+0.0.0.0 tracking.suebiads.com
+0.0.0.0 tracking.suebiadvertising.com
 0.0.0.0 tracking.supersonicads.com
 0.0.0.0 tracking.surfshark.com
 0.0.0.0 tracking.surveyjunkie.com
@@ -11623,6 +11632,7 @@
 0.0.0.0 ttdl-ads.b-cdn.net
 0.0.0.0 ttdns2.com
 0.0.0.0 ttdns3.com
+0.0.0.0 ttm1ptrk.com
 0.0.0.0 tube-hosting.com
 0.0.0.0 tube-server.com
 0.0.0.0 tuijian.baidu.com
@@ -12471,6 +12481,7 @@
 0.0.0.0 zemanta.com
 0.0.0.0 zemanta.outbrain.com
 0.0.0.0 zemomedia.com
+0.0.0.0 zendroptrk.com
 0.0.0.0 zergnet.com
 0.0.0.0 zeta-global.com
 0.0.0.0 zetaglobal.com

@@ -1,6 +1,6 @@
 # ============================================================
 # AD NETWORK BLOCKLIST - BASIC
-# Total domains: 2760
+# Total domains: 2771
 # Generated: 2026-12-24 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1357,6 +1357,7 @@
 0.0.0.0 getadlib.com
 0.0.0.0 getadplify.in
 0.0.0.0 getads.ru
+0.0.0.0 getavid.ai
 0.0.0.0 getmyads24.com
 0.0.0.0 getpublica.com
 0.0.0.0 global.adform.net
@@ -1655,6 +1656,7 @@
 0.0.0.0 maxthu741.site
 0.0.0.0 maxv.lol
 0.0.0.0 maxwe241.site
+0.0.0.0 md03trk.com
 0.0.0.0 measurement-api.criteo.com
 0.0.0.0 media-news.xyz
 0.0.0.0 media.admob.com
@@ -1981,6 +1983,7 @@
 0.0.0.0 px.sharethrough.com
 0.0.0.0 qadmixer.net
 0.0.0.0 qdmixer.net
+0.0.0.0 qnah18trk.com
 0.0.0.0 quantserve.com
 0.0.0.0 r.applovin.com
 0.0.0.0 r.ligatus.com
@@ -2176,6 +2179,7 @@
 0.0.0.0 sg01.rayjump.com
 0.0.0.0 sgsnssdk.com
 0.0.0.0 sh.adingo.jp
+0.0.0.0 sh320trk.com
 0.0.0.0 share.ntv.io
 0.0.0.0 sharethrough.com
 0.0.0.0 sharethrough.net
@@ -2212,6 +2216,7 @@
 0.0.0.0 smartyads.com
 0.0.0.0 snapmobile.asia
 0.0.0.0 snapmobile.hk
+0.0.0.0 sneh10trk.com
 0.0.0.0 snssdk.com
 0.0.0.0 soloway.ru
 0.0.0.0 sonobi.com
@@ -2292,6 +2297,8 @@
 0.0.0.0 sublime.xyz
 0.0.0.0 sublimeskinz.com
 0.0.0.0 successwe.site
+0.0.0.0 suebiads.com
+0.0.0.0 suebiadvertising.com
 0.0.0.0 sumax43.autos
 0.0.0.0 sumilet.com
 0.0.0.0 supersonicads.com
@@ -2461,6 +2468,8 @@
 0.0.0.0 tracking.bidstack.com
 0.0.0.0 tracking.cp.ligatus.com
 0.0.0.0 tracking.fyber.com
+0.0.0.0 tracking.suebiads.com
+0.0.0.0 tracking.suebiadvertising.com
 0.0.0.0 tracking.supersonicads.com
 0.0.0.0 tracking.taboola.com
 0.0.0.0 tracking.tapjoy.com
@@ -2497,6 +2506,7 @@
 0.0.0.0 ts.amazon-adsystem.com
 0.0.0.0 tsr-cdn.taboola.com
 0.0.0.0 ttddnnss.com
+0.0.0.0 ttm1ptrk.com
 0.0.0.0 tube-hosting.com
 0.0.0.0 tube-server.com
 0.0.0.0 turbotraff.com
@@ -2760,6 +2770,7 @@
 0.0.0.0 zefrdata.com
 0.0.0.0 zemanta.com
 0.0.0.0 zemanta.outbrain.com
+0.0.0.0 zendroptrk.com
 0.0.0.0 zergnet.com
 0.0.0.0 zoly.tech
 0.0.0.0 zoomd.com

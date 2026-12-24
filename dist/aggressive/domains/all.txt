@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12497
+# Total domains: 12508
 # Generated: 2026-12-24 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -5649,6 +5649,7 @@ get.shouji.sogou.com
 getadlib.com
 getadplify.in
 getads.ru
+getavid.ai
 getingeprod.planning-analytics.ibmcloud.com
 getir-finans-analytics.medianova.com
 getiton.com
@@ -7116,6 +7117,7 @@ mcs16-normal-useastred.tiktokw.eu
 mcs16-normal-ycru.tiktok.com
 mcsafebox.com
 mcstb.anyevonline.com
+md03trk.com
 mdm-sentry-win.cz.avg.com
 mdm-sentry.cz.avg.com
 mdm-sentry.us.avg.com
@@ -8764,6 +8766,7 @@ qksrv.net
 qksz.net
 qlik.analytics.weather.com
 qmds-dev-samsung.com
+qnah18trk.com
 qpidaffiliate.com
 qrco.de
 qstanalytics.lenovo.com
@@ -9792,6 +9795,7 @@ sgtm.yourtravelmates.com
 sgtmlab.getonce.com
 sgw-analytics.panasonic.com
 sh.adingo.jp
+sh320trk.com
 shagaholic.com
 shanhutech.cn
 share.ntv.io
@@ -9986,6 +9990,7 @@ snap.licdn.com
 snapads.com
 snapmobile.asia
 snapmobile.hk
+sneh10trk.com
 snippets.cdn.mozilla.net
 snlstu.com
 snow-track.playtika.com
@@ -10358,6 +10363,8 @@ sublime.xyz
 sublimeskinz.com
 submit.backtrace.io
 successwe.site
+suebiads.com
+suebiadvertising.com
 sugarland.logs.roku.com
 sugartech-analytics.medianova.com
 sumax43.autos
@@ -11474,6 +11481,8 @@ tracking.sportsbet.com.au
 tracking.sportsbet.com.au.edgekey.net
 tracking.stubhub.com
 tracking.styleseat.com
+tracking.suebiads.com
+tracking.suebiadvertising.com
 tracking.supersonicads.com
 tracking.surfshark.com
 tracking.surveyjunkie.com
@@ -11623,6 +11632,7 @@ ttddnnss.com
 ttdl-ads.b-cdn.net
 ttdns2.com
 ttdns3.com
+ttm1ptrk.com
 tube-hosting.com
 tube-server.com
 tuijian.baidu.com
@@ -12471,6 +12481,7 @@ zefrdata.com
 zemanta.com
 zemanta.outbrain.com
 zemomedia.com
+zendroptrk.com
 zergnet.com
 zeta-global.com
 zetaglobal.com
