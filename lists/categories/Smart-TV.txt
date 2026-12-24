@@ -483,6 +483,7 @@ de.ioam.de
 secure-eu.imrworldwide.com
 logs1409.xiti.com
 tracksrv.zdf.de
+shortbread.analytics.console.aws.a2z.com
 
 # TOSHIBA
 ============================================================
