@@ -1,7 +1,7 @@
 # SMART TV BLOCKLIST
 
-# Total domains: 590
-# Last update: 2026/12/22
+# Total domains: 591
+# Last update: 2026/12/24
 # Note: trailing "!" marks a domain as aggressive-only
 
 # SAMSUNG

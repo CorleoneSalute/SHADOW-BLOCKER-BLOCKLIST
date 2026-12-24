@@ -1,7 +1,7 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12496
-# Generated: 2026-12-23 (UTC) - auto-generated, do not edit by hand
+# Total domains: 12497
+# Generated: 2026-12-24 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -9808,6 +9808,7 @@
 0.0.0.0 shopify.crazyegg.com
 0.0.0.0 shoppinganalytics-pa.googleapis.com
 0.0.0.0 short.gy
+0.0.0.0 shortbread.analytics.console.aws.a2z.com
 0.0.0.0 shortcm.li
 0.0.0.0 shortcm.xyz
 0.0.0.0 shorten.so

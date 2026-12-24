@@ -1,7 +1,7 @@
 # ============================================================
 # SMART TV BLOCKLIST - BASIC
-# Total domains: 548
-# Generated: 2026-12-23 (UTC) - auto-generated, do not edit by hand
+# Total domains: 549
+# Generated: 2026-12-24 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -456,6 +456,7 @@
 0.0.0.0 secure-eu.imrworldwide.com
 0.0.0.0 sentry1.foxxum.com
 0.0.0.0 sgw-analytics.panasonic.com
+0.0.0.0 shortbread.analytics.console.aws.a2z.com
 0.0.0.0 si-info-lgsmartad-com.aws-prd.net
 0.0.0.0 si-rdx2-lgtvsdp-com.aws-prd.net
 0.0.0.0 skyadsmart.com

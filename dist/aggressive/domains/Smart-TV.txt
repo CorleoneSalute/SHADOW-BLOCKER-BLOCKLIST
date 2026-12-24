@@ -1,7 +1,7 @@
 # ============================================================
 # SMART TV BLOCKLIST - AGGRESSIVE
-# Total domains: 590
-# Generated: 2026-12-23 (UTC) - auto-generated, do not edit by hand
+# Total domains: 591
+# Generated: 2026-12-24 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -493,6 +493,7 @@ se-rdx2-lgtvsdp-com.aws-prd.net
 secure-eu.imrworldwide.com
 sentry1.foxxum.com
 sgw-analytics.panasonic.com
+shortbread.analytics.console.aws.a2z.com
 si-info-lgsmartad-com.aws-prd.net
 si-rdx2-lgtvsdp-com.aws-prd.net
 skyadsmart.com
