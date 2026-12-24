@@ -1,7 +1,7 @@
 AD NETWORK BLOCKLIST 
 
 # Total domains: 2770
-# Total platforms: 518
+# Total platforms: 520
 # Last update: 2026/12/23
 # Note: trailing "!" marks a domain as aggressive-only
 
@@ -4274,3 +4274,20 @@ advertix.biz
 # AD Tech Co. Ltd
 
 ad-tech.jp
+
+# AvidAI
+
+getavid.ai
+
+# SuebiAds
+
+suebiads.com
+tracking.suebiads.com
+suebiadvertising.com
+tracking.suebiadvertising.com
+sh320trk.com
+ttm1ptrk.com
+sneh10trk.com
+md03trk.com
+zendroptrk.com
+qnah18trk.com
