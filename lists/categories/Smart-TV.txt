@@ -478,6 +478,8 @@ bugsnag.appstore.a2z.com
 firetv.bugsnag.appstore.a2z.com
 notify.firetv.bugsnag.appstore.a2z.com
 notify.bugsnag.appstore.a2z.com
+log.shortbread.analytics.console.aws.a2z.com
+tools.shortbread.analytics.console.aws.a2z.com
 config.ioam.de
 de.ioam.de
 secure-eu.imrworldwide.com
