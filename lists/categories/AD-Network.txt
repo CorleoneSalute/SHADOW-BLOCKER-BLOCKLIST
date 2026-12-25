@@ -1,7 +1,7 @@
 AD NETWORK BLOCKLIST 
 
 # Total domains: 2781
-# Total platforms: 520
+# Total platforms: 524
 # Last update: 2026/12/24
 # Note: trailing "!" marks a domain as aggressive-only
 
@@ -4291,3 +4291,34 @@ sneh10trk.com
 md03trk.com
 zendroptrk.com
 qnah18trk.com
+
+# Bidinfluence
+
+adsgard.net
+bidinfluence.com
+adsgard.co
+adsgard.aprod.scopely.io
+
+# BuySellAds
+
+buysellads.com
+buysellads.net
+servedby-buysellads.com
+optimizeads.net
+carbonads.net
+beaconads.com
+fusionads.net
+
+# Podean
+
+podean.com
+commercecanal.com
+purvey.ai
+adadvance.com
+amerge.com
+optimizeads.ai
+hypelinks.com
+
+# Optimize.Ad
+
+optimize.ad
