@@ -6248,6 +6248,7 @@ api.baomoi.com
 api.bunzlaucastle.com
 api.country.is
 api.croct.io
+api.data.pt.mcclatchy.com
 api.digitalpiloten.org
 api.elliehuxtable.com
 api.fuck.education
@@ -11271,6 +11272,7 @@ d.wi-fi.ru
 d.xapcard.com
 d10lpsik1i8c69.cloudfront.net
 d11bdev7tcn7wh.cloudfront.net
+d142xaskhyz56v.cloudfront.net
 d169bbxks24g2u.cloudfront.net
 d16fk4ms6rqz1v.cloudfront.net
 d16hi2v1mh7lg7.cloudfront.net
@@ -15757,6 +15759,7 @@ fujifilmdb.fujifilmdiosynth.com
 fullcircleinsights.com
 fullerton-app.hotdoc.com.au
 fulllab.com.br
+fullpeek.com
 fullrestore.net
 fullstory.com
 fulmar.net.anwalt.de
@@ -15766,6 +15769,7 @@ functionalcrown.com
 functionalfeather.com
 fundguidebook.com
 fundraising.centuryresources.com
+fundsrevealed.com
 funkpit.com
 funnelbox.actonservice.com
 funneld.com
@@ -16957,6 +16961,7 @@ goldencomm.actonservice.com
 goldenhelix.actonservice.com
 goldenpaints.actonservice.com
 goldfishgrowth.com
+goldrevue.com
 goldstats.com
 goldstudies.com
 golfcartlaws.com
@@ -17368,6 +17373,7 @@ heartbeat.pmd.444.hu
 heartbreakingmind.com
 heartflow.actonservice.com
 hearthow.com
+heateon.com
 heathstyle.com
 heatmap.com
 heatmap.it
@@ -17660,6 +17666,7 @@ host11.traffic-builders.com
 hostchutney.com
 hostcontent.live
 hostip.info
+hostwaves.com
 hot-count.com
 hotel-marketing.hrs.com
 hotelcloset.com
@@ -19531,6 +19538,7 @@ insight.rapid7.com
 insight.redflashgroup.com
 insight.velocify.com
 insight.wittkieffer.com
+insightech.com
 insightera.com
 insightgrit.com
 insights-mxp-cdn.coursecareers.com
@@ -22099,6 +22107,8 @@ log.ren.tv
 log.rhythmtowers.com
 log.rutube.ru
 log.seekda.com
+log.shortbread.analytics.console.aws.a2z.com
+log.shortbread.console.api.aws
 log.sina.cn
 log.snapdeal.com
 log.strawpoll.com
@@ -22406,6 +22416,7 @@ lrnetherlands.wolterskluwer.com
 lrp7.carrefour-banque.fr
 lrpoland.wolterskluwer.com
 lrslovakia.wolterskluwer.com
+ls.dycdn.net
 lsdm.co
 lsfinteractive.com
 lsimg.net
@@ -22531,6 +22542,7 @@ m-m.actonservice.com
 m-pathy.com
 m-t.io
 m-t.topya.com
+m-tag.tver.jp
 m-test.papertrail.io
 m.1gr.cz
 m.acmgloballab.com
@@ -29512,6 +29524,7 @@ private.roche.com
 private.wccftech.com
 privateclient.hubinternational.com
 privymktg.com
+privyrecords.com
 prkvlr.camper.com
 prnetwork.de
 prnx.net
@@ -29663,6 +29676,7 @@ prunas.openapp.link
 prvizg.shurgard.be
 prx6.destinia.ch
 przucu.elkjop.no
+ps.log.rw
 ps.pmu.fr
 psbiaf.converse.com
 psfcnf.ochsnersport.ch
@@ -30368,6 +30382,7 @@ redclassic.actonservice.com
 redcounter.net
 redditstream.arborapps.io
 reddwarf.till-sanders.de
+redefinethe.net
 redexecs.com
 redfastlabs.com
 redirect.cuballama.com
@@ -32020,6 +32035,7 @@ screechingfurniture.com
 screechingstocking.com
 screechingstove.com
 screen13.com
+screenandhire.com
 screenphotos.com
 scribblestring.com
 scribe.wongnai.com
@@ -39300,6 +39316,7 @@ summary.bookoffonline.co.jp
 summary.instaread.co
 summerhamster.com
 summerobject.com
+summerroofer.com
 summit.edm.globalsources.com
 sumo.com
 sumologic.com
@@ -41264,6 +41281,8 @@ toolcapital.com
 toolforthought.com
 tools.ricoh.co.uk
 tools.ricoh.de
+tools.shortbread.analytics.console.aws.a2z.com
+tools.shortbread.panorama.console.api.aws
 toonboom.actonservice.com
 toonboomanimation.actonservice.com
 top-bloggers.com
@@ -42802,6 +42821,7 @@ tracker-aa.pafbetscore.lv
 tracker-beam.tempo.co
 tracker-dot-dfty-optimeeze-leroymerlinfr.appspot.com
 tracker-dot-optimeeze.appspot.com
+tracker-ec-force.com
 tracker-rec.smart-bdash.com
 tracker-remp.active.radio
 tracker-remp.premiumtimesng.com
@@ -45709,6 +45729,7 @@ wafoub.graindemalice.fr
 waitingnumber.com
 wal.wolfram.com
 walbusch.de
+walkingsmiles.com
 walkourworld.com
 wallet.chain.com
 wallkit.net
