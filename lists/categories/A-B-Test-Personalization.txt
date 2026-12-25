@@ -1,7 +1,7 @@
 # A/B TESTING & PERSONALIZATION BLOCKLIST
 
-# Total domains: 67
-# Last update: 2026/11/10
+# Total domains: 89
+# Last update: 2026/12/25
 # Note: trailing "!" marks a domain as aggressive-only
 
 # OPTIMIZELY

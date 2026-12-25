@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12013
+# Total domains: 12034
 # Generated: 2026-12-25 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -8450,6 +8450,27 @@
 0.0.0.0 r.lr-ingest.io
 0.0.0.0 r.lrkt-in.com
 0.0.0.0 r.teads.tv
+0.0.0.0 r1-tracking-ak.dotdigital.com
+0.0.0.0 r1-tracking-bg.dotdigital.com
+0.0.0.0 r1-tracking-cdp3.dotdigital.com
+0.0.0.0 r1-tracking-do.dotdigital.com
+0.0.0.0 r1-tracking-ds.dotdigital.com
+0.0.0.0 r1-tracking-fox.dotdigital.com
+0.0.0.0 r1-tracking-gg.dotdigital.com
+0.0.0.0 r1-tracking-gl.dotdigital.com
+0.0.0.0 r1-tracking-hb.dotdigital.com
+0.0.0.0 r1-tracking-il.dotdigital.com
+0.0.0.0 r1-tracking-owl.dotdigital.com
+0.0.0.0 r1-tracking-ps.dotdigital.com
+0.0.0.0 r1-tracking-sc.dotdigital.com
+0.0.0.0 r1-tracking-so.dotdigital.com
+0.0.0.0 r1-tracking-sr.dotdigital.com
+0.0.0.0 r1-tracking-td.dotdigital.com
+0.0.0.0 r1-tracking-te.dotdigital.com
+0.0.0.0 r1-tracking-tk.dotdigital.com
+0.0.0.0 r1-tracking-tr.dotdigital.com
+0.0.0.0 r1-tracking-vp.dotdigital.com
+0.0.0.0 r1-tracking-zd.dotdigital.com
 0.0.0.0 r2ads.online
 0.0.0.0 rabidcleaner.com
 0.0.0.0 raboninco.com

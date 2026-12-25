@@ -1,6 +1,6 @@
 # ============================================================
 # A B TEST PERSONALIZATION BLOCKLIST - AGGRESSIVE
-# Total domains: 67
+# Total domains: 89
 # Generated: 2026-12-25 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -39,6 +39,7 @@
 0.0.0.0 events.statsigapi.net
 0.0.0.0 featureassets.org
 0.0.0.0 featuregates.org
+0.0.0.0 freshrelevance.com
 0.0.0.0 gha-metrics.ops.amplitude.com
 0.0.0.0 gong-eb.qubit.com
 0.0.0.0 gong-gc.qubit.com
@@ -59,6 +60,27 @@
 0.0.0.0 p13nlog.optimizely.com
 0.0.0.0 prodregistryv2.org
 0.0.0.0 pub.observability.app.launchdarkly.com
+0.0.0.0 r1-tracking-ak.dotdigital.com
+0.0.0.0 r1-tracking-bg.dotdigital.com
+0.0.0.0 r1-tracking-cdp3.dotdigital.com
+0.0.0.0 r1-tracking-do.dotdigital.com
+0.0.0.0 r1-tracking-ds.dotdigital.com
+0.0.0.0 r1-tracking-fox.dotdigital.com
+0.0.0.0 r1-tracking-gg.dotdigital.com
+0.0.0.0 r1-tracking-gl.dotdigital.com
+0.0.0.0 r1-tracking-hb.dotdigital.com
+0.0.0.0 r1-tracking-il.dotdigital.com
+0.0.0.0 r1-tracking-owl.dotdigital.com
+0.0.0.0 r1-tracking-ps.dotdigital.com
+0.0.0.0 r1-tracking-sc.dotdigital.com
+0.0.0.0 r1-tracking-so.dotdigital.com
+0.0.0.0 r1-tracking-sr.dotdigital.com
+0.0.0.0 r1-tracking-td.dotdigital.com
+0.0.0.0 r1-tracking-te.dotdigital.com
+0.0.0.0 r1-tracking-tk.dotdigital.com
+0.0.0.0 r1-tracking-tr.dotdigital.com
+0.0.0.0 r1-tracking-vp.dotdigital.com
+0.0.0.0 r1-tracking-zd.dotdigital.com
 0.0.0.0 rcom-dump.dynamicyield.com
 0.0.0.0 rum.optimizely.com
 0.0.0.0 segment-membership.qubit.com
