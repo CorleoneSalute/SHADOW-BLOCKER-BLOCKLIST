@@ -1,7 +1,7 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12508
-# Generated: 2026-12-24 (UTC) - auto-generated, do not edit by hand
+# Total domains: 12510
+# Generated: 2026-12-25 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -6682,6 +6682,7 @@
 ||log.saas.zeasn.tv^
 ||log.sc-prod.net^
 ||log.shazam.com^
+||log.shortbread.analytics.console.aws.a2z.com^
 ||log.snow.me^
 ||log.snssdk.com^
 ||log.sogou.com^
@@ -10942,6 +10943,7 @@
 ||tools.luckyorange.com^
 ||tools.marketgid.com^
 ||tools.mouseflow.com^
+||tools.shortbread.analytics.console.aws.a2z.com^
 ||topbetfast.com^
 ||tophitbit.com^
 ||topline.ad^

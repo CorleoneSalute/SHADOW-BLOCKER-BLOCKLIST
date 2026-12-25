@@ -1,7 +1,7 @@
 # ============================================================
 # SMART TV BLOCKLIST - BASIC
-# Total domains: 549
-# Generated: 2026-12-24 (UTC) - auto-generated, do not edit by hand
+# Total domains: 551
+# Generated: 2026-12-25 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -345,6 +345,7 @@ log-legacy.core.cloud.vewd.com
 log.core.cloud.vewd.com
 log.internetat.tv
 log.saas.zeasn.tv
+log.shortbread.analytics.console.aws.a2z.com
 log.vizio.com
 logan.logs.roku.com
 login.ads.roku.com
@@ -477,6 +478,7 @@ telemetry.insights.video.a2z.com
 telemetry.roku.com
 test.samsungrm.net
 titan-ads.tv
+tools.shortbread.analytics.console.aws.a2z.com
 tr-info-lgsmartad-com.aws-prd.net
 traces.dev.sr.roku.com
 traces.sr.roku.com

@@ -1,7 +1,7 @@
 # ============================================================
 # SMART TV BLOCKLIST - AGGRESSIVE
-# Total domains: 591
-# Generated: 2026-12-24 (UTC) - auto-generated, do not edit by hand
+# Total domains: 593
+# Generated: 2026-12-25 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -365,6 +365,7 @@
 0.0.0.0 log.core.cloud.vewd.com
 0.0.0.0 log.internetat.tv
 0.0.0.0 log.saas.zeasn.tv
+0.0.0.0 log.shortbread.analytics.console.aws.a2z.com
 0.0.0.0 log.vizio.com
 0.0.0.0 logan.logs.roku.com
 0.0.0.0 login.ads.roku.com
@@ -516,6 +517,7 @@
 0.0.0.0 thinkanalytics.com
 0.0.0.0 thinqrecommend.lgtvcommon.com
 0.0.0.0 titan-ads.tv
+0.0.0.0 tools.shortbread.analytics.console.aws.a2z.com
 0.0.0.0 tr-info-lgsmartad-com.aws-prd.net
 0.0.0.0 traces.dev.sr.roku.com
 0.0.0.0 traces.sr.roku.com

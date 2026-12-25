@@ -1,7 +1,7 @@
 # ============================================================
 # TELEHEALTH DIGITAL HEALTH BLOCKLIST - BASIC
 # Total domains: 95
-# Generated: 2026-12-24 (UTC) - auto-generated, do not edit by hand
+# Generated: 2026-12-25 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
