@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 11994
+# Total domains: 12013
 # Generated: 2026-12-25 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -371,6 +371,7 @@ ad8641f3cff742de893d919add74c2bb.ssm2.internet.sony.tv
 ada.baidu.com
 ada24.pro
 adadapted.com
+adadvance.com
 adap.tv
 adapace.com
 adapace.live
@@ -1069,6 +1070,9 @@ adsforindia.com
 adsfree.chaturbate.com
 adsfs-sdkconfig.heytapimage.com
 adsfs.oppomobile.com
+adsgard.aprod.scopely.io
+adsgard.co
+adsgard.net
 adsglobal.world
 adsgold.com.br
 adshost1.com
@@ -1495,6 +1499,7 @@ am4-af.opera.com
 amagi.tv
 amarillo.logs.roku.com
 amazon-adsystem.com
+amerge.com
 america-ad.360yield.com
 amicfu.com
 amigos.com
@@ -3238,6 +3243,7 @@ beacon.us-1.gladly.chat
 beacon.us-master.gladly.chat
 beacon.us-uat.gladly.chat
 beacon.web.roku.com
+beaconads.com
 beacons.hulu.com
 beaconsinspace.com
 beargrowthads.com.br
@@ -3272,6 +3278,7 @@ bidder.adikteev.com
 bidder.criteo.com
 bidder.remerge.io
 bidease.com
+bidinfluence.com
 bidmachine.io
 bidstack.com
 bidstack.io
@@ -3392,6 +3399,8 @@ bugsnag.com
 bugsplat.com
 bugtracker.akiflow.com
 build-metrics.getsol.us
+buysellads.com
+buysellads.net
 bxcdn.net
 by-info-lgsmartad-com.aws-prd.net
 by-rdx2-lgtvsdp-com.aws-prd.net
@@ -3498,6 +3507,7 @@ captify.co.uk
 capture.trackjs.com
 car-app-sentry.d.xiaomi.net
 car-app-sentry.pt.xiaomi.net
+carbonads.net
 cas.ap-northeast-1.criteo.com
 cas.ap-south-1.criteo.com
 cas.ap-southeast-1.criteo.com
@@ -4072,6 +4082,7 @@ cologger.shopping.naver.com
 combostruct.com
 commandersact.com
 commerce.sovrn.com
+commercecanal.com
 common-sentry-api.mihoyo.com
 community.brightdata.com
 companinons.site
@@ -5353,6 +5364,7 @@ fullstory.com
 fullstory.net
 fumacrom.com
 furtelec.com
+fusionads.net
 futadyou.com
 fwtrack.asianconnect88.com
 fwtrack.casino.click
@@ -5699,6 +5711,7 @@ hwtpc-o.api.leiniao.com
 hybird.rayjump.com
 hybrid.ai
 hybrid.ru
+hypelinks.com
 hyperads.co
 hyperads.xyz
 hz-telemetry-stage-next.adobe.io
@@ -7834,6 +7847,9 @@ oppo.analytics.glance.inmobi.com
 opr.adx.opera.com
 optimization.adikteev.com
 optimization.remerge.io
+optimize.ad
+optimizeads.ai
+optimizeads.net
 option.deepintent.com
 optiserve.adblade.com
 optitopt.com
@@ -8225,6 +8241,7 @@ pmc-reporting.criteo.net
 pnrt-stsdk.vivoglobal.com
 pnrt.stsdk.vivoglobal.com
 podcasts-analytics.apple.com
+podean.com
 point-ads.line-apps.com
 pointstone.com
 poker.track.zynga.com
@@ -8368,6 +8385,7 @@ pulse-us.conviva.com
 pulse.conviva.com
 pulse.raygun.com
 purestreamads.com
+purvey.ai
 push-ad.com
 push-collector.happypointcard.com
 push.appsignal.com
@@ -9257,6 +9275,7 @@ serve.bidstack.com
 serve.iga.com.au
 serve.remerge.io
 serve.retargeter.com
+servedby-buysellads.com
 server-analytics.snapchat.com
 server.adform.net
 servg.eskimi.com

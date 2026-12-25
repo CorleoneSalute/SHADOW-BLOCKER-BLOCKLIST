@@ -1,6 +1,6 @@
 # ============================================================
 # AD NETWORK BLOCKLIST - BASIC
-# Total domains: 2771
+# Total domains: 2790
 # Generated: 2026-12-25 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -104,6 +104,7 @@
 0.0.0.0 ad7.biz
 0.0.0.0 ada24.pro
 0.0.0.0 adadapted.com
+0.0.0.0 adadvance.com
 0.0.0.0 adap.tv
 0.0.0.0 adapace.com
 0.0.0.0 adapace.live
@@ -362,6 +363,9 @@
 0.0.0.0 adsfloow.net
 0.0.0.0 adsfly.app
 0.0.0.0 adsforindia.com
+0.0.0.0 adsgard.aprod.scopely.io
+0.0.0.0 adsgard.co
+0.0.0.0 adsgard.net
 0.0.0.0 adsglobal.world
 0.0.0.0 adsgold.com.br
 0.0.0.0 adshost1.com
@@ -608,6 +612,7 @@
 0.0.0.0 am-huawei-api.taboola.com
 0.0.0.0 am-match.taboola.com
 0.0.0.0 amazon-adsystem.com
+0.0.0.0 amerge.com
 0.0.0.0 america-ad.360yield.com
 0.0.0.0 amicfu.com
 0.0.0.0 amobee.com
@@ -819,6 +824,7 @@
 0.0.0.0 beacon.revcontent.com
 0.0.0.0 beacon.sharethrough.com
 0.0.0.0 beacon.taboola.com
+0.0.0.0 beaconads.com
 0.0.0.0 beargrowthads.com.br
 0.0.0.0 beeswax.com
 0.0.0.0 beliads.com
@@ -833,6 +839,7 @@
 0.0.0.0 bid.rfrfihub.com
 0.0.0.0 bidagent.xad.com
 0.0.0.0 bidease.com
+0.0.0.0 bidinfluence.com
 0.0.0.0 bidmachine.io
 0.0.0.0 bidstack.com
 0.0.0.0 bidstack.io
@@ -867,6 +874,8 @@
 0.0.0.0 btloader.com
 0.0.0.0 btlr.sharethrough.com
 0.0.0.0 bttrack.com
+0.0.0.0 buysellads.com
+0.0.0.0 buysellads.net
 0.0.0.0 byads.co
 0.0.0.0 bytedanceapi.com
 0.0.0.0 byyd.me
@@ -922,6 +931,7 @@
 0.0.0.0 cantilpe.com
 0.0.0.0 capi.hybrid.ai
 0.0.0.0 captainad.com
+0.0.0.0 carbonads.net
 0.0.0.0 cas.criteo.com
 0.0.0.0 cast.telaria.com
 0.0.0.0 cat.us5.us.criteo.com
@@ -1050,6 +1060,7 @@
 0.0.0.0 cobaltads.com
 0.0.0.0 cocounion.com
 0.0.0.0 commerce.sovrn.com
+0.0.0.0 commercecanal.com
 0.0.0.0 companinons.site
 0.0.0.0 compitfast.com
 0.0.0.0 config.admix.in
@@ -1337,6 +1348,7 @@
 0.0.0.0 frameplay.gg
 0.0.0.0 frequency33.com
 0.0.0.0 frequency33adhub.com
+0.0.0.0 fusionads.net
 0.0.0.0 futadyou.com
 0.0.0.0 fyber.com
 0.0.0.0 g.fwmrm.net
@@ -1437,6 +1449,7 @@
 0.0.0.0 hybird.rayjump.com
 0.0.0.0 hybrid.ai
 0.0.0.0 hybrid.ru
+0.0.0.0 hypelinks.com
 0.0.0.0 hyperads.co
 0.0.0.0 hyperads.xyz
 0.0.0.0 i-sdk.mediation.unity3d.com
@@ -1799,6 +1812,9 @@
 0.0.0.0 open-api.pangleglobal.com
 0.0.0.0 open.rubiconproject.com
 0.0.0.0 oppo.analytics.glance.inmobi.com
+0.0.0.0 optimize.ad
+0.0.0.0 optimizeads.ai
+0.0.0.0 optimizeads.net
 0.0.0.0 option.deepintent.com
 0.0.0.0 optiserve.adblade.com
 0.0.0.0 orange.fi
@@ -1921,6 +1937,7 @@
 0.0.0.0 ploxtar.com
 0.0.0.0 plurielmediacenter.com
 0.0.0.0 pmc-reporting.criteo.net
+0.0.0.0 podean.com
 0.0.0.0 polatads.com
 0.0.0.0 popadpartners.com
 0.0.0.0 popup.taboola.com
@@ -1978,6 +1995,7 @@
 0.0.0.0 pubtailer.com
 0.0.0.0 puffableads.com
 0.0.0.0 purestreamads.com
+0.0.0.0 purvey.ai
 0.0.0.0 push-ad.com
 0.0.0.0 px.adswizz.com
 0.0.0.0 px.sharethrough.com
@@ -2158,6 +2176,7 @@
 0.0.0.0 serve.anzu.io
 0.0.0.0 serve.bidstack.com
 0.0.0.0 serve.iga.com.au
+0.0.0.0 servedby-buysellads.com
 0.0.0.0 server.adform.net
 0.0.0.0 servg.eskimi.com
 0.0.0.0 service.youappi.com

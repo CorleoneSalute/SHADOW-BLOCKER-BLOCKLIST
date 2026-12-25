@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12510
+# Total domains: 12529
 # Generated: 2026-12-25 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -392,6 +392,7 @@
 0.0.0.0 ada.baidu.com
 0.0.0.0 ada24.pro
 0.0.0.0 adadapted.com
+0.0.0.0 adadvance.com
 0.0.0.0 adap.tv
 0.0.0.0 adapace.com
 0.0.0.0 adapace.live
@@ -1109,6 +1110,9 @@
 0.0.0.0 adsfree.chaturbate.com
 0.0.0.0 adsfs-sdkconfig.heytapimage.com
 0.0.0.0 adsfs.oppomobile.com
+0.0.0.0 adsgard.aprod.scopely.io
+0.0.0.0 adsgard.co
+0.0.0.0 adsgard.net
 0.0.0.0 adsglobal.world
 0.0.0.0 adsgold.com.br
 0.0.0.0 adshost1.com
@@ -1545,6 +1549,7 @@
 0.0.0.0 amagi.tv
 0.0.0.0 amarillo.logs.roku.com
 0.0.0.0 amazon-adsystem.com
+0.0.0.0 amerge.com
 0.0.0.0 america-ad.360yield.com
 0.0.0.0 amicfu.com
 0.0.0.0 amigos.com
@@ -3316,6 +3321,7 @@
 0.0.0.0 beacon.us-master.gladly.chat
 0.0.0.0 beacon.us-uat.gladly.chat
 0.0.0.0 beacon.web.roku.com
+0.0.0.0 beaconads.com
 0.0.0.0 beaconapi.helpscout.net
 0.0.0.0 beacons.hulu.com
 0.0.0.0 beacons.xboxlive.com
@@ -3352,6 +3358,7 @@
 0.0.0.0 bidder.criteo.com
 0.0.0.0 bidder.remerge.io
 0.0.0.0 bidease.com
+0.0.0.0 bidinfluence.com
 0.0.0.0 bidmachine.io
 0.0.0.0 bidstack.com
 0.0.0.0 bidstack.io
@@ -3481,6 +3488,8 @@
 0.0.0.0 bugtracker.akiflow.com
 0.0.0.0 build-metrics.getsol.us
 0.0.0.0 burn.link
+0.0.0.0 buysellads.com
+0.0.0.0 buysellads.net
 0.0.0.0 bxcdn.net
 0.0.0.0 by-info-lgsmartad-com.aws-prd.net
 0.0.0.0 by-rdx2-lgtvsdp-com.aws-prd.net
@@ -3588,6 +3597,7 @@
 0.0.0.0 capture.trackjs.com
 0.0.0.0 car-app-sentry.d.xiaomi.net
 0.0.0.0 car-app-sentry.pt.xiaomi.net
+0.0.0.0 carbonads.net
 0.0.0.0 cas.ap-northeast-1.criteo.com
 0.0.0.0 cas.ap-south-1.criteo.com
 0.0.0.0 cas.ap-southeast-1.criteo.com
@@ -4179,6 +4189,7 @@
 0.0.0.0 combostruct.com
 0.0.0.0 commandersact.com
 0.0.0.0 commerce.sovrn.com
+0.0.0.0 commercecanal.com
 0.0.0.0 common-sentry-api.mihoyo.com
 0.0.0.0 community.brightdata.com
 0.0.0.0 companinons.site
@@ -5571,6 +5582,7 @@
 0.0.0.0 fullstory.net
 0.0.0.0 fumacrom.com
 0.0.0.0 furtelec.com
+0.0.0.0 fusionads.net
 0.0.0.0 futadyou.com
 0.0.0.0 fwtrack.asianconnect88.com
 0.0.0.0 fwtrack.casino.click
@@ -5947,6 +5959,7 @@
 0.0.0.0 hybird.rayjump.com
 0.0.0.0 hybrid.ai
 0.0.0.0 hybrid.ru
+0.0.0.0 hypelinks.com
 0.0.0.0 hyperads.co
 0.0.0.0 hyperads.xyz
 0.0.0.0 hz-telemetry-stage-next.adobe.io
@@ -8146,6 +8159,9 @@
 0.0.0.0 opr.adx.opera.com
 0.0.0.0 optimization.adikteev.com
 0.0.0.0 optimization.remerge.io
+0.0.0.0 optimize.ad
+0.0.0.0 optimizeads.ai
+0.0.0.0 optimizeads.net
 0.0.0.0 optimizely.hellomillions.com
 0.0.0.0 optimizely.mcluck.com
 0.0.0.0 optimizely.playfame.com
@@ -8574,6 +8590,7 @@
 0.0.0.0 pnrt.stsdk.vivoglobal.com
 0.0.0.0 podcasts-analytics.apple.com
 0.0.0.0 podcorn.com
+0.0.0.0 podean.com
 0.0.0.0 podscribe.com
 0.0.0.0 podtrac.com
 0.0.0.0 point-ads.line-apps.com
@@ -8731,6 +8748,7 @@
 0.0.0.0 pulse.conviva.com
 0.0.0.0 pulse.raygun.com
 0.0.0.0 purestreamads.com
+0.0.0.0 purvey.ai
 0.0.0.0 push-ad.com
 0.0.0.0 push-collector.happypointcard.com
 0.0.0.0 push.appsignal.com
@@ -9666,6 +9684,7 @@
 0.0.0.0 serve.iga.com.au
 0.0.0.0 serve.remerge.io
 0.0.0.0 serve.retargeter.com
+0.0.0.0 servedby-buysellads.com
 0.0.0.0 server-analytics.snapchat.com
 0.0.0.0 server.adform.net
 0.0.0.0 servg.eskimi.com

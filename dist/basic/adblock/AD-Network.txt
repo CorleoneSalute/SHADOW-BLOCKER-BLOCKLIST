@@ -1,6 +1,6 @@
 # ============================================================
 # AD NETWORK BLOCKLIST - BASIC
-# Total domains: 2771
+# Total domains: 2790
 # Generated: 2026-12-25 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -104,6 +104,7 @@
 ||ad7.biz^
 ||ada24.pro^
 ||adadapted.com^
+||adadvance.com^
 ||adap.tv^
 ||adapace.com^
 ||adapace.live^
@@ -362,6 +363,9 @@
 ||adsfloow.net^
 ||adsfly.app^
 ||adsforindia.com^
+||adsgard.aprod.scopely.io^
+||adsgard.co^
+||adsgard.net^
 ||adsglobal.world^
 ||adsgold.com.br^
 ||adshost1.com^
@@ -608,6 +612,7 @@
 ||am-huawei-api.taboola.com^
 ||am-match.taboola.com^
 ||amazon-adsystem.com^
+||amerge.com^
 ||america-ad.360yield.com^
 ||amicfu.com^
 ||amobee.com^
@@ -819,6 +824,7 @@
 ||beacon.revcontent.com^
 ||beacon.sharethrough.com^
 ||beacon.taboola.com^
+||beaconads.com^
 ||beargrowthads.com.br^
 ||beeswax.com^
 ||beliads.com^
@@ -833,6 +839,7 @@
 ||bid.rfrfihub.com^
 ||bidagent.xad.com^
 ||bidease.com^
+||bidinfluence.com^
 ||bidmachine.io^
 ||bidstack.com^
 ||bidstack.io^
@@ -867,6 +874,8 @@
 ||btloader.com^
 ||btlr.sharethrough.com^
 ||bttrack.com^
+||buysellads.com^
+||buysellads.net^
 ||byads.co^
 ||bytedanceapi.com^
 ||byyd.me^
@@ -922,6 +931,7 @@
 ||cantilpe.com^
 ||capi.hybrid.ai^
 ||captainad.com^
+||carbonads.net^
 ||cas.criteo.com^
 ||cast.telaria.com^
 ||cat.us5.us.criteo.com^
@@ -1050,6 +1060,7 @@
 ||cobaltads.com^
 ||cocounion.com^
 ||commerce.sovrn.com^
+||commercecanal.com^
 ||companinons.site^
 ||compitfast.com^
 ||config.admix.in^
@@ -1337,6 +1348,7 @@
 ||frameplay.gg^
 ||frequency33.com^
 ||frequency33adhub.com^
+||fusionads.net^
 ||futadyou.com^
 ||fyber.com^
 ||g.fwmrm.net^
@@ -1437,6 +1449,7 @@
 ||hybird.rayjump.com^
 ||hybrid.ai^
 ||hybrid.ru^
+||hypelinks.com^
 ||hyperads.co^
 ||hyperads.xyz^
 ||i-sdk.mediation.unity3d.com^
@@ -1799,6 +1812,9 @@
 ||open-api.pangleglobal.com^
 ||open.rubiconproject.com^
 ||oppo.analytics.glance.inmobi.com^
+||optimize.ad^
+||optimizeads.ai^
+||optimizeads.net^
 ||option.deepintent.com^
 ||optiserve.adblade.com^
 ||orange.fi^
@@ -1921,6 +1937,7 @@
 ||ploxtar.com^
 ||plurielmediacenter.com^
 ||pmc-reporting.criteo.net^
+||podean.com^
 ||polatads.com^
 ||popadpartners.com^
 ||popup.taboola.com^
@@ -1978,6 +1995,7 @@
 ||pubtailer.com^
 ||puffableads.com^
 ||purestreamads.com^
+||purvey.ai^
 ||push-ad.com^
 ||px.adswizz.com^
 ||px.sharethrough.com^
@@ -2158,6 +2176,7 @@
 ||serve.anzu.io^
 ||serve.bidstack.com^
 ||serve.iga.com.au^
+||servedby-buysellads.com^
 ||server.adform.net^
 ||servg.eskimi.com^
 ||service.youappi.com^
