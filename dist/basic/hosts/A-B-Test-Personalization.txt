@@ -1,6 +1,6 @@
 # ============================================================
 # A B TEST PERSONALIZATION BLOCKLIST - BASIC
-# Total domains: 86
+# Total domains: 91
 # Generated: 2026-12-25 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -25,6 +25,10 @@
 0.0.0.0 convertexperiments.com
 0.0.0.0 data.kameleoon.io
 0.0.0.0 data.kameleoon.net
+0.0.0.0 ddlnk.com
+0.0.0.0 ddlnk.net
+0.0.0.0 dmtrk.com
+0.0.0.0 dmtrk.net
 0.0.0.0 eu-data.experiment.dev
 0.0.0.0 eu-data.kameleoon.eu
 0.0.0.0 eu-data.kameleoon.io
@@ -87,6 +91,7 @@
 0.0.0.0 telemetry.split.io
 0.0.0.0 track.optimizely.com
 0.0.0.0 track.optimove.net
+0.0.0.0 trackedlink.net
 0.0.0.0 tracking.launchdarkly.com
 0.0.0.0 tracking.wisepops.com
 0.0.0.0 vitalstatistix.launchdarkly.com

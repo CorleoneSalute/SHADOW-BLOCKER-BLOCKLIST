@@ -1,6 +1,6 @@
 # ============================================================
 # A B TEST PERSONALIZATION BLOCKLIST - AGGRESSIVE
-# Total domains: 89
+# Total domains: 94
 # Generated: 2026-12-25 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -26,6 +26,10 @@ collections.marketing.cmp.optimizely.com
 convertexperiments.com
 data.kameleoon.io
 data.kameleoon.net
+ddlnk.com
+ddlnk.net
+dmtrk.com
+dmtrk.net
 eu-data.experiment.dev
 eu-data.kameleoon.eu
 eu-data.kameleoon.io
@@ -90,6 +94,7 @@ statsigapi.net
 telemetry.split.io
 track.optimizely.com
 track.optimove.net
+trackedlink.net
 tracking.launchdarkly.com
 tracking.wisepops.com
 vitalstatistix.launchdarkly.com

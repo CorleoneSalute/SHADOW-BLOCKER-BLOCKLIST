@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12551
+# Total domains: 12556
 # Generated: 2026-12-25 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -4590,6 +4590,8 @@
 ||dco.retargeter.com^
 ||dco.zetaglobal.com^
 ||ddf.di.atlas.samsung.com^
+||ddlnk.com^
+||ddlnk.net^
 ||ddos-guard.net^
 ||de-analytics.ringcentral.com^
 ||de-gdpr-err-up.vivoglobal.com^
@@ -4749,6 +4751,8 @@
 ||dmp.zetaglobal.com^
 ||dmpapi.bidtellect.com^
 ||dmpsync.3lift.com^
+||dmtrk.com^
+||dmtrk.net^
 ||dmx.districtm.io^
 ||dmxleo.dailymotion.com^
 ||dnacdn.net^
@@ -11253,6 +11257,7 @@
 ||track2.vodafone.com.au^
 ||track4ref.com^
 ||trackedevt.1rx.io^
+||trackedlink.net^
 ||tracker-novembers-347342.appspot.com^
 ||tracker-pm2.maxbet.ro^
 ||tracker-preview.ai.xiaomi.com^
