@@ -827,3 +827,7 @@ Parimatch (TОО БК PM Бет)
 event.parimatch.kz
 uat.parimatch.kz
 adpool.parimatch.tj
+
+# BaltBet (БалтБет)
+
+analytics.baltbet.ru
