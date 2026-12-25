@@ -102,3 +102,28 @@ optmstr.com
 a.optmstr.com
 b.optmstr.com
 c.optmstr.com
+
+# DotDigital
+
+r1-tracking-sr.dotdigital.com
+r1-tracking-so.dotdigital.com
+r1-tracking-sc.dotdigital.com
+r1-tracking-ps.dotdigital.com
+r1-tracking-owl.dotdigital.com
+r1-tracking-il.dotdigital.com
+r1-tracking-hb.dotdigital.com
+r1-tracking-gl.dotdigital.com
+r1-tracking-gg.dotdigital.com
+r1-tracking-fox.dotdigital.com
+r1-tracking-ds.dotdigital.com
+r1-tracking-do.dotdigital.com
+r1-tracking-cdp3.dotdigital.com
+r1-tracking-bg.dotdigital.com
+r1-tracking-ak.dotdigital.com
+r1-tracking-td.dotdigital.com
+r1-tracking-te.dotdigital.com
+r1-tracking-tk.dotdigital.com
+r1-tracking-tr.dotdigital.com
+r1-tracking-vp.dotdigital.com
+r1-tracking-zd.dotdigital.com
+freshrelevance.com !
