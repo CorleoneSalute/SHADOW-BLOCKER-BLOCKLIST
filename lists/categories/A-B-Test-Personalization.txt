@@ -127,3 +127,8 @@ r1-tracking-tr.dotdigital.com
 r1-tracking-vp.dotdigital.com
 r1-tracking-zd.dotdigital.com
 freshrelevance.com !
+dmtrk.net
+dmtrk.com
+ddlnk.net
+ddlnk.com
+trackedlink.net
