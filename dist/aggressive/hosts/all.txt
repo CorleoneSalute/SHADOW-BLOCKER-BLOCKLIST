@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12556
+# Total domains: 12557
 # Generated: 2026-12-25 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1792,6 +1792,7 @@
 0.0.0.0 analytics.babbel.com
 0.0.0.0 analytics.badoo.com
 0.0.0.0 analytics.bagelcode.com
+0.0.0.0 analytics.baltbet.ru
 0.0.0.0 analytics.bask.health
 0.0.0.0 analytics.bear.app
 0.0.0.0 analytics.beatoven.ai

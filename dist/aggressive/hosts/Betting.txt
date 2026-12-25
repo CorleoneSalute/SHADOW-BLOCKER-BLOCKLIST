@@ -1,6 +1,6 @@
 # ============================================================
 # BETTING BLOCKLIST - AGGRESSIVE
-# Total domains: 488
+# Total domains: 489
 # Generated: 2026-12-25 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -111,6 +111,7 @@
 0.0.0.0 analytics.aristocrat.com
 0.0.0.0 analytics.atlauncher.com
 0.0.0.0 analytics.bagelcode.com
+0.0.0.0 analytics.baltbet.ru
 0.0.0.0 analytics.bigfishgames.com
 0.0.0.0 analytics.bilyoner.com
 0.0.0.0 analytics.bwin.com

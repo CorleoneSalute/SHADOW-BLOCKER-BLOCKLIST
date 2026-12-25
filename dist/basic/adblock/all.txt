@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12039
+# Total domains: 12040
 # Generated: 2026-12-25 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1741,6 +1741,7 @@
 ||analytics.babbel.com^
 ||analytics.badoo.com^
 ||analytics.bagelcode.com^
+||analytics.baltbet.ru^
 ||analytics.bask.health^
 ||analytics.bear.app^
 ||analytics.beatoven.ai^
