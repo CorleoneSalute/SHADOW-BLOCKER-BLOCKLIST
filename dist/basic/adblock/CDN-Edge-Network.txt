@@ -1,6 +1,6 @@
 # ============================================================
 # CDN EDGE NETWORK BLOCKLIST - BASIC
-# Total domains: 112
+# Total domains: 113
 # Generated: 2026-12-25 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -57,6 +57,7 @@
 ||ermandtest-cfprod5-analytics.medianova.com^
 ||ermandtest-gr5-analytics.medianova.com^
 ||event.bestfreecdn.com^
+||eventcollector.dditservices.com^
 ||exponential-analytics.medianova.com^
 ||fibabank-web-analytics.medianova.com^
 ||getir-finans-analytics.medianova.com^

@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12557
+# Total domains: 12558
 # Generated: 2026-12-25 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -5112,6 +5112,7 @@
 ||event.sxyprn.co^
 ||event.vanceai.com^
 ||event.watchporn.to^
+||eventcollector.dditservices.com^
 ||eventgateway.l.soundcloud.com^
 ||eventgateway.soundcloud.com^
 ||eventlog-failtest.norton.com^

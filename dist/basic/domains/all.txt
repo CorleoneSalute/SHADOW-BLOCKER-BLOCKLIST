@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12040
+# Total domains: 12041
 # Generated: 2026-12-25 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -4949,6 +4949,7 @@ event.realme.com
 event.sxyprn.co
 event.vanceai.com
 event.watchporn.to
+eventcollector.dditservices.com
 eventgateway.l.soundcloud.com
 eventgateway.soundcloud.com
 eventlog-failtest.norton.com
