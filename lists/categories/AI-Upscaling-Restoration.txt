@@ -18,3 +18,4 @@ analytics.letsenhance.io
 analytics.vanceai.com
 event.vanceai.com
 track.vanceai.com
+otel-us.vanceai.com
