@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12575
+# Total domains: 12576
 # Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -8725,7 +8725,6 @@
 0.0.0.0 protonurl.ch
 0.0.0.0 prov-lg.alphonso.tv
 0.0.0.0 proxy-skadnetwork.apple.com
-0.0.0.0 proxy-traffic-usage-check.cursorapi.com
 0.0.0.0 proxyjs.brdtnet.com
 0.0.0.0 proxyjs.bright-sdk.com
 0.0.0.0 proxyjs.luminatinet.com
@@ -10283,6 +10282,7 @@
 0.0.0.0 stats.dreamtonics.com
 0.0.0.0 stats.elementary.io
 0.0.0.0 stats.expressvpn.com
+0.0.0.0 stats.finechat.ai
 0.0.0.0 stats.flathub.org
 0.0.0.0 stats.fyber.com
 0.0.0.0 stats.gamstop.co.uk
@@ -11292,6 +11292,7 @@
 0.0.0.0 tracker.data.radioplayer.org
 0.0.0.0 tracker.doodstream.com
 0.0.0.0 tracker.evgcdn.net
+0.0.0.0 tracker.finechat.ai
 0.0.0.0 tracker.gaana.com
 0.0.0.0 tracker.getsbet.ro
 0.0.0.0 tracker.gnome.org

@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12055
+# Total domains: 12056
 # Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -10825,6 +10825,7 @@
 ||tracker.data.radioplayer.org^
 ||tracker.doodstream.com^
 ||tracker.evgcdn.net^
+||tracker.finechat.ai^
 ||tracker.gaana.com^
 ||tracker.getsbet.ro^
 ||tracker.gnome.org^

@@ -1,6 +1,6 @@
 # ============================================================
 # AI CHATBOT LLM BLOCKLIST - BASIC
-# Total domains: 49
+# Total domains: 50
 # Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -50,6 +50,7 @@ telemetry.openai.com
 telemetry.tabnine.com
 track.coder.com
 track.romanticai.com
+tracker.finechat.ai
 tracker.yeschat.ai
 v1.telemetry.coder.com
 www.ads.kito.chat
