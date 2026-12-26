@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12570
+# Total domains: 12571
 # Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -10302,6 +10302,7 @@ stats.libsyn.com
 stats.looksrare.org
 stats.magiceden.io
 stats.malwarebytes.com
+stats.mapforge.org
 stats.mcafee.com
 stats.mealime.com
 stats.megawinslots.com

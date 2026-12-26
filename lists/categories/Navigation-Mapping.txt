@@ -1,6 +1,6 @@
 # NAVIGATION & MAPPING BLOCKLIST
 
-# Total domains: 55
+# Total domains: 56
 # Last update: 2026/12/26
 # Note: trailing "!" marks a domain as aggressive-only
 
