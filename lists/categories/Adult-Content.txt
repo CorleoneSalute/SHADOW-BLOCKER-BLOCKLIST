@@ -302,3 +302,7 @@ analytics.pornrip.cc
 # Trash.porn
 
 analytics.trash.porn
+
+# FREEWEB-VISION / Netlook, s.r.o.
+
+a.freevideo.cz
