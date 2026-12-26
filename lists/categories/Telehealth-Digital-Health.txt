@@ -204,6 +204,7 @@ analytics.diabetes-m.com
 
 analytics.ascension.org
 ads.healthcare.ascension.org
+gtm.prd.ads.healthcare.ascension.org
 
 # Herself Health
 
