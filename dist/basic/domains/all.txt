@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12068
+# Total domains: 12069
 # Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -10576,6 +10576,7 @@ tr-st-sl.vivoglobal.com
 tr-st-sysupgrade.vivoglobal.com
 tr-stsdk.vivoglobal.com
 tr.academy.canal-plus.com
+tr.boutiquepro.orange.fr
 tr.contact.canalplus.fr
 tr.flo.health
 tr.iadsdk.apple.com

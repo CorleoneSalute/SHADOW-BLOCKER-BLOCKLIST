@@ -1,6 +1,6 @@
 # ============================================================
 # MOBILE OEM TELECOM OPERATORS BLOCKLIST - AGGRESSIVE
-# Total domains: 1185
+# Total domains: 1186
 # Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1084,6 +1084,7 @@
 0.0.0.0 tr-st-sl.vivoglobal.com
 0.0.0.0 tr-st-sysupgrade.vivoglobal.com
 0.0.0.0 tr-stsdk.vivoglobal.com
+0.0.0.0 tr.boutiquepro.orange.fr
 0.0.0.0 trace-h5sdk.vivo.com.cn
 0.0.0.0 track.ad.xiaomi.com
 0.0.0.0 track.m.nothing.tech

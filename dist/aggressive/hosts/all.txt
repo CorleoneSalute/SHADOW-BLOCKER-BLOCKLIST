@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12588
+# Total domains: 12589
 # Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -11042,6 +11042,7 @@
 0.0.0.0 tr-st-sysupgrade.vivoglobal.com
 0.0.0.0 tr-stsdk.vivoglobal.com
 0.0.0.0 tr.academy.canal-plus.com
+0.0.0.0 tr.boutiquepro.orange.fr
 0.0.0.0 tr.contact.canalplus.fr
 0.0.0.0 tr.flo.health
 0.0.0.0 tr.iadsdk.apple.com

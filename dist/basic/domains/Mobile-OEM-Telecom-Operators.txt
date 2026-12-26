@@ -1,6 +1,6 @@
 # ============================================================
 # MOBILE OEM TELECOM OPERATORS BLOCKLIST - BASIC
-# Total domains: 1134
+# Total domains: 1135
 # Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1037,6 +1037,7 @@ tr-prt-stsdk.vivoglobal.com
 tr-st-sl.vivoglobal.com
 tr-st-sysupgrade.vivoglobal.com
 tr-stsdk.vivoglobal.com
+tr.boutiquepro.orange.fr
 trace-h5sdk.vivo.com.cn
 track.ad.xiaomi.com
 track.m.nothing.tech
