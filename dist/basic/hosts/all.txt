@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12066
+# Total domains: 12067
 # Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -7912,6 +7912,7 @@
 0.0.0.0 otel-collector.xenithpay.com
 0.0.0.0 otel-fr.streamgaga.com
 0.0.0.0 otel-http.khealth.com
+0.0.0.0 otel-us.vanceai.com
 0.0.0.0 otel.atmeta.com
 0.0.0.0 otel.bask.health
 0.0.0.0 otel.next.xcloudphone.com

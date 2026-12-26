@@ -1,6 +1,6 @@
 # ============================================================
 # AI UPSCALING RESTORATION BLOCKLIST - AGGRESSIVE
-# Total domains: 9
+# Total domains: 10
 # Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -10,6 +10,7 @@ analytics.topazlabs.com
 analytics.vanceai.com
 et.topazlabs.com
 event.vanceai.com
+otel-us.vanceai.com
 rkhbxm26.topazlabs.com
 sgtm.topazlabs.com
 telemetry.topazlabs.com
