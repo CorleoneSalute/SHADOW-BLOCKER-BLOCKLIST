@@ -1,7 +1,7 @@
 # NAVIGATION & MAPPING BLOCKLIST
 
-# Total domains: 54
-# Last update: 2026/11/21
+# Total domains: 55
+# Last update: 2026/12/26
 # Note: trailing "!" marks a domain as aggressive-only
 
 # WAZE

@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12049
+# Total domains: 12050
 # Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -2292,6 +2292,7 @@ analytics.rumble.com
 analytics.runsignup.com
 analytics.runtastic.com
 analytics.s.id
+analytics.saabre.com
 analytics.samsungedo.com
 analytics.samsungfood.com
 analytics.samsunghealth.com

@@ -1,6 +1,6 @@
 # ============================================================
 # NAVIGATION MAPPING BLOCKLIST - BASIC
-# Total domains: 54
+# Total domains: 55
 # Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -36,6 +36,7 @@
 0.0.0.0 analytics.mep.tomtom.com
 0.0.0.0 analytics.moovit.com
 0.0.0.0 analytics.naver.com
+0.0.0.0 analytics.saabre.com
 0.0.0.0 analytics.waze.com
 0.0.0.0 appanalytics.tomtom.com
 0.0.0.0 collect-kamp.kakao.com
