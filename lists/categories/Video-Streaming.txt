@@ -716,6 +716,12 @@ analytics.nova.foxweather.com
 
 matomoktv.kartina.tv
 
+# Every Inc. (株式会社エブリー)
+
+um-sgtm.delishkitchen.tv
+ads.every.tv
+analytics.mamadays.tv
+
 # ============================================================
 # SPORT STREAMING
 # ============================================================
