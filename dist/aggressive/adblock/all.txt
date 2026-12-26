@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12589
+# Total domains: 12590
 # Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -10592,6 +10592,7 @@
 ||tag.zoominfo.com^
 ||tagassistant.google.com^
 ||tagcommander.com^
+||tagging-evolve.elsevier.com^
 ||tagmanager.google.com^
 ||tags-prod.weplayer.cc^
 ||tags.bkrtx.com^

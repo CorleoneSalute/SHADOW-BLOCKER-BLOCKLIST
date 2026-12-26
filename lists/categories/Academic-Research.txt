@@ -1,7 +1,7 @@
 # Academic Research Blocklist
 
-# Total domains: 74
-# Last update: 2026/12/21
+# Total domains: 75
+# Last update: 2026/12/26
 # Note: trailing "!" marks a domain as aggressive-only
 
 # ELSEVIER

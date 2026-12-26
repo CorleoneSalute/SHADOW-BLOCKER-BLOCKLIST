@@ -1,6 +1,6 @@
 # ============================================================
 # ACADEMIC RESEARCH BLOCKLIST - AGGRESSIVE
-# Total domains: 74
+# Total domains: 75
 # Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -63,6 +63,7 @@
 ||stats.apps.allenai.org^
 ||stats.i.mdpi.com^
 ||stats.tandf.co.uk^
+||tagging-evolve.elsevier.com^
 ||tags.elsevier.com^
 ||trac.eprints-hosting.org^
 ||trac.eprints.org^
