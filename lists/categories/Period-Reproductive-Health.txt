@@ -43,6 +43,7 @@ metrics.oviahealth.com
 ads.ovia.com
 tracking.ent.oviahealth.com
 events.oviahealth.com
+matomo.oviahealth.com
 
 # Glow / Nurture (Upward Labs Holdings)
 analytics.glowing.com
