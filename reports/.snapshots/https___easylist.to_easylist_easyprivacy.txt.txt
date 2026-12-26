@@ -5108,6 +5108,7 @@ agvinfo.kollmorgen.com
 agxwhz.bloomingdales.sa
 ahachi.dietnavi.com
 ahachi.dreamdenki.jp
+ahaphim.com
 ahbyjm.fiever.com.br
 aheadday.com
 aheadgrow.com
@@ -7216,6 +7217,7 @@ apsislead.com
 apssdc.epoise.com
 apssdctest.epoise.com
 aptare.actonservice.com
+aptimesi.cmsfly.com
 aptoide-mmp.aptoide.com
 aptrinsic.com
 apwip-dev.actonservice.com
@@ -7389,6 +7391,7 @@ assets2.vero.co.nz
 assinatura.marketingbmg.bancobmg.com.br
 assistancetrack.changehealthcare.com
 assistant.dg1.com
+assistingauto.com
 association.locktonaffinity.net
 assoctrac.com
 assure360.actonservice.com
@@ -7953,6 +7956,7 @@ basuey.toyscenter.it
 bat.bing.com
 bat.bing.net
 bat.maydream.com
+bathchannel.com
 baton.cuetv.online
 bats.video.yahoo.com
 battleburst.com
@@ -17431,6 +17435,7 @@ hevqaz.submarino.com.br
 hexagon-analytics.com
 heyaxr.fashiondays.bg
 heycomputers.com
+heycrate.com
 heyhotshots.com
 heylink.com
 heymatic.com
@@ -17511,6 +17516,7 @@ hitboxdesigns.com
 hitcount.dk
 hitcountersonline.com
 hitcounterstats.com
+hiteast.net
 hitgraph.jp
 hitmaster.de
 hitmatic.com
@@ -17906,6 +17912,7 @@ icahealth.actonservice.com
 icas.ikea.com
 icas.ikea.net
 icaubf.casamundo.de
+icebinder.com
 icfckg.myft.com.br
 icg-in.com
 icg-in.info
@@ -20783,6 +20790,7 @@ lasagneandands.com
 laserconcepts.actonservice.com
 laserstat.com
 laserveradedomaina.com
+lashparlor.com
 lasso.link
 lastanonymous.com
 lasttaco.com
@@ -22773,6 +22781,7 @@ managedaccounts.pacificpower.net
 managedaccounts.rockymountainpower.net
 manamoment.com
 manateemotors.com
+mandalafairy.com
 mandant.net.anwalt.de
 mandrillapp.zola.com
 mangamad.com
@@ -28834,6 +28843,7 @@ phonetrack.hukumkaikka.in
 photography.hursey.com
 photohints.com
 photorank.me
+photos.pixlee.co
 photosubscribe.com
 phpmyadmin.toolmonger.net.jumia.co.tz
 phpstat.cntcm.com.cn
@@ -29072,6 +29082,7 @@ pl.volunteeringhb.org.nz
 pl.weinshops.online
 pla.fwdcdn.com
 pla.pearlinsurance.com
+pla.uqload.vc
 pla.wigglepixel.nl
 placeframe.com
 placemypixel.com
@@ -37543,6 +37554,7 @@ sst.cooperativa.cl
 sst.fdiintelligence.com
 sst.koelewijn.nl
 sst.leroymerlin.pl
+sst.merchology.com
 sst.shopware.com
 sst.vrijopnaam.nl
 sstat.3pagen.at
@@ -38075,6 +38087,7 @@ stat.youpin.mi.com
 stat.zol.com.cn
 stat24.com
 stat24.ru
+statcatch.com
 statcounter.com
 statcounterfree.com
 statdb.pressflex.com
@@ -43696,6 +43709,7 @@ trail.thomsonreuters.com.my
 trail.thomsonreuters.com.sg
 trail.thomsonreuters.in
 trailheadapp.com
+trailsec.com
 training.hager.co.uk
 training.indigobusiness.co.uk
 training.thunderhead.com
