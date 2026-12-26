@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12059
+# Total domains: 12061
 # Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -2081,6 +2081,7 @@
 ||analytics.magiceden.io^
 ||analytics.mahitahi.global.fujitsu.com^
 ||analytics.makesyoufluent.com^
+||analytics.mamadays.tv^
 ||analytics.mangolanguages.com^
 ||analytics.manjaro.org^
 ||analytics.mapbox.com^
@@ -11305,6 +11306,7 @@
 ||ulog.sg.kwai-pro.com^
 ||ulog3-ru.kwai-pro.com^
 ||ulogt3-ru.kwai-pro.com^
+||um-sgtm.delishkitchen.tv^
 ||ums-rum-cn.heytapimage.com^
 ||ums-rum-global.heytapimage.com^
 ||ums-telemetry-cn.heytapmobi.com^

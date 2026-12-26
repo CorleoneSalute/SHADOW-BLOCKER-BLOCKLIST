@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12579
+# Total domains: 12581
 # Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -2132,6 +2132,7 @@ analytics.macpaw.com
 analytics.magiceden.io
 analytics.mahitahi.global.fujitsu.com
 analytics.makesyoufluent.com
+analytics.mamadays.tv
 analytics.mangolanguages.com
 analytics.manjaro.org
 analytics.mapbox.com
@@ -11779,6 +11780,7 @@ ulmfee.com
 ulog.sg.kwai-pro.com
 ulog3-ru.kwai-pro.com
 ulogt3-ru.kwai-pro.com
+um-sgtm.delishkitchen.tv
 ums-rum-cn.heytapimage.com
 ums-rum-global.heytapimage.com
 ums-telemetry-cn.heytapmobi.com

@@ -1,6 +1,6 @@
 # In-File Duplicate Domain Report
 
-Generated: 2026-12-26 06:27 UTC
+Generated: 2026-12-26 06:34 UTC
 
 Domains that appear more than once within the SAME category
 file - usually a copy-paste mistake in a large file. The build
@@ -12,7 +12,7 @@ identical (same case, same trailing "!" flag). "no" means they
 differ - worth a closer look, since a mismatched "!" flag
 changes which tier the domain ends up in.
 
-14 duplicate domain(s) found across 2 file(s):
+15 duplicate domain(s) found across 3 file(s):
 
 ## AD-Network
 
@@ -37,4 +37,10 @@ changes which tier the domain ends up in.
 | analytics.bwin.com | 599, 801 | yes |
 | analytics.partycasino.com | 600, 806 | yes |
 | webanalytics.sportingbet.com | 601, 800 | yes |
+
+## Video-Streaming
+
+| Domain | Lines | Exact match |
+|---|---|---|
+| ads.every.tv | 436, 722 | yes |
 
