@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12582
+# Total domains: 12583
 # Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -5506,6 +5506,7 @@
 ||forter.com^
 ||forter.net^
 ||forti.home.brightdata.com^
+||fortune-sentry.line-apps.com^
 ||fp-analytics.hotstar.com^
 ||fp-api.data.sandbox.game^
 ||fp-br.ggpoker.com^

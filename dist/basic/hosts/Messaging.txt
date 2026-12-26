@@ -1,6 +1,6 @@
 # ============================================================
 # MESSAGING BLOCKLIST - BASIC
-# Total domains: 47
+# Total domains: 48
 # Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -30,6 +30,7 @@
 0.0.0.0 data-events.cdn.viber.com
 0.0.0.0 dc-telemetry.net
 0.0.0.0 ect-analytics.line-apps.com
+0.0.0.0 fortune-sentry.line-apps.com
 0.0.0.0 idt-bkn63f-mu4tw6ra.loc-tr-tr.chk-webapp.res-ok.dur-0.v1.dc-telemetry.net
 0.0.0.0 lcp-logs.line.me
 0.0.0.0 lineman-ads.line.me

@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12062
+# Total domains: 12063
 # Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -5310,6 +5310,7 @@
 0.0.0.0 formcomplete.zoominfo.com
 0.0.0.0 fortect.com
 0.0.0.0 forti.home.brightdata.com
+0.0.0.0 fortune-sentry.line-apps.com
 0.0.0.0 fp-analytics.hotstar.com
 0.0.0.0 fp-api.data.sandbox.game
 0.0.0.0 fp-br.ggpoker.com
