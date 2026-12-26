@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12587
+# Total domains: 12588
 # Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -10133,6 +10133,7 @@ ssgtm.datemyage.com
 ssgtm.dating.com
 ssgtm.getonce.com
 ssgtm.hotti.com
+ssgtm.jumio.com
 ssgtm.natu.care
 ssgtm.natu.shop
 ssgtm.yourtravelmates.com

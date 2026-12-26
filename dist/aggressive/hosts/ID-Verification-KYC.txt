@@ -1,6 +1,6 @@
 # ============================================================
 # ID VERIFICATION KYC BLOCKLIST - AGGRESSIVE
-# Total domains: 62
+# Total domains: 63
 # Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -57,6 +57,7 @@
 0.0.0.0 sentry.klippa.com
 0.0.0.0 sentry.sumsub.com
 0.0.0.0 seon.io
+0.0.0.0 ssgtm.jumio.com
 0.0.0.0 track-dr.risk.lexisnexis.com
 0.0.0.0 track.risk.lexisnexis.com
 0.0.0.0 tracking.cognitohq.com

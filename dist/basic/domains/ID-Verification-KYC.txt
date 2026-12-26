@@ -1,6 +1,6 @@
 # ============================================================
 # ID VERIFICATION KYC BLOCKLIST - BASIC
-# Total domains: 61
+# Total domains: 62
 # Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -56,6 +56,7 @@ sentry.hub.klippa.com
 sentry.identomat.com
 sentry.klippa.com
 sentry.sumsub.com
+ssgtm.jumio.com
 track-dr.risk.lexisnexis.com
 track.risk.lexisnexis.com
 tracking.cognitohq.com

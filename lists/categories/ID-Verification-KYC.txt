@@ -1,7 +1,7 @@
 # ID VERIFICATION & KYC BLOCKLIST 
 
-# Total domains: 62
-# Last update: 2026/11/17
+# Total domains: 63
+# Last update: 2026/12/26
 # Note: trailing "!" marks a domain as aggressive-only
 
 # JUMIO

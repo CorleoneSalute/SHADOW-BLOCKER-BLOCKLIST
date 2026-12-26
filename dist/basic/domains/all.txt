@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12067
+# Total domains: 12068
 # Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -9710,6 +9710,7 @@ ssgtm.datemyage.com
 ssgtm.dating.com
 ssgtm.getonce.com
 ssgtm.hotti.com
+ssgtm.jumio.com
 ssgtm.natu.care
 ssgtm.natu.shop
 ssgtm.yourtravelmates.com
