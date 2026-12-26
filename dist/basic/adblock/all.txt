@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12061
+# Total domains: 12062
 # Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -902,6 +902,7 @@
 ||ads.twitch.tv^
 ||ads.twitter.com^
 ||ads.txxx.com^
+||ads.ubook.com^
 ||ads.undertone.com^
 ||ads.universe.microad.jp^
 ||ads.untappd.com^

@@ -1,6 +1,6 @@
 # E-BOOK READERS BLOCKLIST
-# Total domains: 29
-# Last update: 2026/12/09
+# Total domains: 30
+# Last update: 2026/12/26
 # Note: trailing "!" marks a domain as aggressive-only
 
 # AMAZON KINDLE

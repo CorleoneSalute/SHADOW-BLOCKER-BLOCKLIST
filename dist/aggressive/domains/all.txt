@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12581
+# Total domains: 12582
 # Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -938,6 +938,7 @@ ads.tv2a.dk
 ads.twitch.tv
 ads.twitter.com
 ads.txxx.com
+ads.ubook.com
 ads.undertone.com
 ads.universe.microad.jp
 ads.untappd.com
