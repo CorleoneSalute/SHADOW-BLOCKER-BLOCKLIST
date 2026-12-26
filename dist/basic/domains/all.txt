@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12056
+# Total domains: 12059
 # Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -839,6 +839,7 @@ ads.naver.com
 ads.nrg30.com
 ads.oddschecker.com
 ads.ok.ru
+ads.onestream.live
 ads.openai.com
 ads.opera.com
 ads.oppomobile.com
@@ -6566,6 +6567,7 @@ logging.netflix.com
 logging.rarible.com
 logging.reddit.com
 logging.virginbet.com
+loggly.onestream.live
 logicpro-events.apple.com
 login.adf.ly
 login.ads.roku.com
@@ -8229,6 +8231,7 @@ playable.adikteev.com
 playable.remerge.io
 playcougar.com
 playdigo.com
+player-analytics.onestream.live
 player-metrics.crunchyroll.com
 player-telemetry.amazon.com
 player-telemetry.tv.apple.com

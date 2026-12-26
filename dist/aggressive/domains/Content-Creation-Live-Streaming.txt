@@ -1,6 +1,6 @@
 # ============================================================
 # CONTENT CREATION LIVE STREAMING BLOCKLIST - AGGRESSIVE
-# Total domains: 84
+# Total domains: 87
 # Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -12,6 +12,7 @@ ad.huya.com
 adimg.afreecatv.com
 adjustyourtracking.vhx.tv
 ads-vp5-xhscdn.tliveapp.com
+ads.onestream.live
 ads.rmbl.ws
 ads.rumble.com
 ads.twitch.tv
@@ -51,6 +52,7 @@ impressions-explorer.data.dailymotion.com
 line2.adscore.api.biligame.net
 logger.dailymotion.com
 logger.streamyard.com
+loggly.onestream.live
 metric-jingwei.huya.com
 metric.huya.com
 metric.nimo.tv
@@ -65,6 +67,7 @@ monitor.odysee.com
 monitor.scalable.lbry.tv
 origin.edge-beta.ads.twitch.tv
 origin.edge.ads.twitch.tv
+player-analytics.onestream.live
 player-telemetry.vimeo.com
 qualtrics-events.vimeo.com
 rads.analytics.eu.restream.io

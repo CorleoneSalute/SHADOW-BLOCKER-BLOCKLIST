@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12576
+# Total domains: 12579
 # Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -872,6 +872,7 @@
 ||ads.nrg30.com^
 ||ads.oddschecker.com^
 ||ads.ok.ru^
+||ads.onestream.live^
 ||ads.openai.com^
 ||ads.opera.com^
 ||ads.oppomobile.com^
@@ -6859,6 +6860,7 @@
 ||logging.recommend.fod.fujitv.co.jp^
 ||logging.reddit.com^
 ||logging.virginbet.com^
+||loggly.onestream.live^
 ||logicpro-events.apple.com^
 ||login.adf.ly^
 ||login.ads.roku.com^
@@ -8575,6 +8577,7 @@
 ||playcougar.com^
 ||playdigo.com^
 ||player-analytics.hbomax.com^
+||player-analytics.onestream.live^
 ||player-metrics.crunchyroll.com^
 ||player-metrics.hotstar.com^
 ||player-metrics.hulu.com^
