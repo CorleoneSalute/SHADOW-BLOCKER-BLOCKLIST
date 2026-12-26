@@ -233,3 +233,10 @@ ssgtm.natu.shop
 # RVO Health
 
 track.hg.healthgrades.com !
+
+# SberZdorovie
+
+analytics.docdoc.ru
+www.analytics.docdoc.ru
+diag.docdoc.ru !
+diagnostica.docdoc.ru !
