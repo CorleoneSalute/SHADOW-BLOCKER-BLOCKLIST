@@ -1,7 +1,7 @@
 # BETTING BLOCKLIST
 
 # Total domains: 489
-# Total platforms: 136
+# Total platforms: 137
 # Last update: 2026/12/25
 # Note: trailing "!" marks a domain as aggressive-only
 
@@ -831,3 +831,7 @@ adpool.parimatch.tj
 # BaltBet (БалтБет)
 
 analytics.baltbet.ru
+
+# Kessun Kenya Limited
+
+sentry.kessbet.com
