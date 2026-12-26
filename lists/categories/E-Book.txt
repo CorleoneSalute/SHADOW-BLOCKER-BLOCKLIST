@@ -61,6 +61,7 @@ log.inkitt.com
 # Ubook Editora S.A.
 
 metrics.ubook.com
+ads.ubook.com
 
 # Yupmanga
 
