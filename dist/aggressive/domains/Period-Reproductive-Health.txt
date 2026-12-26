@@ -1,6 +1,6 @@
 # ============================================================
 # PERIOD REPRODUCTIVE HEALTH BLOCKLIST - AGGRESSIVE
-# Total domains: 68
+# Total domains: 69
 # Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -42,6 +42,7 @@ facebook.flo.health
 looker.babycenter.com
 marketing.flo.health
 matomo.daysy.me
+matomo.oviahealth.com
 metrics.flo.health
 metrics.glow.co
 metrics.helloclue.com

@@ -1,6 +1,6 @@
 # ============================================================
 # PERIOD REPRODUCTIVE HEALTH BLOCKLIST - BASIC
-# Total domains: 68
+# Total domains: 69
 # Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -42,6 +42,7 @@
 0.0.0.0 looker.babycenter.com
 0.0.0.0 marketing.flo.health
 0.0.0.0 matomo.daysy.me
+0.0.0.0 matomo.oviahealth.com
 0.0.0.0 metrics.flo.health
 0.0.0.0 metrics.glow.co
 0.0.0.0 metrics.helloclue.com

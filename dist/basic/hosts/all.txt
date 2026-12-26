@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12064
+# Total domains: 12065
 # Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -6804,6 +6804,7 @@
 0.0.0.0 matomo.garmin.com
 0.0.0.0 matomo.health-rise.de
 0.0.0.0 matomo.lemon.cchan.tv
+0.0.0.0 matomo.oviahealth.com
 0.0.0.0 matomo.samsungsdibs.at
 0.0.0.0 matomo.shadow.tech
 0.0.0.0 matomo.vsgitvpn.com

@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12584
+# Total domains: 12585
 # Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -7100,6 +7100,7 @@ matomo.daysy.me
 matomo.garmin.com
 matomo.health-rise.de
 matomo.lemon.cchan.tv
+matomo.oviahealth.com
 matomo.samsungsdibs.at
 matomo.shadow.tech
 matomo.vsgitvpn.com
