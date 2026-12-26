@@ -1,10 +1,11 @@
 # ============================================================
 # ADULT CONTENT BLOCKLIST - BASIC
-# Total domains: 142
+# Total domains: 143
 # Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
+||a.freevideo.cz^
 ||a.sankakucomplex.com^
 ||ad.adbkm.com^
 ||ad.javmost.com^

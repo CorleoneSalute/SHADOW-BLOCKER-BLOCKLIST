@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12044
+# Total domains: 12045
 # Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -56,6 +56,7 @@ a.analytics.intel.com
 a.applovin.com
 a.baidu.com
 a.clarity.ms
+a.freevideo.cz
 a.gdown.baidu.com
 a.hiphotos.baidu.com
 a.ligatus.com

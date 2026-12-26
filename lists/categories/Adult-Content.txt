@@ -1,7 +1,7 @@
 Adult Content Blocklist
 
-# Total domains:158
-# Last update:2026/12/12
+# Total domains:159
+# Last update:2026/12/26
 
 # WatchPorn
 

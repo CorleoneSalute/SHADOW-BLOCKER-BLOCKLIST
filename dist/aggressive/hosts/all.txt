@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12563
+# Total domains: 12564
 # Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -61,6 +61,7 @@
 0.0.0.0 a.applovin.com
 0.0.0.0 a.baidu.com
 0.0.0.0 a.clarity.ms
+0.0.0.0 a.freevideo.cz
 0.0.0.0 a.gdown.baidu.com
 0.0.0.0 a.hiphotos.baidu.com
 0.0.0.0 a.ligatus.com

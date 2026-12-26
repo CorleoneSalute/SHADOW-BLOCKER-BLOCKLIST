@@ -1,10 +1,11 @@
 # ============================================================
 # ADULT CONTENT BLOCKLIST - AGGRESSIVE
-# Total domains: 158
+# Total domains: 159
 # Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
+0.0.0.0 a.freevideo.cz
 0.0.0.0 a.nel.livejasmin.com
 0.0.0.0 a.sankakucomplex.com
 0.0.0.0 ab.cams.com
