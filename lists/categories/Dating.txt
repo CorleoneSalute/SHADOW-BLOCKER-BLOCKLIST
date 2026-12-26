@@ -369,3 +369,8 @@ analytics.sugardaters.com
 # Ruby Corp. (Avid Life Media)
 
 marketing-affiliates.rubylife.com
+
+# Duet
+
+tracking.ib38613.secure1.duetapp.net
+sentry.duetapp.net
