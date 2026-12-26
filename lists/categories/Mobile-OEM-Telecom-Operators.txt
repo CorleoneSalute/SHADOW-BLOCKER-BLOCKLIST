@@ -1361,6 +1361,7 @@ rum-mkt.perfops.cdb.cdn.orange.com
 analytics.orange.ro
 collecte-mobile.orange.fr
 collector.boutique.orange.fr
+tr.boutiquepro.orange.fr
 logtracker.orange.pl
 orangeads.fr
 tracking.es.orange.com
