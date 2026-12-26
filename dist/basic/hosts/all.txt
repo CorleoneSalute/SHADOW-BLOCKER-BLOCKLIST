@@ -1,7 +1,7 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12041
-# Generated: 2026-12-25 (UTC) - auto-generated, do not edit by hand
+# Total domains: 12043
+# Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -1867,6 +1867,7 @@
 0.0.0.0 analytics.disneynow.com
 0.0.0.0 analytics.disneyplus.com
 0.0.0.0 analytics.distilnetworks.com
+0.0.0.0 analytics.docdoc.ru
 0.0.0.0 analytics.doctorbox.de
 0.0.0.0 analytics.dogfydiet.com
 0.0.0.0 analytics.dowjones.com
@@ -11781,6 +11782,7 @@
 0.0.0.0 www.advinapps.com
 0.0.0.0 www.affilae.com
 0.0.0.0 www.aiseesoft.com
+0.0.0.0 www.analytics.docdoc.ru
 0.0.0.0 www.applovin.com
 0.0.0.0 www.awin1.com
 0.0.0.0 www.beeswax.com

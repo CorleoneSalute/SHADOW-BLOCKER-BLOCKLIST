@@ -1,7 +1,7 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12558
-# Generated: 2026-12-25 (UTC) - auto-generated, do not edit by hand
+# Total domains: 12562
+# Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -1918,6 +1918,7 @@
 0.0.0.0 analytics.disneynow.com
 0.0.0.0 analytics.disneyplus.com
 0.0.0.0 analytics.distilnetworks.com
+0.0.0.0 analytics.docdoc.ru
 0.0.0.0 analytics.doctorbox.de
 0.0.0.0 analytics.dogfydiet.com
 0.0.0.0 analytics.dowjones.com
@@ -4660,6 +4661,7 @@
 0.0.0.0 dgmaxinteractive.com
 0.0.0.0 dgmaxinteractive.com.br
 0.0.0.0 di.runestone.samsung.com
+0.0.0.0 diag.docdoc.ru
 0.0.0.0 diagassets-lb.apple.com.akadns.net
 0.0.0.0 diagassets.apple.com
 0.0.0.0 diagassets.g.aaplimg.com
@@ -4667,6 +4669,7 @@
 0.0.0.0 diagmon-serviceapi.samsungdm.com
 0.0.0.0 diagnosis.ad.xiaomi.com
 0.0.0.0 diagnostic.healthifyme.com
+0.0.0.0 diagnostica.docdoc.ru
 0.0.0.0 diagnostics.apple.com
 0.0.0.0 diagnostics.apple.com.akadns.net
 0.0.0.0 diagnostics.telaria.com
@@ -12283,6 +12286,7 @@
 0.0.0.0 www.advinapps.com
 0.0.0.0 www.affilae.com
 0.0.0.0 www.aiseesoft.com
+0.0.0.0 www.analytics.docdoc.ru
 0.0.0.0 www.applovin.com
 0.0.0.0 www.audiohook.com
 0.0.0.0 www.awin1.com

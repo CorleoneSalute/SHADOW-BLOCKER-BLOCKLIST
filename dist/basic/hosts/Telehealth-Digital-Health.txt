@@ -1,7 +1,7 @@
 # ============================================================
 # TELEHEALTH DIGITAL HEALTH BLOCKLIST - BASIC
-# Total domains: 95
-# Generated: 2026-12-25 (UTC) - auto-generated, do not edit by hand
+# Total domains: 97
+# Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -21,6 +21,7 @@
 0.0.0.0 analytics.commonspirit.org
 0.0.0.0 analytics.cvshealth.com
 0.0.0.0 analytics.diabetes-m.com
+0.0.0.0 analytics.docdoc.ru
 0.0.0.0 analytics.doctorbox.de
 0.0.0.0 analytics.felixforyou.ca
 0.0.0.0 analytics.grandrounds.com
@@ -100,3 +101,4 @@
 0.0.0.0 tracking.amwell.com
 0.0.0.0 web-analytics.thr.consult.evisit.com
 0.0.0.0 web.metrics.prod.cvshealth.com
+0.0.0.0 www.analytics.docdoc.ru

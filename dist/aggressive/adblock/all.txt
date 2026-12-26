@@ -1,7 +1,7 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12558
-# Generated: 2026-12-25 (UTC) - auto-generated, do not edit by hand
+# Total domains: 12562
+# Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -1918,6 +1918,7 @@
 ||analytics.disneynow.com^
 ||analytics.disneyplus.com^
 ||analytics.distilnetworks.com^
+||analytics.docdoc.ru^
 ||analytics.doctorbox.de^
 ||analytics.dogfydiet.com^
 ||analytics.dowjones.com^
@@ -4660,6 +4661,7 @@
 ||dgmaxinteractive.com^
 ||dgmaxinteractive.com.br^
 ||di.runestone.samsung.com^
+||diag.docdoc.ru^
 ||diagassets-lb.apple.com.akadns.net^
 ||diagassets.apple.com^
 ||diagassets.g.aaplimg.com^
@@ -4667,6 +4669,7 @@
 ||diagmon-serviceapi.samsungdm.com^
 ||diagnosis.ad.xiaomi.com^
 ||diagnostic.healthifyme.com^
+||diagnostica.docdoc.ru^
 ||diagnostics.apple.com^
 ||diagnostics.apple.com.akadns.net^
 ||diagnostics.telaria.com^
@@ -12283,6 +12286,7 @@
 ||www.advinapps.com^
 ||www.affilae.com^
 ||www.aiseesoft.com^
+||www.analytics.docdoc.ru^
 ||www.applovin.com^
 ||www.audiohook.com^
 ||www.awin1.com^

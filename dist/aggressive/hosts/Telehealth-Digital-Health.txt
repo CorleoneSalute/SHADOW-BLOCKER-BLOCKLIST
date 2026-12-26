@@ -1,7 +1,7 @@
 # ============================================================
 # TELEHEALTH DIGITAL HEALTH BLOCKLIST - AGGRESSIVE
-# Total domains: 99
-# Generated: 2026-12-25 (UTC) - auto-generated, do not edit by hand
+# Total domains: 103
+# Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -21,6 +21,7 @@
 0.0.0.0 analytics.commonspirit.org
 0.0.0.0 analytics.cvshealth.com
 0.0.0.0 analytics.diabetes-m.com
+0.0.0.0 analytics.docdoc.ru
 0.0.0.0 analytics.doctorbox.de
 0.0.0.0 analytics.felixforyou.ca
 0.0.0.0 analytics.grandrounds.com
@@ -45,7 +46,9 @@
 0.0.0.0 collect.sutterhealth.org
 0.0.0.0 data.e.mycare.commonspirit.org
 0.0.0.0 data.t.mycare.commonspirit.org
+0.0.0.0 diag.docdoc.ru
 0.0.0.0 diagnostic.healthifyme.com
+0.0.0.0 diagnostica.docdoc.ru
 0.0.0.0 digital-perf-metrics.cvshealth.com
 0.0.0.0 events.data.teladoc.com
 0.0.0.0 fp.curology.com
@@ -104,3 +107,4 @@
 0.0.0.0 tracking.amwell.com
 0.0.0.0 web-analytics.thr.consult.evisit.com
 0.0.0.0 web.metrics.prod.cvshealth.com
+0.0.0.0 www.analytics.docdoc.ru
