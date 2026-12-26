@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12564
+# Total domains: 12568
 # Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -6643,6 +6643,7 @@
 0.0.0.0 log.ad.xiaomi.com
 0.0.0.0 log.ahagamecenter.com
 0.0.0.0 log.ai-type.com
+0.0.0.0 log.aidreamface.com
 0.0.0.0 log.alipay.com
 0.0.0.0 log.api-maps.yandex.com
 0.0.0.0 log.api-maps.yandex.com.tr
@@ -6661,6 +6662,7 @@
 0.0.0.0 log.defra01.shadow.tech
 0.0.0.0 log.dic.daum.net
 0.0.0.0 log.dji.com
+0.0.0.0 log.dreamfaceapp.com
 0.0.0.0 log.espn.com
 0.0.0.0 log.facemoji.com
 0.0.0.0 log.frsbg01.shadow.tech
@@ -11075,6 +11077,7 @@
 0.0.0.0 track.adtelligent.com
 0.0.0.0 track.adup-tech.com
 0.0.0.0 track.afun.bet.br
+0.0.0.0 track.aidreamface.com
 0.0.0.0 track.aitype.com
 0.0.0.0 track.akamai.com
 0.0.0.0 track.alloy.com
@@ -11122,6 +11125,7 @@
 0.0.0.0 track.daznbet.com
 0.0.0.0 track.dianomi.com
 0.0.0.0 track.discover.retailmenot.com
+0.0.0.0 track.dreamfaceapp.com
 0.0.0.0 track.ebsco.com
 0.0.0.0 track.ecomms.mdlive.com
 0.0.0.0 track.ecomms.mdlivetechnology.com

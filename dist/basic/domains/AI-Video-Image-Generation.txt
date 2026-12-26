@@ -1,6 +1,6 @@
 # ============================================================
 # AI VIDEO IMAGE GENERATION BLOCKLIST - BASIC
-# Total domains: 11
+# Total domains: 15
 # Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -13,6 +13,10 @@ analytics.nightcafe.studio
 analytics.playgroundai.com
 analytics.stability.ai
 analytics.starryai.com
+log.aidreamface.com
+log.dreamfaceapp.com
 maccosmetics.hello.stability.ai
 research-metrics.corp.playgroundai.com
 telemetry.stability.ai
+track.aidreamface.com
+track.dreamfaceapp.com

@@ -1,6 +1,6 @@
 # ============================================================
 # AI VIDEO IMAGE GENERATION BLOCKLIST - AGGRESSIVE
-# Total domains: 11
+# Total domains: 15
 # Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -13,6 +13,10 @@
 0.0.0.0 analytics.playgroundai.com
 0.0.0.0 analytics.stability.ai
 0.0.0.0 analytics.starryai.com
+0.0.0.0 log.aidreamface.com
+0.0.0.0 log.dreamfaceapp.com
 0.0.0.0 maccosmetics.hello.stability.ai
 0.0.0.0 research-metrics.corp.playgroundai.com
 0.0.0.0 telemetry.stability.ai
+0.0.0.0 track.aidreamface.com
+0.0.0.0 track.dreamfaceapp.com

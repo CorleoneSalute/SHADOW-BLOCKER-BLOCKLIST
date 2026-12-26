@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12045
+# Total domains: 12049
 # Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -6351,6 +6351,7 @@
 ||log.ad.xiaomi.com^
 ||log.ahagamecenter.com^
 ||log.ai-type.com^
+||log.aidreamface.com^
 ||log.alipay.com^
 ||log.api-maps.yandex.com^
 ||log.api-maps.yandex.com.tr^
@@ -6369,6 +6370,7 @@
 ||log.defra01.shadow.tech^
 ||log.dic.daum.net^
 ||log.dji.com^
+||log.dreamfaceapp.com^
 ||log.espn.com^
 ||log.facemoji.com^
 ||log.frsbg01.shadow.tech^
@@ -10610,6 +10612,7 @@
 ||track.adtelligent.com^
 ||track.adup-tech.com^
 ||track.afun.bet.br^
+||track.aidreamface.com^
 ||track.aitype.com^
 ||track.akamai.com^
 ||track.alloy.com^
@@ -10657,6 +10660,7 @@
 ||track.daznbet.com^
 ||track.dianomi.com^
 ||track.discover.retailmenot.com^
+||track.dreamfaceapp.com^
 ||track.ebsco.com^
 ||track.ecomms.mdlive.com^
 ||track.ecomms.mdlivetechnology.com^
