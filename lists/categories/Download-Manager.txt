@@ -53,6 +53,7 @@ addoncrop.com
 # StreamGaGa
 
 analytics.streamgaga.com
+otel-fr.streamgaga.com
 
 # mp3musicplaycc.win ⚠️ scam 
 
