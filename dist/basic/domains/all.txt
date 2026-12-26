@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12054
+# Total domains: 12055
 # Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -9257,6 +9257,7 @@ sentry.infra.alto.com
 sentry.io
 sentry.io.steinberg.net
 sentry.justwatch.com
+sentry.kessbet.com
 sentry.klippa.com
 sentry.kugou.com
 sentry.lastpass.com

@@ -1,6 +1,6 @@
 # ============================================================
 # BETTING BLOCKLIST - BASIC
-# Total domains: 480
+# Total domains: 481
 # Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -307,6 +307,7 @@
 ||sentry.api.slotime108.com^
 ||sentry.api.starzbet.com^
 ||sentry.api.starzbet570.com^
+||sentry.kessbet.com^
 ||sentry.predict.fun^
 ||sgtm.7k.bet.br^
 ||sgtm.cassino.bet.br^
