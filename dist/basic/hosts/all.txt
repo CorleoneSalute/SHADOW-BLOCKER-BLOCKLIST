@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12063
+# Total domains: 12064
 # Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -5586,6 +5586,7 @@
 0.0.0.0 gtm.br.ggpoker.com
 0.0.0.0 gtm.ggpoker.com
 0.0.0.0 gtm.latam.ggpoker.com
+0.0.0.0 gtm.prd.ads.healthcare.ascension.org
 0.0.0.0 gtm.replaypoker.com
 0.0.0.0 gtm.taboola.com
 0.0.0.0 gtm.ua9.ggpoker.com

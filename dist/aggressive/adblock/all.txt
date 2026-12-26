@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12583
+# Total domains: 12584
 # Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -5829,6 +5829,7 @@
 ||gtm.br.ggpoker.com^
 ||gtm.ggpoker.com^
 ||gtm.latam.ggpoker.com^
+||gtm.prd.ads.healthcare.ascension.org^
 ||gtm.replaypoker.com^
 ||gtm.taboola.com^
 ||gtm.ua9.ggpoker.com^

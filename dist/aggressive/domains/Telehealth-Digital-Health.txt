@@ -1,6 +1,6 @@
 # ============================================================
 # TELEHEALTH DIGITAL HEALTH BLOCKLIST - AGGRESSIVE
-# Total domains: 105
+# Total domains: 106
 # Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -53,6 +53,7 @@ digital-perf-metrics.cvshealth.com
 events.data.teladoc.com
 fp.curology.com
 glpi.ad.chartrequest.com
+gtm.prd.ads.healthcare.ascension.org
 ingress.telemetry.prod.gcp.cvshealth.com
 ios.logs.prod.cvshealth.com
 ios.metrics.prod.cvshealth.com
