@@ -240,3 +240,7 @@ analytics.docdoc.ru
 www.analytics.docdoc.ru
 diag.docdoc.ru !
 diagnostica.docdoc.ru !
+
+# Health Rise GmbH
+
+matomo.health-rise.de
