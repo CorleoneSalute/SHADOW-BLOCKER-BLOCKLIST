@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12585
+# Total domains: 12586
 # Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -8233,6 +8233,7 @@
 0.0.0.0 otel-collector-mgmt.infra-priv-cloud1.arte.tv
 0.0.0.0 otel-collector.hub.bright.md
 0.0.0.0 otel-collector.xenithpay.com
+0.0.0.0 otel-fr.streamgaga.com
 0.0.0.0 otel-http.khealth.com
 0.0.0.0 otel.atmeta.com
 0.0.0.0 otel.bask.health

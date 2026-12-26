@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12065
+# Total domains: 12066
 # Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -7910,6 +7910,7 @@
 ||otel-collector-mgmt.infra-priv-cloud1.arte.tv^
 ||otel-collector.hub.bright.md^
 ||otel-collector.xenithpay.com^
+||otel-fr.streamgaga.com^
 ||otel-http.khealth.com^
 ||otel.atmeta.com^
 ||otel.bask.health^
