@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12051
+# Total domains: 12052
 # Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -2190,6 +2190,7 @@ analytics.parsely.com
 analytics.partners.paysafecard.com
 analytics.partycasino.com
 analytics.pawprint.eco
+analytics.payone.com
 analytics.payoneer.com
 analytics.paytm.com
 analytics.pbskids.org

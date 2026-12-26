@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12571
+# Total domains: 12572
 # Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -2241,6 +2241,7 @@
 0.0.0.0 analytics.partners.paysafecard.com
 0.0.0.0 analytics.partycasino.com
 0.0.0.0 analytics.pawprint.eco
+0.0.0.0 analytics.payone.com
 0.0.0.0 analytics.payoneer.com
 0.0.0.0 analytics.paytm.com
 0.0.0.0 analytics.pbskids.org
