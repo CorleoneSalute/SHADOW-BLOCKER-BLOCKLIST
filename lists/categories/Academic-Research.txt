@@ -16,6 +16,7 @@ niad.analytics.elsevier.com
 shop.tags.elsevier.com !
 smetrics.elsevier.com
 usagereports.elsevier.com
+tagging-evolve.elsevier.com !
 logger.sciencedirect.com
 smetrics.sciencedirect.com
 emetrics.engineeringvillage.com
