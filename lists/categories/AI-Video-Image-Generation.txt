@@ -29,3 +29,10 @@ analytics.starryai.com
 Videoplus.cc (帧观科技)
 
 ad-track.videoplus.cc
+
+# DreamFace
+
+log.aidreamface.com
+track.aidreamface.com
+log.dreamfaceapp.com
+track.dreamfaceapp.com
