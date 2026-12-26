@@ -82,3 +82,7 @@ metrics.gocloudmaps.com # malware/phishing
 # Mapquest
 
 analytics-adapter.aws.mapquest.com
+
+# Chargemap
+
+analytics.saabre.com
