@@ -1,6 +1,6 @@
 # ============================================================
 # DATING BLOCKLIST - BASIC
-# Total domains: 296
+# Total domains: 298
 # Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -167,6 +167,7 @@
 0.0.0.0 quickflirt.com
 0.0.0.0 secure.adultfriendfinder.com
 0.0.0.0 seniorfriendfinder.com
+0.0.0.0 sentry.duetapp.net
 0.0.0.0 senzapudore.it
 0.0.0.0 setravieso.com
 0.0.0.0 sexintouch.com
@@ -257,6 +258,7 @@
 0.0.0.0 tracking.elitecupid.com
 0.0.0.0 tracking.filipinocupid.com
 0.0.0.0 tracking.hongkongcupid.com
+0.0.0.0 tracking.ib38613.secure1.duetapp.net
 0.0.0.0 tracking.indiancupid.com
 0.0.0.0 tracking.indonesiancupid.com
 0.0.0.0 tracking.internationalcupid.com

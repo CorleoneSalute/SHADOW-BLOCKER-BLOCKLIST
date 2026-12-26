@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12572
+# Total domains: 12574
 # Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -9657,6 +9657,7 @@
 ||sentry.cloudlinux.com^
 ||sentry.codeium.com^
 ||sentry.douyucdn.cn^
+||sentry.duetapp.net^
 ||sentry.elitehrv.com^
 ||sentry.findmykids.org^
 ||sentry.gitlab.net^
@@ -11426,6 +11427,7 @@
 ||tracking.honey.io^
 ||tracking.hongkongcupid.com^
 ||tracking.hulu.com^
+||tracking.ib38613.secure1.duetapp.net^
 ||tracking.ib40151.mkt.sortenabet.bet.br^
 ||tracking.ib48440.noreply.dishtv.in^
 ||tracking.ib49853.dnr.dishtv.in^

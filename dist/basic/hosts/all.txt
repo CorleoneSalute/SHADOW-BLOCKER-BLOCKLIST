@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12052
+# Total domains: 12054
 # Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -9246,6 +9246,7 @@
 0.0.0.0 sentry.cloudlinux.com
 0.0.0.0 sentry.codeium.com
 0.0.0.0 sentry.douyucdn.cn
+0.0.0.0 sentry.duetapp.net
 0.0.0.0 sentry.elitehrv.com
 0.0.0.0 sentry.findmykids.org
 0.0.0.0 sentry.gitlab.net
@@ -10958,6 +10959,7 @@
 0.0.0.0 tracking.honey.io
 0.0.0.0 tracking.hongkongcupid.com
 0.0.0.0 tracking.hulu.com
+0.0.0.0 tracking.ib38613.secure1.duetapp.net
 0.0.0.0 tracking.ib40151.mkt.sortenabet.bet.br
 0.0.0.0 tracking.ib48440.noreply.dishtv.in
 0.0.0.0 tracking.ib49853.dnr.dishtv.in

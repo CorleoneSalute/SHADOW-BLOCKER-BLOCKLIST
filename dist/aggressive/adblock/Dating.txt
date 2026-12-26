@@ -1,6 +1,6 @@
 # ============================================================
 # DATING BLOCKLIST - AGGRESSIVE
-# Total domains: 297
+# Total domains: 299
 # Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -168,6 +168,7 @@
 ||quickflirt.com^
 ||secure.adultfriendfinder.com^
 ||seniorfriendfinder.com^
+||sentry.duetapp.net^
 ||senzapudore.it^
 ||setravieso.com^
 ||sexintouch.com^
@@ -258,6 +259,7 @@
 ||tracking.elitecupid.com^
 ||tracking.filipinocupid.com^
 ||tracking.hongkongcupid.com^
+||tracking.ib38613.secure1.duetapp.net^
 ||tracking.indiancupid.com^
 ||tracking.indonesiancupid.com^
 ||tracking.internationalcupid.com^
