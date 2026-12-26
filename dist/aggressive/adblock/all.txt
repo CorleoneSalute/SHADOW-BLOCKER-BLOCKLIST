@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12562
+# Total domains: 12563
 # Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -7086,6 +7086,7 @@
 ||matomo.audacityteam.org^
 ||matomo.daysy.me^
 ||matomo.garmin.com^
+||matomo.health-rise.de^
 ||matomo.lemon.cchan.tv^
 ||matomo.samsungsdibs.at^
 ||matomo.shadow.tech^

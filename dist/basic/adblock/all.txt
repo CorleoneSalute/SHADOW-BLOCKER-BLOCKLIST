@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12043
+# Total domains: 12044
 # Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -6790,6 +6790,7 @@
 ||matomo.audacityteam.org^
 ||matomo.daysy.me^
 ||matomo.garmin.com^
+||matomo.health-rise.de^
 ||matomo.lemon.cchan.tv^
 ||matomo.samsungsdibs.at^
 ||matomo.shadow.tech^
