@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12569
+# Total domains: 12570
 # Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -6671,6 +6671,7 @@
 ||log.getdropbox.com^
 ||log.ggpoker.com^
 ||log.gitlab.net^
+||log.hidoctor.health^
 ||log.hios.com^
 ||log.hm.baidu.com^
 ||log.honor.com^

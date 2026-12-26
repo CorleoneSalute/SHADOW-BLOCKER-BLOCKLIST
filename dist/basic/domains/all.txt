@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12050
+# Total domains: 12051
 # Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -6379,6 +6379,7 @@ log.geniex.com
 log.getdropbox.com
 log.ggpoker.com
 log.gitlab.net
+log.hidoctor.health
 log.hios.com
 log.hm.baidu.com
 log.honor.com

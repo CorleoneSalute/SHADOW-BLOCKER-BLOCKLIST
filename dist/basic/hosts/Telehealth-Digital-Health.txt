@@ -1,6 +1,6 @@
 # ============================================================
 # TELEHEALTH DIGITAL HEALTH BLOCKLIST - BASIC
-# Total domains: 98
+# Total domains: 99
 # Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -53,6 +53,7 @@
 0.0.0.0 ingress.telemetry.prod.gcp.cvshealth.com
 0.0.0.0 ios.logs.prod.cvshealth.com
 0.0.0.0 ios.metrics.prod.cvshealth.com
+0.0.0.0 log.hidoctor.health
 0.0.0.0 logrocket-trial.teladoc.com
 0.0.0.0 logs-raw.carbonhealth.com
 0.0.0.0 logs.bright.md
