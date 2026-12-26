@@ -244,3 +244,7 @@ diagnostica.docdoc.ru !
 # Health Rise GmbH
 
 matomo.health-rise.de
+
+# HiDoctor
+
+log.hidoctor.health
