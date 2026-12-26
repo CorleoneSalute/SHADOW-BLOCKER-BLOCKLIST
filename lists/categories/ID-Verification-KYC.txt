@@ -5,7 +5,8 @@
 # Note: trailing "!" marks a domain as aggressive-only
 
 # JUMIO
-analytics.jumio.com    
+analytics.jumio.com
+ssgtm.jumio.com
 
 # ONFIDO
 analytics-sdk.onfido.com    
@@ -34,7 +35,7 @@ dtrack.facia.ai
 logging.facia.ai    
 
 # SEON.IO — Device Intelligence
-seondnsresolve.com    # ⚠️ (DNS-level fingerprinting)
+seondnsresolve.com    # ⚠️ DNS-level fingerprinting
 deviceinfresolver.com    # ⚠️ Device fingerprint resolver service
 deviceinf.com
 resources.cdn.seon.io ! # ⚠️ SEON tracking script distribution CDN endpoint
