@@ -74,7 +74,6 @@ Cursor
 metrics.cursor.sh
 customer-telemetry-sink.cursorapi.com
 metrics.cursor.net
-proxy-traffic-usage-check.cursorapi.com !
 stats.cursor.net !
 
 # DeutschlandGPT
@@ -99,3 +98,8 @@ posthog.trychatgpt.ru
 
 www.ads.kito.chat
 ads.kito.chat
+
+# Finechat
+
+tracker.finechat.ai
+stats.finechat.ai !
