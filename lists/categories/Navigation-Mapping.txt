@@ -86,3 +86,7 @@ analytics-adapter.aws.mapquest.com
 # Chargemap
 
 analytics.saabre.com
+
+# Mapforge
+
+stats.mapforge.org !
