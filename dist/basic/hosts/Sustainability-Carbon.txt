@@ -1,12 +1,14 @@
 # ============================================================
 # SUSTAINABILITY CARBON BLOCKLIST - BASIC
-# Total domains: 10
+# Total domains: 16
 # Generated: 2026-12-27 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
 0.0.0.0 analytics.aerial.is
 0.0.0.0 analytics.capture.app
+0.0.0.0 analytics.carbonify.at
+0.0.0.0 analytics.carbonify.de
 0.0.0.0 analytics.changers.com
 0.0.0.0 analytics.commons.earth
 0.0.0.0 analytics.deedster.com
@@ -15,3 +17,7 @@
 0.0.0.0 analytics.pawprint.eco
 0.0.0.0 analytics.wren.co
 0.0.0.0 metrics.pawprint.eco
+0.0.0.0 t.carbonify.at
+0.0.0.0 t.carbonify.de
+0.0.0.0 trck.carbonify.de
+0.0.0.0 trk.send.carbonify.de

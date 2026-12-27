@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12618
+# Total domains: 12624
 # Generated: 2026-12-27 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1860,6 +1860,8 @@
 0.0.0.0 analytics.captivate.fm
 0.0.0.0 analytics.capture.app
 0.0.0.0 analytics.carbonhealth.com
+0.0.0.0 analytics.carbonify.at
+0.0.0.0 analytics.carbonify.de
 0.0.0.0 analytics.careem.com
 0.0.0.0 analytics.casinofriday.com
 0.0.0.0 analytics.cba.kaspersky.com
@@ -10571,6 +10573,8 @@
 0.0.0.0 t.appsflyer.com
 0.0.0.0 t.appsflyersdk.com
 0.0.0.0 t.campaign.adobe.tv2.dk
+0.0.0.0 t.carbonify.at
+0.0.0.0 t.carbonify.de
 0.0.0.0 t.catraplay.com
 0.0.0.0 t.cfjump.com
 0.0.0.0 t.clarity.ms
@@ -11665,6 +11669,7 @@
 0.0.0.0 trc.taboola.com.br
 0.0.0.0 trc.taboola.de
 0.0.0.0 trc.taboola.fr
+0.0.0.0 trck.carbonify.de
 0.0.0.0 trck.com-sit.dell.com
 0.0.0.0 trck.iheartmedia.com
 0.0.0.0 trck.vodafone.com
@@ -11707,6 +11712,7 @@
 0.0.0.0 trk.playbet.net
 0.0.0.0 trk.ppcprotect.com
 0.0.0.0 trk.pvolve.com
+0.0.0.0 trk.send.carbonify.de
 0.0.0.0 trk.sender.stripchat.com
 0.0.0.0 trk.supabets.co.za
 0.0.0.0 trk.trx.vimeo.com

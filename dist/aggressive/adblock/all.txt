@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12618
+# Total domains: 12624
 # Generated: 2026-12-27 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1860,6 +1860,8 @@
 ||analytics.captivate.fm^
 ||analytics.capture.app^
 ||analytics.carbonhealth.com^
+||analytics.carbonify.at^
+||analytics.carbonify.de^
 ||analytics.careem.com^
 ||analytics.casinofriday.com^
 ||analytics.cba.kaspersky.com^
@@ -10571,6 +10573,8 @@
 ||t.appsflyer.com^
 ||t.appsflyersdk.com^
 ||t.campaign.adobe.tv2.dk^
+||t.carbonify.at^
+||t.carbonify.de^
 ||t.catraplay.com^
 ||t.cfjump.com^
 ||t.clarity.ms^
@@ -11665,6 +11669,7 @@
 ||trc.taboola.com.br^
 ||trc.taboola.de^
 ||trc.taboola.fr^
+||trck.carbonify.de^
 ||trck.com-sit.dell.com^
 ||trck.iheartmedia.com^
 ||trck.vodafone.com^
@@ -11707,6 +11712,7 @@
 ||trk.playbet.net^
 ||trk.ppcprotect.com^
 ||trk.pvolve.com^
+||trk.send.carbonify.de^
 ||trk.sender.stripchat.com^
 ||trk.supabets.co.za^
 ||trk.trx.vimeo.com^

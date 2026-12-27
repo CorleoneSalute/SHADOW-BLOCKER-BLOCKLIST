@@ -1,12 +1,14 @@
 # ============================================================
 # SUSTAINABILITY CARBON BLOCKLIST - AGGRESSIVE
-# Total domains: 10
+# Total domains: 16
 # Generated: 2026-12-27 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
 ||analytics.aerial.is^
 ||analytics.capture.app^
+||analytics.carbonify.at^
+||analytics.carbonify.de^
 ||analytics.changers.com^
 ||analytics.commons.earth^
 ||analytics.deedster.com^
@@ -15,3 +17,7 @@
 ||analytics.pawprint.eco^
 ||analytics.wren.co^
 ||metrics.pawprint.eco^
+||t.carbonify.at^
+||t.carbonify.de^
+||trck.carbonify.de^
+||trk.send.carbonify.de^

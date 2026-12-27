@@ -1,7 +1,7 @@
 # SUSTAINABILITY & CARBON TRACKING BLOCKLIST 
 
-# Total domains: 10
-# Last update: 2026/08/03
+# Total domains: 16
+# Last update: 2026/12/27
 # Note: trailing "!" marks a domain as aggressive-only
 
 # Joro
