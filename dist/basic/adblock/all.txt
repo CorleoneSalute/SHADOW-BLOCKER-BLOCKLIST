@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12104
+# Total domains: 12109
 # Generated: 2026-12-27 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -3326,6 +3326,7 @@
 ||bit.do^
 ||bitcoinad.pro^
 ||bitigee.com^
+||bitmedia.io^
 ||bitmovin-analytics.net^
 ||bizo.com^
 ||bizographics.com^
@@ -3354,6 +3355,9 @@
 ||bluenik.com^
 ||bluesprig.com^
 ||bluewhalechat.com^
+||bmcdn5.com^
+||bmcdn6.com^
+||bmcdn7.com^
 ||bmw.bestipip.com^
 ||bofseasonsgreetings.fi^
 ||bombora.com^
@@ -5747,6 +5751,7 @@
 ||hypelinks.com^
 ||hyperads.co^
 ||hyperads.xyz^
+||hyros.com^
 ||hz-telemetry-stage-next.adobe.io^
 ||i-in.browser.heytapmobile.com^
 ||i-sdk.mediation.unity3d.com^

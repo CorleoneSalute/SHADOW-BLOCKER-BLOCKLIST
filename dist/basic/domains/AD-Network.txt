@@ -1,6 +1,6 @@
 # ============================================================
 # AD NETWORK BLOCKLIST - BASIC
-# Total domains: 2806
+# Total domains: 2811
 # Generated: 2026-12-27 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -856,6 +856,7 @@ bidtheatre.com
 bidtoolads.com
 bigo.sg
 bitcoinad.pro
+bitmedia.io
 bj1052.online
 blobs.omnitagjs.com
 blockchain-ads.com
@@ -863,6 +864,9 @@ bluadz.com
 blueadss.com
 blueadvertising.com
 bluehost.outbrain.com
+bmcdn5.com
+bmcdn6.com
+bmcdn7.com
 bofseasonsgreetings.fi
 borgowilli.se
 bot.outbrain.com
@@ -1463,6 +1467,7 @@ hybrid.ru
 hypelinks.com
 hyperads.co
 hyperads.xyz
+hyros.com
 i-sdk.mediation.unity3d.com
 i-ssl.ligatus.com
 i.adingo.jp

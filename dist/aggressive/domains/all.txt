@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12625
+# Total domains: 12630
 # Generated: 2026-12-27 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -3407,6 +3407,7 @@ bit.do
 bitcoinad.pro
 bitigee.com
 bitly.lc
+bitmedia.io
 bitmovin-analytics.net
 bityl.co
 bizo.com
@@ -3437,6 +3438,9 @@ bluehost.outbrain.com
 bluenik.com
 bluesprig.com
 bluewhalechat.com
+bmcdn5.com
+bmcdn6.com
+bmcdn7.com
 bmw.bestipip.com
 bofseasonsgreetings.fi
 bombora.com
@@ -5998,6 +6002,7 @@ hybrid.ru
 hypelinks.com
 hyperads.co
 hyperads.xyz
+hyros.com
 hz-telemetry-stage-next.adobe.io
 hz-telemetry.adobe.io
 i-in.browser.heytapmobile.com
