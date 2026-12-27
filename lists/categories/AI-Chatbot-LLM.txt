@@ -106,6 +106,7 @@ stats.finechat.ai !
 
 # BookVitals (SoulStream)
 
+ads.thebiblechat.com
 mktr.thebiblechat.com
 mktr.quiz.thebiblechat.com
 mktr.thebiblechat.app
