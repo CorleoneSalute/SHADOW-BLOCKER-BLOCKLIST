@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12092
+# Total domains: 12093
 # Generated: 2026-12-27 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1978,6 +1978,7 @@
 ||analytics.gpapps.com^
 ||analytics.grandesloterias.com^
 ||analytics.grandrounds.com^
+||analytics.grok.com^
 ||analytics.hallow.com^
 ||analytics.happn.com^
 ||analytics.hardrock.com^

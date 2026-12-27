@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12613
+# Total domains: 12614
 # Generated: 2026-12-27 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -2029,6 +2029,7 @@
 0.0.0.0 analytics.gpapps.com
 0.0.0.0 analytics.grandesloterias.com
 0.0.0.0 analytics.grandrounds.com
+0.0.0.0 analytics.grok.com
 0.0.0.0 analytics.hallow.com
 0.0.0.0 analytics.happn.com
 0.0.0.0 analytics.hardrock.com
