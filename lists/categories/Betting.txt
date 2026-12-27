@@ -1,7 +1,7 @@
 # BETTING BLOCKLIST
 
 # Total domains: 491
-# Total platforms: 139
+# Total platforms: 140
 # Last update: 2026/12/27
 # Note: trailing "!" marks a domain as aggressive-only
 
@@ -843,3 +843,7 @@ sp-track.sbotop.net
 # LV BET Zakłady Bukmacherskie Sp. z o.o.
 
 popads.lvbet.pl
+
+# BETFAN Sp. z o.o.
+
+sgtm.betfan.pl
