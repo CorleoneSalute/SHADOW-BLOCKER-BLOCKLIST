@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12608
+# Total domains: 12612
 # Generated: 2026-12-27 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -7665,6 +7665,10 @@ mkt2.photobucket.com
 mkt3.photobucket.com
 mktad.cn
 mktg.e.mycare.commonspirit.org
+mktr.quiz.thebiblechat.com
+mktr.thebiblechat.app
+mktr.thebiblechat.com
+mktr2.com
 ml.adikteev.com
 ml.remerge.io
 mlflow.friendfinderinc.com
