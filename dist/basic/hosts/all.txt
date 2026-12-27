@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12093
+# Total domains: 12095
 # Generated: 2026-12-27 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -2189,6 +2189,7 @@
 0.0.0.0 analytics.optimizely.com
 0.0.0.0 analytics.orange.com
 0.0.0.0 analytics.orange.ro
+0.0.0.0 analytics.orka.tv
 0.0.0.0 analytics.otsuka-us.com
 0.0.0.0 analytics.overdrive.com
 0.0.0.0 analytics.ovia.com
@@ -3247,6 +3248,7 @@
 0.0.0.0 beacon.netflix.com
 0.0.0.0 beacon.ntv.io
 0.0.0.0 beacon.orange.com
+0.0.0.0 beacon.orka.tv
 0.0.0.0 beacon.pluto.tv
 0.0.0.0 beacon.retargeter.com
 0.0.0.0 beacon.revcontent.com

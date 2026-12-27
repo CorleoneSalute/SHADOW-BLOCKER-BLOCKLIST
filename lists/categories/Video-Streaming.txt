@@ -1,7 +1,7 @@
 # Video Streaming Blocklist
 
-# Total domains: 582
-# Last update: 2026/12/26
+# Total domains: 584
+# Last update: 2026/12/27
 # Note: trailing "!" marks a domain as aggressive-only
 
 # Justwatch

@@ -1,6 +1,6 @@
 # ============================================================
 # VIDEO STREAMING BLOCKLIST - BASIC
-# Total domains: 534
+# Total domains: 536
 # Generated: 2026-12-27 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -140,6 +140,7 @@ analytics.nova.fox.com
 analytics.nova.foxsports.com
 analytics.nova.foxtv.com
 analytics.nova.foxweather.com
+analytics.orka.tv
 analytics.paramountplus.com
 analytics.parsely.com
 analytics.pbskids.org
@@ -182,6 +183,7 @@ aws-logs.platform24.com
 b-logs.magio.tv
 beacon.namava.tv
 beacon.netflix.com
+beacon.orka.tv
 beacon.pluto.tv
 beacons.hulu.com
 bitmovin-analytics.net

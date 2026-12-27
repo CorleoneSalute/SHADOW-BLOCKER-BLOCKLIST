@@ -1,6 +1,6 @@
 # ============================================================
 # VIDEO STREAMING BLOCKLIST - AGGRESSIVE
-# Total domains: 582
+# Total domains: 584
 # Generated: 2026-12-27 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -146,6 +146,7 @@
 ||analytics.nova.foxsports.com^
 ||analytics.nova.foxtv.com^
 ||analytics.nova.foxweather.com^
+||analytics.orka.tv^
 ||analytics.paramountplus.com^
 ||analytics.parsely.com^
 ||analytics.pbskids.org^
@@ -188,6 +189,7 @@
 ||b-logs.magio.tv^
 ||beacon.namava.tv^
 ||beacon.netflix.com^
+||beacon.orka.tv^
 ||beacon.pluto.tv^
 ||beacons.hulu.com^
 ||bitmovin-analytics.net^

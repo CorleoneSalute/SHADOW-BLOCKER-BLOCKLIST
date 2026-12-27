@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12614
+# Total domains: 12616
 # Generated: 2026-12-27 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -2240,6 +2240,7 @@ analytics.oppo.com
 analytics.optimizely.com
 analytics.orange.com
 analytics.orange.ro
+analytics.orka.tv
 analytics.otsuka-us.com
 analytics.overdrive.com
 analytics.ovia.com
@@ -3324,6 +3325,7 @@ beacon.namava.tv
 beacon.netflix.com
 beacon.ntv.io
 beacon.orange.com
+beacon.orka.tv
 beacon.pluto.tv
 beacon.retargeter.com
 beacon.revcontent.com
