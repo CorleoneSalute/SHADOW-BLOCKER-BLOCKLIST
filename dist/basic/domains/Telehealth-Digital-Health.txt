@@ -1,6 +1,6 @@
 # ============================================================
 # TELEHEALTH DIGITAL HEALTH BLOCKLIST - BASIC
-# Total domains: 100
+# Total domains: 101
 # Generated: 2026-12-27 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -8,6 +8,7 @@
 acranalytics.cvshealth.com
 activity-metrics.infra.alto.com
 ad.mdrevolution.com
+ad.rejuvacare.com
 ads.healthcare.ascension.org
 adselfserve.bright.md
 adsense.bright.md

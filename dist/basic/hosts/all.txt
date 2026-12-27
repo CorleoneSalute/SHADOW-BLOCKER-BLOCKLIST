@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12103
+# Total domains: 12104
 # Generated: 2026-12-27 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -321,6 +321,7 @@
 0.0.0.0 ad.porngo.com
 0.0.0.0 ad.qq.com
 0.0.0.0 ad.reddit.com
+0.0.0.0 ad.rejuvacare.com
 0.0.0.0 ad.rus.miui.com
 0.0.0.0 ad.rus.xiaomi.com
 0.0.0.0 ad.samsungadhub.com
