@@ -1,6 +1,6 @@
 # ============================================================
 # BETTING BLOCKLIST - AGGRESSIVE
-# Total domains: 491
+# Total domains: 492
 # Generated: 2026-12-27 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -320,6 +320,7 @@ sentry.api.starzbet570.com
 sentry.kessbet.com
 sentry.predict.fun
 sgtm.7k.bet.br
+sgtm.betfan.pl
 sgtm.cassino.bet.br
 sgtm.hollandcasino.nl
 sgtm.planetwin365.it

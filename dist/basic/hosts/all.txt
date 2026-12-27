@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12096
+# Total domains: 12097
 # Generated: 2026-12-27 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -9412,6 +9412,7 @@
 0.0.0.0 sgtm.asiandate.com
 0.0.0.0 sgtm.bbwcupid.com
 0.0.0.0 sgtm.bediet.pl
+0.0.0.0 sgtm.betfan.pl
 0.0.0.0 sgtm.blackcupid.com
 0.0.0.0 sgtm.brazilcupid.com
 0.0.0.0 sgtm.cambodiancupid.com

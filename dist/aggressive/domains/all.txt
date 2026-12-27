@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12617
+# Total domains: 12618
 # Generated: 2026-12-27 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -9824,6 +9824,7 @@ sgtm.arabiandate.com
 sgtm.asiandate.com
 sgtm.bbwcupid.com
 sgtm.bediet.pl
+sgtm.betfan.pl
 sgtm.blackcupid.com
 sgtm.brazilcupid.com
 sgtm.cambodiancupid.com
