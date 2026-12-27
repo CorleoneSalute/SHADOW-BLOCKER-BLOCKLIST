@@ -1,7 +1,7 @@
 AD NETWORK BLOCKLIST 
 
 # Total domains: 2816
-# Total platforms: 532
+# Total platforms: 534
 # Last update: 2026/12/27
 # Note: trailing "!" marks a domain as aggressive-only
 
@@ -4365,3 +4365,14 @@ ad-publish.ru
 # AdPublish
 
 adpublish.id
+
+# Bitmedia Ltd
+
+bitmedia.io
+bmcdn5.com
+bmcdn6.com
+bmcdn7.com
+
+# Hyros
+
+hyros.com
