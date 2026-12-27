@@ -1,6 +1,6 @@
 # In-File Duplicate Domain Report
 
-Generated: 2026-12-27 20:40 UTC
+Generated: 2026-12-27 20:52 UTC
 
 Domains that appear more than once within the SAME category
 file - usually a copy-paste mistake in a large file. The build
@@ -12,7 +12,7 @@ identical (same case, same trailing "!" flag). "no" means they
 differ - worth a closer look, since a mismatched "!" flag
 changes which tier the domain ends up in.
 
-15 duplicate domain(s) found across 3 file(s):
+16 duplicate domain(s) found across 3 file(s):
 
 ## AD-Network
 
@@ -32,6 +32,7 @@ changes which tier the domain ends up in.
 
 | Domain | Lines | Exact match |
 |---|---|---|
+| sp-track.sbotop.net | 151, 841 | yes |
 | analytics.888poker.com | 169, 784 | yes |
 | analytics.888poker.de | 170, 787 | yes |
 | analytics.bwin.com | 599, 801 | yes |
