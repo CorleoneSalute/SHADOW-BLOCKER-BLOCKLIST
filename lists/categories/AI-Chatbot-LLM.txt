@@ -103,3 +103,10 @@ ads.kito.chat
 
 tracker.finechat.ai
 stats.finechat.ai !
+
+# BookVitals (SoulStream)
+
+mktr.thebiblechat.com
+mktr.quiz.thebiblechat.com
+mktr.thebiblechat.app
+mktr2.com
