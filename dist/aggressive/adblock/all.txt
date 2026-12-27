@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12606
+# Total domains: 12608
 # Generated: 2026-12-27 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -10446,6 +10446,7 @@
 ||stsdk.vivoglobal.com^
 ||ststfstats.megawinslots.com^
 ||stx.sharethrough.com^
+||su89-cdn.net^
 ||sublime.xyz^
 ||sublimeskinz.com^
 ||submit.backtrace.io^
@@ -12521,6 +12522,7 @@
 ||yengo.com^
 ||yenisafak-analytics.medianova.com^
 ||yetislook.com^
+||yg5sjx5kzy.com^
 ||yieldlab.de^
 ||yieldlab.net^
 ||yieldmo.com^

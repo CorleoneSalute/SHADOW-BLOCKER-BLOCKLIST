@@ -1,6 +1,6 @@
 # ============================================================
 # VPN PROXY BLOCKLIST - AGGRESSIVE
-# Total domains: 75
+# Total domains: 77
 # Generated: 2026-12-27 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -57,6 +57,7 @@ stats.hide.me
 stats.ivpn.net
 stats.nordvpn.com
 stats.surfshark.com
+su89-cdn.net
 telemetry.astrill.com
 telemetry.cyberghostvpn.com
 telemetry.expressvpn.com
@@ -80,3 +81,4 @@ tracking.surfshark.com
 trk2.volna-vpn.sbs
 urban-vpn.com
 urbanshield.com
+yg5sjx5kzy.com

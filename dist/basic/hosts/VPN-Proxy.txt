@@ -1,6 +1,6 @@
 # ============================================================
 # VPN PROXY BLOCKLIST - BASIC
-# Total domains: 75
+# Total domains: 77
 # Generated: 2026-12-27 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -57,6 +57,7 @@
 0.0.0.0 stats.ivpn.net
 0.0.0.0 stats.nordvpn.com
 0.0.0.0 stats.surfshark.com
+0.0.0.0 su89-cdn.net
 0.0.0.0 telemetry.astrill.com
 0.0.0.0 telemetry.cyberghostvpn.com
 0.0.0.0 telemetry.expressvpn.com
@@ -80,3 +81,4 @@
 0.0.0.0 trk2.volna-vpn.sbs
 0.0.0.0 urban-vpn.com
 0.0.0.0 urbanshield.com
+0.0.0.0 yg5sjx5kzy.com

@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12085
+# Total domains: 12087
 # Generated: 2026-12-27 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -10001,6 +10001,7 @@
 0.0.0.0 stsdk.vivoglobal.com
 0.0.0.0 ststfstats.megawinslots.com
 0.0.0.0 stx.sharethrough.com
+0.0.0.0 su89-cdn.net
 0.0.0.0 sublime.xyz
 0.0.0.0 sublimeskinz.com
 0.0.0.0 submit.backtrace.io
@@ -12004,6 +12005,7 @@
 0.0.0.0 yengo.com
 0.0.0.0 yenisafak-analytics.medianova.com
 0.0.0.0 yetislook.com
+0.0.0.0 yg5sjx5kzy.com
 0.0.0.0 yieldlab.de
 0.0.0.0 yieldlab.net
 0.0.0.0 yieldmo.com
