@@ -8070,6 +8070,7 @@ beanstock.com
 beanworks.actonservice.com
 bears.daigostudio.com
 beastbook.net
+beasthabits.com
 beat.yourtv.jp
 beaumont.actonservice.com
 beautifulrope.com
@@ -8207,6 +8208,7 @@ bicp-analytics.postscript.io
 bid.run
 bidder.mediams.mb.softbank.jp
 bidderrtb.com
+bidfall.com
 bidgx.com
 bidpapers.com
 bidphysics.com
@@ -9823,6 +9825,7 @@ cloudiq.com
 cloudjumbo.com
 cloudmetrics.xenforo.com
 cloudninefresh.com
+cloudroute.net
 cloudtracer101.com
 cloudwp.io
 clovehall.com
@@ -13001,6 +13004,7 @@ dqs.actonservice.com
 dqs3.darjeeling.fr
 dqsfil.pikolinos.com
 dr6vcclmzwk74.cloudfront.net
+draftsbox.com
 dragcal.com
 dragonbats.com
 dragonlace.net
@@ -15784,6 +15788,7 @@ funoverbored.com
 funoverflow.com
 funstage.com
 funtoyplanet.com
+funwithamber.com
 fuooms.aetrex.com
 furiousvinyl.com
 furlhp.kango.mynavi.jp
@@ -20957,6 +20962,7 @@ lenpmh.francoisesaget.com
 lentainform.com
 leo1.leon-de-bruxelles.fr
 leserservice-tracking.de
+lessongoods.com
 lessonsnetwork.com
 let1.devialet.com
 letreach.com
@@ -21689,6 +21695,7 @@ linking.venueapp-system.com
 linkmil.com
 linkort.insights.md
 linkortdev.insights.md
+linkpremiere.com
 linkprod.sprive.com
 linkpulse.com
 links-anz.afterpay.com
@@ -24309,6 +24316,7 @@ marriedvalue.com
 marsh.actonservice.com
 marshinsurance.actonservice.com
 marsnextdoor.com
+marsnextstop.com
 marsupial.roleup.com
 martech.condenastdigital.com
 martech.wavenet.com.tw
@@ -26806,6 +26814,7 @@ muqtti.motoin.de
 murdoog.com
 mushroomgods.com
 mushywaste.com
+musicactivists.com
 musiccounter.ru
 musicenforcer.com
 musicflashcard.com
@@ -26972,6 +26981,7 @@ nablounge.com
 nadelle.wantsext.me
 nafmxc.1083.fr
 naidileobram.actonservice.com
+nailcal.com
 naillearn.com
 naivestatement.com
 naj.sk
@@ -27074,6 +27084,7 @@ neonsites.com
 neosllc.actonservice.com
 neowiv.brumbrum.it
 nerdworldcon.com
+nerdyflair.com
 nerldv.ullapopken.pl
 nero.live
 nerohut.com
@@ -29236,6 +29247,7 @@ play.waka8et.com
 play.wavelength.zone
 playbook.convio.com
 playdigo.com
+playdynamo.com
 player-metrics.instaread.co
 player-telemetry.vimeo.com
 playerhappy.com
@@ -32826,6 +32838,7 @@ seniorliving.winchestergardens.com
 seniorliving.wyndemerelcs.com
 seniors.fairportbaptisthomes.org
 senlvg.secretsdujeu.com
+senscal.com
 sense.cliexa.com
 sensic.net
 sensor.org.ua
@@ -37136,6 +37149,7 @@ spscas.hitachi-solutions.co.jp
 spt.ahram.org.eg
 sptag.com
 sptag1.com
+spudgap.com
 spuriousair.com
 spurioussquirrel.com
 spuriousstranger.com
@@ -39238,6 +39252,7 @@ stts.swisshranalytics.ch
 studentadvantage.actonservice.com
 studio.joinsalut.com
 studioalkaline.com
+studioportray.com
 studiostack.com
 study.jcu.edu.au
 study.vu.edu.au
