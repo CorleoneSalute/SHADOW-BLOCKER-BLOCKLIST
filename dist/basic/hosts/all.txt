@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12091
+# Total domains: 12092
 # Generated: 2026-12-27 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -891,6 +891,7 @@
 0.0.0.0 ads.tcl.com
 0.0.0.0 ads.tencent.com
 0.0.0.0 ads.tenor.com
+0.0.0.0 ads.thebiblechat.com
 0.0.0.0 ads.thumbnails.opera.com
 0.0.0.0 ads.tiktok.com
 0.0.0.0 ads.timesinternet.in

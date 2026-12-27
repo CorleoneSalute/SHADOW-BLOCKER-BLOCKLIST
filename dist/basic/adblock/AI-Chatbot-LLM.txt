@@ -1,12 +1,13 @@
 # ============================================================
 # AI CHATBOT LLM BLOCKLIST - BASIC
-# Total domains: 54
+# Total domains: 55
 # Generated: 2026-12-27 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
 ||ads.kito.chat^
 ||ads.openai.com^
+||ads.thebiblechat.com^
 ||analytics.character.ai^
 ||analytics.codeium.com^
 ||analytics.openai.com^
