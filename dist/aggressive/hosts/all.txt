@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12616
+# Total domains: 12617
 # Generated: 2026-12-27 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -8648,6 +8648,7 @@
 0.0.0.0 poker.track.zynga.com
 0.0.0.0 polatads.com
 0.0.0.0 popadpartners.com
+0.0.0.0 popads.lvbet.pl
 0.0.0.0 popcon.debian.org
 0.0.0.0 popcon.ubuntu.com
 0.0.0.0 popin.cc

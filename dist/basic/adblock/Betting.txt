@@ -1,6 +1,6 @@
 # ============================================================
 # BETTING BLOCKLIST - BASIC
-# Total domains: 481
+# Total domains: 482
 # Generated: 2026-12-27 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -274,6 +274,7 @@
 ||pixel.jackpotgo.com^
 ||pixel.sorceryreels.com^
 ||poker.track.zynga.com^
+||popads.lvbet.pl^
 ||preview-analytics.casinofriday.com^
 ||pxl.sweepnext.com^
 ||r.ads.zynga.com^

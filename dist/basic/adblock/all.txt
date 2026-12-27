@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12095
+# Total domains: 12096
 # Generated: 2026-12-27 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -8294,6 +8294,7 @@
 ||poker.track.zynga.com^
 ||polatads.com^
 ||popadpartners.com^
+||popads.lvbet.pl^
 ||popcon.debian.org^
 ||popcon.ubuntu.com^
 ||popin.cc^

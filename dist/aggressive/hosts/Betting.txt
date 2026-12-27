@@ -1,6 +1,6 @@
 # ============================================================
 # BETTING BLOCKLIST - AGGRESSIVE
-# Total domains: 490
+# Total domains: 491
 # Generated: 2026-12-27 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -283,6 +283,7 @@
 0.0.0.0 pixel.jackpotgo.com
 0.0.0.0 pixel.sorceryreels.com
 0.0.0.0 poker.track.zynga.com
+0.0.0.0 popads.lvbet.pl
 0.0.0.0 preview-analytics.casinofriday.com
 0.0.0.0 pxl.sweepnext.com
 0.0.0.0 r.ads.zynga.com
