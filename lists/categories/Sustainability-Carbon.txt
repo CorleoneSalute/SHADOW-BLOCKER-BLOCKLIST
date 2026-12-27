@@ -31,3 +31,12 @@ analytics.commons.earth
 
 # Changers
 analytics.changers.com
+
+# Carbonify GmbH
+
+analytics.carbonify.de
+t.carbonify.de
+trck.carbonify.de
+trk.send.carbonify.de
+analytics.carbonify.at
+t.carbonify.at
