@@ -249,3 +249,7 @@ matomo.health-rise.de
 # HiDoctor
 
 log.hidoctor.health
+
+# RejuvaCare LLC
+
+ad.rejuvacare.com
