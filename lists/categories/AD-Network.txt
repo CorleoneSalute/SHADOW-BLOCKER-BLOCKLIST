@@ -1,8 +1,8 @@
 AD NETWORK BLOCKLIST 
 
-# Total domains: 2800
+# Total domains: 2816
 # Total platforms: 532
-# Last update: 2026/12/25
+# Last update: 2026/12/27
 # Note: trailing "!" marks a domain as aggressive-only
 
 # Taboola

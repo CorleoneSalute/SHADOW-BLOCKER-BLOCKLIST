@@ -1,7 +1,7 @@
 # ============================================================
 # AD NETWORK BLOCKLIST - BASIC
-# Total domains: 2790
-# Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
+# Total domains: 2806
+# Generated: 2026-12-27 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -66,6 +66,7 @@
 ||ad-on.fr^
 ||ad-ops.hu^
 ||ad-platform.biz^
+||ad-publish.ru^
 ||ad-saver.com^
 ||ad-srv.co^
 ||ad-srv.net^
@@ -204,6 +205,7 @@
 ||admaster.cc^
 ||admaster.co^
 ||admaster.com.cn^
+||admatch.io^
 ||admaven.com^
 ||admax.agency^
 ||admax.bg^
@@ -262,6 +264,8 @@
 ||adprofy.com^
 ||adprudence.com^
 ||adptrck.com^
+||adpublish.id^
+||adpublish.pro^
 ||adpx-b-cdn.net^
 ||adrelevance.se^
 ||adrokt.com^
@@ -389,6 +393,7 @@
 ||adsmart.com.tr^
 ||adsmartfromsky.co.uk^
 ||adsmartfromsky.ie^
+||adsmatch.io^
 ||adsmcp.ai^
 ||adsmedia.ro^
 ||adsmediacore.com^
@@ -447,6 +452,7 @@
 ||adtasticinternetmarketing.com^
 ||adtec.ru^
 ||adtech.de^
+||adtechlab.eu^
 ||adtelligent.com^
 ||adthink.com^
 ||adtpix.com^
@@ -497,6 +503,8 @@
 ||adyoulike.com^
 ||adyoulike.net^
 ||adz2you.net^
+||adzoic.com^
+||adzoic.xyz^
 ||adzone.az^
 ||adzone.live^
 ||aerserv.com^
@@ -1189,6 +1197,7 @@
 ||dollphoin.site^
 ||dotmerger.com^
 ||doubleclick.net^
+||dsales.online^
 ||dsp-api.smartyads.com^
 ||dsp-cdn.eskimi.com^
 ||dsp-trk.eskimi.com^
@@ -1372,6 +1381,8 @@
 ||getavid.ai^
 ||getmyads24.com^
 ||getpublica.com^
+||ggads.io^
+||ggads.live^
 ||global.adform.net^
 ||global.criteo.com^
 ||globaladsmedia.us^
@@ -1815,8 +1826,12 @@
 ||optimize.ad^
 ||optimizeads.ai^
 ||optimizeads.net^
+||optinadserving.com^
 ||option.deepintent.com^
 ||optiserve.adblade.com^
+||optoutadserving.com^
+||optoutadvertising.co.uk^
+||optoutadvertising.com^
 ||orange.fi^
 ||orangeaction.fi^
 ||orangead.fi^
@@ -2639,6 +2654,7 @@
 ||visitor-waardex.omnitagjs.com^
 ||visitor.omnitagjs.com^
 ||vistarmedia.com^
+||vnadsrv.com^
 ||vokutads.com^
 ||vokutads.xml^
 ||vokutads.xs^

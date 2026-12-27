@@ -1,7 +1,7 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12590
-# Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
+# Total domains: 12606
+# Generated: 2026-12-27 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -238,6 +238,7 @@
 0.0.0.0 ad-platform.biz
 0.0.0.0 ad-proxy-ws.canal-plus.com
 0.0.0.0 ad-proxy.weplayer.cc
+0.0.0.0 ad-publish.ru
 0.0.0.0 ad-risk.prt.kuaishou.com
 0.0.0.0 ad-saver.com
 0.0.0.0 ad-sdk.lenovomm.com
@@ -546,6 +547,7 @@
 0.0.0.0 admaster.cc
 0.0.0.0 admaster.co
 0.0.0.0 admaster.com.cn
+0.0.0.0 admatch.io
 0.0.0.0 admaven.com
 0.0.0.0 admax.agency
 0.0.0.0 admax.bg
@@ -631,6 +633,8 @@
 0.0.0.0 adprofy.com
 0.0.0.0 adprudence.com
 0.0.0.0 adptrck.com
+0.0.0.0 adpublish.id
+0.0.0.0 adpublish.pro
 0.0.0.0 adpump.com
 0.0.0.0 adpump.com.br
 0.0.0.0 adpump.io
@@ -1144,6 +1148,7 @@
 0.0.0.0 adsmart.com.tr
 0.0.0.0 adsmartfromsky.co.uk
 0.0.0.0 adsmartfromsky.ie
+0.0.0.0 adsmatch.io
 0.0.0.0 adsmcp.ai
 0.0.0.0 adsmeasurement.com
 0.0.0.0 adsmedia.ro
@@ -1217,6 +1222,7 @@
 0.0.0.0 adtasticinternetmarketing.com
 0.0.0.0 adtec.ru
 0.0.0.0 adtech.de
+0.0.0.0 adtechlab.eu
 0.0.0.0 adtelligent.com
 0.0.0.0 adthink.com
 0.0.0.0 adtpix.com
@@ -1382,6 +1388,8 @@
 0.0.0.0 adyoulike.net
 0.0.0.0 adz.wattpad.com
 0.0.0.0 adz2you.net
+0.0.0.0 adzoic.com
+0.0.0.0 adzoic.xyz
 0.0.0.0 adzone.az
 0.0.0.0 adzone.live
 0.0.0.0 ae-ad-1.myhuaweicloud.com
@@ -4833,6 +4841,7 @@
 0.0.0.0 dropboxexperiment.com
 0.0.0.0 drp.su
 0.0.0.0 drupalmetrics.ppg.apple.com
+0.0.0.0 dsales.online
 0.0.0.0 dsp-api.smartyads.com
 0.0.0.0 dsp-cdn.eskimi.com
 0.0.0.0 dsp-trk.eskimi.com
@@ -5692,6 +5701,8 @@
 0.0.0.0 getsentry.com
 0.0.0.0 gettapeads.com
 0.0.0.0 gg.gg
+0.0.0.0 ggads.io
+0.0.0.0 ggads.live
 0.0.0.0 gha-metrics.ops.amplitude.com
 0.0.0.0 giga.logs.roku.com
 0.0.0.0 gilbert.logs.roku.com
@@ -8193,10 +8204,14 @@
 0.0.0.0 optimizely.scratchful.com
 0.0.0.0 optimizely.spinblitz.com
 0.0.0.0 optimizely.sportsmillions.com
+0.0.0.0 optinadserving.com
 0.0.0.0 option.deepintent.com
 0.0.0.0 optiserve.adblade.com
 0.0.0.0 optitopt.com
 0.0.0.0 optmstr.com
+0.0.0.0 optoutadserving.com
+0.0.0.0 optoutadvertising.co.uk
+0.0.0.0 optoutadvertising.com
 0.0.0.0 orablyro.com
 0.0.0.0 oracleinfinity.io
 0.0.0.0 orange.fi
@@ -12107,6 +12122,7 @@
 0.0.0.0 vizio.adsmeasurement.com
 0.0.0.0 vl.ff.avast.com
 0.0.0.0 vmetric.twitch.tv
+0.0.0.0 vnadsrv.com
 0.0.0.0 vod-cm-ad-08-18.video.globo.com
 0.0.0.0 vofzpwh.com
 0.0.0.0 vokutads.com

@@ -1,7 +1,7 @@
 # ============================================================
 # AD NETWORK BLOCKLIST - BASIC
-# Total domains: 2790
-# Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
+# Total domains: 2806
+# Generated: 2026-12-27 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -66,6 +66,7 @@
 0.0.0.0 ad-on.fr
 0.0.0.0 ad-ops.hu
 0.0.0.0 ad-platform.biz
+0.0.0.0 ad-publish.ru
 0.0.0.0 ad-saver.com
 0.0.0.0 ad-srv.co
 0.0.0.0 ad-srv.net
@@ -204,6 +205,7 @@
 0.0.0.0 admaster.cc
 0.0.0.0 admaster.co
 0.0.0.0 admaster.com.cn
+0.0.0.0 admatch.io
 0.0.0.0 admaven.com
 0.0.0.0 admax.agency
 0.0.0.0 admax.bg
@@ -262,6 +264,8 @@
 0.0.0.0 adprofy.com
 0.0.0.0 adprudence.com
 0.0.0.0 adptrck.com
+0.0.0.0 adpublish.id
+0.0.0.0 adpublish.pro
 0.0.0.0 adpx-b-cdn.net
 0.0.0.0 adrelevance.se
 0.0.0.0 adrokt.com
@@ -389,6 +393,7 @@
 0.0.0.0 adsmart.com.tr
 0.0.0.0 adsmartfromsky.co.uk
 0.0.0.0 adsmartfromsky.ie
+0.0.0.0 adsmatch.io
 0.0.0.0 adsmcp.ai
 0.0.0.0 adsmedia.ro
 0.0.0.0 adsmediacore.com
@@ -447,6 +452,7 @@
 0.0.0.0 adtasticinternetmarketing.com
 0.0.0.0 adtec.ru
 0.0.0.0 adtech.de
+0.0.0.0 adtechlab.eu
 0.0.0.0 adtelligent.com
 0.0.0.0 adthink.com
 0.0.0.0 adtpix.com
@@ -497,6 +503,8 @@
 0.0.0.0 adyoulike.com
 0.0.0.0 adyoulike.net
 0.0.0.0 adz2you.net
+0.0.0.0 adzoic.com
+0.0.0.0 adzoic.xyz
 0.0.0.0 adzone.az
 0.0.0.0 adzone.live
 0.0.0.0 aerserv.com
@@ -1189,6 +1197,7 @@
 0.0.0.0 dollphoin.site
 0.0.0.0 dotmerger.com
 0.0.0.0 doubleclick.net
+0.0.0.0 dsales.online
 0.0.0.0 dsp-api.smartyads.com
 0.0.0.0 dsp-cdn.eskimi.com
 0.0.0.0 dsp-trk.eskimi.com
@@ -1372,6 +1381,8 @@
 0.0.0.0 getavid.ai
 0.0.0.0 getmyads24.com
 0.0.0.0 getpublica.com
+0.0.0.0 ggads.io
+0.0.0.0 ggads.live
 0.0.0.0 global.adform.net
 0.0.0.0 global.criteo.com
 0.0.0.0 globaladsmedia.us
@@ -1815,8 +1826,12 @@
 0.0.0.0 optimize.ad
 0.0.0.0 optimizeads.ai
 0.0.0.0 optimizeads.net
+0.0.0.0 optinadserving.com
 0.0.0.0 option.deepintent.com
 0.0.0.0 optiserve.adblade.com
+0.0.0.0 optoutadserving.com
+0.0.0.0 optoutadvertising.co.uk
+0.0.0.0 optoutadvertising.com
 0.0.0.0 orange.fi
 0.0.0.0 orangeaction.fi
 0.0.0.0 orangead.fi
@@ -2639,6 +2654,7 @@
 0.0.0.0 visitor-waardex.omnitagjs.com
 0.0.0.0 visitor.omnitagjs.com
 0.0.0.0 vistarmedia.com
+0.0.0.0 vnadsrv.com
 0.0.0.0 vokutads.com
 0.0.0.0 vokutads.xml
 0.0.0.0 vokutads.xs

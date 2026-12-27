@@ -1,7 +1,7 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12590
-# Generated: 2026-12-26 (UTC) - auto-generated, do not edit by hand
+# Total domains: 12606
+# Generated: 2026-12-27 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -238,6 +238,7 @@ ad-ops.hu
 ad-platform.biz
 ad-proxy-ws.canal-plus.com
 ad-proxy.weplayer.cc
+ad-publish.ru
 ad-risk.prt.kuaishou.com
 ad-saver.com
 ad-sdk.lenovomm.com
@@ -546,6 +547,7 @@ admarketing.yahoo.net
 admaster.cc
 admaster.co
 admaster.com.cn
+admatch.io
 admaven.com
 admax.agency
 admax.bg
@@ -631,6 +633,8 @@ adprofit.se
 adprofy.com
 adprudence.com
 adptrck.com
+adpublish.id
+adpublish.pro
 adpump.com
 adpump.com.br
 adpump.io
@@ -1144,6 +1148,7 @@ adsmart.com
 adsmart.com.tr
 adsmartfromsky.co.uk
 adsmartfromsky.ie
+adsmatch.io
 adsmcp.ai
 adsmeasurement.com
 adsmedia.ro
@@ -1217,6 +1222,7 @@ adtastic.net
 adtasticinternetmarketing.com
 adtec.ru
 adtech.de
+adtechlab.eu
 adtelligent.com
 adthink.com
 adtpix.com
@@ -1382,6 +1388,8 @@ adyoulike.com
 adyoulike.net
 adz.wattpad.com
 adz2you.net
+adzoic.com
+adzoic.xyz
 adzone.az
 adzone.live
 ae-ad-1.myhuaweicloud.com
@@ -4833,6 +4841,7 @@ drmpay.com
 dropboxexperiment.com
 drp.su
 drupalmetrics.ppg.apple.com
+dsales.online
 dsp-api.smartyads.com
 dsp-cdn.eskimi.com
 dsp-trk.eskimi.com
@@ -5692,6 +5701,8 @@ getrom.net
 getsentry.com
 gettapeads.com
 gg.gg
+ggads.io
+ggads.live
 gha-metrics.ops.amplitude.com
 giga.logs.roku.com
 gilbert.logs.roku.com
@@ -8193,10 +8204,14 @@ optimizely.pulszbingo.com
 optimizely.scratchful.com
 optimizely.spinblitz.com
 optimizely.sportsmillions.com
+optinadserving.com
 option.deepintent.com
 optiserve.adblade.com
 optitopt.com
 optmstr.com
+optoutadserving.com
+optoutadvertising.co.uk
+optoutadvertising.com
 orablyro.com
 oracleinfinity.io
 orange.fi
@@ -12107,6 +12122,7 @@ vivads.net
 vizio.adsmeasurement.com
 vl.ff.avast.com
 vmetric.twitch.tv
+vnadsrv.com
 vod-cm-ad-08-18.video.globo.com
 vofzpwh.com
 vokutads.com
