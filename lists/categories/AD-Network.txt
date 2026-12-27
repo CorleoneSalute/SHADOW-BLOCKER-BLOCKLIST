@@ -1,7 +1,7 @@
 AD NETWORK BLOCKLIST 
 
 # Total domains: 2800
-# Total platforms: 524
+# Total platforms: 532
 # Last update: 2026/12/25
 # Note: trailing "!" marks a domain as aggressive-only
 
@@ -4322,3 +4322,46 @@ hypelinks.com
 # Optimize.Ad
 
 optimize.ad
+
+# GGADS
+
+ggads.io
+
+# GoodGame LLC
+
+ggads.live
+
+# Opt Out Advertising
+
+optoutadvertising.com
+optinadserving.com
+optoutadserving.com
+optoutadvertising.co.uk
+
+# DSales
+
+dsales.online
+adzoic.com
+adzoic.xyz
+
+# vnadsrv.com
+
+vnadsrv.com
+
+# adtechlab.eu
+
+adtechlab.eu
+
+# AdMatch (AdMatch Pty Ltd)
+
+admatch.io
+
+# ООО «Райссер» (AdMatch)
+
+adsmatch.io
+adpublish.pro
+ad-publish.ru
+
+# AdPublish
+
+adpublish.id
