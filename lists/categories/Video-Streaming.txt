@@ -722,6 +722,11 @@ um-sgtm.delishkitchen.tv
 ads.every.tv
 analytics.mamadays.tv
 
+# OrkaTV
+
+ beacon.orka.tv
+ analytics.orka.tv
+
 # ============================================================
 # SPORT STREAMING
 # ============================================================
