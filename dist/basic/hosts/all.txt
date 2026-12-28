@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12139
+# Total domains: 12140
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -9346,6 +9346,7 @@
 0.0.0.0 sentry.scispace.com
 0.0.0.0 sentry.sec.miui.com
 0.0.0.0 sentry.seedr.cc
+0.0.0.0 sentry.shorttv.live
 0.0.0.0 sentry.squareup.com
 0.0.0.0 sentry.sumsub.com
 0.0.0.0 sentry.sync.me

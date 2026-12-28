@@ -1,6 +1,6 @@
 # ============================================================
 # VIDEO STREAMING BLOCKLIST - AGGRESSIVE
-# Total domains: 589
+# Total domains: 590
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -479,6 +479,7 @@ sentry.clients.nowtv.it
 sentry.justwatch.com
 sentry.like.tv
 sentry.platform24.tv
+sentry.shorttv.live
 sentry.voka.tv
 service-ad-impression-proxy.clusters.pluto.tv
 settings-analytics.hotstar.com

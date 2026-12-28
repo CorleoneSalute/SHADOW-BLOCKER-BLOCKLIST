@@ -1,6 +1,6 @@
 # ============================================================
 # VIDEO STREAMING BLOCKLIST - BASIC
-# Total domains: 541
+# Total domains: 542
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -443,6 +443,7 @@
 0.0.0.0 sentry.justwatch.com
 0.0.0.0 sentry.like.tv
 0.0.0.0 sentry.platform24.tv
+0.0.0.0 sentry.shorttv.live
 0.0.0.0 sentry.voka.tv
 0.0.0.0 service-ad-impression-proxy.clusters.pluto.tv
 0.0.0.0 settings-analytics.hotstar.com

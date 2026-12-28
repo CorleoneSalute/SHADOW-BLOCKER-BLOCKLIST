@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12660
+# Total domains: 12661
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -9756,6 +9756,7 @@
 ||sentry.scispace.com^
 ||sentry.sec.miui.com^
 ||sentry.seedr.cc^
+||sentry.shorttv.live^
 ||sentry.squareup.com^
 ||sentry.sumsub.com^
 ||sentry.sync.me^
