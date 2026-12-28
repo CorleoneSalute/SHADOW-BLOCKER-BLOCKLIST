@@ -1,7 +1,7 @@
 AD NETWORK BLOCKLIST 
 
 # Total domains: 2822
-# Total platforms: 535
+# Total platforms: 537
 # Last update: 2026/12/28
 # Note: trailing "!" marks a domain as aggressive-only
 
@@ -4380,3 +4380,25 @@ hyros.com
 # dspcdn.org
 
 dspcdn.org
+
+# Quantcast
+
+quantserve.com
+quantcount.com
+quantcast.com
+apextag.com
+qcinternal.io
+
+# Blockthrough Inc.
+
+videoplayerhub.com
+btloader.com
+ad-delivery.net
+blockthrough.com
+blockmetrics.com
+btmessage.com
+pagefair.com
+pagefair.net
+uponit.com
+upapi.net
+dns-finder.com
