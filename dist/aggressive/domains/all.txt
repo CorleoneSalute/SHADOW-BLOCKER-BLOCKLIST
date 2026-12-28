@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12650
+# Total domains: 12652
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -71,6 +71,7 @@ a.mgid.com
 a.nel.livejasmin.com
 a.optmstr.com
 a.plerdy.com
+a.proxycheck.io
 a.relayto.com
 a.rfihub.com
 a.sankakucomplex.com
@@ -2314,6 +2315,7 @@ analytics.privateinternetaccess.com
 analytics.prizepicks.com
 analytics.prizerebel.com
 analytics.protected.media
+analytics.proxycheck.io
 analytics.proxynet.io
 analytics.purevpn.com
 analytics.purplecarrot.com

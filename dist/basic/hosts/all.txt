@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12129
+# Total domains: 12131
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -65,6 +65,7 @@
 0.0.0.0 a.mgid.com
 0.0.0.0 a.optmstr.com
 0.0.0.0 a.plerdy.com
+0.0.0.0 a.proxycheck.io
 0.0.0.0 a.relayto.com
 0.0.0.0 a.rfihub.com
 0.0.0.0 a.sankakucomplex.com
@@ -2262,6 +2263,7 @@
 0.0.0.0 analytics.prizepicks.com
 0.0.0.0 analytics.prizerebel.com
 0.0.0.0 analytics.protected.media
+0.0.0.0 analytics.proxycheck.io
 0.0.0.0 analytics.proxynet.io
 0.0.0.0 analytics.purevpn.com
 0.0.0.0 analytics.purplecarrot.com
