@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12152
+# Total domains: 12153
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -11127,6 +11127,7 @@
 0.0.0.0 tracking.pixlr.com
 0.0.0.0 tracking.playit.pk
 0.0.0.0 tracking.podigee.com
+0.0.0.0 tracking.pornhoarder.tv
 0.0.0.0 tracking.preply.com
 0.0.0.0 tracking.privateinternetaccess.com
 0.0.0.0 tracking.prizerebel.com

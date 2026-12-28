@@ -1,6 +1,6 @@
 # ============================================================
 # ADULT CONTENT BLOCKLIST - BASIC
-# Total domains: 147
+# Total domains: 148
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -145,6 +145,7 @@ sqlmetrics.ord.myfreecams.com
 track.cam4.com
 track.shemale-club.com
 tracking.hentaitv.us
+tracking.pornhoarder.tv
 trk.account.stripchat.com
 trk.bellesa.co
 trk.notify.stripchat.com

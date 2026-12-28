@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12673
+# Total domains: 12674
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -11598,6 +11598,7 @@
 ||tracking.podcorn.com^
 ||tracking.podigee.com^
 ||tracking.podscribe.com^
+||tracking.pornhoarder.tv^
 ||tracking.preply.com^
 ||tracking.privateinternetaccess.com^
 ||tracking.prizerebel.com^
