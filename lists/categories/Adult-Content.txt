@@ -317,3 +317,7 @@ ad.angel-live.com
 # pornhoarder.tv
 
 tracking.pornhoarder.tv
+
+# juicyvid.com
+
+trk.juicyvid.com
