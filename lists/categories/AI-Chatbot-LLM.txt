@@ -115,3 +115,9 @@ mktr2.com
 # Grok (SpaceXSI)
 
 analytics.grok.com
+
+# Easy AI Technology Solutions Co., Ltd.
+
+metric.easyaichat.app
+meta-ads.geteasy.ai
+metric.geteasy.ai
