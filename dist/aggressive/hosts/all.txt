@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12635
+# Total domains: 12636
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -4879,6 +4879,7 @@
 0.0.0.0 dsp.zetaglobal.com
 0.0.0.0 dspbeacons.ihasdsp.inmobi.com
 0.0.0.0 dspbeacons.old.ihasdsp.inmobi.com
+0.0.0.0 dspcdn.org
 0.0.0.0 dsplog-adnet.vivo.com.cn
 0.0.0.0 dsstat.kaspersky.com
 0.0.0.0 dt-cdn.net

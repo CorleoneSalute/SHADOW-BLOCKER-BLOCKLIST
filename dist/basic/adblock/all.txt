@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12114
+# Total domains: 12115
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -4734,6 +4734,7 @@
 ||dsp.zetaglobal.com^
 ||dspbeacons.ihasdsp.inmobi.com^
 ||dspbeacons.old.ihasdsp.inmobi.com^
+||dspcdn.org^
 ||dsplog-adnet.vivo.com.cn^
 ||dsstat.kaspersky.com^
 ||dt-cdn.net^

@@ -1,6 +1,6 @@
 # ============================================================
 # AD NETWORK BLOCKLIST - AGGRESSIVE
-# Total domains: 2821
+# Total domains: 2822
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1226,6 +1226,7 @@
 0.0.0.0 dsp.yahoo.com
 0.0.0.0 dspbeacons.ihasdsp.inmobi.com
 0.0.0.0 dspbeacons.old.ihasdsp.inmobi.com
+0.0.0.0 dspcdn.org
 0.0.0.0 dt-cdn.net
 0.0.0.0 dt00.net
 0.0.0.0 dt07.net

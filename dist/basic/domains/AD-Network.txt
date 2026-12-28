@@ -1,6 +1,6 @@
 # ============================================================
 # AD NETWORK BLOCKLIST - BASIC
-# Total domains: 2811
+# Total domains: 2812
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1222,6 +1222,7 @@ dsp.viantinc.com
 dsp.yahoo.com
 dspbeacons.ihasdsp.inmobi.com
 dspbeacons.old.ihasdsp.inmobi.com
+dspcdn.org
 dt-cdn.net
 dt00.net
 dt07.net
