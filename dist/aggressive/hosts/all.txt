@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12671
+# Total domains: 12672
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -11507,6 +11507,7 @@
 0.0.0.0 tracking.fresha.com
 0.0.0.0 tracking.fun88.com
 0.0.0.0 tracking.fyber.com
+0.0.0.0 tracking.gain.tv
 0.0.0.0 tracking.geforcenow.com
 0.0.0.0 tracking.getinvisiblehand.com
 0.0.0.0 tracking.giphy.com

@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12150
+# Total domains: 12151
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -11038,6 +11038,7 @@
 ||tracking.fresha.com^
 ||tracking.fun88.com^
 ||tracking.fyber.com^
+||tracking.gain.tv^
 ||tracking.geforcenow.com^
 ||tracking.getinvisiblehand.com^
 ||tracking.giphy.com^

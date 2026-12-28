@@ -1,6 +1,6 @@
 # ============================================================
 # VIDEO STREAMING BLOCKLIST - AGGRESSIVE
-# Total domains: 592
+# Total domains: 593
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -545,6 +545,7 @@
 ||track.netogo.tv^
 ||track.parsely.com^
 ||track.ses.fox.com^
+||tracking.gain.tv^
 ||tracking.hbomax.com^
 ||tracking.hulu.com^
 ||tracking.ib48440.noreply.dishtv.in^
