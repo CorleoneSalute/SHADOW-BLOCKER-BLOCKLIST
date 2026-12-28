@@ -742,6 +742,11 @@ analytics.mamadays.tv
 
  sentry.shorttv.live
 
+ # Streamhub Limited
+
+ streamhub.co.uk
+ streamhub.co.jp
+
 # ============================================================
 # SPORT STREAMING
 # ============================================================
