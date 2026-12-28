@@ -380,3 +380,11 @@ sentry.duetapp.net
 
 track.meetwithmature.com
 track.placetochat.com
+
+# Befriendswith Ltd
+
+ev.chitchat.tv
+
+# LivU
+
+tracking.livuchat.com
