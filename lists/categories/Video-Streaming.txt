@@ -747,6 +747,10 @@ analytics.mamadays.tv
  streamhub.co.uk
  streamhub.co.jp
 
+ # GAİN
+
+ tracking.gain.tv
+
 # ============================================================
 # SPORT STREAMING
 # ============================================================
