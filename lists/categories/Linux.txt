@@ -132,3 +132,8 @@ sentry.adelielinux.org
 
 sentry.cloudlinux.com
 logger.cloudlinux.com
+
+# AlmaLinux OS Foundation
+
+matomo.almalinux.org
+sentry.almalinux.org
