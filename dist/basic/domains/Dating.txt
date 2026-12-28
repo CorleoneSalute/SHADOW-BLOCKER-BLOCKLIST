@@ -1,6 +1,6 @@
 # ============================================================
 # DATING BLOCKLIST - BASIC
-# Total domains: 300
+# Total domains: 302
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -63,6 +63,7 @@ dtiure.com
 dtngsr.com
 dtnpay.com
 ebonyflirt.com
+ev.chitchat.tv
 fastcupid.com
 ffn.com
 filipinofriendfinder.com
@@ -268,6 +269,7 @@ tracking.japancupid.com
 tracking.kenyancupid.com
 tracking.koreancupid.com
 tracking.latinamericancupid.com
+tracking.livuchat.com
 tracking.malaysiancupid.com
 tracking.mexicancupid.com
 tracking.militarycupid.com

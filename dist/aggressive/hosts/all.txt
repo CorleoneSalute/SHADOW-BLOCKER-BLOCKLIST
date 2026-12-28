@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12671
+# Total domains: 12673
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -5123,6 +5123,7 @@
 0.0.0.0 eur-ukp.adsrvr.org
 0.0.0.0 europe.event-tracking.samsung.com
 0.0.0.0 euw.unrulymedia.com
+0.0.0.0 ev.chitchat.tv
 0.0.0.0 evadav.com
 0.0.0.0 evassmat.com
 0.0.0.0 event-api.blissdrama.tv
@@ -11552,6 +11553,7 @@
 0.0.0.0 tracking.lenovo.com
 0.0.0.0 tracking.lenovopartnernetwork.com
 0.0.0.0 tracking.livechatinc.com
+0.0.0.0 tracking.livuchat.com
 0.0.0.0 tracking.loopcloud.com
 0.0.0.0 tracking.malaysiancupid.com
 0.0.0.0 tracking.marketing.untappd.com

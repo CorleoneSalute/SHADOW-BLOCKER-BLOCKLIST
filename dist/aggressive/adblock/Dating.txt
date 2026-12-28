@@ -1,6 +1,6 @@
 # ============================================================
 # DATING BLOCKLIST - AGGRESSIVE
-# Total domains: 301
+# Total domains: 303
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -64,6 +64,7 @@
 ||dtnpay.com^
 ||ebonyflirt.com^
 ||etl.tindersparks.com^
+||ev.chitchat.tv^
 ||fastcupid.com^
 ||ffn.com^
 ||filipinofriendfinder.com^
@@ -269,6 +270,7 @@
 ||tracking.kenyancupid.com^
 ||tracking.koreancupid.com^
 ||tracking.latinamericancupid.com^
+||tracking.livuchat.com^
 ||tracking.malaysiancupid.com^
 ||tracking.mexicancupid.com^
 ||tracking.militarycupid.com^

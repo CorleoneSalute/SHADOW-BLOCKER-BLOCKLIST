@@ -1,6 +1,6 @@
 # DATING APPS BLOCKLIST 
 
-# Total domains: 301
+# Total domains: 303
 # Last update: 2026/12/28
 # Note: trailing "!" marks a domain as aggressive-only
 
