@@ -1,6 +1,6 @@
 # ============================================================
 # BETTING BLOCKLIST - BASIC
-# Total domains: 483
+# Total domains: 484
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -249,6 +249,7 @@ logging.virginbet.com
 logs.gnosis.io
 logs.replaypoker.com
 logs.thrillzz.com
+matomo.betgames.tv
 mcp.analytics.gnosis.io
 metric.luckyslots.net
 metric.megawinslots.com

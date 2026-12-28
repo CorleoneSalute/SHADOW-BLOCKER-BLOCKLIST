@@ -1,6 +1,6 @@
 # ============================================================
 # BETTING BLOCKLIST - AGGRESSIVE
-# Total domains: 492
+# Total domains: 493
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -251,6 +251,7 @@ logging.virginbet.com
 logs.gnosis.io
 logs.replaypoker.com
 logs.thrillzz.com
+matomo.betgames.tv
 mcp.analytics.gnosis.io
 metric.luckyslots.net
 metric.megawinslots.com
