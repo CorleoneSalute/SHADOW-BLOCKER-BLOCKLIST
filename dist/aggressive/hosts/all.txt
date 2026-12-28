@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12667
+# Total domains: 12669
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -10472,6 +10472,8 @@
 0.0.0.0 streamadblocker.xyz
 0.0.0.0 streamback.ff.avast.sec.miui.com
 0.0.0.0 streamedby.com
+0.0.0.0 streamhub.co.jp
+0.0.0.0 streamhub.co.uk
 0.0.0.0 streaming.conviva.com
 0.0.0.0 streamnoads.com
 0.0.0.0 streamrail.com

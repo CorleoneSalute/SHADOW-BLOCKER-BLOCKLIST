@@ -1,6 +1,6 @@
 # ============================================================
 # VIDEO STREAMING BLOCKLIST - AGGRESSIVE
-# Total domains: 590
+# Total domains: 592
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -510,6 +510,8 @@ stats.nicovideo.jp
 stats.tou.tv
 stats.youku.com
 stg.jwpltx.com
+streamhub.co.jp
+streamhub.co.uk
 streaming.conviva.com
 t.campaign.adobe.tv2.dk
 t4.campaign.adobe.tv2.dk

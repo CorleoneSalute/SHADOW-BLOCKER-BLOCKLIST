@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12146
+# Total domains: 12148
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -10038,6 +10038,8 @@
 ||stream.zetaglobal.com^
 ||streamadblocker.xyz^
 ||streamedby.com^
+||streamhub.co.jp^
+||streamhub.co.uk^
 ||streaming.conviva.com^
 ||streamnoads.com^
 ||streamrail.com^
