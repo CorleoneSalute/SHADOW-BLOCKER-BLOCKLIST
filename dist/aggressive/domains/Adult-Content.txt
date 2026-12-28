@@ -1,6 +1,6 @@
 # ============================================================
 # ADULT CONTENT BLOCKLIST - AGGRESSIVE
-# Total domains: 159
+# Total domains: 163
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -10,6 +10,7 @@ a.nel.livejasmin.com
 a.sankakucomplex.com
 ab.cams.com
 ad.adbkm.com
+ad.angel-live.com
 ad.javmost.com
 ad.porngo.com
 ad.stripchat.ninja
@@ -76,6 +77,7 @@ choto.click
 click2.javhd.com
 collector.auth.xhamster1.desi
 collector.auth.xhamster3.com
+collector.bestxh.live
 collector.fap.house
 collector.faphouse.com
 collector.faphouse.tv
@@ -91,9 +93,11 @@ collector.xhamster19.com
 collector.xhamster2.com
 collector.xhamster8.com
 collector.xhbig.com
+collector.xhclub.live
 collector.xhday.com
 collector.xhit.live
 collector.xhlife.today
+collector.xhpro.live
 collector.xhstream.digital
 collector.xhtotal.com
 collector.xhvid.com
