@@ -1,6 +1,6 @@
 # ============================================================
 # MESSAGING BLOCKLIST - BASIC
-# Total domains: 48
+# Total domains: 50
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -52,4 +52,6 @@
 ||sentry-uit.line-apps.com^
 ||sentry.matrix.org^
 ||sentry.tools.element.io^
+||sentry.yalla.live^
+||sentry.yallapay.live^
 ||telemetry.mattermost.com^

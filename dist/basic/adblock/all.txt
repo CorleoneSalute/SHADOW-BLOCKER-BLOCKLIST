@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12144
+# Total domains: 12146
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -9364,6 +9364,8 @@
 ||sentry.voka.tv^
 ||sentry.work.ink^
 ||sentry.xinchenai.com^
+||sentry.yalla.live^
+||sentry.yallapay.live^
 ||sentry.zopim.com^
 ||sentry1.foxxum.com^
 ||sentry2-client.cos.io^

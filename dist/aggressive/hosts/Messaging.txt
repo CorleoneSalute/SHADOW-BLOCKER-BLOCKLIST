@@ -1,6 +1,6 @@
 # ============================================================
 # MESSAGING BLOCKLIST - AGGRESSIVE
-# Total domains: 52
+# Total domains: 54
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -56,4 +56,6 @@
 0.0.0.0 sentry-uit.line-apps.com
 0.0.0.0 sentry.matrix.org
 0.0.0.0 sentry.tools.element.io
+0.0.0.0 sentry.yalla.live
+0.0.0.0 sentry.yallapay.live
 0.0.0.0 telemetry.mattermost.com
