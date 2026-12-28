@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12138
+# Total domains: 12139
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -9326,6 +9326,7 @@
 ||sentry.klippa.com^
 ||sentry.kugou.com^
 ||sentry.lastpass.com^
+||sentry.like.tv^
 ||sentry.lingq.com^
 ||sentry.logging.deutschlandgpt.de^
 ||sentry.logging.eu-de.prod.deutschlandgpt.de^
