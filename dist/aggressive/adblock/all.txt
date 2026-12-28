@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12669
+# Total domains: 12671
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -11272,6 +11272,7 @@
 ||track.maya.live^
 ||track.mayhem.cbssports.com^
 ||track.me.eu.panasonic.com^
+||track.meetwithmature.com^
 ||track.mgid.com^
 ||track.myflotracker.com^
 ||track.nativo.com^
@@ -11291,6 +11292,7 @@
 ||track.paytm.com.edgekey.net^
 ||track.period-tracker.com^
 ||track.periodcalendar.net^
+||track.placetochat.com^
 ||track.plista.com^
 ||track.plotx.io^
 ||track.poker.zynga.com^

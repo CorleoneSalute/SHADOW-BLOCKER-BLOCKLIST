@@ -1,6 +1,6 @@
 # ============================================================
 # DATING BLOCKLIST - BASIC
-# Total domains: 298
+# Total domains: 300
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -243,6 +243,8 @@
 ||track.anastasiadate.com^
 ||track.datemyage.com^
 ||track.getonce.com^
+||track.meetwithmature.com^
+||track.placetochat.com^
 ||tracking.afrointroductions.com^
 ||tracking.astrocupid.com^
 ||tracking.bbwcupid.com^
