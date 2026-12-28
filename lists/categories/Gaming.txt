@@ -222,3 +222,7 @@ metrics.player-val.eu
 ATLauncher
 
 analytics.atlauncher.com
+
+# Zula
+
+tracking.zulaoyun.com
