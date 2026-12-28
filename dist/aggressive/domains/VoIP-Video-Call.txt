@@ -1,6 +1,6 @@
 # ============================================================
 # VOIP VIDEO CALL BLOCKLIST - AGGRESSIVE
-# Total domains: 60
+# Total domains: 59
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -34,7 +34,6 @@ collector.callstats.io
 de-analytics.ringcentral.com
 dogfood.telemetry.zoomconnector.com
 eu.telemetry.zoomconnector.com
-ev.chitchat.tv
 flingoads.com
 go.telemetry.zoomconnector.com
 in.telemetry.zoomconnector.com

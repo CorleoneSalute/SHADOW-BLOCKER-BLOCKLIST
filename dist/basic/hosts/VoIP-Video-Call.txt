@@ -1,6 +1,6 @@
 # ============================================================
 # VOIP VIDEO CALL BLOCKLIST - BASIC
-# Total domains: 56
+# Total domains: 55
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -31,7 +31,6 @@
 0.0.0.0 de-analytics.ringcentral.com
 0.0.0.0 dogfood.telemetry.zoomconnector.com
 0.0.0.0 eu.telemetry.zoomconnector.com
-0.0.0.0 ev.chitchat.tv
 0.0.0.0 flingoads.com
 0.0.0.0 go.telemetry.zoomconnector.com
 0.0.0.0 in.telemetry.zoomconnector.com

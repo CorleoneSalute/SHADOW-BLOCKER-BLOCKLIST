@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12672
+# Total domains: 12671
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -5123,7 +5123,6 @@ eunsetee.com
 eur-ukp.adsrvr.org
 europe.event-tracking.samsung.com
 euw.unrulymedia.com
-ev.chitchat.tv
 evadav.com
 evassmat.com
 event-api.blissdrama.tv

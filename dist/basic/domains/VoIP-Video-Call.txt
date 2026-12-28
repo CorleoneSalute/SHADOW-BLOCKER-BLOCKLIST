@@ -1,6 +1,6 @@
 # ============================================================
 # VOIP VIDEO CALL BLOCKLIST - BASIC
-# Total domains: 56
+# Total domains: 55
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -31,7 +31,6 @@ collector-muon-metrics.us.aggmet.o.webex.com
 de-analytics.ringcentral.com
 dogfood.telemetry.zoomconnector.com
 eu.telemetry.zoomconnector.com
-ev.chitchat.tv
 flingoads.com
 go.telemetry.zoomconnector.com
 in.telemetry.zoomconnector.com
