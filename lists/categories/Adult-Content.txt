@@ -77,6 +77,9 @@ collector.xhit.live
 collector.auth.xhamster1.desi
 collector.xhamster1.pw
 collector.xhtotal.com
+collector.xhclub.live
+collector.xhpro.live
+collector.bestxh.live
 
 # TXXX
 
@@ -306,3 +309,7 @@ analytics.trash.porn
 # FREEWEB-VISION / Netlook, s.r.o.
 
 a.freevideo.cz
+
+# REAS, Inc. (株式会社リアズ)
+
+ad.angel-live.com
