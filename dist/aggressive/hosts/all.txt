@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12642
+# Total domains: 12645
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -10053,6 +10053,7 @@
 0.0.0.0 smetrics.fertilitylifelines.com
 0.0.0.0 smetrics.foxbusiness.com
 0.0.0.0 smetrics.help.hulu.com
+0.0.0.0 smetrics.identityguard.com
 0.0.0.0 smetrics.lww.com
 0.0.0.0 smetrics.majestic.co.uk
 0.0.0.0 smetrics.mdlive.com
@@ -11153,6 +11154,7 @@
 0.0.0.0 track.anzu.io
 0.0.0.0 track.appsflyer.com
 0.0.0.0 track.appsflyersdk.com
+0.0.0.0 track.aura.com
 0.0.0.0 track.bagelcode.com
 0.0.0.0 track.baseball.cbssports.com
 0.0.0.0 track.basketball.cbssports.com
@@ -11224,6 +11226,7 @@
 0.0.0.0 track.heyrecipe.com
 0.0.0.0 track.hg.healthgrades.com
 0.0.0.0 track.hockey.cbssports.com
+0.0.0.0 track.identityguard.com
 0.0.0.0 track.infomaniak.com
 0.0.0.0 track.joinsprouthealth.com
 0.0.0.0 track.joturl.com

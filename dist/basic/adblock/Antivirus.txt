@@ -1,6 +1,6 @@
 # ============================================================
 # ANTIVIRUS BLOCKLIST - BASIC
-# Total domains: 82
+# Total domains: 85
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -59,6 +59,7 @@
 ||sftelemetry.sophos.com^
 ||sls-telemetry.sophosupd.com^
 ||smetrics.bitdefender.com^
+||smetrics.identityguard.com^
 ||sstats.bitdefender.com^
 ||stat.360safe.com^
 ||stat.avira.com^
@@ -82,6 +83,8 @@
 ||telemetry.mcafee.com^
 ||telemetry.mobile.api.mcafee.com^
 ||telemetry.norton.com^
+||track.aura.com^
+||track.identityguard.com^
 ||tracking.avast.com^
 ||tracking.avg.com^
 ||v7.stats.avast.com^

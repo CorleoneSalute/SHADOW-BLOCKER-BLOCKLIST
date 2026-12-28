@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12121
+# Total domains: 12124
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -9636,6 +9636,7 @@
 ||smetrics.fertilitylifelines.com^
 ||smetrics.foxbusiness.com^
 ||smetrics.help.hulu.com^
+||smetrics.identityguard.com^
 ||smetrics.lww.com^
 ||smetrics.majestic.co.uk^
 ||smetrics.mdlive.com^
@@ -10686,6 +10687,7 @@
 ||track.anzu.io^
 ||track.appsflyer.com^
 ||track.appsflyersdk.com^
+||track.aura.com^
 ||track.bagelcode.com^
 ||track.baseball.cbssports.com^
 ||track.basketball.cbssports.com^
@@ -10756,6 +10758,7 @@
 ||track.hellofresh.com^
 ||track.heyrecipe.com^
 ||track.hockey.cbssports.com^
+||track.identityguard.com^
 ||track.infomaniak.com^
 ||track.joinsprouthealth.com^
 ||track.joturl.com^
