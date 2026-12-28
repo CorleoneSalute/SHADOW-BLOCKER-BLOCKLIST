@@ -1,6 +1,6 @@
 # ============================================================
 # ADULT CONTENT BLOCKLIST - AGGRESSIVE
-# Total domains: 164
+# Total domains: 165
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -164,6 +164,7 @@
 0.0.0.0 tracking.pornhoarder.tv
 0.0.0.0 trk.account.stripchat.com
 0.0.0.0 trk.bellesa.co
+0.0.0.0 trk.juicyvid.com
 0.0.0.0 trk.notify.stripchat.com
 0.0.0.0 trk.sender.stripchat.com
 0.0.0.0 xham.live

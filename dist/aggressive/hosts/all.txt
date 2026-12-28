@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12675
+# Total domains: 12676
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -11752,6 +11752,7 @@
 0.0.0.0 trk.hi.pvolve.com
 0.0.0.0 trk.jackpota.com
 0.0.0.0 trk.joturl.com
+0.0.0.0 trk.juicyvid.com
 0.0.0.0 trk.mg.vimeo.com
 0.0.0.0 trk.notify.stripchat.com
 0.0.0.0 trk.orange.be

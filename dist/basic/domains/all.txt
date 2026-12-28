@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12154
+# Total domains: 12155
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -11280,6 +11280,7 @@ trk.helios.ligatus.com
 trk.hi.pvolve.com
 trk.jackpota.com
 trk.joturl.com
+trk.juicyvid.com
 trk.mg.vimeo.com
 trk.notify.stripchat.com
 trk.orange.be
