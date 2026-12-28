@@ -1,6 +1,6 @@
 # ============================================================
 # TELEHEALTH DIGITAL HEALTH BLOCKLIST - AGGRESSIVE
-# Total domains: 107
+# Total domains: 109
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -63,6 +63,7 @@ logrocket-trial.teladoc.com
 logs-raw.carbonhealth.com
 logs.bright.md
 logs.carbonhealth.com
+logs.corp.sprucehealth.com
 logs.vosita.com
 logstash-metrics.carbonhealth.com
 logstash.carbonhealth.com
@@ -109,6 +110,7 @@ track.purehealthyhabits.com
 track.solvhealth.com
 tracking-livestage.solvhealth.com
 tracking.amwell.com
+tracking.mixmax.sprucehealth.com
 web-analytics.thr.consult.evisit.com
 web.metrics.prod.cvshealth.com
 www.analytics.docdoc.ru

@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12640
+# Total domains: 12642
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -6929,6 +6929,7 @@
 0.0.0.0 logs.cachyos.org
 0.0.0.0 logs.carbonhealth.com
 0.0.0.0 logs.circle.so
+0.0.0.0 logs.corp.sprucehealth.com
 0.0.0.0 logs.dds.lenovo.com
 0.0.0.0 logs.dev.sr.roku.com
 0.0.0.0 logs.eu1.juspay.io
@@ -11534,6 +11535,7 @@
 0.0.0.0 tracking.militarycupid.com
 0.0.0.0 tracking.mindbodyonline.com
 0.0.0.0 tracking.miui.com
+0.0.0.0 tracking.mixmax.sprucehealth.com
 0.0.0.0 tracking.mkt-email.samsungsds.com
 0.0.0.0 tracking.moneysms.co
 0.0.0.0 tracking.morgen.so

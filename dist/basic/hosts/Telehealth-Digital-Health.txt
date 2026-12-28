@@ -1,6 +1,6 @@
 # ============================================================
 # TELEHEALTH DIGITAL HEALTH BLOCKLIST - BASIC
-# Total domains: 101
+# Total domains: 103
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -60,6 +60,7 @@
 0.0.0.0 logs-raw.carbonhealth.com
 0.0.0.0 logs.bright.md
 0.0.0.0 logs.carbonhealth.com
+0.0.0.0 logs.corp.sprucehealth.com
 0.0.0.0 logs.vosita.com
 0.0.0.0 logstash-metrics.carbonhealth.com
 0.0.0.0 logstash.carbonhealth.com
@@ -103,6 +104,7 @@
 0.0.0.0 track.solvhealth.com
 0.0.0.0 tracking-livestage.solvhealth.com
 0.0.0.0 tracking.amwell.com
+0.0.0.0 tracking.mixmax.sprucehealth.com
 0.0.0.0 web-analytics.thr.consult.evisit.com
 0.0.0.0 web.metrics.prod.cvshealth.com
 0.0.0.0 www.analytics.docdoc.ru
