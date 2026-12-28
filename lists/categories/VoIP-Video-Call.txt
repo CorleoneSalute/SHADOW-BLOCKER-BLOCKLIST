@@ -89,3 +89,7 @@ flingoads.com
 # BrightChat Meet
 
 stat.brightchat.org !
+
+# Befriendswith Ltd
+
+ev.chitchat.tv
