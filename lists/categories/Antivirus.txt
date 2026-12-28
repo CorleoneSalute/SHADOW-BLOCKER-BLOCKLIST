@@ -117,3 +117,9 @@ analytics.csasecurityapp.com
 # securewalle.com ⚠️ malware/scareware
 
 securewalle.com
+
+# Intersections Inc.
+
+track.aura.com
+smetrics.identityguard.com
+track.identityguard.com
