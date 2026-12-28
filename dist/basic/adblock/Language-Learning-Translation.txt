@@ -1,6 +1,6 @@
 # ============================================================
 # LANGUAGE LEARNING TRANSLATION BLOCKLIST - BASIC
-# Total domains: 59
+# Total domains: 60
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -54,6 +54,7 @@
 ||applog.linguee.com^
 ||collect.babbel.com^
 ||collect.babbel.io^
+||grammarly.io^
 ||logs.tandem.net^
 ||marketing-tracker.babbel.com^
 ||metrics.cambly.com^

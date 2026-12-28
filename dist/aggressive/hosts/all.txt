@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12645
+# Total domains: 12646
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -5805,6 +5805,7 @@
 0.0.0.0 grafana-logs-mgmt.infra-cloud1.arte.tv
 0.0.0.0 grafana.acr.roku.com
 0.0.0.0 graffiti-tags.apple.com
+0.0.0.0 grammarly.io
 0.0.0.0 granniestomeet.com
 0.0.0.0 graph.whatsapp.com
 0.0.0.0 graph.whatsapp.net

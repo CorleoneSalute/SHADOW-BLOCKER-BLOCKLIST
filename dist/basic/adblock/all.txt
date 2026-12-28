@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12124
+# Total domains: 12125
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -5577,6 +5577,7 @@
 ||grafana-logs-mgmt.infra-cloud1.arte.tv^
 ||grafana.acr.roku.com^
 ||graffiti-tags.apple.com^
+||grammarly.io^
 ||granniestomeet.com^
 ||graph.zetaglobal.com^
 ||graphics.adultfriendfinder.com^
