@@ -1,6 +1,6 @@
 # ============================================================
 # VIDEO STREAMING BLOCKLIST - AGGRESSIVE
-# Total domains: 584
+# Total domains: 588
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -29,6 +29,7 @@
 ||ad-server.pluto.tv^
 ||ad.1movies.tv^
 ||ad.9tv.co.il^
+||ad.alx.24h.tv^
 ||ad.aniu.tv^
 ||ad.cp68.ott.cibntv.net^
 ||ad.iqiyi.com^
@@ -340,6 +341,7 @@
 ||metric.brightcove.com^
 ||metrics-freedommedia.platform24.tv^
 ||metrics-service.prod.netflix.net^
+||metrics.24h.tv^
 ||metrics.24htv.platform24.tv^
 ||metrics.abema.tv^
 ||metrics.binge.com.au^
@@ -471,6 +473,7 @@
 ||sdk.conviva.com^
 ||segment.fntvchannel.com^
 ||sentry-back.bolshoe.tv^
+||sentry.24h.tv^
 ||sentry.bolshoe.tv^
 ||sentry.clients.nowtv.it^
 ||sentry.justwatch.com^
@@ -588,4 +591,5 @@
 ||xmerr.log.mgtv.com^
 ||youbora.com^
 ||youboranqs01.com^
+||youtrack.24h.tv^
 ||youtrack.ops.connatix.com^

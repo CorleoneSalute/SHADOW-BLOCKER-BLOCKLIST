@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12131
+# Total domains: 12135
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -256,6 +256,7 @@
 0.0.0.0 ad.adsrvr.org
 0.0.0.0 ad.afreecatv.com
 0.0.0.0 ad.alipay.com
+0.0.0.0 ad.alx.24h.tv
 0.0.0.0 ad.angel-live.com
 0.0.0.0 ad.aniu.tv
 0.0.0.0 ad.api.biligame.net
@@ -7037,6 +7038,7 @@
 0.0.0.0 metrics-tracking.revolut.com
 0.0.0.0 metrics-v2.datadome.co
 0.0.0.0 metrics.1password.com
+0.0.0.0 metrics.24h.tv
 0.0.0.0 metrics.24htv.platform24.tv
 0.0.0.0 metrics.5bet.com
 0.0.0.0 metrics.abema.tv
@@ -9271,6 +9273,7 @@
 0.0.0.0 sentry-th.line-apps.com
 0.0.0.0 sentry-uit.line-apps.com
 0.0.0.0 sentry-ws.infomaniak.com
+0.0.0.0 sentry.24h.tv
 0.0.0.0 sentry.adelielinux.org
 0.0.0.0 sentry.antarcticwallet.com
 0.0.0.0 sentry.api.236zlot.com
@@ -12070,6 +12073,7 @@
 0.0.0.0 youboranqs01.com
 0.0.0.0 yourmonday97.live
 0.0.0.0 yourpcsolutions.com
+0.0.0.0 youtrack.24h.tv
 0.0.0.0 youtrack.idscan.net
 0.0.0.0 youtrack.ops.connatix.com
 0.0.0.0 youtube-analytics.googleapis.com
