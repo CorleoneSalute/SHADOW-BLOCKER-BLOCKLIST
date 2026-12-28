@@ -1,7 +1,7 @@
 AD NETWORK BLOCKLIST 
 
 # Total domains: 2821
-# Total platforms: 534
+# Total platforms: 535
 # Last update: 2026/12/27
 # Note: trailing "!" marks a domain as aggressive-only
 
@@ -4376,3 +4376,7 @@ bmcdn7.com
 # Hyros
 
 hyros.com
+
+# dspcdn.org
+
+dspcdn.org
