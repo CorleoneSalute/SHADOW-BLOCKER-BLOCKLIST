@@ -253,3 +253,10 @@ outlogic.io
 # INMARKET (FTC January 2024 restricted)
 inmarket.com
 sdk.inmarket.com
+
+# Digital Squad (EMATCH)
+
+squadata.net
+easydmp.net
+email-match.net
+email-match.com
