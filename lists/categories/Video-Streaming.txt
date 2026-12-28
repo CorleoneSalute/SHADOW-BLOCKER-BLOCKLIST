@@ -738,6 +738,10 @@ analytics.mamadays.tv
 
  sentry.like.tv
 
+ # ShortMax
+
+ sentry.shorttv.live
+
 # ============================================================
 # SPORT STREAMING
 # ============================================================
