@@ -1,7 +1,7 @@
 # BETTING BLOCKLIST
 
 # Total domains: 492
-# Total platforms: 140
+# Total platforms: 141
 # Last update: 2026/12/27
 # Note: trailing "!" marks a domain as aggressive-only
 
@@ -847,3 +847,7 @@ popads.lvbet.pl
 # BETFAN Sp. z o.o.
 
 sgtm.betfan.pl
+
+# BetGames (BetGames.TV)
+
+matomo.betgames.tv
