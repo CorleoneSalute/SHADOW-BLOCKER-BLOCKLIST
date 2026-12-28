@@ -258,3 +258,10 @@ ad.rejuvacare.com
 
 logs.corp.sprucehealth.com
 tracking.mixmax.sprucehealth.com
+
+# Pro Psychotherapie e.V.
+
+analytics.therapie.de
+metrics.therapie.de
+piwik.therapie.de
+sentry.therapie.de
