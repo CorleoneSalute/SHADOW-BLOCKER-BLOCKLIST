@@ -1,6 +1,6 @@
 # ============================================================
 # TELEHEALTH DIGITAL HEALTH BLOCKLIST - BASIC
-# Total domains: 103
+# Total domains: 107
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -33,6 +33,7 @@
 0.0.0.0 analytics.pharmacychecker.com
 0.0.0.0 analytics.quartethealth.com
 0.0.0.0 analytics.telushealth.com
+0.0.0.0 analytics.therapie.de
 0.0.0.0 analytics.timedochealth.com
 0.0.0.0 analytics.vsee.net
 0.0.0.0 analytics01.carbonhealth.com
@@ -74,6 +75,7 @@
 0.0.0.0 metrics.healthvana.com
 0.0.0.0 metrics.herself-health.com
 0.0.0.0 metrics.plushcare.com
+0.0.0.0 metrics.therapie.de
 0.0.0.0 metrics.wellnessosteo.com.au
 0.0.0.0 mktg.e.mycare.commonspirit.org
 0.0.0.0 origin-metrics-east.cvshealth.com
@@ -84,9 +86,11 @@
 0.0.0.0 otel-collector.hub.bright.md
 0.0.0.0 otel-http.khealth.com
 0.0.0.0 otel.bask.health
+0.0.0.0 piwik.therapie.de
 0.0.0.0 pixel.americanwell.com
 0.0.0.0 preview.analytics.medic.chat
 0.0.0.0 sentry.infra.alto.com
+0.0.0.0 sentry.therapie.de
 0.0.0.0 services-metrics.infra.alto.com
 0.0.0.0 sgtm.nurx.com
 0.0.0.0 slack-metrics.infra.alto.com

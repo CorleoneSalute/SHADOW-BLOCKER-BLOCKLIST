@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12140
+# Total domains: 12144
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -2404,6 +2404,7 @@ analytics.tensor.trade
 analytics.textra.me
 analytics.thalesmarket.io
 analytics.theknot.com
+analytics.therapie.de
 analytics.thirstie.com
 analytics.ticketmaster.co.nz
 analytics.ticketmaster.dk
@@ -7277,6 +7278,7 @@ metrics.telemetry.data.nvidia.cn
 metrics.telemetry.data.nvidia.com
 metrics.teleport.nvidia.com
 metrics.theknot.com
+metrics.therapie.de
 metrics.ticketmaster.de
 metrics.toluna.com
 metrics.trento.suse.com
@@ -8185,6 +8187,7 @@ pips.taboola.com
 pisterper.com
 piwik-8734.kxcdn.com
 piwik-bz.apple.com
+piwik.therapie.de
 piwik.uloz.to
 pix-h.infinitepay.io
 pix.as.criteo.net
@@ -9351,6 +9354,7 @@ sentry.squareup.com
 sentry.sumsub.com
 sentry.sync.me
 sentry.system76.com
+sentry.therapie.de
 sentry.ticketscloud.ru
 sentry.tidio.co
 sentry.tools.element.io

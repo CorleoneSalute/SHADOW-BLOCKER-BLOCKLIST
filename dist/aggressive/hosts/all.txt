@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12661
+# Total domains: 12665
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -2456,6 +2456,7 @@
 0.0.0.0 analytics.textra.me
 0.0.0.0 analytics.thalesmarket.io
 0.0.0.0 analytics.theknot.com
+0.0.0.0 analytics.therapie.de
 0.0.0.0 analytics.thirstie.com
 0.0.0.0 analytics.ticketmaster.co.nz
 0.0.0.0 analytics.ticketmaster.dk
@@ -7573,6 +7574,7 @@
 0.0.0.0 metrics.telemetry.data.nvidia.com
 0.0.0.0 metrics.teleport.nvidia.com
 0.0.0.0 metrics.theknot.com
+0.0.0.0 metrics.therapie.de
 0.0.0.0 metrics.ticketmaster.de
 0.0.0.0 metrics.toluna.com
 0.0.0.0 metrics.trento.suse.com
@@ -8528,6 +8530,7 @@
 0.0.0.0 pisterper.com
 0.0.0.0 piwik-8734.kxcdn.com
 0.0.0.0 piwik-bz.apple.com
+0.0.0.0 piwik.therapie.de
 0.0.0.0 piwik.uloz.to
 0.0.0.0 pix-h.infinitepay.io
 0.0.0.0 pix.as.criteo.net
@@ -9761,6 +9764,7 @@
 0.0.0.0 sentry.sumsub.com
 0.0.0.0 sentry.sync.me
 0.0.0.0 sentry.system76.com
+0.0.0.0 sentry.therapie.de
 0.0.0.0 sentry.ticketscloud.ru
 0.0.0.0 sentry.tidio.co
 0.0.0.0 sentry.tools.element.io

@@ -1,6 +1,6 @@
 # ============================================================
 # TELEHEALTH DIGITAL HEALTH BLOCKLIST - AGGRESSIVE
-# Total domains: 109
+# Total domains: 113
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -33,6 +33,7 @@ analytics.medic.chat
 analytics.pharmacychecker.com
 analytics.quartethealth.com
 analytics.telushealth.com
+analytics.therapie.de
 analytics.timedochealth.com
 analytics.vsee.net
 analytics01.carbonhealth.com
@@ -77,6 +78,7 @@ metrics.cvshealth.com
 metrics.healthvana.com
 metrics.herself-health.com
 metrics.plushcare.com
+metrics.therapie.de
 metrics.wellnessosteo.com.au
 mktg.e.mycare.commonspirit.org
 origin-metrics-east.cvshealth.com
@@ -87,9 +89,11 @@ origin-sit-metrics-west.cvshealth.com
 otel-collector.hub.bright.md
 otel-http.khealth.com
 otel.bask.health
+piwik.therapie.de
 pixel.americanwell.com
 preview.analytics.medic.chat
 sentry.infra.alto.com
+sentry.therapie.de
 services-metrics.infra.alto.com
 sgtm.nurx.com
 slack-metrics.infra.alto.com
