@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12656
+# Total domains: 12658
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -7132,6 +7132,7 @@ matchmeets.com
 mates.com
 matomo-analytics-marketing.idnow.io
 matomo-tracking.vsgitvpn.com
+matomo.almalinux.org
 matomo.audacityteam.org
 matomo.betgames.tv
 matomo.daysy.me
@@ -9685,6 +9686,7 @@ sentry-uit.line-apps.com
 sentry-ws.infomaniak.com
 sentry.24h.tv
 sentry.adelielinux.org
+sentry.almalinux.org
 sentry.antarcticwallet.com
 sentry.api.236zlot.com
 sentry.api.29solobet.com

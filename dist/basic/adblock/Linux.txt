@@ -1,6 +1,6 @@
 # ============================================================
 # LINUX BLOCKLIST - BASIC
-# Total domains: 73
+# Total domains: 75
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -36,6 +36,7 @@
 ||logs.gnu.org^
 ||logs.guix.gnu.org^
 ||marketplace-analytics.canonical.com^
+||matomo.almalinux.org^
 ||metrics-api.manjaro.org^
 ||metrics.altlinux.org^
 ||metrics.gnome.org^
@@ -53,6 +54,7 @@
 ||retrace.fedoraproject.org^
 ||rpi-imager-stats.raspberrypi.com^
 ||sentry.adelielinux.org^
+||sentry.almalinux.org^
 ||sentry.cloudlinux.com^
 ||sentry.system76.com^
 ||stats.elementary.io^
