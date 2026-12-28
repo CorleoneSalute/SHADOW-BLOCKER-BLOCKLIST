@@ -727,6 +727,13 @@ analytics.mamadays.tv
  beacon.orka.tv
  analytics.orka.tv
 
+ # 24ТВ (24TV)
+
+ ad.alx.24h.tv
+ metrics.24h.tv
+ sentry.24h.tv
+ youtrack.24h.tv
+
 # ============================================================
 # SPORT STREAMING
 # ============================================================
