@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12155
+# Total domains: 12156
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -10651,6 +10651,7 @@
 0.0.0.0 tr.contact.canalplus.fr
 0.0.0.0 tr.flo.health
 0.0.0.0 tr.iadsdk.apple.com
+0.0.0.0 tr.icegay.tv
 0.0.0.0 tr.kontakt.canal-plus.com
 0.0.0.0 tr.outbrain.com
 0.0.0.0 tr.servicesclients.canalplus.ch

@@ -1,6 +1,6 @@
 # ============================================================
 # ADULT CONTENT BLOCKLIST - BASIC
-# Total domains: 149
+# Total domains: 150
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -142,6 +142,7 @@ sentry-new.cams.run
 sentry.cams.run
 spankbanglive.com
 sqlmetrics.ord.myfreecams.com
+tr.icegay.tv
 track.cam4.com
 track.shemale-club.com
 tracking.hentaitv.us
