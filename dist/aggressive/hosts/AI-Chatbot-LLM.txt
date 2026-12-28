@@ -1,6 +1,6 @@
 # ============================================================
 # AI CHATBOT LLM BLOCKLIST - AGGRESSIVE
-# Total domains: 58
+# Total domains: 61
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -26,6 +26,9 @@
 0.0.0.0 gemini-analytics.google.com
 0.0.0.0 kepler-analytics.aws.dev
 0.0.0.0 logs-gateway.tabnine.com
+0.0.0.0 meta-ads.geteasy.ai
+0.0.0.0 metric.easyaichat.app
+0.0.0.0 metric.geteasy.ai
 0.0.0.0 metrics-eric.oss.demo.coder.com
 0.0.0.0 metrics.anthropic.com
 0.0.0.0 metrics.cursor.net

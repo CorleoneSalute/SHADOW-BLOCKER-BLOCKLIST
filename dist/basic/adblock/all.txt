@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12126
+# Total domains: 12129
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -6937,6 +6937,7 @@
 ||messagecenterlog.intel.com^
 ||messaging.metrics.icloud.com^
 ||meta-ads-connector.services.production.infinitepay.io^
+||meta-ads.geteasy.ai^
 ||meta-ucads.ucweb.com^
 ||metabase.analytics.native-instruments.com^
 ||metaffiliation.com^
@@ -6946,7 +6947,9 @@
 ||metr.yandex.com.tr^
 ||metric-jingwei.huya.com^
 ||metric.brightcove.com^
+||metric.easyaichat.app^
 ||metric.edgekey.net^
+||metric.geteasy.ai^
 ||metric.huya.com^
 ||metric.luckyslots.net^
 ||metric.megawinslots.com^

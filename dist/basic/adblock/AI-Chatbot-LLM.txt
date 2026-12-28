@@ -1,6 +1,6 @@
 # ============================================================
 # AI CHATBOT LLM BLOCKLIST - BASIC
-# Total domains: 56
+# Total domains: 59
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -26,6 +26,9 @@
 ||gemini-analytics.google.com^
 ||kepler-analytics.aws.dev^
 ||logs-gateway.tabnine.com^
+||meta-ads.geteasy.ai^
+||metric.easyaichat.app^
+||metric.geteasy.ai^
 ||metrics-eric.oss.demo.coder.com^
 ||metrics.anthropic.com^
 ||metrics.cursor.net^
