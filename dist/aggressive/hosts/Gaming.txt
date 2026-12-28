@@ -1,6 +1,6 @@
 # ============================================================
 # GAMING BLOCKLIST - AGGRESSIVE
-# Total domains: 157
+# Total domains: 158
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -154,6 +154,7 @@
 0.0.0.0 tracking.security.garena.com
 0.0.0.0 tracking.speeddriftertw.garena.com
 0.0.0.0 tracking.xbox-interactive.com
+0.0.0.0 tracking.zulaoyun.com
 0.0.0.0 uspider.yuanshen.com
 0.0.0.0 web-play.faro.highscore.com
 0.0.0.0 web-play.otel.highscore.com

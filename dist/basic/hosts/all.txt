@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12153
+# Total domains: 12154
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -11212,6 +11212,7 @@
 0.0.0.0 tracking.zipcar.com
 0.0.0.0 tracking.zola.com
 0.0.0.0 tracking.zoomd.com
+0.0.0.0 tracking.zulaoyun.com
 0.0.0.0 tracking1.paytm.com
 0.0.0.0 tracking3.lenovo.com
 0.0.0.0 trackit.reddit.com

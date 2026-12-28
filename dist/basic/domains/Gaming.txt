@@ -1,6 +1,6 @@
 # ============================================================
 # GAMING BLOCKLIST - BASIC
-# Total domains: 150
+# Total domains: 151
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -147,6 +147,7 @@ tracking.mg.garena.com
 tracking.security.garena.com
 tracking.speeddriftertw.garena.com
 tracking.xbox-interactive.com
+tracking.zulaoyun.com
 uspider.yuanshen.com
 web-play.faro.highscore.com
 web-play.otel.highscore.com
