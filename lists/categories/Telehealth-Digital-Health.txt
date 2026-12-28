@@ -253,3 +253,8 @@ log.hidoctor.health
 # RejuvaCare LLC
 
 ad.rejuvacare.com
+
+# Spruce Health
+
+logs.corp.sprucehealth.com
+tracking.mixmax.sprucehealth.com
