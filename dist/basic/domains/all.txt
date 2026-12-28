@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12137
+# Total domains: 12138
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -9303,6 +9303,7 @@ sentry.api.starzbet.com
 sentry.api.starzbet570.com
 sentry.api.stronglifts.com
 sentry.audacityteam.org
+sentry.bigolive.tv
 sentry.bolshoe.tv
 sentry.cams.run
 sentry.clickdealer.com

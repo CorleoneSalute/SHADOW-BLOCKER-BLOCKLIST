@@ -1,6 +1,6 @@
 # ============================================================
 # CONTENT CREATION LIVE STREAMING BLOCKLIST - BASIC
-# Total domains: 84
+# Total domains: 85
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -73,6 +73,7 @@
 0.0.0.0 rum-obj.us-east-1.rumble.cloud
 0.0.0.0 rum-obj.us-east-2.rumble.cloud
 0.0.0.0 rum-obj.us-west-1.rumble.cloud
+0.0.0.0 sentry.bigolive.tv
 0.0.0.0 sentry.douyucdn.cn
 0.0.0.0 stat.wup.huya.com
 0.0.0.0 statwup.huya.com

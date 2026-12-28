@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12658
+# Total domains: 12659
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -9713,6 +9713,7 @@
 0.0.0.0 sentry.api.starzbet570.com
 0.0.0.0 sentry.api.stronglifts.com
 0.0.0.0 sentry.audacityteam.org
+0.0.0.0 sentry.bigolive.tv
 0.0.0.0 sentry.bolshoe.tv
 0.0.0.0 sentry.cams.run
 0.0.0.0 sentry.clickdealer.com
