@@ -734,6 +734,10 @@ analytics.mamadays.tv
  sentry.24h.tv
  youtrack.24h.tv
 
+ # like.tv
+
+ sentry.like.tv
+
 # ============================================================
 # SPORT STREAMING
 # ============================================================
