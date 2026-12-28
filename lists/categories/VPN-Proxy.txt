@@ -148,3 +148,8 @@ analytics.uvpn.me
 click.togglevpn.net
 click.togglevpn.org
 togglevpn.app # ⚠️ ad-fraud / trademark squatting
+
+# Harrison Internet Services Limited
+
+a.proxycheck.io
+analytics.proxycheck.io
