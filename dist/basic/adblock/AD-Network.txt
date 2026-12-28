@@ -1,6 +1,6 @@
 # ============================================================
 # AD NETWORK BLOCKLIST - BASIC
-# Total domains: 2812
+# Total domains: 2826
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -53,6 +53,7 @@
 ||acuityads.com^
 ||acuityplatform.com^
 ||ad-3.me^
+||ad-delivery.net^
 ||ad-feed.com^
 ||ad-host-backup-america.oss-us-west-1.aliyuncs.com^
 ||ad-host-backup-asia.oss-ap-southeast-1.aliyuncs.com^
@@ -670,6 +671,7 @@
 ||apac-ms.applovin.com^
 ||apex-hb.go.sonobi.com^
 ||apex.go.sonobi.com^
+||apextag.com^
 ||api-access.pangolin-sdk-toutiao.com^
 ||api-audience.kayzen.io^
 ||api-gateway.revcontent.com^
@@ -860,6 +862,8 @@
 ||bj1052.online^
 ||blobs.omnitagjs.com^
 ||blockchain-ads.com^
+||blockmetrics.com^
+||blockthrough.com^
 ||bluadz.com^
 ||blueadss.com^
 ||blueadvertising.com^
@@ -885,6 +889,7 @@
 ||btl.sharethrough.com^
 ||btloader.com^
 ||btlr.sharethrough.com^
+||btmessage.com^
 ||bttrack.com^
 ||buysellads.com^
 ||buysellads.net^
@@ -1198,6 +1203,7 @@
 ||dmpapi.bidtellect.com^
 ||dmpsync.3lift.com^
 ||dmx.districtm.io^
+||dns-finder.com^
 ||dollphoin.site^
 ||dotmerger.com^
 ||doubleclick.net^
@@ -1869,6 +1875,8 @@
 ||pa-trc.taboola.com^
 ||pagead2.googlesyndication.com^
 ||pagead46.l.doubleclick.net^
+||pagefair.com^
+||pagefair.net^
 ||paid.outbrain.com^
 ||pakuverkkokauppa.fi^
 ||pangle.io^
@@ -2021,8 +2029,11 @@
 ||px.adswizz.com^
 ||px.sharethrough.com^
 ||qadmixer.net^
+||qcinternal.io^
 ||qdmixer.net^
 ||qnah18trk.com^
+||quantcast.com^
+||quantcount.com^
 ||quantserve.com^
 ||r.applovin.com^
 ||r.ligatus.com^
@@ -2563,9 +2574,11 @@
 ||unlimitedtextads.com^
 ||unruly.co^
 ||unrulymedia.com^
+||upapi.net^
 ||update.3lift.com^
 ||update.adsrvr.org^
 ||upiads.com^
+||uponit.com^
 ||uppyads.com^
 ||uprot.net^
 ||urc.taboolasyndication.com^
@@ -2647,6 +2660,7 @@
 ||videoevents.outbrain.com^
 ||videoexternalapi.outbrain.com^
 ||videohub.tv^
+||videoplayerhub.com^
 ||videoplaza.tv^
 ||vids.3lift.com^
 ||vidstat.taboola.com^

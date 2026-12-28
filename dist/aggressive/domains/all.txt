@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12677
+# Total domains: 12691
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -205,6 +205,7 @@ ad-beacon.peacocktv.com
 ad-beacon.tubitv.com
 ad-click.yandex.ru
 ad-constructor.yandex.com
+ad-delivery.net
 ad-dra.dt.dbankcloud.com
 ad-drru.dt.dbankcloud.com
 ad-engine.accuweather.com
@@ -2700,6 +2701,7 @@ apac-ms.applovin.com
 apd.ping.android.shouji.sogou.com
 apex-hb.go.sonobi.com
 apex.go.sonobi.com
+apextag.com
 api-access.pangolin-sdk-toutiao.com
 api-acranalytics.cvshealth.com
 api-acranalyticsuat.cvshealth.com
@@ -3431,6 +3433,8 @@ bldr.mkt.samsung.com
 blobs.omnitagjs.com
 blobs.pixel.coder.com
 blockchain-ads.com
+blockmetrics.com
+blockthrough.com
 blog-advertising-v2.us-east-1.msc.roku.com
 blog-advertising.msc.roku.com
 blog.ads.paytm.com
@@ -3502,6 +3506,7 @@ bt.s.telemetry.intel.com
 btl.sharethrough.com
 btloader.com
 btlr.sharethrough.com
+btmessage.com
 btrack.bswe.apple.com
 bttrack.com
 bug.kaspersky.com
@@ -4798,6 +4803,7 @@ dnkeeper.dbankcloud.com
 dnkeeper.hicloud.com
 dnkeeper.platform.dbankcloud.cn
 dnn506yrbagrg.cloudfront.net
+dns-finder.com
 dnsdelegation.io
 doc.adx.opera.com
 docs.bright-sdk.com
@@ -8379,6 +8385,8 @@ packages-metrics.getsol.us
 pagead.adx.ams.op-mobile.opera.com
 pagead2.googlesyndication.com
 pagead46.l.doubleclick.net
+pagefair.com
+pagefair.net
 pagesense-hb-collect.zoho.com
 pagesense.io
 paid.outbrain.com
@@ -8861,6 +8869,7 @@ q.clarity.ms
 q.gs
 q.stripe.com
 qadmixer.net
+qcinternal.io
 qdmixer.net
 qksrv.net
 qksz.net
@@ -8876,6 +8885,8 @@ quainator.com
 quality-analytics.conviva.com
 qualtrics-events.vimeo.com
 quamiller.com
+quantcast.com
+quantcount.com
 quantserve.com
 quantummetric.com
 quickflirt.com
@@ -11899,6 +11910,7 @@ unreal.backtrace.io
 unruly.co
 unrulymedia.com
 up-track.osano.com
+upapi.net
 update.3lift.com
 update.adsrvr.org
 update.avlyun.sec.miui.com
@@ -11913,6 +11925,7 @@ upforit.com
 upiads.com
 uplevelrewards.com
 upload.uxcam.com
+uponit.com
 uppyads.com
 uprot.net
 upstream.tv
@@ -12165,6 +12178,7 @@ videoads.lgtvcommon.com
 videoevents.outbrain.com
 videoexternalapi.outbrain.com
 videohub.tv
+videoplayerhub.com
 videoplaza.tv
 videoshakers.com
 vids.3lift.com

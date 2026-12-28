@@ -1,6 +1,6 @@
 # In-File Duplicate Domain Report
 
-Generated: 2026-12-28 07:59 UTC
+Generated: 2026-12-28 09:24 UTC
 
 Domains that appear more than once within the SAME category
 file - usually a copy-paste mistake in a large file. The build
@@ -12,14 +12,16 @@ identical (same case, same trailing "!" flag). "no" means they
 differ - worth a closer look, since a mismatched "!" flag
 changes which tier the domain ends up in.
 
-16 duplicate domain(s) found across 3 file(s):
+18 duplicate domain(s) found across 3 file(s):
 
 ## AD-Network
 
 | Domain | Lines | Exact match |
 |---|---|---|
+| btloader.com | 484, 4395 | yes |
 | chartboost.com | 838, 4193 | yes |
 | smartyads.com | 1417, 4249 | yes |
+| quantserve.com | 1433, 4386 | yes |
 | admixer.com | 2027, 4099 | yes |
 | admixer.net | 2028, 4100 | yes |
 | adselect.net | 3574, 4083 | yes |

@@ -1,6 +1,6 @@
 # ============================================================
 # AD NETWORK BLOCKLIST - BASIC
-# Total domains: 2812
+# Total domains: 2826
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -53,6 +53,7 @@
 0.0.0.0 acuityads.com
 0.0.0.0 acuityplatform.com
 0.0.0.0 ad-3.me
+0.0.0.0 ad-delivery.net
 0.0.0.0 ad-feed.com
 0.0.0.0 ad-host-backup-america.oss-us-west-1.aliyuncs.com
 0.0.0.0 ad-host-backup-asia.oss-ap-southeast-1.aliyuncs.com
@@ -670,6 +671,7 @@
 0.0.0.0 apac-ms.applovin.com
 0.0.0.0 apex-hb.go.sonobi.com
 0.0.0.0 apex.go.sonobi.com
+0.0.0.0 apextag.com
 0.0.0.0 api-access.pangolin-sdk-toutiao.com
 0.0.0.0 api-audience.kayzen.io
 0.0.0.0 api-gateway.revcontent.com
@@ -860,6 +862,8 @@
 0.0.0.0 bj1052.online
 0.0.0.0 blobs.omnitagjs.com
 0.0.0.0 blockchain-ads.com
+0.0.0.0 blockmetrics.com
+0.0.0.0 blockthrough.com
 0.0.0.0 bluadz.com
 0.0.0.0 blueadss.com
 0.0.0.0 blueadvertising.com
@@ -885,6 +889,7 @@
 0.0.0.0 btl.sharethrough.com
 0.0.0.0 btloader.com
 0.0.0.0 btlr.sharethrough.com
+0.0.0.0 btmessage.com
 0.0.0.0 bttrack.com
 0.0.0.0 buysellads.com
 0.0.0.0 buysellads.net
@@ -1198,6 +1203,7 @@
 0.0.0.0 dmpapi.bidtellect.com
 0.0.0.0 dmpsync.3lift.com
 0.0.0.0 dmx.districtm.io
+0.0.0.0 dns-finder.com
 0.0.0.0 dollphoin.site
 0.0.0.0 dotmerger.com
 0.0.0.0 doubleclick.net
@@ -1869,6 +1875,8 @@
 0.0.0.0 pa-trc.taboola.com
 0.0.0.0 pagead2.googlesyndication.com
 0.0.0.0 pagead46.l.doubleclick.net
+0.0.0.0 pagefair.com
+0.0.0.0 pagefair.net
 0.0.0.0 paid.outbrain.com
 0.0.0.0 pakuverkkokauppa.fi
 0.0.0.0 pangle.io
@@ -2021,8 +2029,11 @@
 0.0.0.0 px.adswizz.com
 0.0.0.0 px.sharethrough.com
 0.0.0.0 qadmixer.net
+0.0.0.0 qcinternal.io
 0.0.0.0 qdmixer.net
 0.0.0.0 qnah18trk.com
+0.0.0.0 quantcast.com
+0.0.0.0 quantcount.com
 0.0.0.0 quantserve.com
 0.0.0.0 r.applovin.com
 0.0.0.0 r.ligatus.com
@@ -2563,9 +2574,11 @@
 0.0.0.0 unlimitedtextads.com
 0.0.0.0 unruly.co
 0.0.0.0 unrulymedia.com
+0.0.0.0 upapi.net
 0.0.0.0 update.3lift.com
 0.0.0.0 update.adsrvr.org
 0.0.0.0 upiads.com
+0.0.0.0 uponit.com
 0.0.0.0 uppyads.com
 0.0.0.0 uprot.net
 0.0.0.0 urc.taboolasyndication.com
@@ -2647,6 +2660,7 @@
 0.0.0.0 videoevents.outbrain.com
 0.0.0.0 videoexternalapi.outbrain.com
 0.0.0.0 videohub.tv
+0.0.0.0 videoplayerhub.com
 0.0.0.0 videoplaza.tv
 0.0.0.0 vids.3lift.com
 0.0.0.0 vidstat.taboola.com

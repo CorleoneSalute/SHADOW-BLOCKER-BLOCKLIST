@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12677
+# Total domains: 12691
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -205,6 +205,7 @@
 0.0.0.0 ad-beacon.tubitv.com
 0.0.0.0 ad-click.yandex.ru
 0.0.0.0 ad-constructor.yandex.com
+0.0.0.0 ad-delivery.net
 0.0.0.0 ad-dra.dt.dbankcloud.com
 0.0.0.0 ad-drru.dt.dbankcloud.com
 0.0.0.0 ad-engine.accuweather.com
@@ -2700,6 +2701,7 @@
 0.0.0.0 apd.ping.android.shouji.sogou.com
 0.0.0.0 apex-hb.go.sonobi.com
 0.0.0.0 apex.go.sonobi.com
+0.0.0.0 apextag.com
 0.0.0.0 api-access.pangolin-sdk-toutiao.com
 0.0.0.0 api-acranalytics.cvshealth.com
 0.0.0.0 api-acranalyticsuat.cvshealth.com
@@ -3431,6 +3433,8 @@
 0.0.0.0 blobs.omnitagjs.com
 0.0.0.0 blobs.pixel.coder.com
 0.0.0.0 blockchain-ads.com
+0.0.0.0 blockmetrics.com
+0.0.0.0 blockthrough.com
 0.0.0.0 blog-advertising-v2.us-east-1.msc.roku.com
 0.0.0.0 blog-advertising.msc.roku.com
 0.0.0.0 blog.ads.paytm.com
@@ -3502,6 +3506,7 @@
 0.0.0.0 btl.sharethrough.com
 0.0.0.0 btloader.com
 0.0.0.0 btlr.sharethrough.com
+0.0.0.0 btmessage.com
 0.0.0.0 btrack.bswe.apple.com
 0.0.0.0 bttrack.com
 0.0.0.0 bug.kaspersky.com
@@ -4798,6 +4803,7 @@
 0.0.0.0 dnkeeper.hicloud.com
 0.0.0.0 dnkeeper.platform.dbankcloud.cn
 0.0.0.0 dnn506yrbagrg.cloudfront.net
+0.0.0.0 dns-finder.com
 0.0.0.0 dnsdelegation.io
 0.0.0.0 doc.adx.opera.com
 0.0.0.0 docs.bright-sdk.com
@@ -8379,6 +8385,8 @@
 0.0.0.0 pagead.adx.ams.op-mobile.opera.com
 0.0.0.0 pagead2.googlesyndication.com
 0.0.0.0 pagead46.l.doubleclick.net
+0.0.0.0 pagefair.com
+0.0.0.0 pagefair.net
 0.0.0.0 pagesense-hb-collect.zoho.com
 0.0.0.0 pagesense.io
 0.0.0.0 paid.outbrain.com
@@ -8861,6 +8869,7 @@
 0.0.0.0 q.gs
 0.0.0.0 q.stripe.com
 0.0.0.0 qadmixer.net
+0.0.0.0 qcinternal.io
 0.0.0.0 qdmixer.net
 0.0.0.0 qksrv.net
 0.0.0.0 qksz.net
@@ -8876,6 +8885,8 @@
 0.0.0.0 quality-analytics.conviva.com
 0.0.0.0 qualtrics-events.vimeo.com
 0.0.0.0 quamiller.com
+0.0.0.0 quantcast.com
+0.0.0.0 quantcount.com
 0.0.0.0 quantserve.com
 0.0.0.0 quantummetric.com
 0.0.0.0 quickflirt.com
@@ -11899,6 +11910,7 @@
 0.0.0.0 unruly.co
 0.0.0.0 unrulymedia.com
 0.0.0.0 up-track.osano.com
+0.0.0.0 upapi.net
 0.0.0.0 update.3lift.com
 0.0.0.0 update.adsrvr.org
 0.0.0.0 update.avlyun.sec.miui.com
@@ -11913,6 +11925,7 @@
 0.0.0.0 upiads.com
 0.0.0.0 uplevelrewards.com
 0.0.0.0 upload.uxcam.com
+0.0.0.0 uponit.com
 0.0.0.0 uppyads.com
 0.0.0.0 uprot.net
 0.0.0.0 upstream.tv
@@ -12165,6 +12178,7 @@
 0.0.0.0 videoevents.outbrain.com
 0.0.0.0 videoexternalapi.outbrain.com
 0.0.0.0 videohub.tv
+0.0.0.0 videoplayerhub.com
 0.0.0.0 videoplaza.tv
 0.0.0.0 videoshakers.com
 0.0.0.0 vids.3lift.com
