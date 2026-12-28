@@ -154,3 +154,7 @@ ad.bczcdn.com
 # English5000
 
 analytics.english5000.com
+
+# Grammarly (Superhuman Platform Inc.)
+
+grammarly.io
