@@ -1,6 +1,6 @@
 # ============================================================
 # DMP DATA BROKER BLOCKLIST - AGGRESSIVE
-# Total domains: 180
+# Total domains: 184
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -78,8 +78,11 @@
 0.0.0.0 dentsu.co.jp
 0.0.0.0 dentsu.com
 0.0.0.0 discoverorg.com
+0.0.0.0 easydmp.net
 0.0.0.0 eccmp.com
 0.0.0.0 edge.permutive.app
+0.0.0.0 email-match.com
+0.0.0.0 email-match.net
 0.0.0.0 events.cuebiq.com
 0.0.0.0 exchange.adsquare.com
 0.0.0.0 exelate.com
@@ -146,6 +149,7 @@
 0.0.0.0 signal.truoptik.com
 0.0.0.0 smaato.com
 0.0.0.0 smaato.net
+0.0.0.0 squadata.net
 0.0.0.0 stirista.com
 0.0.0.0 streme.fullcontact.com
 0.0.0.0 surge.bombora.com

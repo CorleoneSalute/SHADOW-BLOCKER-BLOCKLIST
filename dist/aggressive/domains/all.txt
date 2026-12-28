@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12636
+# Total domains: 12640
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -4943,6 +4943,7 @@ easyads28.net
 easyads28.org
 easyads28.us
 easyclean.fun
+easydmp.net
 eb2.3lift.com
 eba-analytics.medianova.com
 ebebek-analytics.medianova.com
@@ -4982,6 +4983,8 @@ eleburic.com
 elegancyco.com
 elmah.io
 elog.vewd.com
+email-match.com
+email-match.net
 email.gh-mail.taboola.com
 emailretargeting.com
 emailtracking.soothe.com
@@ -10149,6 +10152,7 @@ sprysphere.com
 sptracking.bigfishcasino.com
 sptracking.jackpotmagicslots.com
 sqlmetrics.ord.myfreecams.com
+squadata.net
 src.litix.io
 sre-logs.rosettastone.com
 srv.ios.shouji.sogou.com

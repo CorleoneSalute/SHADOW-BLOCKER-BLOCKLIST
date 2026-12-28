@@ -1,6 +1,6 @@
 # ============================================================
 # DMP DATA BROKER BLOCKLIST - BASIC
-# Total domains: 162
+# Total domains: 166
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -76,7 +76,10 @@ datalogix.com
 dentsu.co.jp
 dentsu.com
 discoverorg.com
+easydmp.net
 edge.permutive.app
+email-match.com
+email-match.net
 events.cuebiq.com
 exchange.adsquare.com
 exelate.com
@@ -132,6 +135,7 @@ sdk.mobilewalla.com
 signal.truoptik.com
 smaato.com
 smaato.net
+squadata.net
 stirista.com
 streme.fullcontact.com
 surge.bombora.com

@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12115
+# Total domains: 12119
 # Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -4794,6 +4794,7 @@
 0.0.0.0 easyads28.org
 0.0.0.0 easyads28.us
 0.0.0.0 easyclean.fun
+0.0.0.0 easydmp.net
 0.0.0.0 eb2.3lift.com
 0.0.0.0 eba-analytics.medianova.com
 0.0.0.0 ebebek-analytics.medianova.com
@@ -4828,6 +4829,8 @@
 0.0.0.0 elegancyco.com
 0.0.0.0 elmah.io
 0.0.0.0 elog.vewd.com
+0.0.0.0 email-match.com
+0.0.0.0 email-match.net
 0.0.0.0 email.gh-mail.taboola.com
 0.0.0.0 emailtracking.soothe.com
 0.0.0.0 emarketing.sina.com.cn
@@ -9728,6 +9731,7 @@
 0.0.0.0 sptracking.bigfishcasino.com
 0.0.0.0 sptracking.jackpotmagicslots.com
 0.0.0.0 sqlmetrics.ord.myfreecams.com
+0.0.0.0 squadata.net
 0.0.0.0 sre-logs.rosettastone.com
 0.0.0.0 srv.ios.shouji.sogou.com
 0.0.0.0 srv.pixel.parsely.com
