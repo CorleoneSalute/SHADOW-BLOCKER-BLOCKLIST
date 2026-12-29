@@ -1,7 +1,7 @@
 AD NETWORK BLOCKLIST 
 
 # Total domains: 2836
-# Total platforms: 537
+# Total platforms: 557
 # Last update: 2026/12/28
 # Note: trailing "!" marks a domain as aggressive-only
 
@@ -4402,3 +4402,111 @@ pagefair.net
 uponit.com
 upapi.net
 dns-finder.com
+
+# Bright Mountain Media
+
+brightmountainmedia.com
+brightmountainads.com
+
+# adconclave.com
+
+adconclave.com
+
+# Ace Digital
+
+acedigitalads.com
+
+# Ads Cool
+
+adscool.com.br
+
+# Adseo AS
+
+adseo.no
+
+# adzeb.com ⚠️ adware
+
+adzeb.com
+buygoods.com
+univtrck.com
+mwebtrackerhq.com
+
+# The Adz Machine
+
+theadzmachine.com
+adzmachine.com
+
+# Adsmurai S.L.
+
+adsmurai.com
+zinkdo.com
+ciaodino.com
+cleverads.com
+
+# 3DMA Ltd
+
+3dma.co
+whitelabeldsp.com
+ppcmate.com
+adspot.co
+rapidhits.net
+banner.guru
+affzeno.com
+bookodin.com
+mailzito.com
+leadomino.com
+
+# adcell.team
+
+adcell.team
+
+# Firstlead GmbH
+
+adcell.de
+adcell-partnerprogramm.de
+adcell.com
+
+# ad-delivery.net
+
+ad-delivery.net
+
+# adserve.xyz
+
+adserve.xyz
+
+# AdsbyPixel LLC
+
+adsxyz.com
+
+# Ads That Convert (Growthship)
+
+adsthatconvert.co
+adsthatconvert.agency
+adsthatconvert.co.uk
+
+# OCM Group
+
+orangeclickmedia.com
+ocm.media
+adsquirrel.ai
+
+# Madinad
+
+madinad.com
+
+# recapads.com
+
+recapads.com
+
+# yutoads.com
+
+yutoads.com
+
+# reklambid.com
+
+reklambid.com
+postsupport.net
+postbacks.net
+us4post.com
+auxml.com
+1post4all.com
