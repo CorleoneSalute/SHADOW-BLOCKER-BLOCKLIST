@@ -1,6 +1,6 @@
 # In-File Duplicate Domain Report
 
-Generated: 2026-12-28 09:24 UTC
+Generated: 2026-12-29 12:18 UTC
 
 Domains that appear more than once within the SAME category
 file - usually a copy-paste mistake in a large file. The build
@@ -12,7 +12,7 @@ identical (same case, same trailing "!" flag). "no" means they
 differ - worth a closer look, since a mismatched "!" flag
 changes which tier the domain ends up in.
 
-18 duplicate domain(s) found across 3 file(s):
+20 duplicate domain(s) found across 3 file(s):
 
 ## AD-Network
 
@@ -24,11 +24,13 @@ changes which tier the domain ends up in.
 | quantserve.com | 1433, 4386 | yes |
 | admixer.com | 2027, 4099 | yes |
 | admixer.net | 2028, 4100 | yes |
+| cleverads.com | 2301, 4444 | yes |
 | adselect.net | 3574, 4083 | yes |
 | novaads.io | 3618, 4122 | yes |
 | easyads28.mobi | 3906, 4202 | yes |
 | maxsa648.website | 3949, 3951 | yes |
 | maxthu741.site | 3950, 3952 | yes |
+| ad-delivery.net | 4396, 4471 | yes |
 
 ## Betting
 

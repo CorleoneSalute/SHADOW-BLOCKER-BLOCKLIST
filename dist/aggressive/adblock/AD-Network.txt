@@ -1,19 +1,21 @@
 # ============================================================
 # AD NETWORK BLOCKLIST - AGGRESSIVE
-# Total domains: 2836
-# Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
+# Total domains: 2882
+# Generated: 2026-12-29 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
 ||123advertising.nl^
 ||15.taboola.com^
 ||17admob.com^
+||1post4all.com^
 ||1rx.io^
 ||247realmedia.com^
 ||33across.com^
 ||33across.net^
 ||360mads.com^
 ||360yield.com^
+||3dma.co^
 ||4dsply.com^
 ||50websads.com^
 ||54ad.com^
@@ -48,6 +50,7 @@
 ||abadit5rckd.com^
 ||abc2.adtelligent.com^
 ||acdn.adnxs.com^
+||acedigitalads.com^
 ||acobt.tech^
 ||actionads.ru^
 ||acuityads.com^
@@ -124,11 +127,16 @@
 ||adcanny.com^
 ||adcannybid.com^
 ||adcaravan.uz^
+||adcell-partnerprogramm.de^
+||adcell.com^
+||adcell.de^
+||adcell.team^
 ||adclick.lt^
 ||adclick.lv^
 ||adclickserving.com^
 ||adcoffee.top^
 ||adcolony.com^
+||adconclave.com^
 ||adconflux.com^
 ||adconnect.pl^
 ||adconnexa.com^
@@ -341,6 +349,7 @@
 ||adschemist.com^
 ||adsclk.com^
 ||adsconflux.com^
+||adscool.com.br^
 ||adsctv.com^
 ||adsdaily.com^
 ||adsdomaintracking.com^
@@ -348,9 +357,11 @@
 ||adselect.net^
 ||adsenhance.com^
 ||adsensei.ai^
+||adseo.no^
 ||adseraio.com^
 ||adserve.dianomi.com^
 ||adserve.tv^
+||adserve.xyz^
 ||adserve.zone^
 ||adserver-meta.com^
 ||adserver.unityads.unity3d.com^
@@ -400,6 +411,7 @@
 ||adsmedia.ro^
 ||adsmediacore.com^
 ||adsmetadata.startappservice.com^
+||adsmurai.com^
 ||adsn.adtelligent.com^
 ||adsorb.io^
 ||adspace.adskeeper.com^
@@ -410,7 +422,9 @@
 ||adspirit.net^
 ||adsplay.in^
 ||adspostx.com^
+||adspot.co^
 ||adspro.name^
+||adsquirrel.ai^
 ||adsrevenue.com^
 ||adsrevenue.net^
 ||adsrveys.com^
@@ -425,6 +439,9 @@
 ||adstats.ai^
 ||adster.tech^
 ||adsterra.com^
+||adsthatconvert.agency^
+||adsthatconvert.co^
+||adsthatconvert.co.uk^
 ||adstrcksrv.com^
 ||adsup.me^
 ||adsupply.com^
@@ -432,6 +449,7 @@
 ||adswad.com^
 ||adswizz.com^
 ||adsxpress.de^
+||adsxyz.com^
 ||adsync.global^
 ||adsync.in^
 ||adsyncmedia.com^
@@ -505,6 +523,8 @@
 ||adyoulike.com^
 ||adyoulike.net^
 ||adz2you.net^
+||adzeb.com^
+||adzmachine.com^
 ||adzoic.com^
 ||adzoic.xyz^
 ||adzone.az^
@@ -513,6 +533,7 @@
 ||aes.us-east.3px.axp.amazon-adsystem.com^
 ||aes.us-west.3px.axp.amazon-adsystem.com^
 ||affpaying.com^
+||affzeno.com^
 ||agenciamads.com^
 ||agenciats.com^
 ||agentsads.com^
@@ -807,6 +828,7 @@
 ||audiences.seedtag.com^
 ||audiomax.adswizz.com^
 ||auth.connectad.io^
+||auxml.com^
 ||avads.ai^
 ||avads.net^
 ||awdmixer.net^
@@ -828,6 +850,7 @@
 ||backend.pubnative.net^
 ||baliadv.com^
 ||balihoo.com^
+||banner.guru^
 ||bappaads.com^
 ||batch.datax.yahoo.com^
 ||bd.vungle.com^
@@ -875,6 +898,7 @@
 ||bmcdn6.com^
 ||bmcdn7.com^
 ||bofseasonsgreetings.fi^
+||bookodin.com^
 ||borgowilli.se^
 ||bot.outbrain.com^
 ||bpadlv.com^
@@ -883,6 +907,8 @@
 ||bravads.com^
 ||bravads.g2afse.com^
 ||bravads.go2affise.com^
+||brightmountainads.com^
+||brightmountainmedia.com^
 ||brightroll.com^
 ||bringads.com^
 ||bringads.ru^
@@ -894,6 +920,7 @@
 ||btlr.sharethrough.com^
 ||btmessage.com^
 ||bttrack.com^
+||buygoods.com^
 ||buysellads.com^
 ||buysellads.net^
 ||byads.co^
@@ -1057,6 +1084,7 @@
 ||checkmyimp.com^
 ||chi2only.outbrain.com^
 ||chocolateplatform.com^
+||ciaodino.com^
 ||cicloserv.com^
 ||cizaa.tech^
 ||clck.adskeeper.com^
@@ -1625,6 +1653,7 @@
 ||lasthashsol.com^
 ||lax1-ib.adnxs-simple.com^
 ||lax1-ib.adnxs.com^
+||leadomino.com^
 ||leeads.com^
 ||lekkerads.com^
 ||lekkerads.nl^
@@ -1669,9 +1698,11 @@
 ||m.revcontent.com^
 ||m2m1.inner-active.mobi^
 ||m2pub.com^
+||madinad.com^
 ||madington.com^
 ||madington.io^
 ||mads.amazon-adsystem.com^
+||mailzito.com^
 ||maltsalty.com^
 ||market.epom.com^
 ||marketgid.com^
@@ -1743,6 +1774,7 @@
 ||mtrtb.com^
 ||multissp.yieldlab.net^
 ||murkymouse.online^
+||mwebtrackerhq.com^
 ||my.adskeeper.co.uk^
 ||my.mobfox.com^
 ||myads.360yield.com^
@@ -1827,6 +1859,7 @@
 ||ob-retarget.com^
 ||oblookup.com^
 ||oclasrv.com^
+||ocm.media^
 ||ocpx.mktad.cn^
 ||odb.outbrain.com^
 ||offers.adhit.com^
@@ -1854,6 +1887,7 @@
 ||orange.fi^
 ||orangeaction.fi^
 ||orangead.fi^
+||orangeclickmedia.com^
 ||orangecloud.fi^
 ||orangedigital.fi^
 ||orangemail.fi^
@@ -1978,10 +2012,13 @@
 ||popadpartners.com^
 ||popup.taboola.com^
 ||post.update.criteo.com^
+||postbacks.net^
 ||postrelease.com^
+||postsupport.net^
 ||powerium.net^
 ||powferads.com^
 ||pp2-api.nextmillennium.io^
+||ppcmate.com^
 ||prebid-adapter.taboola.com^
 ||prebid.ad.smaato.net^
 ||prebid.adnxs.com^
@@ -2049,6 +2086,7 @@
 ||radiumone.com^
 ||rahataitotesti.fi^
 ||randiul.com^
+||rapidhits.net^
 ||rate.outbrain.com^
 ||rayjump.com^
 ||rb.adnxs-simple.com^
@@ -2061,6 +2099,7 @@
 ||reachms.bfmio.com^
 ||realeus24.com^
 ||rec.plista.com^
+||recapads.com^
 ||recommendations.outbrain.com^
 ||redcarpat.com^
 ||redirect.applovin.com^
@@ -2069,6 +2108,7 @@
 ||reindaks.com^
 ||reinderk.com^
 ||reingod.com^
+||reklambid.com^
 ||reklammobi.com^
 ||reklamvidi.com^
 ||remerge.io^
@@ -2449,6 +2489,7 @@
 ||theadexp.com^
 ||theadsbox.com^
 ||theadwatch.com^
+||theadzmachine.com^
 ||thecoolcompany.com^
 ||theroswaf.com^
 ||thetradedesk.com^
@@ -2579,6 +2620,7 @@
 ||unifiedbidding.ad.smaato.net^
 ||union.pangleglobal.com^
 ||unityads.unity3d.com^
+||univtrck.com^
 ||unlimitedtextads.com^
 ||unruly.co^
 ||unrulymedia.com^
@@ -2600,6 +2642,7 @@
 ||us.adswizz.com^
 ||us.dianomi.com^
 ||us01.rayjump.com^
+||us4post.com^
 ||usa-memoryhealth.com^
 ||use-tor.adsrvr.org^
 ||use.unrulymedia.com^
@@ -2721,6 +2764,7 @@
 ||weirdopt.com^
 ||wf.taboola.com^
 ||whileem.com^
+||whitelabeldsp.com^
 ||widerplanet.com^
 ||widget-api.dianomi.com^
 ||widget-api.ligatus.com^
@@ -2830,6 +2874,7 @@
 ||youappi.com^
 ||yoyi.com.cn^
 ||yuppieads.com^
+||yutoads.com^
 ||zalster.com^
 ||zefr.com^
 ||zefrdata.com^
@@ -2837,6 +2882,7 @@
 ||zemanta.outbrain.com^
 ||zendroptrk.com^
 ||zergnet.com^
+||zinkdo.com^
 ||zoly.tech^
 ||zoomd.com^
 ||zx-adnet.com^

@@ -1,7 +1,7 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12170
-# Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
+# Total domains: 12216
+# Generated: 2026-12-29 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -24,6 +24,7 @@
 0.0.0.0 1fhc-event2.fhcasino.com
 0.0.0.0 1mgas-log.fhcasino.com
 0.0.0.0 1password.drift.click
+0.0.0.0 1post4all.com
 0.0.0.0 1rx.io
 0.0.0.0 22bao.com
 0.0.0.0 247realmedia.com
@@ -34,6 +35,7 @@
 0.0.0.0 33across.net
 0.0.0.0 360mads.com
 0.0.0.0 360yield.com
+0.0.0.0 3dma.co
 0.0.0.0 4cite.com
 0.0.0.0 4dsply.com
 0.0.0.0 50websads.com
@@ -122,6 +124,7 @@
 0.0.0.0 acd.navdmp.com
 0.0.0.0 acdn.adnxs.com
 0.0.0.0 acdn.navdmp.com
+0.0.0.0 acedigitalads.com
 0.0.0.0 acelauncher.com
 0.0.0.0 acelogix.com
 0.0.0.0 aciterar.com
@@ -408,12 +411,17 @@
 0.0.0.0 adcannybid.com
 0.0.0.0 adcaravan.uz
 0.0.0.0 adcel.vrvm.com
+0.0.0.0 adcell-partnerprogramm.de
+0.0.0.0 adcell.com
+0.0.0.0 adcell.de
+0.0.0.0 adcell.team
 0.0.0.0 adclarity.com
 0.0.0.0 adclick.lt
 0.0.0.0 adclick.lv
 0.0.0.0 adclickserving.com
 0.0.0.0 adcoffee.top
 0.0.0.0 adcolony.com
+0.0.0.0 adconclave.com
 0.0.0.0 adconflux.com
 0.0.0.0 adconnect.pl
 0.0.0.0 adconnexa.com
@@ -1018,6 +1026,7 @@
 0.0.0.0 adscms.msc.sbz.apple.com
 0.0.0.0 adsconfig.life360.com
 0.0.0.0 adsconflux.com
+0.0.0.0 adscool.com.br
 0.0.0.0 adsdaily.com
 0.0.0.0 adsdianying.baidu.com
 0.0.0.0 adsdk.bing.net
@@ -1031,10 +1040,12 @@
 0.0.0.0 adsenhance.com
 0.0.0.0 adsense.bright.md
 0.0.0.0 adsensei.ai
+0.0.0.0 adseo.no
 0.0.0.0 adseraio.com
 0.0.0.0 adserv.reddit.com
 0.0.0.0 adserve.dianomi.com
 0.0.0.0 adserve.tv
+0.0.0.0 adserve.xyz
 0.0.0.0 adserve.zone
 0.0.0.0 adserver-backend.myspace.com
 0.0.0.0 adserver-banners.myspace.com
@@ -1119,6 +1130,7 @@
 0.0.0.0 adsmedia.ro
 0.0.0.0 adsmediacore.com
 0.0.0.0 adsmetadata.startappservice.com
+0.0.0.0 adsmurai.com
 0.0.0.0 adsn.adtelligent.com
 0.0.0.0 adson.awempire.com
 0.0.0.0 adsorb.io
@@ -1134,8 +1146,10 @@
 0.0.0.0 adspirit.net
 0.0.0.0 adsplay.in
 0.0.0.0 adspostx.com
+0.0.0.0 adspot.co
 0.0.0.0 adspro.name
 0.0.0.0 adsquare.com
+0.0.0.0 adsquirrel.ai
 0.0.0.0 adsrevenue.com
 0.0.0.0 adsrevenue.net
 0.0.0.0 adsrv.reddit.com
@@ -1151,6 +1165,9 @@
 0.0.0.0 adstats.ai
 0.0.0.0 adster.tech
 0.0.0.0 adsterra.com
+0.0.0.0 adsthatconvert.agency
+0.0.0.0 adsthatconvert.co
+0.0.0.0 adsthatconvert.co.uk
 0.0.0.0 adstradata.com
 0.0.0.0 adstrcksrv.com
 0.0.0.0 adstudio.spotify.com
@@ -1161,6 +1178,7 @@
 0.0.0.0 adswad.com
 0.0.0.0 adswizz.com
 0.0.0.0 adsxpress.de
+0.0.0.0 adsxyz.com
 0.0.0.0 adsymptotic.com
 0.0.0.0 adsync.global
 0.0.0.0 adsync.in
@@ -1349,6 +1367,8 @@
 0.0.0.0 adyoulike.net
 0.0.0.0 adz.wattpad.com
 0.0.0.0 adz2you.net
+0.0.0.0 adzeb.com
+0.0.0.0 adzmachine.com
 0.0.0.0 adzoic.com
 0.0.0.0 adzoic.xyz
 0.0.0.0 adzone.az
@@ -1370,6 +1390,7 @@
 0.0.0.0 affiliates.powvideo.xyz
 0.0.0.0 affpaying.com
 0.0.0.0 afftrk.findoctave.com
+0.0.0.0 affzeno.com
 0.0.0.0 agenciamads.com
 0.0.0.0 agenciats.com
 0.0.0.0 agentsads.com
@@ -3138,6 +3159,7 @@
 0.0.0.0 austin.logs.roku.com
 0.0.0.0 auth.connectad.io
 0.0.0.0 automation-analytics.medianova.com
+0.0.0.0 auxml.com
 0.0.0.0 avads.ai
 0.0.0.0 avads.net
 0.0.0.0 avantmetrics.com
@@ -3218,6 +3240,7 @@
 0.0.0.0 bangexperts.com
 0.0.0.0 banner-cdn.linksynergy.com
 0.0.0.0 banner.criteo.com
+0.0.0.0 banner.guru
 0.0.0.0 banner.watchporn.to
 0.0.0.0 banners.adultfriendfinder.com
 0.0.0.0 banners.cams.com
@@ -3370,6 +3393,7 @@
 0.0.0.0 bmw.bestipip.com
 0.0.0.0 bofseasonsgreetings.fi
 0.0.0.0 bombora.com
+0.0.0.0 bookodin.com
 0.0.0.0 books-analytics-events.apple.com
 0.0.0.0 books-analytics-events.news.apple-dns.net
 0.0.0.0 books-analytics-events.news.apple.com
@@ -3400,6 +3424,8 @@
 0.0.0.0 brightdata.de
 0.0.0.0 brightdata.digital
 0.0.0.0 brightdata.work
+0.0.0.0 brightmountainads.com
+0.0.0.0 brightmountainmedia.com
 0.0.0.0 brightroll.com
 0.0.0.0 bringads.com
 0.0.0.0 bringads.ru
@@ -3436,6 +3462,7 @@
 0.0.0.0 bugsplat.com
 0.0.0.0 bugtracker.akiflow.com
 0.0.0.0 build-metrics.getsol.us
+0.0.0.0 buygoods.com
 0.0.0.0 buysellads.com
 0.0.0.0 buysellads.net
 0.0.0.0 bxcdn.net
@@ -3802,6 +3829,7 @@
 0.0.0.0 chromereporting-pa.googleapis.com
 0.0.0.0 churn.adikteev.com
 0.0.0.0 churn.remerge.io
+0.0.0.0 ciaodino.com
 0.0.0.0 cicloserv.com
 0.0.0.0 cigorsica.com
 0.0.0.0 cizaa.tech
@@ -6252,6 +6280,7 @@
 0.0.0.0 lcp-logs.line.me
 0.0.0.0 lcs.di.runestone.samsung.com
 0.0.0.0 lduhtrp.net
+0.0.0.0 leadomino.com
 0.0.0.0 learncyber.brightdata.com
 0.0.0.0 leeads.com
 0.0.0.0 legeerook.com
@@ -6796,12 +6825,14 @@
 0.0.0.0 macreviver.com
 0.0.0.0 mactonic.com
 0.0.0.0 mactonic.net
+0.0.0.0 madinad.com
 0.0.0.0 madington.com
 0.0.0.0 madington.io
 0.0.0.0 madison.logs.roku.com
 0.0.0.0 mads.amazon-adsystem.com
 0.0.0.0 maetrimal.com
 0.0.0.0 mail.adf.ly
+0.0.0.0 mailzito.com
 0.0.0.0 maizhenapi.ad.xiaomi.com
 0.0.0.0 maliva-mcs-useast2a.byteoversea.com
 0.0.0.0 maliva-mcs.byteoversea.com
@@ -7632,6 +7663,7 @@
 0.0.0.0 mustang.logs.roku.com
 0.0.0.0 mvads.cdn.espn.com
 0.0.0.0 mvads.kugou.com
+0.0.0.0 mwebtrackerhq.com
 0.0.0.0 mx-err-up.vivoglobal.com
 0.0.0.0 mx-onrt-stsdk.vivoglobal.com
 0.0.0.0 mx-ort-stsdk.vivoglobal.com
@@ -7868,6 +7900,7 @@
 0.0.0.0 obus-jssdk-us.heytapmobile.com
 0.0.0.0 obus-sg.dc.heytapmobile.com
 0.0.0.0 oclasrv.com
+0.0.0.0 ocm.media
 0.0.0.0 ocpx.mktad.cn
 0.0.0.0 ocr.shouji.sogou.com
 0.0.0.0 odb.outbrain.com
@@ -7940,6 +7973,7 @@
 0.0.0.0 orangeaction.fi
 0.0.0.0 orangead.fi
 0.0.0.0 orangeads.fr
+0.0.0.0 orangeclickmedia.com
 0.0.0.0 orangecloud.fi
 0.0.0.0 orangedigital.fi
 0.0.0.0 orangemail.fi
@@ -8348,6 +8382,7 @@
 0.0.0.0 post.update.criteo.com
 0.0.0.0 postback.adikteev.com
 0.0.0.0 postback.remerge.io
+0.0.0.0 postbacks.net
 0.0.0.0 posthog-element-call.element.io
 0.0.0.0 posthog-metrics.element.io
 0.0.0.0 posthog.antarcticwallet.com
@@ -8357,11 +8392,13 @@
 0.0.0.0 posthog.trychatgpt.ru
 0.0.0.0 postman.fortect.com
 0.0.0.0 postrelease.com
+0.0.0.0 postsupport.net
 0.0.0.0 powerium.net
 0.0.0.0 powersuite.com
 0.0.0.0 powferads.com
 0.0.0.0 pp2-api.nextmillennium.io
 0.0.0.0 ppad.gslb.pptv.com
+0.0.0.0 ppcmate.com
 0.0.0.0 ppcprotect.com
 0.0.0.0 pps-log.op-mobile.opera.com
 0.0.0.0 prd-usw2-requestattribution-iad.apple.com
@@ -8575,6 +8612,7 @@
 0.0.0.0 ramble.bash-analytics.gsngames.com
 0.0.0.0 randiul.com
 0.0.0.0 rantenah.com
+0.0.0.0 rapidhits.net
 0.0.0.0 rapidteria.com
 0.0.0.0 rapidtory.com
 0.0.0.0 raps.ravm.tv
@@ -8610,6 +8648,7 @@
 0.0.0.0 realtimeanalytics.yext.com
 0.0.0.0 rec.plista.com
 0.0.0.0 rec.smartlook.com
+0.0.0.0 recapads.com
 0.0.0.0 recimg.com
 0.0.0.0 recognicorp.com
 0.0.0.0 recommendations-telemetry.netflix.com
@@ -8648,6 +8687,7 @@
 0.0.0.0 reklam.gebeliktakibim.com
 0.0.0.0 reklam.yandex.com.tr
 0.0.0.0 reklama.yandex.com
+0.0.0.0 reklambid.com
 0.0.0.0 reklammobi.com
 0.0.0.0 reklamvidi.com
 0.0.0.0 relay.flo.health
@@ -10532,6 +10572,7 @@
 0.0.0.0 theadexp.com
 0.0.0.0 theadsbox.com
 0.0.0.0 theadwatch.com
+0.0.0.0 theadzmachine.com
 0.0.0.0 thecoolcompany.com
 0.0.0.0 thecyberprotector.com
 0.0.0.0 theroswaf.com
@@ -11429,6 +11470,7 @@
 0.0.0.0 union.pangleglobal.com
 0.0.0.0 unityads.unity3d.com
 0.0.0.0 universal-links.adikteev.com
+0.0.0.0 univtrck.com
 0.0.0.0 unlimitedtextads.com
 0.0.0.0 unpollute-my-mac.com
 0.0.0.0 unreal.backtrace.io
@@ -11506,6 +11548,7 @@
 0.0.0.0 us.tracker.parrot.sh
 0.0.0.0 us.uxcam.com
 0.0.0.0 us01.rayjump.com
+0.0.0.0 us4post.com
 0.0.0.0 usa-memoryhealth.com
 0.0.0.0 usage-eu-fy2014.myhomescreen.tv
 0.0.0.0 usage-eu-fy2015.myhomescreen.tv
@@ -11813,6 +11856,7 @@
 0.0.0.0 whalememory.cn
 0.0.0.0 whaleprotect.cn
 0.0.0.0 whileem.com
+0.0.0.0 whitelabeldsp.com
 0.0.0.0 whoopsie.ubuntu.com
 0.0.0.0 widerplanet.com
 0.0.0.0 widget-api.dianomi.com
@@ -12128,6 +12172,7 @@
 0.0.0.0 yum.stats.zynga.com
 0.0.0.0 yumenetworks.com
 0.0.0.0 yuppieads.com
+0.0.0.0 yutoads.com
 0.0.0.0 z.clarity.ms
 0.0.0.0 za.gl
 0.0.0.0 za.uy
@@ -12156,6 +12201,7 @@
 0.0.0.0 zeus.ad.xiaomi.com
 0.0.0.0 zeydoo.com
 0.0.0.0 zi.ma
+0.0.0.0 zinkdo.com
 0.0.0.0 zip.net
 0.0.0.0 ziplog.marleyspoon.com
 0.0.0.0 zipy.ai

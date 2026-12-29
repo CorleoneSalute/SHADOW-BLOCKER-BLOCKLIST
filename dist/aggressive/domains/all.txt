@@ -1,7 +1,7 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12691
-# Generated: 2026-12-28 (UTC) - auto-generated, do not edit by hand
+# Total domains: 12737
+# Generated: 2026-12-29 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -26,6 +26,7 @@
 1fhc-event2.fhcasino.com
 1mgas-log.fhcasino.com
 1password.drift.click
+1post4all.com
 1rx.io
 1ty.me
 22bao.com
@@ -38,6 +39,7 @@
 33across.net
 360mads.com
 360yield.com
+3dma.co
 4cite.com
 4dsply.com
 50websads.com
@@ -137,6 +139,7 @@ accuweather-beacon.com
 acd.navdmp.com
 acdn.adnxs.com
 acdn.navdmp.com
+acedigitalads.com
 acelauncher.com
 acelogix.com
 acfeedbackws.icloud.com
@@ -431,12 +434,17 @@ adcanny.com
 adcannybid.com
 adcaravan.uz
 adcel.vrvm.com
+adcell-partnerprogramm.de
+adcell.com
+adcell.de
+adcell.team
 adclarity.com
 adclick.lt
 adclick.lv
 adclickserving.com
 adcoffee.top
 adcolony.com
+adconclave.com
 adconflux.com
 adconnect.pl
 adconnexa.com
@@ -1055,6 +1063,7 @@ adscms.mdn.sbz.apple.com
 adscms.msc.sbz.apple.com
 adsconfig.life360.com
 adsconflux.com
+adscool.com.br
 adsctv.com
 adsdaily.com
 adsdianying.baidu.com
@@ -1070,10 +1079,12 @@ adselfserve.bright.md
 adsenhance.com
 adsense.bright.md
 adsensei.ai
+adseo.no
 adseraio.com
 adserv.reddit.com
 adserve.dianomi.com
 adserve.tv
+adserve.xyz
 adserve.zone
 adserver-backend.myspace.com
 adserver-banners.myspace.com
@@ -1160,6 +1171,7 @@ adsmeasurement.com
 adsmedia.ro
 adsmediacore.com
 adsmetadata.startappservice.com
+adsmurai.com
 adsn.adtelligent.com
 adson.awempire.com
 adsorb.io
@@ -1175,8 +1187,10 @@ adspirit.de
 adspirit.net
 adsplay.in
 adspostx.com
+adspot.co
 adspro.name
 adsquare.com
+adsquirrel.ai
 adsrevenue.com
 adsrevenue.net
 adsrv.acast.com
@@ -1193,6 +1207,9 @@ adstat.pro
 adstats.ai
 adster.tech
 adsterra.com
+adsthatconvert.agency
+adsthatconvert.co
+adsthatconvert.co.uk
 adstradata.com
 adstrcksrv.com
 adstudio.spotify.com
@@ -1204,6 +1221,7 @@ adswad.com
 adswizz.acast.com
 adswizz.com
 adsxpress.de
+adsxyz.com
 adsymptotic.com
 adsync.global
 adsync.in
@@ -1394,6 +1412,8 @@ adyoulike.com
 adyoulike.net
 adz.wattpad.com
 adz2you.net
+adzeb.com
+adzmachine.com
 adzoic.com
 adzoic.xyz
 adzone.az
@@ -1415,6 +1435,7 @@ affiliate.tiktok.com
 affiliates.powvideo.xyz
 affpaying.com
 afftrk.findoctave.com
+affzeno.com
 agenciamads.com
 agenciats.com
 agentsads.com
@@ -3210,6 +3231,7 @@ auth.callstats.io
 auth.connectad.io
 auth.ff.avast.sec.miui.com
 automation-analytics.medianova.com
+auxml.com
 avads.ai
 avads.net
 avantmetrics.com
@@ -3293,6 +3315,7 @@ bandar-logger.prezi.com
 bangexperts.com
 banner-cdn.linksynergy.com
 banner.criteo.com
+banner.guru
 banner.watchporn.to
 banners.adultfriendfinder.com
 banners.cams.com
@@ -3453,6 +3476,7 @@ bmcdn7.com
 bmw.bestipip.com
 bofseasonsgreetings.fi
 bombora.com
+bookodin.com
 books-analytics-events.apple.com
 books-analytics-events.news.apple-dns.net
 books-analytics-events.news.apple.com
@@ -3487,6 +3511,8 @@ brightdata.com
 brightdata.de
 brightdata.digital
 brightdata.work
+brightmountainads.com
+brightmountainmedia.com
 brightroll.com
 bringads.com
 bringads.ru
@@ -3525,6 +3551,7 @@ bugsplat.com
 bugtracker.akiflow.com
 build-metrics.getsol.us
 burn.link
+buygoods.com
 buysellads.com
 buysellads.net
 bxcdn.net
@@ -3904,6 +3931,7 @@ choto.click
 chromereporting-pa.googleapis.com
 churn.adikteev.com
 churn.remerge.io
+ciaodino.com
 cicloserv.com
 cigorsica.com
 cizaa.tech
@@ -6534,6 +6562,7 @@ lc.stats.avast.com
 lcp-logs.line.me
 lcs.di.runestone.samsung.com
 lduhtrp.net
+leadomino.com
 learncyber.brightdata.com
 leeads.com
 legeerook.com
@@ -7092,12 +7121,14 @@ macoptimizerpro.com
 macreviver.com
 mactonic.com
 mactonic.net
+madinad.com
 madington.com
 madington.io
 madison.logs.roku.com
 mads.amazon-adsystem.com
 maetrimal.com
 mail.adf.ly
+mailzito.com
 maizhenapi.ad.xiaomi.com
 maliva-mcs-useast2a.byteoversea.com
 maliva-mcs.byteoversea.com
@@ -7933,6 +7964,7 @@ musr.navdmp.com
 mustang.logs.roku.com
 mvads.cdn.espn.com
 mvads.kugou.com
+mwebtrackerhq.com
 mx-err-up.vivoglobal.com
 mx-onrt-stsdk.vivoglobal.com
 mx-ort-stsdk.vivoglobal.com
@@ -8176,6 +8208,7 @@ obus-jssdk-sg.heytapmobile.com
 obus-jssdk-us.heytapmobile.com
 obus-sg.dc.heytapmobile.com
 oclasrv.com
+ocm.media
 ocpx.mktad.cn
 ocr.shouji.sogou.com
 odb.outbrain.com
@@ -8262,6 +8295,7 @@ orange.fi
 orangeaction.fi
 orangead.fi
 orangeads.fr
+orangeclickmedia.com
 orangecloud.fi
 orangedigital.fi
 orangemail.fi
@@ -8703,6 +8737,7 @@ post.bz.adx.opera.com
 post.update.criteo.com
 postback.adikteev.com
 postback.remerge.io
+postbacks.net
 posthog-element-call.element.io
 posthog-metrics.element.io
 posthog.antarcticwallet.com
@@ -8712,11 +8747,13 @@ posthog.platform24.tv
 posthog.trychatgpt.ru
 postman.fortect.com
 postrelease.com
+postsupport.net
 powerium.net
 powersuite.com
 powferads.com
 pp2-api.nextmillennium.io
 ppad.gslb.pptv.com
+ppcmate.com
 ppcprotect.com
 pps-log.op-mobile.opera.com
 prd-usw2-requestattribution-iad.apple.com
@@ -8945,6 +8982,7 @@ rakutenmarketing.com
 ramble.bash-analytics.gsngames.com
 randiul.com
 rantenah.com
+rapidhits.net
 rapidteria.com
 rapidtory.com
 rapleaf.com
@@ -8983,6 +9021,7 @@ realtime.zetaglobal.com
 realtimeanalytics.yext.com
 rec.plista.com
 rec.smartlook.com
+recapads.com
 receive-lp1.dg.srv.nintendo.net
 receive-lp1.er.srv.nintendo.net
 receive.p01.lp1.dg.srv.nintendo.net
@@ -9039,6 +9078,7 @@ reingod.com
 reklam.gebeliktakibim.com
 reklam.yandex.com.tr
 reklama.yandex.com
+reklambid.com
 reklammobi.com
 reklamvidi.com
 relay.flo.health
@@ -10992,6 +11032,7 @@ test0ads.anura.io
 theadexp.com
 theadsbox.com
 theadwatch.com
+theadzmachine.com
 thecoolcompany.com
 thecyberprotector.com
 theroswaf.com
@@ -11904,6 +11945,7 @@ union.baidu.com
 union.pangleglobal.com
 unityads.unity3d.com
 universal-links.adikteev.com
+univtrck.com
 unlimitedtextads.com
 unpollute-my-mac.com
 unreal.backtrace.io
@@ -11987,6 +12029,7 @@ us.telemetry.zoomconnector.com
 us.tracker.parrot.sh
 us.uxcam.com
 us01.rayjump.com
+us4post.com
 usa-memoryhealth.com
 usage-eu-fy2014.myhomescreen.tv
 usage-eu-fy2015.myhomescreen.tv
@@ -12318,6 +12361,7 @@ whalecpan.cn
 whalememory.cn
 whaleprotect.cn
 whileem.com
+whitelabeldsp.com
 whiteops.com
 whoopsie.ubuntu.com
 widerplanet.com
@@ -12645,6 +12689,7 @@ yscyadx072902.minigame.vip
 yum.stats.zynga.com
 yumenetworks.com
 yuppieads.com
+yutoads.com
 yximgs.com
 z.clarity.ms
 za.gl
@@ -12675,6 +12720,7 @@ zeus.ad.xiaomi.com
 zeydoo.com
 zhanzhang.baidu.com
 zi.ma
+zinkdo.com
 zip.net
 ziplog.marleyspoon.com
 zipy.ai
