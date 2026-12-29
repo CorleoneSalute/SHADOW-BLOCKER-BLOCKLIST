@@ -1,7 +1,7 @@
 # DOWNLOAD MANAGER BLOCKLIST
 
-# Total domains: 38
-# Last update: 2026/12/26
+# Total domains: 39
+# Last update: 2026/12/29
 # Note: trailing "!" marks a domain as aggressive-only
 
 # IDM (Internet Download Manager / Tonec Inc.)

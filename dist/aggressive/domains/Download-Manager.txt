@@ -1,11 +1,12 @@
 # ============================================================
 # DOWNLOAD MANAGER BLOCKLIST - AGGRESSIVE
-# Total domains: 38
+# Total domains: 39
 # Generated: 2026-12-29 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
 addoncrop.com
+ads.downloader.bot
 ads.internetdownloadmanager.com
 ads.speedbit.com
 ads1.speedbit.com

@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12216
+# Total domains: 12217
 # Generated: 2026-12-29 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -788,6 +788,7 @@
 ||ads.discord.com^
 ||ads.disneyplus.com^
 ||ads.districtm.ca^
+||ads.downloader.bot^
 ||ads.dygdigital.com^
 ||ads.dynamicyield.com^
 ||ads.e-planning.net^

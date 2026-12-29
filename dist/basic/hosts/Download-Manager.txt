@@ -1,11 +1,12 @@
 # ============================================================
 # DOWNLOAD MANAGER BLOCKLIST - BASIC
-# Total domains: 38
+# Total domains: 39
 # Generated: 2026-12-29 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
 0.0.0.0 addoncrop.com
+0.0.0.0 ads.downloader.bot
 0.0.0.0 ads.internetdownloadmanager.com
 0.0.0.0 ads.speedbit.com
 0.0.0.0 ads1.speedbit.com

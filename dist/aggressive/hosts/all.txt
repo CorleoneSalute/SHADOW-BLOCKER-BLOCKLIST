@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12740
+# Total domains: 12741
 # Generated: 2026-12-29 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -819,6 +819,7 @@
 0.0.0.0 ads.discord.com
 0.0.0.0 ads.disneyplus.com
 0.0.0.0 ads.districtm.ca
+0.0.0.0 ads.downloader.bot
 0.0.0.0 ads.dygdigital.com
 0.0.0.0 ads.dynamicyield.com
 0.0.0.0 ads.e-planning.net
