@@ -24,6 +24,8 @@ adv.l7.34.sec.miui.com
 adv.sec.intl.miui.com
 adv.sec.miui.com
 adx.tv.mi.com
+ams-howl.api.intl.miui.com
+api-partners.kindred.co
 api-rec.stellar.intl.miui.com
 api.accelerator.intl.miui.com
 api.ads.xiaomi.com
@@ -47,6 +49,7 @@ api.micloud.xiaomi.net
 api.mintbrs.intl.miui.com
 api.miui.security.xiaomi.com
 api.muc.intl.miui.com
+api.newsfeed.intl.miui.com
 api.sec.miui.com
 api.setting.intl.miui.com
 api.sms.intl.miui.com
@@ -117,6 +120,7 @@ eg.tv.global.mi.com
 emq.xmpush.xiaomi.com
 es.tv.global.mi.com
 events.miui.com
+events.viuing.io
 extranet.ap-south-1.miui-l7-feedback.gualne84bg.elb.xiaomi.com
 extranet.ap-south-1.miui-l7-feedback.y5qvxdjy6g.elb.xiaomi.com
 extranet.ap-southeast-1.miui-l7-feedback.qkou0akepj.elb.xiaomi.com
@@ -171,6 +175,7 @@ image.cdn.pandora.xiaomi.com
 in-miuilog.sms.intl.xiaomi.com
 in-protect-dev.sec.intl.miui.com
 in.tv.global.mi.com
+ind-howl.api.intl.miui.com
 india.miui.com
 inf.miui.com
 info.analysis.kp.sec.miui.com
@@ -182,10 +187,13 @@ it.tv.global.mi.com
 jupiter.intl.sys.miui.com
 jupiter.rus.sys.miui.com
 jupiter.sys.miui.com
+kaikai-now.eu.cosmose.co
+kaikai-now.sg.cosmose.co
 kuyun.com
 lg-bgp-misc.pandora.xiaomi.com
 live.miphone.pandora.xiaomi.com
 log-abroad.avlyun.sec.miui.com
+log.lscreenc.com
 logupdate.avlyun.sec.miui.com
 lxcdn.dl.files.xiaomi.net
 m.beehive.in.intl.miui.com
@@ -215,8 +223,6 @@ mistat.rus.xiaomi.com.ksyna.net
 mistat.xiaomi.com
 mistat.xiaomi.com.download.ks-cdn.com
 mistat.xiaomi.com.mgslb.com
-miui-l7-data-other-c3.pt.miui.com
-miui-l7-data-other.pt.miui.com
 miui.net
 mlog.search.xiaomi.net
 mm-miuilog.sms.intl.xiaomi.com
@@ -224,6 +230,7 @@ mm.tv.global.mi.com
 mob.pandora.xiaomi.com
 mon.be.xiaomi.com
 monitor.pt.ai.xiaomi.com
+mos-howl.api.intl.miui.com
 mqs-log.miui.com
 msg.ptqy.gitv.tv
 msg.video.ptqy.gitv.tv
@@ -298,6 +305,7 @@ secure.report.iss.xiaomi.com
 sentry.pay.xiaomi.com
 sentry.pt.xiaomi.com
 sgp-api.xmpush.global.xiaomi.com
+sgp-howl.api.intl.miui.com
 shoes.app-xae.xiaomi.com
 shop.pandora.xiaomi.com
 si.ptqy.gitv.tv
@@ -314,6 +322,7 @@ stat.youpin.mi.com
 static.game.xiaomi.com
 static.ptqy.gitv.tv
 statusapi.micloud.xiaomi.net
+stream.feedcoopapi.com
 sys.intl.xiaomi.com
 sys.tv.india.xiaomi.com
 t1.market.xiaomi.com
