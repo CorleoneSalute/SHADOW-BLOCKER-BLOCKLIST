@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12737
+# Total domains: 12740
 # Generated: 2026-12-29 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1082,10 +1082,13 @@
 0.0.0.0 adseo.no
 0.0.0.0 adseraio.com
 0.0.0.0 adserv.reddit.com
+0.0.0.0 adserve.ai
+0.0.0.0 adserve.com
 0.0.0.0 adserve.dianomi.com
 0.0.0.0 adserve.tv
 0.0.0.0 adserve.xyz
 0.0.0.0 adserve.zone
+0.0.0.0 adserveplc.com
 0.0.0.0 adserver-backend.myspace.com
 0.0.0.0 adserver-banners.myspace.com
 0.0.0.0 adserver-ingress-direct-usw2.nativo-prod.life360.com
