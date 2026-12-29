@@ -269,3 +269,7 @@ sentry.therapie.de
 # Sunny Telehealth Clinic
 
 sgtm.sunnytelehealth.ca
+
+# e-Pharmacy
+
+sgtm.e-pharmacy.co.uk
