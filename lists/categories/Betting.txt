@@ -1,7 +1,7 @@
 # BETTING BLOCKLIST
 
 # Total domains: 493
-# Total platforms: 141
+# Total platforms: 142
 # Last update: 2026/12/28
 # Note: trailing "!" marks a domain as aggressive-only
 
@@ -851,3 +851,8 @@ sgtm.betfan.pl
 # BetGames (BetGames.TV)
 
 matomo.betgames.tv
+
+# UpBet
+
+ad.upbet.com
+ads.upbet.com
