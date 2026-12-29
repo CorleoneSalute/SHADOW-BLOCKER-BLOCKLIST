@@ -273,3 +273,8 @@ sgtm.sunnytelehealth.ca
 # e-Pharmacy
 
 sgtm.e-pharmacy.co.uk
+
+# CenterWell Pharmacy
+
+smetrics.centerwellpharmacy.com
+smetrics.centerwellspecialtypharmacy.com
