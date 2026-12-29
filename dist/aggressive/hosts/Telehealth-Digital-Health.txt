@@ -1,6 +1,6 @@
 # ============================================================
 # TELEHEALTH DIGITAL HEALTH BLOCKLIST - AGGRESSIVE
-# Total domains: 114
+# Total domains: 115
 # Generated: 2026-12-29 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -95,6 +95,7 @@
 0.0.0.0 sentry.infra.alto.com
 0.0.0.0 sentry.therapie.de
 0.0.0.0 services-metrics.infra.alto.com
+0.0.0.0 sgtm.e-pharmacy.co.uk
 0.0.0.0 sgtm.nurx.com
 0.0.0.0 sgtm.sunnytelehealth.ca
 0.0.0.0 slack-metrics.infra.alto.com

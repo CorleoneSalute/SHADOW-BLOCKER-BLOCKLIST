@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12236
+# Total domains: 12237
 # Generated: 2026-12-29 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -9530,6 +9530,7 @@
 0.0.0.0 sgtm.datemyage.com
 0.0.0.0 sgtm.dating.com
 0.0.0.0 sgtm.dominicancupid.com
+0.0.0.0 sgtm.e-pharmacy.co.uk
 0.0.0.0 sgtm.elitecupid.com
 0.0.0.0 sgtm.elofizetek.canalplus.com
 0.0.0.0 sgtm.eurodate.com
