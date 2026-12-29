@@ -265,3 +265,7 @@ analytics.therapie.de
 metrics.therapie.de
 piwik.therapie.de
 sentry.therapie.de
+
+# Sunny Telehealth Clinic
+
+sgtm.sunnytelehealth.ca
