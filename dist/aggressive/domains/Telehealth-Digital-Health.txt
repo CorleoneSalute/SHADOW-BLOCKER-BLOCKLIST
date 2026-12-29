@@ -1,6 +1,6 @@
 # ============================================================
 # TELEHEALTH DIGITAL HEALTH BLOCKLIST - AGGRESSIVE
-# Total domains: 115
+# Total domains: 117
 # Generated: 2026-12-29 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -99,6 +99,8 @@ sgtm.e-pharmacy.co.uk
 sgtm.nurx.com
 sgtm.sunnytelehealth.ca
 slack-metrics.infra.alto.com
+smetrics.centerwellpharmacy.com
+smetrics.centerwellspecialtypharmacy.com
 smetrics.evernorth.com
 smetrics.fertilitylifelines.com
 smetrics.mdlive.com

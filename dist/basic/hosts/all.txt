@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12237
+# Total domains: 12239
 # Generated: 2026-12-29 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -9714,6 +9714,8 @@
 0.0.0.0 smetrics.bitdefender.com
 0.0.0.0 smetrics.blackjack.com
 0.0.0.0 smetrics.casino.org
+0.0.0.0 smetrics.centerwellpharmacy.com
+0.0.0.0 smetrics.centerwellspecialtypharmacy.com
 0.0.0.0 smetrics.couponcabin.com
 0.0.0.0 smetrics.directv.com
 0.0.0.0 smetrics.ee.co.uk
