@@ -1,7 +1,7 @@
 # TAG MANAGEMENT SYSTEMS (TMS) BLOCKLIST 
 
-# Total domains: 14
-# Last update: 2026/12/23
+# Total domains: 30
+# Last update: 2026/12/29
 # Note: trailing "!" marks a domain as aggressive-only
 
 # Google Tag Manager

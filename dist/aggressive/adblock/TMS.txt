@@ -1,18 +1,34 @@
 # ============================================================
 # TMS BLOCKLIST - AGGRESSIVE
-# Total domains: 14
+# Total domains: 30
 # Generated: 2026-12-29 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
+||central-tag.com^
 ||commandersact.com^
 ||ensighten.com^
+||eulerian.com^
+||eulerian.fr^
+||eulerian.net^
+||eulerian.org^
+||euleriantech.fr^
+||euleriantechnologies.com^
+||euleriantechnologies.fr^
+||ew3.io^
+||fasttrack.fr^
+||fasttracker.fr^
 ||googletagmanager.com^
+||master-tag.fr^
+||mastertag.fr^
 ||metrics.biz2byte.com^
 ||metrics.proxyriders.com^
+||tag-master.fr^
 ||tagassistant.google.com^
+||tagcentral.fr^
 ||tagcommander.com^
 ||tagmanager.google.com^
+||tagmaster.fr^
 ||tealium.com^
 ||tealium.hs.llnwd.net^
 ||tealiumiq.com^

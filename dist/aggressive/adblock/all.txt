@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12744
+# Total domains: 12760
 # Generated: 2026-12-29 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -3894,6 +3894,7 @@
 ||cdpbeacon2.lgtvcommon.com^
 ||cdpsvc.lgtvcommon.com^
 ||central-log.opera.com^
+||central-tag.com^
 ||certification-ads.apple.com^
 ||certification-searchads.apple.com^
 ||cesinthi.com^
@@ -5158,6 +5159,13 @@
 ||eu.uxcam.com^
 ||eu7-info-lgsmartad-com.aws-prd.net^
 ||euc-onenote-telemetry.officeapps.live.com^
+||eulerian.com^
+||eulerian.fr^
+||eulerian.net^
+||eulerian.org^
+||euleriantech.fr^
+||euleriantechnologies.com^
+||euleriantechnologies.fr^
 ||eumarketing.event-tracking.samsung.com^
 ||eunsetee.com^
 ||eur-ukp.adsrvr.org^
@@ -5326,6 +5334,7 @@
 ||evolterr.com^
 ||evs.sgmt.loom.com^
 ||evs.web-trk.zola.com^
+||ew3.io^
 ||ewasyads28.mobi^
 ||ewtracking.elsevier.com^
 ||ex-adreq-asia.vivoglobal.com^
@@ -5446,6 +5455,8 @@
 ||fastcupid.com^
 ||fastlane.rubiconproject.com^
 ||fasttory.com^
+||fasttrack.fr^
+||fasttracker.fr^
 ||fault.trackjs.com^
 ||faults.norton.com^
 ||faults.symantec.com^
@@ -7158,7 +7169,9 @@
 ||marketplace-analytics.canonical.com^
 ||marlin.logs.roku.com^
 ||mas-log.paas.paytm.com^
+||master-tag.fr^
 ||mastermind.pl^
+||mastertag.fr^
 ||match.360yield.com^
 ||match.adsquare.com^
 ||match.adsrvr.org^
@@ -10705,6 +10718,7 @@
 ||taboola.com^
 ||taboolanews.com^
 ||taboolasyndication.com^
+||tag-master.fr^
 ||tag.1rx.io^
 ||tag.bizo.com^
 ||tag.bombora.com^
@@ -10720,9 +10734,11 @@
 ||tag.zetaglobal.com^
 ||tag.zoominfo.com^
 ||tagassistant.google.com^
+||tagcentral.fr^
 ||tagcommander.com^
 ||tagging-evolve.elsevier.com^
 ||tagmanager.google.com^
+||tagmaster.fr^
 ||tags-prod.weplayer.cc^
 ||tags.bkrtx.com^
 ||tags.bluekai.com^

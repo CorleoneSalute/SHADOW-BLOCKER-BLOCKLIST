@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12744
+# Total domains: 12760
 # Generated: 2026-12-29 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -3894,6 +3894,7 @@
 0.0.0.0 cdpbeacon2.lgtvcommon.com
 0.0.0.0 cdpsvc.lgtvcommon.com
 0.0.0.0 central-log.opera.com
+0.0.0.0 central-tag.com
 0.0.0.0 certification-ads.apple.com
 0.0.0.0 certification-searchads.apple.com
 0.0.0.0 cesinthi.com
@@ -5158,6 +5159,13 @@
 0.0.0.0 eu.uxcam.com
 0.0.0.0 eu7-info-lgsmartad-com.aws-prd.net
 0.0.0.0 euc-onenote-telemetry.officeapps.live.com
+0.0.0.0 eulerian.com
+0.0.0.0 eulerian.fr
+0.0.0.0 eulerian.net
+0.0.0.0 eulerian.org
+0.0.0.0 euleriantech.fr
+0.0.0.0 euleriantechnologies.com
+0.0.0.0 euleriantechnologies.fr
 0.0.0.0 eumarketing.event-tracking.samsung.com
 0.0.0.0 eunsetee.com
 0.0.0.0 eur-ukp.adsrvr.org
@@ -5326,6 +5334,7 @@
 0.0.0.0 evolterr.com
 0.0.0.0 evs.sgmt.loom.com
 0.0.0.0 evs.web-trk.zola.com
+0.0.0.0 ew3.io
 0.0.0.0 ewasyads28.mobi
 0.0.0.0 ewtracking.elsevier.com
 0.0.0.0 ex-adreq-asia.vivoglobal.com
@@ -5446,6 +5455,8 @@
 0.0.0.0 fastcupid.com
 0.0.0.0 fastlane.rubiconproject.com
 0.0.0.0 fasttory.com
+0.0.0.0 fasttrack.fr
+0.0.0.0 fasttracker.fr
 0.0.0.0 fault.trackjs.com
 0.0.0.0 faults.norton.com
 0.0.0.0 faults.symantec.com
@@ -7158,7 +7169,9 @@
 0.0.0.0 marketplace-analytics.canonical.com
 0.0.0.0 marlin.logs.roku.com
 0.0.0.0 mas-log.paas.paytm.com
+0.0.0.0 master-tag.fr
 0.0.0.0 mastermind.pl
+0.0.0.0 mastertag.fr
 0.0.0.0 match.360yield.com
 0.0.0.0 match.adsquare.com
 0.0.0.0 match.adsrvr.org
@@ -10705,6 +10718,7 @@
 0.0.0.0 taboola.com
 0.0.0.0 taboolanews.com
 0.0.0.0 taboolasyndication.com
+0.0.0.0 tag-master.fr
 0.0.0.0 tag.1rx.io
 0.0.0.0 tag.bizo.com
 0.0.0.0 tag.bombora.com
@@ -10720,9 +10734,11 @@
 0.0.0.0 tag.zetaglobal.com
 0.0.0.0 tag.zoominfo.com
 0.0.0.0 tagassistant.google.com
+0.0.0.0 tagcentral.fr
 0.0.0.0 tagcommander.com
 0.0.0.0 tagging-evolve.elsevier.com
 0.0.0.0 tagmanager.google.com
+0.0.0.0 tagmaster.fr
 0.0.0.0 tags-prod.weplayer.cc
 0.0.0.0 tags.bkrtx.com
 0.0.0.0 tags.bluekai.com
