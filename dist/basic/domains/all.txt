@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12217
+# Total domains: 12219
 # Generated: 2026-12-29 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -343,6 +343,7 @@ ad.thefacebook.com
 ad.tiktokv.com
 ad.tiktokv.us
 ad.truffled.lol.cdn.cloudflare.net
+ad.upbet.com
 ad.vbet.com
 ad.vera.bet.br
 ad.volna-vpn.sbs
@@ -925,6 +926,7 @@ ads.ubook.com
 ads.undertone.com
 ads.universe.microad.jp
 ads.untappd.com
+ads.upbet.com
 ads.us.criteo.com
 ads.us.e-planning.net
 ads.us.tiktok.com

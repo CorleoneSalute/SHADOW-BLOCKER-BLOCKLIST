@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12741
+# Total domains: 12743
 # Generated: 2026-12-29 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -364,6 +364,7 @@
 ||ad.tiktokv.com^
 ||ad.tiktokv.us^
 ||ad.truffled.lol.cdn.cloudflare.net^
+||ad.upbet.com^
 ||ad.vbet.com^
 ||ad.vera.bet.br^
 ||ad.volna-vpn.sbs^
@@ -961,6 +962,7 @@
 ||ads.undertone.com^
 ||ads.universe.microad.jp^
 ||ads.untappd.com^
+||ads.upbet.com^
 ||ads.us.criteo.com^
 ||ads.us.e-planning.net^
 ||ads.us.tiktok.com^

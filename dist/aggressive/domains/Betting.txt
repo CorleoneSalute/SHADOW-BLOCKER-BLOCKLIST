@@ -1,6 +1,6 @@
 # ============================================================
 # BETTING BLOCKLIST - AGGRESSIVE
-# Total domains: 493
+# Total domains: 495
 # Generated: 2026-12-29 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -17,6 +17,7 @@ ad.go.com
 ad.offers-ua.vbet.com
 ad.sortenabet.bet.br
 ad.srv.giantlottos.com
+ad.upbet.com
 ad.vbet.com
 ad.vera.bet.br
 adimages.gns.go.com
@@ -42,6 +43,7 @@ ads.pokerist.com
 ads.sisal.it
 ads.sortenabet.bet.br
 ads.suprnation.com
+ads.upbet.com
 ads.vera.bet.br
 ads.zynga.com
 adserver.hollandcasino.nl

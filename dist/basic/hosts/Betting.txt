@@ -1,6 +1,6 @@
 # ============================================================
 # BETTING BLOCKLIST - BASIC
-# Total domains: 484
+# Total domains: 486
 # Generated: 2026-12-29 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -16,6 +16,7 @@
 0.0.0.0 ad.offers-ua.vbet.com
 0.0.0.0 ad.sortenabet.bet.br
 0.0.0.0 ad.srv.giantlottos.com
+0.0.0.0 ad.upbet.com
 0.0.0.0 ad.vbet.com
 0.0.0.0 ad.vera.bet.br
 0.0.0.0 adimages.gns.go.com
@@ -41,6 +42,7 @@
 0.0.0.0 ads.sisal.it
 0.0.0.0 ads.sortenabet.bet.br
 0.0.0.0 ads.suprnation.com
+0.0.0.0 ads.upbet.com
 0.0.0.0 ads.vera.bet.br
 0.0.0.0 ads.zynga.com
 0.0.0.0 adserver.hollandcasino.nl
