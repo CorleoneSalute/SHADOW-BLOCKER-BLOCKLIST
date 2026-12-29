@@ -63,3 +63,7 @@ log.mp3musicplaycc.win
 # Link64 GmbH
 
 analytics.videodownloaderultimate.com
+
+# downloader.bot
+
+ads.downloader.bot
