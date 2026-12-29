@@ -1,6 +1,6 @@
 # ============================================================
 # TELEHEALTH DIGITAL HEALTH BLOCKLIST - BASIC
-# Total domains: 107
+# Total domains: 108
 # Generated: 2026-12-29 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -93,6 +93,7 @@ sentry.infra.alto.com
 sentry.therapie.de
 services-metrics.infra.alto.com
 sgtm.nurx.com
+sgtm.sunnytelehealth.ca
 slack-metrics.infra.alto.com
 smetrics.evernorth.com
 smetrics.fertilitylifelines.com

@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12219
+# Total domains: 12220
 # Generated: 2026-12-29 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -9559,6 +9559,7 @@
 ||sgtm.sky.it^
 ||sgtm.southafricancupid.com^
 ||sgtm.storytel.com^
+||sgtm.sunnytelehealth.ca^
 ||sgtm.talkspace.com^
 ||sgtm.thaicupid.com^
 ||sgtm.topazlabs.com^

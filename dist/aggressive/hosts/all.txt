@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12743
+# Total domains: 12744
 # Generated: 2026-12-29 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -9974,6 +9974,7 @@
 0.0.0.0 sgtm.sky.it
 0.0.0.0 sgtm.southafricancupid.com
 0.0.0.0 sgtm.storytel.com
+0.0.0.0 sgtm.sunnytelehealth.ca
 0.0.0.0 sgtm.talkspace.com
 0.0.0.0 sgtm.thaicupid.com
 0.0.0.0 sgtm.topazlabs.com
