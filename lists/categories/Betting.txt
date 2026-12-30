@@ -1,7 +1,7 @@
 # BETTING BLOCKLIST
 
 # Total domains: 509
-# Total platforms: 143
+# Total platforms: 144
 # Last update: 2026/12/30
 # Note: trailing "!" marks a domain as aggressive-only
 
@@ -873,3 +873,7 @@ track.gloobet.com
 tracking.festwin.com
 track.casinoencasa.com
 mkt.elbochincheapuestas.bet
+
+# cdn4life.com ⚠️ Affiliate redirect/tracking endpoint on Turkish illegal betting sites
+
+cdn4life.com
