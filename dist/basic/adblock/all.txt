@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12255
+# Total domains: 12269
 # Generated: 2026-12-30 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -6374,6 +6374,8 @@
 ||load.marketing.consonushealth.com^
 ||load.marketing.consonuspharmacy.com^
 ||load.marketing.vitallifefoundation.org^
+||load.t.betplatino.co^
+||load.t.betpro.hn^
 ||load.t.paniplay.com^
 ||lobyms.com^
 ||localad.naver.com^
@@ -7465,6 +7467,7 @@
 ||mixpanel.cdn.viber.com^
 ||mixpanel.untappd.com^
 ||mkk-monitoring.medianova.com^
+||mkt.elbochincheapuestas.bet^
 ||mkt.vodafone.pt^
 ||mkt1.photobucket.com^
 ||mkt2.photobucket.com^
@@ -10252,6 +10255,9 @@
 ||t.applovin.com^
 ||t.appsflyer.com^
 ||t.appsflyersdk.com^
+||t.astrobet.ec^
+||t.betplatino.co^
+||t.betpro.hn^
 ||t.campaign.adobe.tv2.dk^
 ||t.carbonify.at^
 ||t.carbonify.de^
@@ -10803,6 +10809,8 @@
 ||track.appsflyer.com^
 ||track.appsflyersdk.com^
 ||track.aura.com^
+||track.azar777.com^
+||track.azarlatino.com^
 ||track.bagelcode.com^
 ||track.baseball.cbssports.com^
 ||track.basketball.cbssports.com^
@@ -10814,6 +10822,7 @@
 ||track.cam4.com^
 ||track.capitaloneshopping.com^
 ||track.casino.org^
+||track.casinoencasa.com^
 ||track.cazino.com^
 ||track.cbs.com^
 ||track.cbssports.com^
@@ -10861,6 +10870,7 @@
 ||track.gifting.wine.com^
 ||track.gingersoftware.com^
 ||track.gladly.com^
+||track.gloobet.com^
 ||track.glow.co^
 ||track.go.moovit.com^
 ||track.gobble.com^
@@ -11068,6 +11078,9 @@
 ||tracking.avast.com^
 ||tracking.avg.com^
 ||tracking.awin.com^
+||tracking.azar365.com^
+||tracking.azar777.com^
+||tracking.azarlatino.com^
 ||tracking.bark.co^
 ||tracking.bbwcupid.com^
 ||tracking.bediet.pl^
@@ -11124,6 +11137,7 @@
 ||tracking.facia.ai^
 ||tracking.feedpress.com^
 ||tracking.feedpress.it^
+||tracking.festwin.com^
 ||tracking.fetch.com^
 ||tracking.filipinocupid.com^
 ||tracking.freedownloadmanager.org^

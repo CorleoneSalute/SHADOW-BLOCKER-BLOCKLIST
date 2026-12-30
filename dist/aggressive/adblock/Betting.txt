@@ -1,6 +1,6 @@
 # ============================================================
 # BETTING BLOCKLIST - AGGRESSIVE
-# Total domains: 495
+# Total domains: 509
 # Generated: 2026-12-30 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -239,6 +239,8 @@
 ||jetluck.top^
 ||laslucaads-util.scientificgames.com^
 ||laslucaads.scientificgames.com^
+||load.t.betplatino.co^
+||load.t.betpro.hn^
 ||load.t.paniplay.com^
 ||log-click.redcasino.com^
 ||log-collector.svctr.zynga.com^
@@ -273,6 +275,7 @@
 ||metrics.sharpxch.com^
 ||metrics.trillonario.com^
 ||mgas-log.fhcasino.com^
+||mkt.elbochincheapuestas.bet^
 ||mvads.cdn.espn.com^
 ||ngads.go.com^
 ||optimizely.hellomillions.com^
@@ -400,6 +403,9 @@
 ||stats.wowvegas.com^
 ||stats.zynga.com^
 ||ststfstats.megawinslots.com^
+||t.astrobet.ec^
+||t.betplatino.co^
+||t.betpro.hn^
 ||t.catraplay.com^
 ||t.doradobet.com^
 ||t.ecuabet.com^
@@ -408,11 +414,14 @@
 ||tmp-pixel.888.com^
 ||track-transactional.picks.cbssports.com^
 ||track.afun.bet.br^
+||track.azar777.com^
+||track.azarlatino.com^
 ||track.bagelcode.com^
 ||track.baseball.cbssports.com^
 ||track.basketball.cbssports.com^
 ||track.betsson.bet.ar^
 ||track.casino.org^
+||track.casinoencasa.com^
 ||track.cazino.com^
 ||track.cbssports.com^
 ||track.chalkboard.io^
@@ -420,6 +429,7 @@
 ||track.daznbet.com^
 ||track.fantasy.cbssports.com^
 ||track.football.cbssports.com^
+||track.gloobet.com^
 ||track.hockey.cbssports.com^
 ||track.ladumabet.co.za^
 ||track.lider-bet.com^
@@ -445,10 +455,14 @@
 ||tracker.williamhill.com^
 ||tracking-api.apps.odibets.com^
 ||tracking.888africa.com^
+||tracking.azar365.com^
+||tracking.azar777.com^
+||tracking.azarlatino.com^
 ||tracking.bet-match.io^
 ||tracking.bet.buzz^
 ||tracking.chanced.com^
 ||tracking.espn.com^
+||tracking.festwin.com^
 ||tracking.fun88.com^
 ||tracking.governorofpoker.com^
 ||tracking.ib40151.mkt.sortenabet.bet.br^

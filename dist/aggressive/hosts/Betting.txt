@@ -1,6 +1,6 @@
 # ============================================================
 # BETTING BLOCKLIST - AGGRESSIVE
-# Total domains: 495
+# Total domains: 509
 # Generated: 2026-12-30 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -239,6 +239,8 @@
 0.0.0.0 jetluck.top
 0.0.0.0 laslucaads-util.scientificgames.com
 0.0.0.0 laslucaads.scientificgames.com
+0.0.0.0 load.t.betplatino.co
+0.0.0.0 load.t.betpro.hn
 0.0.0.0 load.t.paniplay.com
 0.0.0.0 log-click.redcasino.com
 0.0.0.0 log-collector.svctr.zynga.com
@@ -273,6 +275,7 @@
 0.0.0.0 metrics.sharpxch.com
 0.0.0.0 metrics.trillonario.com
 0.0.0.0 mgas-log.fhcasino.com
+0.0.0.0 mkt.elbochincheapuestas.bet
 0.0.0.0 mvads.cdn.espn.com
 0.0.0.0 ngads.go.com
 0.0.0.0 optimizely.hellomillions.com
@@ -400,6 +403,9 @@
 0.0.0.0 stats.wowvegas.com
 0.0.0.0 stats.zynga.com
 0.0.0.0 ststfstats.megawinslots.com
+0.0.0.0 t.astrobet.ec
+0.0.0.0 t.betplatino.co
+0.0.0.0 t.betpro.hn
 0.0.0.0 t.catraplay.com
 0.0.0.0 t.doradobet.com
 0.0.0.0 t.ecuabet.com
@@ -408,11 +414,14 @@
 0.0.0.0 tmp-pixel.888.com
 0.0.0.0 track-transactional.picks.cbssports.com
 0.0.0.0 track.afun.bet.br
+0.0.0.0 track.azar777.com
+0.0.0.0 track.azarlatino.com
 0.0.0.0 track.bagelcode.com
 0.0.0.0 track.baseball.cbssports.com
 0.0.0.0 track.basketball.cbssports.com
 0.0.0.0 track.betsson.bet.ar
 0.0.0.0 track.casino.org
+0.0.0.0 track.casinoencasa.com
 0.0.0.0 track.cazino.com
 0.0.0.0 track.cbssports.com
 0.0.0.0 track.chalkboard.io
@@ -420,6 +429,7 @@
 0.0.0.0 track.daznbet.com
 0.0.0.0 track.fantasy.cbssports.com
 0.0.0.0 track.football.cbssports.com
+0.0.0.0 track.gloobet.com
 0.0.0.0 track.hockey.cbssports.com
 0.0.0.0 track.ladumabet.co.za
 0.0.0.0 track.lider-bet.com
@@ -445,10 +455,14 @@
 0.0.0.0 tracker.williamhill.com
 0.0.0.0 tracking-api.apps.odibets.com
 0.0.0.0 tracking.888africa.com
+0.0.0.0 tracking.azar365.com
+0.0.0.0 tracking.azar777.com
+0.0.0.0 tracking.azarlatino.com
 0.0.0.0 tracking.bet-match.io
 0.0.0.0 tracking.bet.buzz
 0.0.0.0 tracking.chanced.com
 0.0.0.0 tracking.espn.com
+0.0.0.0 tracking.festwin.com
 0.0.0.0 tracking.fun88.com
 0.0.0.0 tracking.governorofpoker.com
 0.0.0.0 tracking.ib40151.mkt.sortenabet.bet.br
