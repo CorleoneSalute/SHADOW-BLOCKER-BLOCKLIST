@@ -1,6 +1,6 @@
 # ============================================================
 # SMART TV BLOCKLIST - BASIC
-# Total domains: 551
+# Total domains: 553
 # Generated: 2026-12-30 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -474,6 +474,8 @@
 ||sugarland.logs.roku.com^
 ||szbboys.com^
 ||targeted-config-test.samsungacr.com^
+||teads.com^
+||teads.tv^
 ||telemetry.insights.video.a2z.com^
 ||telemetry.roku.com^
 ||test.samsungrm.net^

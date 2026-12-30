@@ -1,6 +1,6 @@
 # ============================================================
 # SMART TV BLOCKLIST - AGGRESSIVE
-# Total domains: 593
+# Total domains: 595
 # Generated: 2026-12-30 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -511,6 +511,8 @@
 0.0.0.0 sugarland.logs.roku.com
 0.0.0.0 szbboys.com
 0.0.0.0 targeted-config-test.samsungacr.com
+0.0.0.0 teads.com
+0.0.0.0 teads.tv
 0.0.0.0 telemetry.insights.video.a2z.com
 0.0.0.0 telemetry.roku.com
 0.0.0.0 test.samsungrm.net
