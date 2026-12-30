@@ -41,7 +41,8 @@ metrics.cyberghostvpn.com
 tracking.cyberghostvpn.com   
 
 # SURFSHARK (Nord Security)
-analytics.surfshark.com   
+analytics.surfshark.com
+analytics.chk.surfshark.com
 metrics.surfshark.com     
 telemetry.surfshark.com   
 tracking.surfshark.com    
