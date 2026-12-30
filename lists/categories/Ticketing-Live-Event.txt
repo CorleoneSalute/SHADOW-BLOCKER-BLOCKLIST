@@ -59,3 +59,13 @@ t.news.ticketsnorth.ca
 
 analytics.events.com
 prod-logs.events.com
+
+# CTS Eventim
+
+analytics.eventim.de
+analytics.oeticket.com
+analytics.ticketcorner.ch
+events.lippu.fi
+fr-metrics.seetickets.com
+isc-tracking.eventim.com
+isi-tracking.eventim.com
