@@ -1,6 +1,6 @@
 # ============================================================
 # VIDEO STREAMING BLOCKLIST - AGGRESSIVE
-# Total domains: 594
+# Total domains: 595
 # Generated: 2026-12-30 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -186,6 +186,7 @@
 ||api.conviva.com^
 ||api.youbora.com^
 ||apperr.log.mgtv.com^
+||applog-appstore3.huan.tv^
 ||audience.api.brightcove.com^
 ||aws-logs.platform24.com^
 ||b-logs.magio.tv^

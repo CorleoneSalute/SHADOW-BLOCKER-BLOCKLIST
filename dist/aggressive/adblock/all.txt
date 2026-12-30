@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12766
+# Total domains: 12767
 # Generated: 2026-12-30 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -3078,6 +3078,7 @@
 ||application-logs-disk-production.s3-private.mds.yandex.net^
 ||application-logs-telemost-production.s3-private.mds.yandex.net^
 ||applinking.market.xiaomi.com^
+||applog-appstore3.huan.tv^
 ||applog.bolt.eu^
 ||applog.linguee.com^
 ||applog.musical.ly^
