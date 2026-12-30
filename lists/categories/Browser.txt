@@ -299,6 +299,7 @@ popin.cc
 
 # YANDEX BROWSER
 metrika.yandex.ru
+metrika.yandex.net
 ms.yandex.ru
 appmetrika.yandex.ru
 pixel.plus.yandex.net
