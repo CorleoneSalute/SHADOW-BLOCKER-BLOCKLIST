@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12768
+# Total domains: 12769
 # Generated: 2026-12-30 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -7705,6 +7705,7 @@
 ||metrika.yandex.bymetrika.yandex.com^
 ||metrika.yandex.com^
 ||metrika.yandex.com.tr^
+||metrika.yandex.net^
 ||metrika.yandex.ru^
 ||metrix.ols.us.dell.com^
 ||mfadsrvr.com^

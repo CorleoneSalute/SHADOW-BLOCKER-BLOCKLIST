@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12244
+# Total domains: 12245
 # Generated: 2026-12-30 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -7406,6 +7406,7 @@ metrika-api.yandex.com.tr
 metrika.yandex.bymetrika.yandex.com
 metrika.yandex.com
 metrika.yandex.com.tr
+metrika.yandex.net
 metrika.yandex.ru
 metrix.ols.us.dell.com
 mfadsrvr.com
