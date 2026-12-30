@@ -257,6 +257,8 @@ recommend-ui-na.vidaahub.com !
 recommend-ui-oc.vidaahub.com !
 recommend-ui-sa.vidaahub.com !
 recommend-ui.vidaahub.com ! 
+teads.com
+teads.tv
 
 # PHILIPS
 ad.nettvservices.com
