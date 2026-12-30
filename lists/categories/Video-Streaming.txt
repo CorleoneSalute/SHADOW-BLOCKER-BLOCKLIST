@@ -812,6 +812,7 @@ analytics.vudu.com
 metrics.vudu.com
 analytics.fandangoathome.com
 analytics.plex.tv
+analytics.community.plex.tv
 metrics.plex.tv
 plex-attribution.plex.tv
 analytics.rumble.com
