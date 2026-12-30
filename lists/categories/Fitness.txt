@@ -47,11 +47,19 @@ analytics.runsignup.com
 # November Project
 tracking.november-project.com
 
-# Under Armour Connected Fitness (NOW: Outside Interactive)
+# Under Armour Connected Fitness (Outside Interactive)
 advanalytics.underarmour.com
 analytic.underarmour.com
 analytics.underarmour.com
 track.underarmour.com
+analytics.underarmour.at
+analytics.underarmour.be
+analytics.underarmour.ch
+analytics.underarmour.de
+analytics.underarmour.es
+analytics.underarmour.hk
+analytics.underarmour.it
+analytics.underarmour.nl
 
 # Trainerize / ABC Trainerize
 tracknooks.abcfitness.com
