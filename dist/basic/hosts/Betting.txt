@@ -1,6 +1,6 @@
 # ============================================================
 # BETTING BLOCKLIST - BASIC
-# Total domains: 500
+# Total domains: 501
 # Generated: 2026-12-30 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -145,6 +145,7 @@
 0.0.0.0 api.analytics.robin.markets
 0.0.0.0 app.analytics.coinbase.com
 0.0.0.0 appcasino.online
+0.0.0.0 cdn4life.com
 0.0.0.0 click.stats.zynga.com
 0.0.0.0 clientmetrics.betfair.com
 0.0.0.0 collector-v2.spinxgames.com

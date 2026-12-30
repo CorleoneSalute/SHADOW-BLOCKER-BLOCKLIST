@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12269
+# Total domains: 12270
 # Generated: 2026-12-30 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -3778,6 +3778,7 @@
 0.0.0.0 cdn2-segment.landr.com
 0.0.0.0 cdn2.bidstack.com
 0.0.0.0 cdn2.teads.tv
+0.0.0.0 cdn4life.com
 0.0.0.0 cdn77.playadserver.com
 0.0.0.0 cdn77.s2517.com
 0.0.0.0 cdn77.serv431.com
