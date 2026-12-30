@@ -48,3 +48,9 @@ fr-metrics.seetickets.com
 
 sentry.ticketscloud.ru
 sentry2.ticketscloud.org
+
+# Paciolan
+
+t.events.ticketswest.com
+t.info.ticketswest.com
+t.news.ticketsnorth.ca
