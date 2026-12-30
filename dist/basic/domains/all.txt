@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12270
+# Total domains: 12272
 # Generated: 2026-12-30 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -2188,6 +2188,7 @@ analytics.neuro-id.com
 analytics.nextory.com
 analytics.nftgo.io
 analytics.nftscan.com
+analytics.nhacso.net
 analytics.nicovideo.jp
 analytics.nightcafe.studio
 analytics.noggin.com
@@ -6915,6 +6916,7 @@ matomo.daysy.me
 matomo.garmin.com
 matomo.health-rise.de
 matomo.lemon.cchan.tv
+matomo.nhacso.net
 matomo.oviahealth.com
 matomo.samsungsdibs.at
 matomo.shadow.tech

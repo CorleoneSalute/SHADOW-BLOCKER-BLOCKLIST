@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12794
+# Total domains: 12796
 # Generated: 2026-12-30 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -2242,6 +2242,7 @@
 ||analytics.nextory.com^
 ||analytics.nftgo.io^
 ||analytics.nftscan.com^
+||analytics.nhacso.net^
 ||analytics.nicovideo.jp^
 ||analytics.nightcafe.studio^
 ||analytics.noggin.com^
@@ -7214,6 +7215,7 @@
 ||matomo.garmin.com^
 ||matomo.health-rise.de^
 ||matomo.lemon.cchan.tv^
+||matomo.nhacso.net^
 ||matomo.oviahealth.com^
 ||matomo.samsungsdibs.at^
 ||matomo.shadow.tech^
