@@ -1,6 +1,6 @@
 # ============================================================
 # SOCIAL MEDIA BLOCKLIST - BASIC
-# Total domains: 815
+# Total domains: 816
 # Generated: 2026-12-30 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -276,6 +276,7 @@
 0.0.0.0 log.reddit.com
 0.0.0.0 log.sc-prod.net
 0.0.0.0 log.snssdk.com
+0.0.0.0 log.tiktok-row.net
 0.0.0.0 log.tiktokv.com
 0.0.0.0 log.tiktokv.us
 0.0.0.0 log.us.tiktokv.com

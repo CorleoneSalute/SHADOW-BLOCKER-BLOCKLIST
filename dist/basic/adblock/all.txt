@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12243
+# Total domains: 12244
 # Generated: 2026-12-30 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -6528,6 +6528,7 @@
 ||log.svc.screencastify.com^
 ||log.sweet-drama.com^
 ||log.thumbnails.opera.com^
+||log.tiktok-row.net^
 ||log.tiktokv.com^
 ||log.tiktokv.us^
 ||log.tranny.show^

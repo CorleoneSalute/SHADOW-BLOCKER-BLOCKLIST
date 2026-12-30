@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12767
+# Total domains: 12768
 # Generated: 2026-12-30 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -6823,6 +6823,7 @@
 0.0.0.0 log.svc.screencastify.com
 0.0.0.0 log.sweet-drama.com
 0.0.0.0 log.thumbnails.opera.com
+0.0.0.0 log.tiktok-row.net
 0.0.0.0 log.tiktokv.com
 0.0.0.0 log.tiktokv.us
 0.0.0.0 log.tranny.show
