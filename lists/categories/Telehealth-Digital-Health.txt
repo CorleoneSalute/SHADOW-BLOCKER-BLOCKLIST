@@ -292,3 +292,7 @@ marketing.agerightcareathome.com
 marketing.agerightliving.com
 marketing.vitallifefoundation.org
 load.marketing.vitallifefoundation.org
+
+# Gozio Health
+
+analytics.goziohealth.com
