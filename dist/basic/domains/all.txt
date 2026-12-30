@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12282
+# Total domains: 12290
 # Generated: 2026-12-30 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -2479,7 +2479,15 @@ analytics.twitter.com
 analytics.uber.com
 analytics.ubuntu.com
 analytics.udio.com
+analytics.underarmour.at
+analytics.underarmour.be
+analytics.underarmour.ch
 analytics.underarmour.com
+analytics.underarmour.de
+analytics.underarmour.es
+analytics.underarmour.hk
+analytics.underarmour.it
+analytics.underarmour.nl
 analytics.unpaywall.org
 analytics.untappd.com
 analytics.upside.com

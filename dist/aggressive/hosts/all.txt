@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12806
+# Total domains: 12814
 # Generated: 2026-12-30 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -2534,7 +2534,15 @@
 0.0.0.0 analytics.uber.com
 0.0.0.0 analytics.ubuntu.com
 0.0.0.0 analytics.udio.com
+0.0.0.0 analytics.underarmour.at
+0.0.0.0 analytics.underarmour.be
+0.0.0.0 analytics.underarmour.ch
 0.0.0.0 analytics.underarmour.com
+0.0.0.0 analytics.underarmour.de
+0.0.0.0 analytics.underarmour.es
+0.0.0.0 analytics.underarmour.hk
+0.0.0.0 analytics.underarmour.it
+0.0.0.0 analytics.underarmour.nl
 0.0.0.0 analytics.unpaywall.org
 0.0.0.0 analytics.untappd.com
 0.0.0.0 analytics.upside.com

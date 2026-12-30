@@ -1,6 +1,6 @@
 # ============================================================
 # FITNESS BLOCKLIST - BASIC
-# Total domains: 42
+# Total domains: 50
 # Generated: 2026-12-30 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -20,7 +20,15 @@
 ||analytics.stronglifts.com^
 ||analytics.supersapiens.com^
 ||analytics.tonal.com^
+||analytics.underarmour.at^
+||analytics.underarmour.be^
+||analytics.underarmour.ch^
 ||analytics.underarmour.com^
+||analytics.underarmour.de^
+||analytics.underarmour.es^
+||analytics.underarmour.hk^
+||analytics.underarmour.it^
+||analytics.underarmour.nl^
 ||awslogs.garmin.com^
 ||azurelogs.garmin.com^
 ||collection-point.api.gymshark.com^
