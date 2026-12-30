@@ -1,6 +1,6 @@
 # ============================================================
 # VIDEO STREAMING BLOCKLIST - BASIC
-# Total domains: 545
+# Total domains: 546
 # Generated: 2026-12-30 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -100,6 +100,7 @@
 0.0.0.0 analytics.canalplus.com
 0.0.0.0 analytics.cbsaavideo.com
 0.0.0.0 analytics.clarovideo.com
+0.0.0.0 analytics.community.plex.tv
 0.0.0.0 analytics.conviva.com
 0.0.0.0 analytics.crave.ca
 0.0.0.0 analytics.crunchyroll.com

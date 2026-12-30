@@ -1,6 +1,6 @@
 # ============================================================
 # VIDEO STREAMING BLOCKLIST - AGGRESSIVE
-# Total domains: 593
+# Total domains: 594
 # Generated: 2026-12-30 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -106,6 +106,7 @@
 0.0.0.0 analytics.canalplus.com
 0.0.0.0 analytics.cbsaavideo.com
 0.0.0.0 analytics.clarovideo.com
+0.0.0.0 analytics.community.plex.tv
 0.0.0.0 analytics.conviva.com
 0.0.0.0 analytics.crave.ca
 0.0.0.0 analytics.crunchyroll.com

@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12241
+# Total domains: 12242
 # Generated: 2026-12-30 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1869,6 +1869,7 @@
 0.0.0.0 analytics.coinout.com
 0.0.0.0 analytics.commons.earth
 0.0.0.0 analytics.commonspirit.org
+0.0.0.0 analytics.community.plex.tv
 0.0.0.0 analytics.comply.gig.com
 0.0.0.0 analytics.connectwise.com
 0.0.0.0 analytics.conviva.com

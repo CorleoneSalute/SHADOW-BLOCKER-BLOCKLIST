@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12765
+# Total domains: 12766
 # Generated: 2026-12-30 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1923,6 +1923,7 @@ analytics.cohostpodcasting.com
 analytics.coinout.com
 analytics.commons.earth
 analytics.commonspirit.org
+analytics.community.plex.tv
 analytics.comply.gig.com
 analytics.connectwise.com
 analytics.conviva.com
