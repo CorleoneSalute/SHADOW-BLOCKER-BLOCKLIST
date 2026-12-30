@@ -726,6 +726,7 @@ xlog.snssdk.com
 applog.musical.ly
 log2.musical.ly
 mcs.tiktok-row.net
+log.tiktok-row.net
 mon.musical.ly
 log.musical.ly
 sf16-telemetry-proxy-oci.tiktokcdn-us.com
