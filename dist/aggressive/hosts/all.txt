@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12796
+# Total domains: 12799
 # Generated: 2026-12-30 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -10722,9 +10722,12 @@
 0.0.0.0 t.contentsquare.net
 0.0.0.0 t.doradobet.com
 0.0.0.0 t.ecuabet.com
+0.0.0.0 t.events.ticketswest.com
 0.0.0.0 t.gumgum.com
 0.0.0.0 t.helloklarity.com
+0.0.0.0 t.info.ticketswest.com
 0.0.0.0 t.microad.jp
+0.0.0.0 t.news.ticketsnorth.ca
 0.0.0.0 t.paniplay.com
 0.0.0.0 t.picsart.com
 0.0.0.0 t.primis.tech

@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12272
+# Total domains: 12275
 # Generated: 2026-12-30 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -10271,9 +10271,12 @@
 ||t.contentsquare.net^
 ||t.doradobet.com^
 ||t.ecuabet.com^
+||t.events.ticketswest.com^
 ||t.gumgum.com^
 ||t.helloklarity.com^
+||t.info.ticketswest.com^
 ||t.microad.jp^
+||t.news.ticketsnorth.ca^
 ||t.paniplay.com^
 ||t.picsart.com^
 ||t.primis.tech^

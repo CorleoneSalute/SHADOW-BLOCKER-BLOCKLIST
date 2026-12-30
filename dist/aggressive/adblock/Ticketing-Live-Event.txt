@@ -1,6 +1,6 @@
 # ============================================================
 # TICKETING LIVE EVENT BLOCKLIST - AGGRESSIVE
-# Total domains: 26
+# Total domains: 29
 # Generated: 2026-12-30 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -27,6 +27,9 @@
 ||sentry2.ticketscloud.org^
 ||smetrics.axs.com^
 ||smetrics.ticketmaster.de^
+||t.events.ticketswest.com^
+||t.info.ticketswest.com^
+||t.news.ticketsnorth.ca^
 ||track.stubhub.com^
 ||tracker.seatgeek.com^
 ||tracking.seatgeek.com^

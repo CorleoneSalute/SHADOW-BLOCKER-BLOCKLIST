@@ -1,6 +1,6 @@
 # ============================================================
 # TICKETING LIVE EVENT BLOCKLIST - BASIC
-# Total domains: 26
+# Total domains: 29
 # Generated: 2026-12-30 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -27,6 +27,9 @@
 0.0.0.0 sentry2.ticketscloud.org
 0.0.0.0 smetrics.axs.com
 0.0.0.0 smetrics.ticketmaster.de
+0.0.0.0 t.events.ticketswest.com
+0.0.0.0 t.info.ticketswest.com
+0.0.0.0 t.news.ticketsnorth.ca
 0.0.0.0 track.stubhub.com
 0.0.0.0 tracker.seatgeek.com
 0.0.0.0 tracking.seatgeek.com
