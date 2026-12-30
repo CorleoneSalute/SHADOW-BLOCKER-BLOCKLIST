@@ -54,3 +54,8 @@ sentry2.ticketscloud.org
 t.events.ticketswest.com
 t.info.ticketswest.com
 t.news.ticketsnorth.ca
+
+# Events.com
+
+analytics.events.com
+prod-logs.events.com
