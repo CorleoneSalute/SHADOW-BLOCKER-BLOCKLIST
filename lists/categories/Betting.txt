@@ -1,7 +1,7 @@
 # BETTING BLOCKLIST
 
 # Total domains: 495
-# Total platforms: 142
+# Total platforms: 143
 # Last update: 2026/12/29
 # Note: trailing "!" marks a domain as aggressive-only
 
@@ -856,3 +856,20 @@ matomo.betgames.tv
 
 ad.upbet.com
 ads.upbet.com
+
+# Trickless N.V.
+
+t.astrobet.ec
+t.betpro.hn
+tracking.azar365.com
+load.t.betpro.hn
+tracking.azar777.com
+track.azar777.com
+tracking.azarlatino.com
+track.azarlatino.com
+t.betplatino.co
+load.t.betplatino.co
+track.gloobet.com
+tracking.festwin.com
+track.casinoencasa.com
+mkt.elbochincheapuestas.bet
