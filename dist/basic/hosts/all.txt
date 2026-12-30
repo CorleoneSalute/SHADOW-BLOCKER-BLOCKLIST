@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12245
+# Total domains: 12255
 # Generated: 2026-12-30 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -6370,6 +6370,10 @@
 0.0.0.0 lmy.de
 0.0.0.0 lnk.do
 0.0.0.0 lnkd.demdex.net
+0.0.0.0 load.marketing.agerightcareathome.com
+0.0.0.0 load.marketing.consonushealth.com
+0.0.0.0 load.marketing.consonuspharmacy.com
+0.0.0.0 load.marketing.vitallifefoundation.org
 0.0.0.0 load.t.paniplay.com
 0.0.0.0 lobyms.com
 0.0.0.0 localad.naver.com
@@ -6864,14 +6868,20 @@
 0.0.0.0 marketing-affiliates.rubylife.com
 0.0.0.0 marketing-tracker.babbel.com
 0.0.0.0 marketing.ad.xiaomi.com
+0.0.0.0 marketing.agerightcareathome.com
+0.0.0.0 marketing.agerightliving.com
 0.0.0.0 marketing.ai.xiaomi.com
+0.0.0.0 marketing.consonushealth.com
+0.0.0.0 marketing.consonuspharmacy.com
 0.0.0.0 marketing.dropbox.com
 0.0.0.0 marketing.event-tracking.samsung.com
 0.0.0.0 marketing.flo.health
 0.0.0.0 marketing.herself-health.com
+0.0.0.0 marketing.marquiscompanies.com
 0.0.0.0 marketing.mgtv.net
 0.0.0.0 marketing.outbrain.com
 0.0.0.0 marketing.services.apple
+0.0.0.0 marketing.vitallifefoundation.org
 0.0.0.0 marketplace-analytics.canonical.com
 0.0.0.0 marlin.logs.roku.com
 0.0.0.0 mas-log.paas.paytm.com

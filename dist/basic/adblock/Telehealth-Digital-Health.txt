@@ -1,6 +1,6 @@
 # ============================================================
 # TELEHEALTH DIGITAL HEALTH BLOCKLIST - BASIC
-# Total domains: 111
+# Total domains: 121
 # Generated: 2026-12-30 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -56,6 +56,10 @@
 ||ingress.telemetry.prod.gcp.cvshealth.com^
 ||ios.logs.prod.cvshealth.com^
 ||ios.metrics.prod.cvshealth.com^
+||load.marketing.agerightcareathome.com^
+||load.marketing.consonushealth.com^
+||load.marketing.consonuspharmacy.com^
+||load.marketing.vitallifefoundation.org^
 ||log.hidoctor.health^
 ||logrocket-trial.teladoc.com^
 ||logs-raw.carbonhealth.com^
@@ -65,7 +69,13 @@
 ||logs.vosita.com^
 ||logstash-metrics.carbonhealth.com^
 ||logstash.carbonhealth.com^
+||marketing.agerightcareathome.com^
+||marketing.agerightliving.com^
+||marketing.consonushealth.com^
+||marketing.consonuspharmacy.com^
 ||marketing.herself-health.com^
+||marketing.marquiscompanies.com^
+||marketing.vitallifefoundation.org^
 ||matomo.health-rise.de^
 ||metrics-sentry-prod.cvshealth.com^
 ||metrics-sentry.cvshealth.com^

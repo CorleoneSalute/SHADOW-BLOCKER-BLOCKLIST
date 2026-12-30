@@ -1,6 +1,6 @@
 # In-File Duplicate Domain Report
 
-Generated: 2026-12-30 10:53 UTC
+Generated: 2026-12-30 14:23 UTC
 
 Domains that appear more than once within the SAME category
 file - usually a copy-paste mistake in a large file. The build
@@ -12,7 +12,7 @@ identical (same case, same trailing "!" flag). "no" means they
 differ - worth a closer look, since a mismatched "!" flag
 changes which tier the domain ends up in.
 
-20 duplicate domain(s) found across 3 file(s):
+21 duplicate domain(s) found across 4 file(s):
 
 ## AD-Network
 
@@ -42,6 +42,12 @@ changes which tier the domain ends up in.
 | analytics.bwin.com | 599, 801 | yes |
 | analytics.partycasino.com | 600, 806 | yes |
 | webanalytics.sportingbet.com | 601, 800 | yes |
+
+## Telehealth-Digital-Health
+
+| Domain | Lines | Exact match |
+|---|---|---|
+| load.marketing.consonushealth.com | 285, 287 | yes |
 
 ## Video-Streaming
 

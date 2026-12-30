@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12769
+# Total domains: 12779
 # Generated: 2026-12-30 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -6665,6 +6665,10 @@ lms.analytics.lc.cx
 lmy.de
 lnk.do
 lnkd.demdex.net
+load.marketing.agerightcareathome.com
+load.marketing.consonushealth.com
+load.marketing.consonuspharmacy.com
+load.marketing.vitallifefoundation.org
 load.t.paniplay.com
 lobyms.com
 localad.naver.com
@@ -7163,14 +7167,20 @@ marketgid.net
 marketing-affiliates.rubylife.com
 marketing-tracker.babbel.com
 marketing.ad.xiaomi.com
+marketing.agerightcareathome.com
+marketing.agerightliving.com
 marketing.ai.xiaomi.com
+marketing.consonushealth.com
+marketing.consonuspharmacy.com
 marketing.dropbox.com
 marketing.event-tracking.samsung.com
 marketing.flo.health
 marketing.herself-health.com
+marketing.marquiscompanies.com
 marketing.mgtv.net
 marketing.outbrain.com
 marketing.services.apple
+marketing.vitallifefoundation.org
 marketplace-analytics.canonical.com
 marlin.logs.roku.com
 mas-log.paas.paytm.com

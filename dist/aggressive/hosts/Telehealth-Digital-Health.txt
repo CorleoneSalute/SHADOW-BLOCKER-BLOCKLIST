@@ -1,6 +1,6 @@
 # ============================================================
 # TELEHEALTH DIGITAL HEALTH BLOCKLIST - AGGRESSIVE
-# Total domains: 117
+# Total domains: 127
 # Generated: 2026-12-30 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -59,6 +59,10 @@
 0.0.0.0 ingress.telemetry.prod.gcp.cvshealth.com
 0.0.0.0 ios.logs.prod.cvshealth.com
 0.0.0.0 ios.metrics.prod.cvshealth.com
+0.0.0.0 load.marketing.agerightcareathome.com
+0.0.0.0 load.marketing.consonushealth.com
+0.0.0.0 load.marketing.consonuspharmacy.com
+0.0.0.0 load.marketing.vitallifefoundation.org
 0.0.0.0 log.hidoctor.health
 0.0.0.0 logrocket-trial.teladoc.com
 0.0.0.0 logs-raw.carbonhealth.com
@@ -68,7 +72,13 @@
 0.0.0.0 logs.vosita.com
 0.0.0.0 logstash-metrics.carbonhealth.com
 0.0.0.0 logstash.carbonhealth.com
+0.0.0.0 marketing.agerightcareathome.com
+0.0.0.0 marketing.agerightliving.com
+0.0.0.0 marketing.consonushealth.com
+0.0.0.0 marketing.consonuspharmacy.com
 0.0.0.0 marketing.herself-health.com
+0.0.0.0 marketing.marquiscompanies.com
+0.0.0.0 marketing.vitallifefoundation.org
 0.0.0.0 matomo.health-rise.de
 0.0.0.0 metrics-sentry-prod.cvshealth.com
 0.0.0.0 metrics-sentry.cvshealth.com
