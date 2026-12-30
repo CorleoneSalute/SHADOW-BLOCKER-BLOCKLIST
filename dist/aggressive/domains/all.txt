@@ -1,7 +1,7 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12763
-# Generated: 2026-12-29 (UTC) - auto-generated, do not edit by hand
+# Total domains: 12764
+# Generated: 2026-12-30 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -984,6 +984,7 @@ ads.weatherbug.com
 ads.wineenthusiast.com
 ads.world.waze.com
 ads.x.com
+ads.xiaomi.com
 ads.xxxvideo.link
 ads.yahoo.co.jp
 ads.yahoo.com
