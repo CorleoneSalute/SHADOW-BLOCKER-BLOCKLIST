@@ -386,6 +386,7 @@ car-app-sentry.d.xiaomi.net
 
 ```
 ads.mi.com
+ads.xiaomi.com
 ad.eu.xiaomi.com
 ad.india.xiaomi.com
 ad.intl.xiaomi.com
