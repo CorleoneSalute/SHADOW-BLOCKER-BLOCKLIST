@@ -1,6 +1,6 @@
 # ============================================================
 # TELEHEALTH DIGITAL HEALTH BLOCKLIST - AGGRESSIVE
-# Total domains: 127
+# Total domains: 128
 # Generated: 2026-12-30 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -25,6 +25,7 @@ analytics.diabetes-m.com
 analytics.docdoc.ru
 analytics.doctorbox.de
 analytics.felixforyou.ca
+analytics.goziohealth.com
 analytics.grandrounds.com
 analytics.healthifyme.com
 analytics.huckleberrycare.com

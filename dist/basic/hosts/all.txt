@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12281
+# Total domains: 12282
 # Generated: 2026-12-30 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -2011,6 +2011,7 @@
 0.0.0.0 analytics.gomlab.com
 0.0.0.0 analytics.gotinder.com
 0.0.0.0 analytics.goyoapp.com
+0.0.0.0 analytics.goziohealth.com
 0.0.0.0 analytics.gpapps.com
 0.0.0.0 analytics.grandesloterias.com
 0.0.0.0 analytics.grandrounds.com

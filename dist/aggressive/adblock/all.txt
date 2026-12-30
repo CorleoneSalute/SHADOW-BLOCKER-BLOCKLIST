@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12805
+# Total domains: 12806
 # Generated: 2026-12-30 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -2065,6 +2065,7 @@
 ||analytics.gomlab.com^
 ||analytics.gotinder.com^
 ||analytics.goyoapp.com^
+||analytics.goziohealth.com^
 ||analytics.gpapps.com^
 ||analytics.grandesloterias.com^
 ||analytics.grandrounds.com^
