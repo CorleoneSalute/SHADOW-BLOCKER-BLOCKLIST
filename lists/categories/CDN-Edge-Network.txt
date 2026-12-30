@@ -148,3 +148,9 @@ tracker.evgcdn.net
 # DuoDecad IT Services
 
 eventcollector.dditservices.com
+
+# FPT Online JSC
+
+analytics.nhacso.net
+matomo.nhacso.net
+eclick.vn
