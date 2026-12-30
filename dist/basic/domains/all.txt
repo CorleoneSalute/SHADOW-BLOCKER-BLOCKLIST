@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12275
+# Total domains: 12277
 # Generated: 2026-12-30 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1943,6 +1943,7 @@ analytics.eu-west-1.restream.io
 analytics.eu.restream.io
 analytics.evebyglow.com
 analytics.eventim.com
+analytics.events.com
 analytics.evernote.com
 analytics.evgcdn.net
 analytics.evidation.com
@@ -8491,6 +8492,7 @@ prod-a-events.applovin.com
 prod-a.applovin.com
 prod-a4.applovin.com
 prod-bid.applovin.com
+prod-logs.events.com
 prod-mediate-events.applovin.com
 prod-ms.applovin.com
 prod.adgwy.tivo.com

@@ -1,11 +1,12 @@
 # ============================================================
 # TICKETING LIVE EVENT BLOCKLIST - AGGRESSIVE
-# Total domains: 29
+# Total domains: 31
 # Generated: 2026-12-30 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
 analytics.eventim.com
+analytics.events.com
 analytics.ticketmaster.co.nz
 analytics.ticketmaster.dk
 analytics.ticketmaster.es
@@ -22,6 +23,7 @@ isi-tracking.eventim.com
 log.stubhub.com
 metrics.ticketmaster.de
 post.analytics10.ticketmaster.com
+prod-logs.events.com
 s.analytics10.ticketmaster.com
 sentry.ticketscloud.ru
 sentry2.ticketscloud.org

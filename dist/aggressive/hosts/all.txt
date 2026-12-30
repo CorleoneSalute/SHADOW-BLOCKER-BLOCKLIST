@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12799
+# Total domains: 12801
 # Generated: 2026-12-30 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1997,6 +1997,7 @@
 0.0.0.0 analytics.eu.restream.io
 0.0.0.0 analytics.evebyglow.com
 0.0.0.0 analytics.eventim.com
+0.0.0.0 analytics.events.com
 0.0.0.0 analytics.evernote.com
 0.0.0.0 analytics.evgcdn.net
 0.0.0.0 analytics.evidation.com
@@ -8856,6 +8857,7 @@
 0.0.0.0 prod-event-relay-stocks-api.v.aaplimg.com
 0.0.0.0 prod-event-relay-weather-api.v.aaplimg.com
 0.0.0.0 prod-event-relay-web-api.v.aaplimg.com
+0.0.0.0 prod-logs.events.com
 0.0.0.0 prod-mediate-events.applovin.com
 0.0.0.0 prod-ms.applovin.com
 0.0.0.0 prod-news-notification-events.v.aaplimg.com
