@@ -425,6 +425,7 @@ ads.aplusapi.pptv.com
 
 ads.huan.tv
 monitor-ads.huan.tv !
+applog-appstore3.huan.tv
 
 # AirTV
 
