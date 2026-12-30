@@ -1,6 +1,6 @@
 # In-File Duplicate Domain Report
 
-Generated: 2026-12-30 15:27 UTC
+Generated: 2026-12-30 15:45 UTC
 
 Domains that appear more than once within the SAME category
 file - usually a copy-paste mistake in a large file. The build
@@ -12,7 +12,7 @@ identical (same case, same trailing "!" flag). "no" means they
 differ - worth a closer look, since a mismatched "!" flag
 changes which tier the domain ends up in.
 
-21 duplicate domain(s) found across 4 file(s):
+24 duplicate domain(s) found across 5 file(s):
 
 ## AD-Network
 
@@ -48,6 +48,14 @@ changes which tier the domain ends up in.
 | Domain | Lines | Exact match |
 |---|---|---|
 | load.marketing.consonushealth.com | 285, 287 | yes |
+
+## Ticketing-Live-Event
+
+| Domain | Lines | Exact match |
+|---|---|---|
+| isi-tracking.eventim.com | 22, 71 | yes |
+| isc-tracking.eventim.com | 23, 70 | yes |
+| fr-metrics.seetickets.com | 45, 69 | yes |
 
 ## Video-Streaming
 

@@ -1,18 +1,22 @@
 # ============================================================
 # TICKETING LIVE EVENT BLOCKLIST - BASIC
-# Total domains: 31
+# Total domains: 35
 # Generated: 2026-12-30 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
 0.0.0.0 analytics.eventim.com
+0.0.0.0 analytics.eventim.de
 0.0.0.0 analytics.events.com
+0.0.0.0 analytics.oeticket.com
+0.0.0.0 analytics.ticketcorner.ch
 0.0.0.0 analytics.ticketmaster.co.nz
 0.0.0.0 analytics.ticketmaster.dk
 0.0.0.0 analytics.ticketmaster.es
 0.0.0.0 analytics.ticketmaster.ie
 0.0.0.0 analytics.ticketmaster.pl
 0.0.0.0 analytics10.ticketmaster.com
+0.0.0.0 events.lippu.fi
 0.0.0.0 fr-metrics.seetickets.com
 0.0.0.0 fwtrack.ticketnetwork.com
 0.0.0.0 gtm-analytics.united.vividseats.com

@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12277
+# Total domains: 12281
 # Generated: 2026-12-30 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1943,6 +1943,7 @@
 ||analytics.eu.restream.io^
 ||analytics.evebyglow.com^
 ||analytics.eventim.com^
+||analytics.eventim.de^
 ||analytics.events.com^
 ||analytics.evernote.com^
 ||analytics.evgcdn.net^
@@ -2208,6 +2209,7 @@
 ||analytics.nubia.com^
 ||analytics.nvidiagrid.net^
 ||analytics.obsidian.md^
+||analytics.oeticket.com^
 ||analytics.okcupid.com^
 ||analytics.okta.com^
 ||analytics.olacabs.com^
@@ -2436,6 +2438,7 @@
 ||analytics.theknot.com^
 ||analytics.therapie.de^
 ||analytics.thirstie.com^
+||analytics.ticketcorner.ch^
 ||analytics.ticketmaster.co.nz^
 ||analytics.ticketmaster.dk^
 ||analytics.ticketmaster.es^
@@ -5116,6 +5119,7 @@
 ||events.jwplayer.com^
 ||events.kaltura.com^
 ||events.ligatus.com^
+||events.lippu.fi^
 ||events.mapbox.cn^
 ||events.mapbox.com^
 ||events.mgid.com^

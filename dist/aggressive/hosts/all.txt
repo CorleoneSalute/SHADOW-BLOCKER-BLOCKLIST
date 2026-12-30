@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12801
+# Total domains: 12805
 # Generated: 2026-12-30 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1997,6 +1997,7 @@
 0.0.0.0 analytics.eu.restream.io
 0.0.0.0 analytics.evebyglow.com
 0.0.0.0 analytics.eventim.com
+0.0.0.0 analytics.eventim.de
 0.0.0.0 analytics.events.com
 0.0.0.0 analytics.evernote.com
 0.0.0.0 analytics.evgcdn.net
@@ -2262,6 +2263,7 @@
 0.0.0.0 analytics.nubia.com
 0.0.0.0 analytics.nvidiagrid.net
 0.0.0.0 analytics.obsidian.md
+0.0.0.0 analytics.oeticket.com
 0.0.0.0 analytics.okcupid.com
 0.0.0.0 analytics.okta.com
 0.0.0.0 analytics.olacabs.com
@@ -2491,6 +2493,7 @@
 0.0.0.0 analytics.theknot.com
 0.0.0.0 analytics.therapie.de
 0.0.0.0 analytics.thirstie.com
+0.0.0.0 analytics.ticketcorner.ch
 0.0.0.0 analytics.ticketmaster.co.nz
 0.0.0.0 analytics.ticketmaster.dk
 0.0.0.0 analytics.ticketmaster.es
@@ -5292,6 +5295,7 @@
 0.0.0.0 events.kaltura.com
 0.0.0.0 events.launchdarkly.com
 0.0.0.0 events.ligatus.com
+0.0.0.0 events.lippu.fi
 0.0.0.0 events.mapbox.cn
 0.0.0.0 events.mapbox.com
 0.0.0.0 events.mgid.com
