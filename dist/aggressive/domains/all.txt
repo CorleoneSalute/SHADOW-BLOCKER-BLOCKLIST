@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12764
+# Total domains: 12765
 # Generated: 2026-12-30 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1908,6 +1908,7 @@ analytics.checkout51.com
 analytics.cheftalk.ai
 analytics.cheftalk.app
 analytics.chewy.com
+analytics.chk.surfshark.com
 analytics.clarovideo.com
 analytics.cleanvoice.ai
 analytics.clickbank.com

@@ -1,6 +1,6 @@
 # ============================================================
 # VPN PROXY BLOCKLIST - BASIC
-# Total domains: 79
+# Total domains: 80
 # Generated: 2026-12-30 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -13,6 +13,7 @@
 0.0.0.0 adjustevents.purevpn.com
 0.0.0.0 ads.freevpn.us
 0.0.0.0 analytics.astrill.com
+0.0.0.0 analytics.chk.surfshark.com
 0.0.0.0 analytics.cyberghostvpn.com
 0.0.0.0 analytics.expressvpn.com
 0.0.0.0 analytics.hide.me
