@@ -225,6 +225,7 @@ track.anastasiadate.com
 ssgtm.anastasiadate.com
 ssgtm.hotti.com
 sgtm.hotti.com
+tracking.hotti.com
 sgtm.amolatina.com
 track.amolatina.com
 sgtm.arabiandate.com
