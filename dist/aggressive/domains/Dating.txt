@@ -1,7 +1,7 @@
 # ============================================================
 # DATING BLOCKLIST - AGGRESSIVE
-# Total domains: 303
-# Generated: 2026-12-30 (UTC) - auto-generated, do not edit by hand
+# Total domains: 304
+# Generated: 2026-12-31 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -262,6 +262,7 @@ tracking.dominicancupid.com
 tracking.elitecupid.com
 tracking.filipinocupid.com
 tracking.hongkongcupid.com
+tracking.hotti.com
 tracking.ib38613.secure1.duetapp.net
 tracking.indiancupid.com
 tracking.indonesiancupid.com

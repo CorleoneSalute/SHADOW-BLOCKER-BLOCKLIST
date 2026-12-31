@@ -1,7 +1,7 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12290
-# Generated: 2026-12-30 (UTC) - auto-generated, do not edit by hand
+# Total domains: 12291
+# Generated: 2026-12-31 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -11175,6 +11175,7 @@ tracking.hentaitv.us
 tracking.hertz.com
 tracking.honey.io
 tracking.hongkongcupid.com
+tracking.hotti.com
 tracking.hulu.com
 tracking.ib38613.secure1.duetapp.net
 tracking.ib40151.mkt.sortenabet.bet.br
