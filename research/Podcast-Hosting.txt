@@ -1,11 +1,7 @@
 PODCAST HOSTING PLATFORMS RESEARCH LIST
 
-=== 🎙️ MAJOR PODCAST HOSTING PLATFORMS ===
+SPOTIFY FOR PODCASTERS
 
-=== SPOTIFY FOR PODCASTERS (ANCHOR) ⚠️⚠️⚠️⚠️⚠️⚠️ ===
-(CRITICAL - Most Aggressive Tracking!)
-
-Spotify for Podcasters (formerly Anchor)
 anchor.fm
 www.anchor.fm
 api.anchor.fm
@@ -13,8 +9,6 @@ spotifyforpodcasters.com
 podcasters.spotify.com
 s.anchor.fm
 d.anchor.fm
-
-Spotify Main Platform
 spotify.com
 www.spotify.com
 api.spotify.com
@@ -38,8 +32,6 @@ login5.spotify.com
 embed.spotify.com
 play.spotify.com
 desktop.spotify.com
-
-Spotify Telemetry / Crash / Log
 log.spotify.com
 log2.spotify.com
 crashdump.spotify.com
@@ -51,8 +43,6 @@ heads-ec.spotify.com
 audio2.spotify.com
 sto3.spotify.com
 pixels.spotify.com
-
-Spotify Load Balancer / Infrastructure
 weblb-wg.gslb.spotify.com
 weblb-wg.dual-gslb.spotify.com
 gue1-spclient.spotify.com
@@ -67,8 +57,6 @@ gae2.ap.spotify.com
 ap-gue1.spotify.com
 ap.spotify.com
 global-dealer-ssl.spotify.com
-
-Spotify CDN
 scdn.co
 audio-ak.spotify.com.edgesuite.net
 i.scdn.co
@@ -82,16 +70,12 @@ video-fa-b.cdn.spotify.com
 mp3ad.scdn.co
 audio-gc.scdn.co
 audio-gc.spotify.com
-
-Spotify Fastly CDN
 prod.spotify.map.fastly.net
 prod.spotify.map.fastlylb.net
 prod.spotify-heads.map.fastlylb.net
 beta.spotify.map.fastly.net
 beta.spotify.map.fastlylb.net
 spotify.map.fastly.net
-
-Spotify Geo Audio Cache (IATA)
 audio-sp.spotify.com
 audio-sp-ams.spotify.com
 audio-sp-ams2.spotify.com
@@ -107,22 +91,16 @@ audio-sp-tyo.spotify.com
 audio-sp-sin.spotify.com
 audio-sp-bma.spotify.com
 audio-sp-ord.spotify.com
-
-Spotify Analytics
 analytics.spotify.com
 event.scdn.co
 pixel.spotify.com
-pixels.spotify.com
 adstudio.spotify.com
-
-Spotify Ad Network / Akamai CDN (Ads)
 audio-ak.spotify.com
 audio-akp.spotify.com
 heads-ak.spotify.com
 heads-akp.spotify.com
 audio-ak-spotify-com.akamaized.net
 audio-akp-spotify-com.akamaized.net
-audio-ak.spotify.com.edgesuite.net
 audio-akp.spotify.com.edgesuite.net
 audio4-ak.spotify.com.edgesuite.net
 audio4-akp.spotify.com.edgesuite.net
@@ -133,8 +111,6 @@ heads4-akp.spotify.com.edgesuite.net
 eip-onnet.audio-ak.spotify.com.akahost.net
 eip-tata.audio-ak.spotify.com.akahost.net
 eip-ntt.audio-ak.spotify.com.akahost.net
-
-Chartable (Spotify-owned - Closed 2024)
 chartable.com
 www.chartable.com
 chtbl.com
@@ -143,8 +119,6 @@ api.chartable.com
 smartlinks.chartable.com
 analytics.chartable.com
 insights.chartable.com
-
-Podsights (Spotify-owned - Ad Attribution!)
 podsights.com
 www.podsights.com
 pdst.fm
@@ -159,8 +133,6 @@ pixel.podsights.com
 impression.podsights.com
 attribution.podsights.com
 prfx.byspotify.com
-
-Megaphone (Spotify-owned)
 megaphone.fm
 www.megaphone.fm
 traffic.megaphone.fm
@@ -178,14 +150,9 @@ status.megaphone.fm
 megaphone.spotify.com
 megaphone.cloud
 adserver.va3.megaphone.cloud
-
-Spotify Ad Network
 adclick.g.doubleclick.net
 
-============================================
-=== BUZZSPROUT ⚠️⚠️⚠️⚠️ ===
-
-Core Platform
+BUZZSPROUT
 buzzsprout.com
 www.buzzsprout.com
 api.buzzsprout.com
@@ -194,23 +161,16 @@ embed.buzzsprout.com
 player.buzzsprout.com
 blog.buzzsprout.com
 help.buzzsprout.com
-
-CDN (Audio hosting)
 feeds.buzzsprout.com
 storage.buzzsprout.com
 media.buzzsprout.com
 www.buzzsprout.com/media
 episodes.buzzsprout.com
-
-Analytics
 analytics.buzzsprout.com
 stats.buzzsprout.com
 tracking.buzzsprout.com
 
-============================================
-=== LIBSYN ⚠️⚠️⚠️⚠️ ===
-
-Core Platform
+LIBSYN
 libsyn.com
 www.libsyn.com
 api.libsyn.com
@@ -222,25 +182,17 @@ libsynpro.com
 www.libsynpro.com
 libsynsupport.com
 five.libsynsupport.com
-
-CDN
 media.libsyn.com
 assets.libsyn.com
 http-traffic.libsyn.com
-
-Glow FM (Libsyn-acquired 2021 - Monetization)
 glow.fm
 www.glow.fm
 app.glow.fm
 api.glow.fm
-
-AdvertiseCast (Libsyn Ad Network - now "Libsyn Ads")
 advertisecast.com
 www.advertisecast.com
 api.advertisecast.com
 advertising.libsyn.com
-
-AdsWizz (Libsyn uses)
 adswizz.com
 www.adswizz.com
 ads.adswizz.com
@@ -254,15 +206,10 @@ featurelab.adswizz.com
 s.adswizz.com
 audiogo.com
 www.audiogo.com
-
-Analytics
 stats.libsyn.com
 analytics.libsyn.com
 
-============================================
-=== PODBEAN ⚠️⚠️⚠️⚠️ ===
-
-Core Platform
+PODBEAN
 podbean.com
 www.podbean.com
 api.podbean.com
@@ -273,8 +220,6 @@ developers.podbean.com
 live.podbean.com
 store.podbean.com
 blog.podbean.com
-
-CDN
 mcdn.podbean.com
 pbcdn1.podbean.com
 pbcdn2.podbean.com
@@ -282,20 +227,12 @@ pbcdn3.podbean.com
 pbcdn4.podbean.com
 pbcdn5.podbean.com
 img.podbean.com
-
-Ads
 adserver.podbean.com
 ads.podbean.com
-
-Analytics
 stats.podbean.com
 analytics.podbean.com
 
-============================================
-=== TRANSISTOR.FM ⚠️⚠️⚠️ ===
-(Privacy-focused - Better option)
-
-Core Platform
+TRANSISTOR.FM
 transistor.fm
 www.transistor.fm
 api.transistor.fm
@@ -303,21 +240,14 @@ share.transistor.fm
 domains.transistor.fm
 developers.transistor.fm
 app.transistor.fm
-
-CDN
 media.transistor.fm
 feeds.transistor.fm
 images.transistor.fm
 embed.transistor.fm
 player.transistor.fm
-
-Analytics (Minimal)
 analytics.transistor.fm
 
-============================================
-=== CASTOS ⚠️⚠️⚠️ ===
-
-Core Platform
+CASTOS
 castos.com
 www.castos.com
 api.castos.com
@@ -328,20 +258,13 @@ player.castos.com
 podcast.castos.com
 feeds.castos.com
 blog.castos.com
-
-CDN
 cdn.castos.com
 media.castos.com
 assets.castos.com
-
-Seriously Simple Podcasting (WordPress plugin)
 seriouslysimplepodcasting.com
 www.seriouslysimplepodcasting.com
 
-============================================
-=== CAPTIVATE.FM ⚠️⚠️⚠️ ===
-
-Core Platform
+CAPTIVATE.FM
 captivate.fm
 www.captivate.fm
 api.captivate.fm
@@ -349,22 +272,14 @@ app.captivate.fm
 docs.captivate.fm
 status.captivate.fm
 help.captivate.fm
-
-CDN
 cdn.captivate.fm
 player.captivate.fm
 feeds.captivate.fm
 embed.captivate.fm
-
-Analytics
 analytics.captivate.fm
 tracking.captivate.fm
 
-============================================
-=== SIMPLECAST (SIRIUSXM) ⚠️⚠️⚠️⚠️⚠️ ===
-(Corporate-owned - High Risk)
-
-Core Platform
+SIMPLECAST
 simplecast.com
 www.simplecast.com
 api.simplecast.com
@@ -378,28 +293,18 @@ simplecast.fm
 dashboard.simplecast.com
 cast.simplecast.com
 login.simplecast.com
-
-CDN
 cdn.simplecast.com
 media.simplecast.com
 feeds.simplecast.com
-
-SiriusXM
 siriusxm.com
 www.siriusxm.com
 player.siriusxm.com
 api.siriusxm.com
-
-AdsWizz (SiriusXM Ad Tech)
 adswizz.com
 ads.adswizz.com
 delivery.adswizz.com
 
-============================================
-=== ACAST ⚠️⚠️⚠️⚠️⚠️⚠️ ===
-(CRITICAL - Advertising-Focused!)
-
-Core Platform
+ACAST
 acast.com
 www.acast.com
 api.acast.com
@@ -415,29 +320,20 @@ news.acast.com
 hub.acast.com
 dashboard.acast.com
 blog.acast.com
-
-CDN
 play.acast.com
 media.acast.com
 cdn.acast.com
 assets.acast.com
 static.acast.com
-
-Ads (Aggressive!)
 ad.acast.com
 ads.acast.com
 adswizz.acast.com
 adsrv.acast.com
-
-Tracking
 tracking.acast.com
 analytics.acast.com
 feeder.acast.com
 
-============================================
-=== BLUBRRY ⚠️⚠️⚠️ ===
-
-Core Platform
+BLUBRRY
 blubrry.com
 www.blubrry.com
 api.blubrry.com
@@ -450,20 +346,13 @@ ns1.blubrry.com
 ns2.blubrry.com
 powerpress.blubrry.com
 blubrry.fm
-
-CDN
 media.blubrry.com
 content.blubrry.com
 feeds.blubrry.com
-
-PowerPress (WordPress plugin)
 create.blubrry.com
 powerpresspodcast.com
 
-============================================
-=== REDCIRCLE ⚠️⚠️⚠️⚠️ ===
-
-Core Platform
+REDCIRCLE
 redcircle.com
 www.redcircle.com
 api.redcircle.com
@@ -471,25 +360,17 @@ app.redcircle.com
 support.redcircle.com
 blog.redcircle.com
 help.redcircle.com
-
-CDN
 media.redcircle.com
 feeds.redcircle.com
 audio.redcircle.com
 cdn.redcircle.com
 player.redcircle.com
 embed.redcircle.com
-
-Analytics
 analytics.redcircle.com
 tracking.redcircle.com
 prfx.byspotify.com
 
-============================================
-=== SPREAKER (iHEARTMEDIA) ⚠️⚠️⚠️⚠️⚠️ ===
-(Corporate Media Giant)
-
-Core Platform
+SPREAKER
 spreaker.com
 www.spreaker.com
 api.spreaker.com
@@ -497,13 +378,9 @@ widget.spreaker.com
 developers.spreaker.com
 help.spreaker.com
 blog.spreaker.com
-
-CDN
 d3ctxlq1ktw2nl.cloudfront.net
 d3wo5wojvuv7l.cloudfront.net
 audio.spreaker.com
-
-iHeartMedia
 iheartmedia.com
 iheart.com
 www.iheart.com
@@ -511,19 +388,12 @@ api.iheart.com
 stream.iheart.com
 ihrstream.com
 iheartpodcastnetwork.com
-
-Voxnest (iHeart-acquired - Ad Analytics)
 voxnest.com
 www.voxnest.com
-
-PodcastOne (iHeart network)
 podcastone.com
 www.podcastone.com
 
-============================================
-=== AUDIOBOOM ⚠️⚠️⚠️⚠️ ===
-
-Core Platform
+AUDIOBOOM
 audioboom.com
 www.audioboom.com
 api.audioboom.com
@@ -532,35 +402,24 @@ help.audioboom.com
 embed.audioboom.com
 app.audioboom.com
 analytics.audioboom.com
-
-CDN
 audioboom-cdn.mp3.cdn77.org
 media.audioboom.com
 cdn.audioboom.com
 content.audioboom.com
 
-============================================
-=== OMNY STUDIO ⚠️⚠️⚠️⚠️ ===
-
-Core Platform
+OMNY STUDIO
 omnystudio.com
 www.omnystudio.com
 api.omnystudio.com
 app.omnystudio.com
 embed.omnystudio.com
 help.omnystudio.com
-
-CDN
 omny.fm
 www.omny.fm
 api.omny.fm
 traffic.omny.fm
 
-============================================
-=== ART19 (Amazon) ⚠️⚠️⚠️⚠️⚠️ ===
-(Amazon-owned)
-
-Core Platform
+ART19
 art19.com
 www.art19.com
 api.art19.com
@@ -568,8 +427,6 @@ player.art19.com
 art19.zendesk.com
 help.art19.com
 developers.art19.com
-
-CDN
 rss.art19.com
 s3-art19.s3.amazonaws.com
 embed.art19.com
@@ -577,20 +434,13 @@ media.art19.com
 cdn.art19.com
 downloads.art19.com
 images.art19.com
-
-Analytics
 analytics.art19.com
-
-Wondery (Amazon podcast network)
 wondery.com
 www.wondery.com
 wondery.app
 cdn.wondery.com
 
-============================================
-=== PODOMATIC ⚠️⚠️⚠️⚠️ ===
-
-Core Platform
+PODOMATIC
 podomatic.com
 www.podomatic.com
 api.podomatic.com
@@ -600,15 +450,10 @@ blog.podomatic.com
 embed.podomatic.com
 feeds.podomatic.com
 record.podomatic.com
-
-CDN
 media.podomatic.com
 assets.podomatic.com
 
-============================================
-=== RSS.COM ⚠️⚠️⚠️ ===
-
-Core Platform
+RSS.COM
 rss.com
 www.rss.com
 api.rss.com
@@ -619,14 +464,9 @@ player.rss.com
 analytics.rss.com
 feeds.rss.com
 cdn.rss.com
-
-CDN
 media.rss.com
 
-============================================
-=== FIRESIDE.FM ⚠️⚠️⚠️ ===
-
-Core Platform
+FIRESIDE.FM
 fireside.fm
 www.fireside.fm
 app.fireside.fm
@@ -636,10 +476,7 @@ media.fireside.fm
 feeds.fireside.fm
 help.fireside.fm
 
-============================================
-=== PODCASTICS ⚠️⚠️⚠️ ===
-
-Core Platform
+PODCASTICS
 podcastics.com
 www.podcastics.com
 app.podcastics.com
@@ -648,10 +485,7 @@ cdn.podcastics.com
 player.podcastics.com
 feeds.podcastics.com
 
-============================================
-=== PODCAST.CO ⚠️⚠️⚠️ ===
-
-Core Platform
+PODCAST.CO
 podcast.co
 www.podcast.co
 help.podcast.co
@@ -661,10 +495,7 @@ player.podcast.co
 feeds.podcast.co
 media.podcast.co
 
-============================================
-=== AUSHA (FRANCE) ⚠️⚠️⚠️ ===
-
-Core Platform
+AUSHA
 ausha.co
 www.ausha.co
 player.ausha.co
@@ -678,16 +509,11 @@ newsletter.ausha.co
 charts.ausha.co
 pso.ausha.co
 embed.ausha.co
-
-CDN
 image.ausha.co
 audio.ausha.co
 cdn.ausha.co
 
-============================================
-=== SUBSTACK (Newsletter + Podcast) ⚠️⚠️⚠️⚠️ ===
-
-Core Platform
+SUBSTACK
 substack.com
 www.substack.com
 api.substack.com
@@ -697,22 +523,15 @@ podcast.substack.com
 email.substack.com
 assets.substack.com
 open.substack.com
-
-CDN
 substackcdn.com
 substack-post-media.s3.amazonaws.com
 substack-video.s3.amazonaws.com
 
-============================================
-=== SOUNDON (TIKTOK) ⚠️⚠️⚠️⚠️⚠️ ===
-
-Core Platform (Global - TikTok Music Distribution)
+SOUNDON
 soundon.global
 www.soundon.global
 api.soundon.global
 app.soundon.global
-
-Core Platform (Taiwan - Podcast Hosting - AYRI PLATFORM)
 soundon.fm
 www.soundon.fm
 podcasters.soundon.fm
@@ -720,15 +539,10 @@ open.soundon.fm
 studio.soundon.fm
 api.soundon.fm
 cdn.soundon.fm
-
-TikTok Infrastructure
 tiktokcdn.com
 tiktokcdn-com.akamaized.net
 
-============================================
-=== FIRSTORY (TAIWAN #1) ⚠️⚠️⚠️ ===
-
-Core Platform
+FIRSTORY
 firstory.me
 www.firstory.me
 firstory.io
@@ -737,16 +551,11 @@ open.firstory.me
 help.firstory.me
 firstory.blog
 firstory.fm
-
-CDN
 api.firstory.me
 cdn.firstory.me
 media.firstory.me
 
-============================================
-=== SUBSPLASH (CHURCH/MINISTRY) ⚠️⚠️⚠️ ===
-
-Core Platform
+SUBSPLASH
 subsplash.com
 www.subsplash.com
 web.subsplash.com
@@ -759,17 +568,11 @@ embed.subsplash.com
 go.subsplash.com
 push.subsplash.com
 analytics.subsplash.com
-
-CDN/API
 api.subsplash.com
 cdn.subsplash.com
-media.subsplash.com
 dashboard.subsplash.com
 
-============================================
-=== XIMALAYA / HIMALAYA (CHINA #1) ⚠️⚠️⚠️⚠️⚠️ ===
-
-China Platform
+XIMALAYA / HIMALAYA
 ximalaya.com
 www.ximalaya.com
 m.ximalaya.com
@@ -781,8 +584,6 @@ a.ximalaya.com
 adse.ximalaya.com
 xdcs-collector.ximalaya.com
 mobwsa.ximalaya.com
-
-CDN
 xmcdn.com
 www.xmcdn.com
 audio.xmcdn.com
@@ -796,21 +597,12 @@ pay.xmcdn.com
 302.pcdn.xmcdn.com
 live.lamia.hw.l1.xmcdn.com
 live.diablo.hw.l1.xmcdn.com
-
-International Platform
 himalaya.com
 www.himalaya.com
-
-Japan
 ximalaya.jp
-
-TV App
 www.xima.tv
 
-============================================
-=== SERMONAUDIO (RELIGIOUS CONTENT) ⚠️⚠️⚠️ ===
-
-Core Platform
+SERMONAUDIO
 sermonaudio.com
 www.sermonaudio.com
 api.sermonaudio.com
@@ -819,34 +611,22 @@ help.sermonaudio.com
 legacy.sermonaudio.com
 app.sermonaudio.com
 embed.sermonaudio.com
-
-CDN
 media.sermonaudio.com
 cdn.sermonaudio.com
 stream.sermonaudio.com
 
-============================================
-=== iVOOX (SPANISH #1) ⚠️⚠️⚠️⚠️ ===
-
-Core Platform
+iVOOX
 ivoox.com
 www.ivoox.com
 mx.ivoox.com
 m.ivoox.com
 audio.ivoox.com
-
-CDN
 static-1.ivoox.com
 static-2.ivoox.com
 podcastcdn-19.ivoox.com
-
-API
 api.ivoox.com
 
-============================================
-=== PODCASTER.DE (GERMANY #1) ⚠️⚠️⚠️ ===
-
-Core Platform
+PODCASTER.DE
 podcaster.de
 www.podcaster.de
 domains.podcaster.de
@@ -855,28 +635,18 @@ player.podcaster.de
 static.podcaster.de
 analytics.podcaster.de
 help.podcaster.de
-
-CDN
 cdn.podcaster.de
 media.podcaster.de
-
-API
 api.podcaster.de
 
-============================================
-=== PODCAST.DE (GERMANY - SEPARATE PLATFORM) ⚠️⚠️⚠️ ===
-
-Core Platform
+PODCAST.DE
 podcast.de
 www.podcast.de
 api.podcast.de
 player.podcast.de
 media.podcast.de
 
-============================================
-=== KAJABI (COURSE + PODCAST) ⚠️⚠️⚠️⚠️ ===
-
-Core Platform
+KAJABI
 kajabi.com
 www.kajabi.com
 app.kajabi.com
@@ -891,15 +661,10 @@ email.kajabi.com
 track.kajabi.com
 embed.kajabi.com
 checkout.kajabi.com
-
-CDN
 cdn.kajabi.com
 assets.kajabi.com
 
-============================================
-=== STAND.FM (JAPAN #1) ⚠️⚠️⚠️ ===
-
-Core Platform
+STAND.FM
 stand.fm
 www.stand.fm
 lp.stand.fm
@@ -907,16 +672,11 @@ m.stand.fm
 app.stand.fm
 r.stand.fm
 upload.stand.fm
-
-CDN/API
 api.stand.fm
 cdn.stand.fm
 media.stand.fm
 
-============================================
-=== IONO.FM (SOUTH AFRICA #1) ⚠️⚠️⚠️ ===
-
-Core Platform
+IONO.FM
 iono.fm
 www.iono.fm
 iframe.iono.fm
@@ -926,15 +686,10 @@ player.iono.fm
 stream.iono.fm
 ads.iono.fm
 analytics.iono.fm
-
-CDN/API
 api.iono.fm
 cdn.iono.fm
 
-============================================
-=== LETSCAST.FM (GERMANY) ⚠️⚠️⚠️ ===
-
-Core Platform
+LETSCAST.FM
 letscast.fm
 www.letscast.fm
 podcast.letscast.fm
@@ -946,57 +701,37 @@ cdn.letscast.fm
 media.letscast.fm
 player.letscast.fm
 
-============================================
-=== AUDIOSTART (JAPAN) ⚠️⚠️⚠️ ===
-
-Core Platform
+AUDIOSTART
 audiostart.jp
 www.audiostart.jp
 app.audiostart.jp
 player.audiostart.jp
 media.audiostart.jp
-
-CDN/API
 api.audiostart.jp
 cdn.audiostart.jp
 
-============================================
-=== XIAOYUZHOU FM / SMALL UNIVERSE (CHINA) ⚠️⚠️⚠️ ===
-
-Core Platform
+XIAOYUZHOU FM / SMALL UNIVERSE
 xiaoyuzhoufm.com
 www.xiaoyuzhoufm.com
 m.xiaoyuzhoufm.com
 podcaster.xiaoyuzhoufm.com
 post.xiaoyuzhoufm.com
 blog.xiaoyuzhoufm.com
-
-Privacy/Membership Infrastructure
 jellow.club
 post.jellow.club
-
-CDN/API
 api.xiaoyuzhoufm.com
 cdn.xiaoyuzhoufm.com
 
-============================================
-=== ENACAST ⚠️⚠️⚠️ ===
-
-Core Platform
+ENACAST
 enacast.com
 www.enacast.com
 app.enacast.com
 player.enacast.com
 media.enacast.com
-
-CDN/API
 api.enacast.com
 cdn.enacast.com
 
-============================================
-=== PINECAST ⚠️⚠️⚠️ ===
-
-Core Platform
+PINECAST
 pinecast.com
 www.pinecast.com
 pinecast.co
@@ -1004,14 +739,9 @@ help.pinecast.com
 media.pinecast.com
 feeds.pinecast.com
 player.pinecast.com
-
-API
 api.pinecast.com
 
-============================================
-=== PODCASTLE (AI-POWERED) ⚠️⚠️⚠️ ===
-
-Core Platform
+PODCASTLE
 podcastle.ai
 www.podcastle.ai
 app.podcastle.ai
@@ -1020,45 +750,30 @@ blog.podcastle.ai
 studio.podcastle.ai
 embed.podcastle.ai
 media.podcastle.ai
-
-CDN/API
 rss.podcastle.ai
 cdn.podcastle.ai
 api.podcastle.ai
 
-============================================
-=== SOUNDSTACK (BROADCAST) ⚠️⚠️⚠️⚠️ ===
-
-Core Platform
+SOUNDSTACK
 soundstack.com
 www.soundstack.com
 engine.soundstack.com
 insights.soundstack.com
 streaming.soundstack.com
 broadcast.soundstack.com
-
-CDN/API
 api.soundstack.com
 cdn.soundstack.com
 
-============================================
-=== ALITU (AUTOMATED PRODUCTION) ⚠️⚠️⚠️ ===
-
-Core Platform
+ALITU
 alitu.com
 www.alitu.com
 help.alitu.com
 app.alitu.com
 cdn.alitu.com
 media.alitu.com
-
-API
 api.alitu.com
 
-============================================
-=== FEEDPRESS (RSS ANALYTICS + HOSTING) ⚠️⚠️⚠️ ===
-
-Core Platform
+FEEDPRESS
 feedpress.com
 feed.press
 www.feedpress.com
@@ -1068,23 +783,14 @@ support.feedpress.com
 app.feedpress.com
 feedpress.it
 analytics.feedpress.it
-
-CDN
 feeds.feedpress.com
 podcasts-1.feedpress.co
 podcasts-2.feedpress.co
-
-Tracking
 tracking.feedpress.com
 tracking.feedpress.it
-
-API
 api.feedpress.com
 
-============================================
-=== HUBHOPPER (INDIA #1) ⚠️⚠️⚠️⚠️ ===
-
-Core Platform
+HUBHOPPER
 hubhopper.com
 www.hubhopper.com
 hubhopper.co
@@ -1094,33 +800,22 @@ player.hubhopper.com
 embed.hubhopper.com
 analytics.hubhopper.com
 blog.hubhopper.com
-
-CDN/API
 api.hubhopper.com
 cdn.hubhopper.com
 media.hubhopper.com
 
-============================================
-=== RADIOTALK (JAPAN) ⚠️⚠️⚠️ ===
-
-Core Platform
+RADIOTALK
 radiotalk.jp
 www.radiotalk.jp
 radiotalkinfo.exblog.jp
 app.radiotalk.jp
 live.radiotalk.jp
 upload.radiotalk.jp
-
-CDN/API
 api.radiotalk.jp
 cdn.radiotalk.jp
 media.radiotalk.jp
 
-============================================
-=== COHOST (COHOSTPODCASTING) ⚠️⚠️⚠️ ===
-(Analytics-focused hosting platform by Quill)
-
-Core Platform
+COHOST
 cohostpodcasting.com
 www.cohostpodcasting.com
 help.cohostpodcasting.com
@@ -1131,10 +826,7 @@ player.cohostpodcasting.com
 analytics.cohostpodcasting.com
 prefix.cohostpodcasting.com
 
-============================================
-=== ZENCASTR ⚠️⚠️⚠️ ===
-
-Core Platform
+ZENCASTR
 zencastr.com
 www.zencastr.com
 support.zencastr.com
@@ -1147,11 +839,7 @@ cdn.zencastr.com
 media.zencastr.com
 recording.zencastr.com
 
-============================================
-=== PODIGEE (GERMANY/EU) ⚠️⚠️⚠️ ===
-(GDPR-compliant, privacy-focused hosting)
-
-Core Platform
+PODIGEE
 podigee.com
 www.podigee.com
 podigee.io
@@ -1162,33 +850,21 @@ hilfe.podigee.com
 api.podigee.com
 analytics.podigee.com
 tracking.podigee.com
-
-CDN
 cdn.podigee.com
 player.podigee-cdn.net
 embed.podigee.com
-
-Subdomains (User podcasts)
 *.podigee.io
 
-============================================
-=== CASTBOX ⚠️⚠️⚠️⚠️ ===
-
-Core Platform
+CASTBOX
 castbox.fm
 www.castbox.fm
 api.castbox.fm
 cdn.castbox.fm
 img.castbox.fm
 podcaster.castbox.fm
-
-Help/Support
 helpcenter.castbox.fm
 
-============================================
-=== ADDITIONAL HOSTING PLATFORMS ===
-
-=== SERMON.NET (RELIGIOUS) ⚠️⚠️⚠️ ===
+SERMON.NET
 sermon.net
 www.sermon.net
 api.sermon.net
@@ -1197,7 +873,7 @@ app.sermon.net
 embed.sermon.net
 player.sermon.net
 
-=== PODSPACE (EUROPE) ⚠️⚠️⚠️ ===
+PODSPACE
 pod.space
 www.pod.space
 cdn.pod.space
@@ -1205,20 +881,20 @@ api.pod.space
 player.pod.space
 media.pod.space
 
-=== PODCASTBUDE (GERMANY) ⚠️⚠️⚠️ ===
+PODCASTBUDE
 podcastbude.de
 www.podcastbude.de
 cdn.podcastbude.de
 app.podcastbude.de
 player.podcastbude.de
 
-=== BUNDESVERBAND FREIER RADIOS (GERMANY) ⚠️⚠️ ===
+BUNDESVERBAND FREIER RADIOS
 freie-radios.net
 www.freie-radios.net
 media.freie-radios.net
 stream.freie-radios.net
 
-=== AUDION ⚠️⚠️⚠️ ===
+AUDION
 audion.fm
 www.audion.fm
 cdn.audion.fm
@@ -1226,7 +902,7 @@ api.audion.fm
 player.audion.fm
 media.audion.fm
 
-=== LIGHTCAST ⚠️⚠️⚠️ ===
+LIGHTCAST
 lightcast.com
 www.lightcast.com
 cdn.lightcast.com
@@ -1238,16 +914,13 @@ support.lightcast.com
 app.lightcast.com
 docs.lightcast.dev
 
-=== JULEP HOSTING → AUDIORELLA (Rebranded 2024) ⚠️⚠️⚠️ ===
-Old Brand (Julep Hosting):
+JULEP HOSTING → AUDIORELLA
 julep.hosting
 www.julep.hosting
 cdn.julep.hosting
 julephosting.de
 app.julephosting.de
 cdn.julephosting.de
-
-New Brand (Audiorella):
 audiorella.com
 www.audiorella.com
 app.audiorella.com
@@ -1258,7 +931,7 @@ media.audiorella.com
 api.audiorella.com
 feeds.audiorella.com
 
-=== STATIONISTA (GERMANY) ⚠️⚠️⚠️ ===
+STATIONISTA
 stationista.com
 www.stationista.com
 api.stationista.com
@@ -1267,7 +940,7 @@ app.stationista.com
 player.stationista.com
 media.stationista.com
 
-=== BEAMLY / PODCASTPAGE.IO ⚠️⚠️⚠️ ===
+BEAMLY / PODCASTPAGE.IO
 beamly.com
 www.beamly.com
 podcastpage.io
@@ -1279,13 +952,13 @@ player.beamly.com
 api.podcastpage.io
 cdn.podcastpage.io
 
-=== BCAST ⚠️⚠️⚠️ - CLOSED
+BCAST
 bcast.fm
 www.bcast.fm
 app.bcast.fm
 api.bcast.fm
 
-=== PODCAST WEBSITES ⚠️⚠️⚠️ ===
+PODCAST WEBSITES
 podcastwebsites.com
 www.podcastwebsites.com
 app.podcastwebsites.com
@@ -1293,11 +966,11 @@ api.podcastwebsites.com
 cdn.podcastwebsites.com
 player.podcastwebsites.com
 
-=== PODPARADISE ⚠️⚠️ ===
+PODPARADISE
 podparadise.com
 www.podparadise.com
 
-=== LUMINARY ⚠️⚠️⚠️⚠️ ===
+LUMINARY
 luminarypodcasts.com
 www.luminarypodcasts.com
 api.luminarypodcasts.com
@@ -1308,88 +981,80 @@ app.luminarypodcasts.com
 cdn.luminarypodcasts.com
 luminary.link
 
-============================================
-=== 🎯 PODCAST TRACKING & MEASUREMENT SERVICES ===
-============================================
-
-=== PODTRAC ⚠️⚠️⚠️⚠️ ===
+PODTRAC
 podtrac.com
 www.podtrac.com
 dts.podtrac.com
 analytics.podtrac.com
+pcm.adswizz.com
 
-=== PODSCRIBE ⚠️⚠️⚠️⚠️ ===
+PODSCRIBE
 podscribe.com
 www.podscribe.com
 pscrb.fm
 tracking.podscribe.com
 
-=== OP3 (OPEN PODCAST PREFIX PROJECT) ⚠️⚠️ ===
+OP3
 op3.dev
 www.op3.dev
 
-=== MAGELLAN AI ⚠️⚠️⚠️ ===
+MAGELLAN AI
 magellanai.com
 www.magellanai.com
 
-=== SWAP.FM ⚠️⚠️⚠️ ===
+SWAP.FM
 swap.fm
 www.swap.fm
 ads.swap.fm
 
-=== PODCORN ⚠️⚠️⚠️ ===
+PODCORN
 podcorn.com
 www.podcorn.com
 api.podcorn.com
 tracking.podcorn.com
 
-=== PODROLL ⚠️⚠️ ===
+PODROLL
 podroll.fm
 www.podroll.fm
 api.podroll.fm
 
-=== AUDIOHOOK ⚠️⚠️⚠️ ===
+AUDIOHOOK
 audiohook.com
 www.audiohook.com
 api.audiohook.com
 
-=== VERITONIC ⚠️⚠️⚠️ ===
+VERITONIC
 veritonic.com
 www.veritonic.com
 analytics.veritonic.com
 
-=== PODKITE ⚠️⚠️ ===
+PODKITE
 podkite.com
 www.podkite.com
 api.podkite.com
 
-=== GUMSHOE ⚠️⚠️ ===
+GUMSHOE
 gumshoe.fm
 www.gumshoe.fm
 
-=== UNITED PODCASTERS ⚠️⚠️ ===
+UNITED PODCASTERS
 unitedpodcasters.com
 www.unitedpodcasters.com
 
-=== COHOST PREFIX ⚠️⚠️ ===
+COHOST PREFIX
 cohost.fm
 prefix.cohost.fm
 
-=== PODCHASER ⚠️⚠️⚠️ ===
+PODCHASER
 podchaser.com
 www.podchaser.com
 api.podchaser.com
 
-=== ADBARKER ⚠️⚠️ ===
+ADBARKER
 adbarker.com
 www.adbarker.com
 tracking.adbarker.com
 
-=== PODDER ⚠️⚠️ ===
+PODDER
 podderapp.com
 www.podderapp.com
-
-=== PODTRAC (AdsWizz) ===
-pcm.adswizz.com
-
-============================================
