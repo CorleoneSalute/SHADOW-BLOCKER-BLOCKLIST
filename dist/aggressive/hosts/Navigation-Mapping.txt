@@ -1,6 +1,6 @@
 # ============================================================
 # NAVIGATION MAPPING BLOCKLIST - AGGRESSIVE
-# Total domains: 56
+# Total domains: 57
 # Generated: 2026-12-31 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -56,6 +56,7 @@
 0.0.0.0 stats.waze.com
 0.0.0.0 sygic.api.infinario.com
 0.0.0.0 telemetry.mapbox.com
+0.0.0.0 tr.pay.naver.com
 0.0.0.0 track.go.moovit.com
 0.0.0.0 track.kakao.com
 0.0.0.0 track.stories.moovit.com

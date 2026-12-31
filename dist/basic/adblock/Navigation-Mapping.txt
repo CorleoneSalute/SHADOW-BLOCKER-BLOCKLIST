@@ -1,6 +1,6 @@
 # ============================================================
 # NAVIGATION MAPPING BLOCKLIST - BASIC
-# Total domains: 55
+# Total domains: 56
 # Generated: 2026-12-31 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -55,6 +55,7 @@
 ||stats.waze.com^
 ||sygic.api.infinario.com^
 ||telemetry.mapbox.com^
+||tr.pay.naver.com^
 ||track.go.moovit.com^
 ||track.kakao.com^
 ||track.stories.moovit.com^

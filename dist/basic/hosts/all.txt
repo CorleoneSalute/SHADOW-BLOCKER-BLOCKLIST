@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12291
+# Total domains: 12292
 # Generated: 2026-12-31 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -10772,6 +10772,7 @@
 0.0.0.0 tr.icegay.tv
 0.0.0.0 tr.kontakt.canal-plus.com
 0.0.0.0 tr.outbrain.com
+0.0.0.0 tr.pay.naver.com
 0.0.0.0 tr.servicesclients.canalplus.ch
 0.0.0.0 tr.servicesclients.canalplus.fr
 0.0.0.0 tr.snap.com

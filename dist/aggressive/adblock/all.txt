@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12815
+# Total domains: 12816
 # Generated: 2026-12-31 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -11242,6 +11242,7 @@
 ||tr.icegay.tv^
 ||tr.kontakt.canal-plus.com^
 ||tr.outbrain.com^
+||tr.pay.naver.com^
 ||tr.servicesclients.canalplus.ch^
 ||tr.servicesclients.canalplus.fr^
 ||tr.snap.com^
