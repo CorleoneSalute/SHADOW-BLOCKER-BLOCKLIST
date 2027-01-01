@@ -1,6 +1,6 @@
 # ============================================================
 # BETTING BLOCKLIST - BASIC
-# Total domains: 514
+# Total domains: 516
 # Generated: 2027-01-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -198,6 +198,7 @@
 0.0.0.0 etlogs.fantrax.com
 0.0.0.0 event.collector.scopely.io
 0.0.0.0 event.parimatch.kz
+0.0.0.0 events.pokerskill.com
 0.0.0.0 fhc-event.fhcasino.com
 0.0.0.0 fhc-event2.fhcasino.com
 0.0.0.0 fid-br.ggpoker.com
@@ -388,6 +389,7 @@
 0.0.0.0 stat.nv136.casino
 0.0.0.0 stat.vbet.co.uk
 0.0.0.0 stat.vbet.ua
+0.0.0.0 stats.fun.country
 0.0.0.0 stats.megawinslots.com
 0.0.0.0 stats.metawin.us
 0.0.0.0 stats.pokerist.com

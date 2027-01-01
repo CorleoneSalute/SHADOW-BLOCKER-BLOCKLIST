@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12358
+# Total domains: 12360
 # Generated: 2027-01-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -5151,6 +5151,7 @@ events.outbrain.com
 events.oviahealth.com
 events.plista.com
 events.plus.yandex.net
+events.pokerskill.com
 events.reddit.com
 events.redditmedia.com
 events.remerge.io
@@ -10077,6 +10078,7 @@ stats.dreamtonics.com
 stats.elementary.io
 stats.expressvpn.com
 stats.flathub.org
+stats.fun.country
 stats.fyber.com
 stats.gamstop.co.uk
 stats.giphy.com

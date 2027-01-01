@@ -1,6 +1,6 @@
 # ============================================================
 # BETTING BLOCKLIST - AGGRESSIVE
-# Total domains: 523
+# Total domains: 525
 # Generated: 2027-01-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -200,6 +200,7 @@ etlogs.fantrax.com
 event.collector.scopely.io
 event.parimatch.kz
 events-service.coinbase.com
+events.pokerskill.com
 fhc-event.fhcasino.com
 fhc-event2.fhcasino.com
 fid-br.ggpoker.com
@@ -397,6 +398,7 @@ stat.nv.casino
 stat.nv136.casino
 stat.vbet.co.uk
 stat.vbet.ua
+stats.fun.country
 stats.megawinslots.com
 stats.metawin.us
 stats.pokerist.com
