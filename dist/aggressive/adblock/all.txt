@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12885
+# Total domains: 12891
 # Generated: 2027-01-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -877,6 +877,7 @@
 ||ads.linkedin-ei.com^
 ||ads.linkedin.cn^
 ||ads.linkedin.com^
+||ads.litv.tv^
 ||ads.lww.com^
 ||ads.lyft.com^
 ||ads.martech.yahoo.com^
@@ -1228,6 +1229,7 @@
 ||adsup.me^
 ||adsupply.com^
 ||adsupplyexchange.com^
+||adsv.svc.litv.tv^
 ||adsvideo.biz.weibo.com^
 ||adswad.com^
 ||adswizz.acast.com^
@@ -1952,7 +1954,7 @@
 ||analytics.dashlane.com^
 ||analytics.data.ashampoo.com^
 ||analytics.daysy.me^
-||analytics.dazn.com^
+||analytics.dazn.co^
 ||analytics.deedster.com^
 ||analytics.deepin.com^
 ||analytics.deepl.com^
@@ -6133,6 +6135,7 @@
 ||iadmoo.apple.com^
 ||iadmsdk.apple.com^
 ||iadmsoak.apple.com^
+||iads.svc.litv.tv^
 ||iads.unity3d.com^
 ||iadsdk.apple.com^
 ||iadsdk.apple.com.akadns.net^
@@ -6640,6 +6643,7 @@
 ||lgadsapi.lge.com^
 ||lgrckt-in.com^
 ||lgrecommends.lgappstv.com^
+||liad.tv^
 ||lianmeng.360.cn^
 ||liberty.logs.roku.com^
 ||libittarc.com^
@@ -7589,6 +7593,7 @@
 ||metrics.libbyapp.com^
 ||metrics.lider-bet.com^
 ||metrics.links.gointospace.app.cdn.cloudflare.net^
+||metrics.litv.tv^
 ||metrics.logitech.com^
 ||metrics.luna.amazon.com^
 ||metrics.lyft.com^
@@ -9497,6 +9502,7 @@
 ||s-adx.geo.op-mobile.opera.com^
 ||s-adx.geo2.op-mobile.opera.com^
 ||s-adx.op-mobile.opera.com^
+||s-iads.svc.litv.tv^
 ||s-img.adskeeper.co.uk^
 ||s-paa.send.microad.jp^
 ||s-pre.adx.opera.com^

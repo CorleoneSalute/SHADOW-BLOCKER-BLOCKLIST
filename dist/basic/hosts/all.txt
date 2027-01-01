@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12361
+# Total domains: 12367
 # Generated: 2027-01-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -844,6 +844,7 @@
 0.0.0.0 ads.linkedin-ei.com
 0.0.0.0 ads.linkedin.cn
 0.0.0.0 ads.linkedin.com
+0.0.0.0 ads.litv.tv
 0.0.0.0 ads.lww.com
 0.0.0.0 ads.lyft.com
 0.0.0.0 ads.martech.yahoo.com
@@ -1183,6 +1184,7 @@
 0.0.0.0 adsup.me
 0.0.0.0 adsupply.com
 0.0.0.0 adsupplyexchange.com
+0.0.0.0 adsv.svc.litv.tv
 0.0.0.0 adsvideo.biz.weibo.com
 0.0.0.0 adswad.com
 0.0.0.0 adswizz.com
@@ -1898,7 +1900,7 @@
 0.0.0.0 analytics.dashlane.com
 0.0.0.0 analytics.data.ashampoo.com
 0.0.0.0 analytics.daysy.me
-0.0.0.0 analytics.dazn.com
+0.0.0.0 analytics.dazn.co
 0.0.0.0 analytics.deedster.com
 0.0.0.0 analytics.deepin.com
 0.0.0.0 analytics.deepl.com
@@ -5878,6 +5880,7 @@
 0.0.0.0 iadmoo.apple.com
 0.0.0.0 iadmsdk.apple.com
 0.0.0.0 iadmsoak.apple.com
+0.0.0.0 iads.svc.litv.tv
 0.0.0.0 iads.unity3d.com
 0.0.0.0 iadsdk.apple.com
 0.0.0.0 iadsdk.apple.com.akadns.net
@@ -6354,6 +6357,7 @@
 0.0.0.0 lgads.tv
 0.0.0.0 lgadsapi.lge.com
 0.0.0.0 lgrckt-in.com
+0.0.0.0 liad.tv
 0.0.0.0 lianmeng.360.cn
 0.0.0.0 liberty.logs.roku.com
 0.0.0.0 libittarc.com
@@ -7290,6 +7294,7 @@
 0.0.0.0 metrics.libbyapp.com
 0.0.0.0 metrics.lider-bet.com
 0.0.0.0 metrics.links.gointospace.app.cdn.cloudflare.net
+0.0.0.0 metrics.litv.tv
 0.0.0.0 metrics.logitech.com
 0.0.0.0 metrics.luna.amazon.com
 0.0.0.0 metrics.lyft.com
@@ -9097,6 +9102,7 @@
 0.0.0.0 s-adx.geo.op-mobile.opera.com
 0.0.0.0 s-adx.geo2.op-mobile.opera.com
 0.0.0.0 s-adx.op-mobile.opera.com
+0.0.0.0 s-iads.svc.litv.tv
 0.0.0.0 s-img.adskeeper.co.uk
 0.0.0.0 s-paa.send.microad.jp
 0.0.0.0 s-pre.adx.opera.com

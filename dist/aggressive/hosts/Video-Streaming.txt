@@ -1,6 +1,6 @@
 # ============================================================
 # VIDEO STREAMING BLOCKLIST - AGGRESSIVE
-# Total domains: 603
+# Total domains: 609
 # Generated: 2027-01-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -60,6 +60,7 @@
 0.0.0.0 ads.hulu.com
 0.0.0.0 ads.iqiyi.com
 0.0.0.0 ads.jwplayer.com
+0.0.0.0 ads.litv.tv
 0.0.0.0 ads.mxplayer.in
 0.0.0.0 ads.namava.tv
 0.0.0.0 ads.paramountplus.com
@@ -78,6 +79,7 @@
 0.0.0.0 adserver3.conspyre.tv
 0.0.0.0 adserver9.conspyre.tv
 0.0.0.0 adserverlong.conspyre.tv
+0.0.0.0 adsv.svc.litv.tv
 0.0.0.0 adtrack.hulu.com
 0.0.0.0 advertising.foxsports.com
 0.0.0.0 advertising.netflix.com
@@ -114,7 +116,7 @@
 0.0.0.0 analytics.crunchyroll.com
 0.0.0.0 analytics.curiositystream.com
 0.0.0.0 analytics.dailywire.com
-0.0.0.0 analytics.dazn.com
+0.0.0.0 analytics.dazn.co
 0.0.0.0 analytics.discoveryplus.com
 0.0.0.0 analytics.disneynow.com
 0.0.0.0 analytics.disneyplus.com
@@ -297,6 +299,7 @@
 0.0.0.0 hb-analytics.hotstar.com
 0.0.0.0 i.dev.jwpltx.com
 0.0.0.0 i.n.jwpltx.com
+0.0.0.0 iads.svc.litv.tv
 0.0.0.0 ichnaea-web.dradis.netflix.com
 0.0.0.0 ichnaea-web.geo.netflix.com
 0.0.0.0 ichnaea-web.netflix.com
@@ -313,6 +316,7 @@
 0.0.0.0 jwpltx.com
 0.0.0.0 k.pluto.tv
 0.0.0.0 layer.bz.mgtv.com
+0.0.0.0 liad.tv
 0.0.0.0 lightning.adultswim.co.uk
 0.0.0.0 lightning.adultswim.com
 0.0.0.0 litix.mux.com
@@ -373,6 +377,7 @@
 0.0.0.0 metrics.hotstar.com
 0.0.0.0 metrics.hulu.com
 0.0.0.0 metrics.jwplayer.com
+0.0.0.0 metrics.litv.tv
 0.0.0.0 metrics.max.com
 0.0.0.0 metrics.media-amazon.com
 0.0.0.0 metrics.mgtv.net
@@ -467,6 +472,7 @@
 0.0.0.0 recommendations-telemetry.netflix.com
 0.0.0.0 recommendations.jwplayer.com
 0.0.0.0 rum.netflix.com
+0.0.0.0 s-iads.svc.litv.tv
 0.0.0.0 s.c.jwpltx.com
 0.0.0.0 s.jwpltx.com
 0.0.0.0 s.n.jwpltx.com

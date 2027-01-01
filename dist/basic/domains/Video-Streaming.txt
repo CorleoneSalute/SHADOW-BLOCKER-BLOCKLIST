@@ -1,6 +1,6 @@
 # ============================================================
 # VIDEO STREAMING BLOCKLIST - BASIC
-# Total domains: 555
+# Total domains: 561
 # Generated: 2027-01-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -56,6 +56,7 @@ ads.hotstar.com
 ads.huan.tv
 ads.hulu.com
 ads.jwplayer.com
+ads.litv.tv
 ads.namava.tv
 ads.paramountplus.com
 ads.peacocktv.com
@@ -72,6 +73,7 @@ adserver2.conspyre.tv
 adserver3.conspyre.tv
 adserver9.conspyre.tv
 adserverlong.conspyre.tv
+adsv.svc.litv.tv
 adtrack.hulu.com
 advertising.foxsports.com
 advertising.netflix.com
@@ -108,7 +110,7 @@ analytics.crave.ca
 analytics.crunchyroll.com
 analytics.curiositystream.com
 analytics.dailywire.com
-analytics.dazn.com
+analytics.dazn.co
 analytics.discoveryplus.com
 analytics.disneynow.com
 analytics.disneyplus.com
@@ -282,6 +284,7 @@ h5tracker7.gslb.pptv.com
 hb-analytics.hotstar.com
 i.dev.jwpltx.com
 i.n.jwpltx.com
+iads.svc.litv.tv
 ichnaea-web.dradis.netflix.com
 ichnaea-web.geo.netflix.com
 ichnaea-web.netflix.com
@@ -298,6 +301,7 @@ iytcdn.com
 jwpltx.com
 k.pluto.tv
 layer.bz.mgtv.com
+liad.tv
 litix.mux.com
 live-cm-ad-08-18.video.globo.com
 live-cm-ad-08-39.video.globo.com
@@ -351,6 +355,7 @@ metrics.hbomax.com
 metrics.hotstar.com
 metrics.hulu.com
 metrics.jwplayer.com
+metrics.litv.tv
 metrics.max.com
 metrics.media-amazon.com
 metrics.mgtv.net
@@ -433,6 +438,7 @@ realtime.youbora.com
 recommendations-telemetry.netflix.com
 recommendations.jwplayer.com
 rum.netflix.com
+s-iads.svc.litv.tv
 s.c.jwpltx.com
 s.jwpltx.com
 s.n.jwpltx.com

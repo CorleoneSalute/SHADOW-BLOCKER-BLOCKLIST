@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12361
+# Total domains: 12367
 # Generated: 2027-01-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -844,6 +844,7 @@ ads.line.me
 ads.linkedin-ei.com
 ads.linkedin.cn
 ads.linkedin.com
+ads.litv.tv
 ads.lww.com
 ads.lyft.com
 ads.martech.yahoo.com
@@ -1183,6 +1184,7 @@ adstudio.spotify.com
 adsup.me
 adsupply.com
 adsupplyexchange.com
+adsv.svc.litv.tv
 adsvideo.biz.weibo.com
 adswad.com
 adswizz.com
@@ -1898,7 +1900,7 @@ analytics.dailywire.com
 analytics.dashlane.com
 analytics.data.ashampoo.com
 analytics.daysy.me
-analytics.dazn.com
+analytics.dazn.co
 analytics.deedster.com
 analytics.deepin.com
 analytics.deepl.com
@@ -5878,6 +5880,7 @@ iadmfeed.apple.com
 iadmoo.apple.com
 iadmsdk.apple.com
 iadmsoak.apple.com
+iads.svc.litv.tv
 iads.unity3d.com
 iadsdk.apple.com
 iadsdk.apple.com.akadns.net
@@ -6354,6 +6357,7 @@ lgads.lge.com
 lgads.tv
 lgadsapi.lge.com
 lgrckt-in.com
+liad.tv
 lianmeng.360.cn
 liberty.logs.roku.com
 libittarc.com
@@ -7290,6 +7294,7 @@ metrics.lensa-ai.com
 metrics.libbyapp.com
 metrics.lider-bet.com
 metrics.links.gointospace.app.cdn.cloudflare.net
+metrics.litv.tv
 metrics.logitech.com
 metrics.luna.amazon.com
 metrics.lyft.com
@@ -9097,6 +9102,7 @@ rxr.ravm.tv
 s-adx.geo.op-mobile.opera.com
 s-adx.geo2.op-mobile.opera.com
 s-adx.op-mobile.opera.com
+s-iads.svc.litv.tv
 s-img.adskeeper.co.uk
 s-paa.send.microad.jp
 s-pre.adx.opera.com
