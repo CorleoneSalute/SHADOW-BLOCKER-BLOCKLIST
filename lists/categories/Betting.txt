@@ -1,7 +1,7 @@
 # BETTING BLOCKLIST
 
 # Total domains: 525
-# Total platforms: 156
+# Total platforms: 155
 # Last update: 2027/01/01
 # Note: trailing "!" marks a domain as aggressive-only
 
@@ -647,6 +647,7 @@ site-analytics.api.336zlot.com
 analytics.api.337zlot.com
 sentry.api.337zlot.com
 site-analytics.api.337zlot.com
+sentry.api.369zlot.com
 
 # Baywin
 
@@ -662,6 +663,13 @@ site-analytics.api.558baywin.com
 analytics.api.566baywin.com
 site-analytics.api.566baywin.com
 sentry.api.566baywin.com
+analytics.api.baywin.com
+sentry.api.baywin.com
+site-analytics.api.baywin.com
+analytics.api.538baywin.com
+site-analytics.api.538baywin.com
+sentry.api.538baywin.com
+sentry.api.574baywin.com
 
 # Betorspin
 
@@ -723,15 +731,6 @@ analytics.bilyoner.com
 ads.casinofriday.com
 analytics.casinofriday.com
 preview-analytics.casinofriday.com
-
-# Baywin
-
-analytics.api.baywin.com
-sentry.api.baywin.com
-site-analytics.api.baywin.com
-analytics.api.538baywin.com
-site-analytics.api.538baywin.com
-sentry.api.538baywin.com
 
 # Holland Casino N.V.
 
