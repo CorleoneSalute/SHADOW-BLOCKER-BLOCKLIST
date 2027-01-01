@@ -1,7 +1,7 @@
 AD NETWORK BLOCKLIST 
 
 # Total domains: 2905
-# Total platforms: 563
+# Total platforms: 564
 # Last update: 2027/01/01
 # Note: trailing "!" marks a domain as aggressive-only
 
@@ -4548,3 +4548,8 @@ pubgalaxy.com
 inskinmedia.com
 vlyby.com
 sublime-skinz.com
+
+# Forge
+
+forgeplatform.io
+forgeplatform-ssp.com
