@@ -1396,3 +1396,4 @@ smetrics.three.co.uk
 # Tele2 AB
 
 logger.tele2.ee
+client-logger.tv.tele2.net
