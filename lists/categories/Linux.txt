@@ -137,3 +137,9 @@ logger.cloudlinux.com
 
 matomo.almalinux.org
 sentry.almalinux.org
+
+# Artix Linux
+
+tracker1.artixlinux.org
+tracker2.artixlinux.org
+stats.artixlinux.org
