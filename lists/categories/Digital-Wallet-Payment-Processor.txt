@@ -207,3 +207,8 @@ pht.send.app
 cc.send.it
 cc.cantonwallet.com
 pp.cantonwallet.com
+
+# SnappPay
+
+ads.snapppay.ir
+event.snapppay.ir
