@@ -1,6 +1,6 @@
 # ============================================================
 # AD NETWORK BLOCKLIST - BASIC
-# Total domains: 2883
+# Total domains: 2895
 # Generated: 2027-01-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -219,6 +219,7 @@ admaven.com
 admax.agency
 admax.bg
 admax.com.tr
+admax.hu
 admax.ro
 admax.space
 admax.website
@@ -350,6 +351,7 @@ adschemist.com
 adsclk.com
 adsconflux.com
 adscool.com.br
+adsctrl.net
 adsdaily.com
 adsdomaintracking.com
 adselect.co
@@ -880,6 +882,7 @@ bidtellect.com
 bidtheatre.com
 bidtoolads.com
 bigo.sg
+bitads.ai
 bitcoinad.pro
 bitmedia.io
 bj1052.online
@@ -1190,6 +1193,7 @@ deepintent.com
 deliveranceads.com
 delivered-by-madington.com
 delivery.adswizz.com
+delta-projects.se
 delvr.iga.com.au
 demand.connectad.io
 demand.logly.co.jp
@@ -1589,6 +1593,7 @@ insideall.com
 insight.adsrvr.org
 insightenterprisells.com
 insights.hybrid.ai
+inskinmedia.com
 insparq.adblade.com
 insticator.com
 integr.al
@@ -1802,6 +1807,7 @@ netricsales.com
 netstorage.taboola.com
 network.adsfin.pro
 new-www.outbrain.com
+newadserver.com
 newffads.com
 news-cdn.site
 news-shop.xyz
@@ -2050,6 +2056,7 @@ prod-mediate-events.applovin.com
 prod-ms.applovin.com
 proxyhog.com
 pubads.g.doubleclick.net
+pubgalaxy.com
 pubguard.com
 pubguard.io
 public.api.gateway.chartboost.com
@@ -2395,6 +2402,7 @@ strikerads.com
 strossle.com
 stx.sharethrough.com
 styria-digital.com
+sublime-skinz.com
 sublime.xyz
 sublimeskinz.com
 successwe.site
@@ -2468,6 +2476,7 @@ tapjoyads.com
 tappads.io
 targetadserver.com
 targeting.unrulymedia.com
+targetspot.com
 tarrobads.com
 taurusx.com
 tcf.seedtag.com
@@ -2488,6 +2497,7 @@ tenxads.com
 teqblaze.com
 teqblaze.io
 test.admixer.co.kr
+the-moneytizer.com
 theadexp.com
 theadsbox.com
 theadwatch.com
@@ -2727,6 +2737,7 @@ visit.plista.com
 visitor-waardex.omnitagjs.com
 visitor.omnitagjs.com
 vistarmedia.com
+vlyby.com
 vnadsrv.com
 vokutads.com
 vokutads.xml
@@ -2767,6 +2778,7 @@ wf.taboola.com
 whileem.com
 whitelabeldsp.com
 widerplanet.com
+widespace.com
 widget-api.dianomi.com
 widget-api.ligatus.com
 widget-api.mgid.com

@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12334
+# Total domains: 12346
 # Generated: 2027-01-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -544,6 +544,7 @@ admaven.com
 admax.agency
 admax.bg
 admax.com.tr
+admax.hu
 admax.ro
 admax.space
 admax.website
@@ -1033,6 +1034,7 @@ adscms.msc.sbz.apple.com
 adsconfig.life360.com
 adsconflux.com
 adscool.com.br
+adsctrl.net
 adsdaily.com
 adsdianying.baidu.com
 adsdk.bing.net
@@ -3377,6 +3379,7 @@ birdpaper.com.cn
 biscience.com
 bit-guardian.com
 bit.do
+bitads.ai
 bitcoinad.pro
 bitigee.com
 bitmedia.io
@@ -4596,6 +4599,7 @@ delivery.adikteev.com
 delivery.adswizz.com
 delivery.remerge.io
 dellmetrics.com
+delta-projects.se
 delta-staging.ads.roku.com
 delvr.iga.com.au
 demand.connectad.io
@@ -6091,6 +6095,7 @@ insights.conviva.com
 insights.hybrid.ai
 insights.nordvpn.com
 insights.video.a2z.com
+inskinmedia.com
 insparq.adblade.com
 inspectlet.com
 inspectlet.net
@@ -7809,6 +7814,7 @@ new-sentry.gitlab.net
 new-telemetry.insights.video.a2z.com
 new-www.outbrain.com
 new.api.ad.xiaomi.com
+newadserver.com
 newffads.com
 newlytics.fileditch.com
 news-ads.apple.com
@@ -8555,6 +8561,7 @@ pub.mylead.global
 pub.observability.app.launchdarkly.com
 pubads-wiinvent.tv360.vn
 pubads.g.doubleclick.net
+pubgalaxy.com
 pubguard.com
 pubguard.io
 public-api.adikteev.com
@@ -10188,6 +10195,7 @@ ststfstats.megawinslots.com
 stx.sharethrough.com
 styria-digital.com
 su89-cdn.net
+sublime-skinz.com
 sublime.xyz
 sublimeskinz.com
 submit.backtrace.io
@@ -10380,6 +10388,7 @@ target-us.samsung.com
 targetadserver.com
 targeted-config-test.samsungacr.com
 targeting.unrulymedia.com
+targetspot.com
 tarrobads.com
 tattle.api.osano.com
 taurusx.com
@@ -10660,6 +10669,7 @@ test.ad.xiaomi.com
 test.admixer.co.kr
 test.samsungrm.net
 test0ads.anura.io
+the-moneytizer.com
 theadexp.com
 theadsbox.com
 theadwatch.com
@@ -11862,6 +11872,7 @@ vistarmedia.com
 vitalstatistix.launchdarkly.com
 vitsoft.net
 vizio.adsmeasurement.com
+vlyby.com
 vnadsrv.com
 vod-cm-ad-08-18.video.globo.com
 vofzpwh.com
@@ -11976,6 +11987,7 @@ whileem.com
 whitelabeldsp.com
 whoopsie.ubuntu.com
 widerplanet.com
+widespace.com
 widget-api.dianomi.com
 widget-api.ligatus.com
 widget-api.mgid.com

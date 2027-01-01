@@ -1,6 +1,6 @@
 # ============================================================
 # AD NETWORK BLOCKLIST - BASIC
-# Total domains: 2883
+# Total domains: 2895
 # Generated: 2027-01-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -219,6 +219,7 @@
 0.0.0.0 admax.agency
 0.0.0.0 admax.bg
 0.0.0.0 admax.com.tr
+0.0.0.0 admax.hu
 0.0.0.0 admax.ro
 0.0.0.0 admax.space
 0.0.0.0 admax.website
@@ -350,6 +351,7 @@
 0.0.0.0 adsclk.com
 0.0.0.0 adsconflux.com
 0.0.0.0 adscool.com.br
+0.0.0.0 adsctrl.net
 0.0.0.0 adsdaily.com
 0.0.0.0 adsdomaintracking.com
 0.0.0.0 adselect.co
@@ -880,6 +882,7 @@
 0.0.0.0 bidtheatre.com
 0.0.0.0 bidtoolads.com
 0.0.0.0 bigo.sg
+0.0.0.0 bitads.ai
 0.0.0.0 bitcoinad.pro
 0.0.0.0 bitmedia.io
 0.0.0.0 bj1052.online
@@ -1190,6 +1193,7 @@
 0.0.0.0 deliveranceads.com
 0.0.0.0 delivered-by-madington.com
 0.0.0.0 delivery.adswizz.com
+0.0.0.0 delta-projects.se
 0.0.0.0 delvr.iga.com.au
 0.0.0.0 demand.connectad.io
 0.0.0.0 demand.logly.co.jp
@@ -1589,6 +1593,7 @@
 0.0.0.0 insight.adsrvr.org
 0.0.0.0 insightenterprisells.com
 0.0.0.0 insights.hybrid.ai
+0.0.0.0 inskinmedia.com
 0.0.0.0 insparq.adblade.com
 0.0.0.0 insticator.com
 0.0.0.0 integr.al
@@ -1802,6 +1807,7 @@
 0.0.0.0 netstorage.taboola.com
 0.0.0.0 network.adsfin.pro
 0.0.0.0 new-www.outbrain.com
+0.0.0.0 newadserver.com
 0.0.0.0 newffads.com
 0.0.0.0 news-cdn.site
 0.0.0.0 news-shop.xyz
@@ -2050,6 +2056,7 @@
 0.0.0.0 prod-ms.applovin.com
 0.0.0.0 proxyhog.com
 0.0.0.0 pubads.g.doubleclick.net
+0.0.0.0 pubgalaxy.com
 0.0.0.0 pubguard.com
 0.0.0.0 pubguard.io
 0.0.0.0 public.api.gateway.chartboost.com
@@ -2395,6 +2402,7 @@
 0.0.0.0 strossle.com
 0.0.0.0 stx.sharethrough.com
 0.0.0.0 styria-digital.com
+0.0.0.0 sublime-skinz.com
 0.0.0.0 sublime.xyz
 0.0.0.0 sublimeskinz.com
 0.0.0.0 successwe.site
@@ -2468,6 +2476,7 @@
 0.0.0.0 tappads.io
 0.0.0.0 targetadserver.com
 0.0.0.0 targeting.unrulymedia.com
+0.0.0.0 targetspot.com
 0.0.0.0 tarrobads.com
 0.0.0.0 taurusx.com
 0.0.0.0 tcf.seedtag.com
@@ -2488,6 +2497,7 @@
 0.0.0.0 teqblaze.com
 0.0.0.0 teqblaze.io
 0.0.0.0 test.admixer.co.kr
+0.0.0.0 the-moneytizer.com
 0.0.0.0 theadexp.com
 0.0.0.0 theadsbox.com
 0.0.0.0 theadwatch.com
@@ -2727,6 +2737,7 @@
 0.0.0.0 visitor-waardex.omnitagjs.com
 0.0.0.0 visitor.omnitagjs.com
 0.0.0.0 vistarmedia.com
+0.0.0.0 vlyby.com
 0.0.0.0 vnadsrv.com
 0.0.0.0 vokutads.com
 0.0.0.0 vokutads.xml
@@ -2767,6 +2778,7 @@
 0.0.0.0 whileem.com
 0.0.0.0 whitelabeldsp.com
 0.0.0.0 widerplanet.com
+0.0.0.0 widespace.com
 0.0.0.0 widget-api.dianomi.com
 0.0.0.0 widget-api.ligatus.com
 0.0.0.0 widget-api.mgid.com

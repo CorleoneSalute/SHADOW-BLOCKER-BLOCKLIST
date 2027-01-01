@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12858
+# Total domains: 12870
 # Generated: 2027-01-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -568,6 +568,7 @@
 0.0.0.0 admax.agency
 0.0.0.0 admax.bg
 0.0.0.0 admax.com.tr
+0.0.0.0 admax.hu
 0.0.0.0 admax.ro
 0.0.0.0 admax.space
 0.0.0.0 admax.website
@@ -1070,6 +1071,7 @@
 0.0.0.0 adsconfig.life360.com
 0.0.0.0 adsconflux.com
 0.0.0.0 adscool.com.br
+0.0.0.0 adsctrl.net
 0.0.0.0 adsctv.com
 0.0.0.0 adsdaily.com
 0.0.0.0 adsdianying.baidu.com
@@ -3460,6 +3462,7 @@
 0.0.0.0 biscience.com
 0.0.0.0 bit-guardian.com
 0.0.0.0 bit.do
+0.0.0.0 bitads.ai
 0.0.0.0 bitcoinad.pro
 0.0.0.0 bitigee.com
 0.0.0.0 bitly.lc
@@ -4724,6 +4727,7 @@
 0.0.0.0 delivery.adswizz.com
 0.0.0.0 delivery.remerge.io
 0.0.0.0 dellmetrics.com
+0.0.0.0 delta-projects.se
 0.0.0.0 delta-staging.ads.roku.com
 0.0.0.0 delvr.iga.com.au
 0.0.0.0 demand.connectad.io
@@ -6356,6 +6360,7 @@
 0.0.0.0 insights.hybrid.ai
 0.0.0.0 insights.nordvpn.com
 0.0.0.0 insights.video.a2z.com
+0.0.0.0 inskinmedia.com
 0.0.0.0 insparq.adblade.com
 0.0.0.0 inspectlet.com
 0.0.0.0 inspectlet.net
@@ -8115,6 +8120,7 @@
 0.0.0.0 new-telemetry.insights.video.a2z.com
 0.0.0.0 new-www.outbrain.com
 0.0.0.0 new.api.ad.xiaomi.com
+0.0.0.0 newadserver.com
 0.0.0.0 newffads.com
 0.0.0.0 newlytics.fileditch.com
 0.0.0.0 news-ads.apple.com
@@ -8923,6 +8929,7 @@
 0.0.0.0 pub.observability.app.launchdarkly.com
 0.0.0.0 pubads-wiinvent.tv360.vn
 0.0.0.0 pubads.g.doubleclick.net
+0.0.0.0 pubgalaxy.com
 0.0.0.0 pubguard.com
 0.0.0.0 pubguard.io
 0.0.0.0 public-api.adikteev.com
@@ -10636,6 +10643,7 @@
 0.0.0.0 stx.sharethrough.com
 0.0.0.0 styria-digital.com
 0.0.0.0 su89-cdn.net
+0.0.0.0 sublime-skinz.com
 0.0.0.0 sublime.xyz
 0.0.0.0 sublimeskinz.com
 0.0.0.0 submit.backtrace.io
@@ -10842,6 +10850,7 @@
 0.0.0.0 targetadserver.com
 0.0.0.0 targeted-config-test.samsungacr.com
 0.0.0.0 targeting.unrulymedia.com
+0.0.0.0 targetspot.com
 0.0.0.0 tarrobads.com
 0.0.0.0 tatari.tv
 0.0.0.0 tattle.api.osano.com
@@ -11123,6 +11132,7 @@
 0.0.0.0 test.admixer.co.kr
 0.0.0.0 test.samsungrm.net
 0.0.0.0 test0ads.anura.io
+0.0.0.0 the-moneytizer.com
 0.0.0.0 theadexp.com
 0.0.0.0 theadsbox.com
 0.0.0.0 theadwatch.com
@@ -12367,6 +12377,7 @@
 0.0.0.0 vivads.net
 0.0.0.0 vizio.adsmeasurement.com
 0.0.0.0 vl.ff.avast.com
+0.0.0.0 vlyby.com
 0.0.0.0 vmetric.twitch.tv
 0.0.0.0 vnadsrv.com
 0.0.0.0 vod-cm-ad-08-18.video.globo.com
@@ -12485,6 +12496,7 @@
 0.0.0.0 whiteops.com
 0.0.0.0 whoopsie.ubuntu.com
 0.0.0.0 widerplanet.com
+0.0.0.0 widespace.com
 0.0.0.0 widget-api.dianomi.com
 0.0.0.0 widget-api.ligatus.com
 0.0.0.0 widget-api.mgid.com
