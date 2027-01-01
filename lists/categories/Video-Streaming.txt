@@ -765,11 +765,20 @@ analytics.mamadays.tv
  urchin.lstat.ykimg.com
  iytcdn.com
 
+ # LiTV 立視線上影視 (立視科技股份有限公司 / 替您錄科技 TGC)
+
+ ads.litv.tv
+ adsv.svc.litv.tv
+ iads.svc.litv.tv
+ metrics.litv.tv
+ s-iads.svc.litv.tv
+ liad.tv
+
 # ============================================================
 # SPORT STREAMING
 # ============================================================
 
-analytics.dazn.com
+analytics.dazn.co
 metrics.dazn.com
 telemetry.dazn.com
 ad-analytics.dazn.com
