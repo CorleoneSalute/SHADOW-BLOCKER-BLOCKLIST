@@ -1392,3 +1392,7 @@ ss-analytics.ee.co.uk
 
 ```
 smetrics.three.co.uk
+
+# Tele2 AB
+
+logger.tele2.ee
