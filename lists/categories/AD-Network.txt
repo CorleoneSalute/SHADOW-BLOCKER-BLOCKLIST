@@ -1,7 +1,7 @@
 AD NETWORK BLOCKLIST 
 
 # Total domains: 2882
-# Total platforms: 557
+# Total platforms: 558
 # Last update: 2026/12/29
 # Note: trailing "!" marks a domain as aggressive-only
 
@@ -4510,3 +4510,9 @@ postbacks.net
 us4post.com
 auxml.com
 1post4all.com
+
+# PostHog ⚠️ Anti-Adblocker
+
+posthog.com
+proxyhog.com
+europehog.com
