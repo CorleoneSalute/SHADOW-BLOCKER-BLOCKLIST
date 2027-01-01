@@ -770,7 +770,6 @@ o.applovin.com
 safedk.com
 applvn.com
 rt.applvn.com
-
 www.applovin.com
 a4.applovin.com
 apac-bid.applovin.com
@@ -866,7 +865,6 @@ m2m1.inner-active.mobi
 reporting.fyber.com
 revenuedesk.fyber.com
 offerwall.fyber.com
-
 inner-active.com
 ad.inner-active.com
 mediation.fyber.com
@@ -928,7 +926,6 @@ alldcs.outbrain.org
 ob-retarget.com
 zemanta.com
 api.zemanta.com
-
 cdn.teads.tv
 cdn2.teads.tv
 t.teads.tv
@@ -1095,7 +1092,6 @@ dsp.logly.co.jp
 logly.co.jp
 demand.logly.co.jp
 analytics.logly.co.jp
-
 www.microad.co.jp
 ads.universe.microad.jp
 cdn.compass.microad.jp
@@ -1133,7 +1129,6 @@ seedtag.com
 t.seedtag.com
 sync.seedtag.com
 api.seedtag.com
-
 beachfront.io
 video.beachfront.io
 ctv.beachfront.io
@@ -1165,7 +1160,6 @@ abc2.adtelligent.com
 ssp.adtelligent.com
 dsp.adtelligent.com
 hb.adtelligent.com
-
 verta.media
 api.adtelligent.com
 sync.adtelligent.com
@@ -1725,6 +1719,15 @@ cdn.smartadserver.com
 ssbsync.smartadserver.com
 ssbsync-global.smartadserver.com
 dynadmic.com
+sascdn.com
+yoc-adserver.com
+styria-digital.com
+eqtv.io
+liquidm.com
+serverside.ai
+sharethrough.com
+insideall.com
+kamino.com
 
 # --- Sovrn ---
 sovrn.com
