@@ -226,3 +226,7 @@ analytics.atlauncher.com
 # Zula
 
 tracking.zulaoyun.com
+
+# Mukiz
+
+track.mukiz.com
