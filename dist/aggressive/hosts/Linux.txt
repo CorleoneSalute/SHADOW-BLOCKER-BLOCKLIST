@@ -1,6 +1,6 @@
 # ============================================================
 # LINUX BLOCKLIST - AGGRESSIVE
-# Total domains: 75
+# Total domains: 78
 # Generated: 2027-01-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -57,6 +57,7 @@
 0.0.0.0 sentry.almalinux.org
 0.0.0.0 sentry.cloudlinux.com
 0.0.0.0 sentry.system76.com
+0.0.0.0 stats.artixlinux.org
 0.0.0.0 stats.elementary.io
 0.0.0.0 stats.flathub.org
 0.0.0.0 stats.raspberrypi.org
@@ -77,6 +78,8 @@
 0.0.0.0 tracker.gnome.org
 0.0.0.0 tracker.kali.org
 0.0.0.0 tracker.opensuse.org
+0.0.0.0 tracker1.artixlinux.org
+0.0.0.0 tracker2.artixlinux.org
 0.0.0.0 ubuntu-report.canonical.com
 0.0.0.0 us.tracker.parrot.sh
 0.0.0.0 whoopsie.ubuntu.com

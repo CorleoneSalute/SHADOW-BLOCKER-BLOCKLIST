@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12825
+# Total domains: 12828
 # Generated: 2027-01-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -10458,6 +10458,7 @@ stats.adultswim.com
 stats.alloy.net
 stats.apps.allenai.org
 stats.appsflyer.com
+stats.artixlinux.org
 stats.avast.com
 stats.avg.com
 stats.avira.com
@@ -11544,7 +11545,9 @@ tracker.williamhill.com
 tracker.yandex.com
 tracker.yandex.net
 tracker.yeschat.ai
+tracker1.artixlinux.org
 tracker1.reddit.com
+tracker2.artixlinux.org
 tracker2.reddit.com
 trackercollect.ddxq.mobi
 trackerfeed.ddxq.mobi
