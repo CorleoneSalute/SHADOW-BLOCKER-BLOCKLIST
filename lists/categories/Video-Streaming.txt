@@ -752,6 +752,18 @@ analytics.mamadays.tv
 
  tracking.gain.tv
 
+ # Youku (优酷)
+
+ ad.api.3g.youku.com
+ ad.youku.com
+ lstat.youku.com
+ pcapp-data-collect.youku.com
+ playlog.youku.com
+ player-lg.youku.com
+ pre.playlog.youku.com
+ ssp.youku.com
+ urchin.lstat.ykimg.com
+
 # ============================================================
 # SPORT STREAMING
 # ============================================================
