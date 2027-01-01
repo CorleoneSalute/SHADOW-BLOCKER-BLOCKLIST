@@ -199,3 +199,11 @@ sentry.payop.com
 # PAYONE GmbH
 
 analytics.payone.com
+
+# Send
+
+ph.send.app
+pht.send.app
+cc.send.it
+cc.cantonwallet.com
+pp.cantonwallet.com
