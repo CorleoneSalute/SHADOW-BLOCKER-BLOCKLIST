@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12847
+# Total domains: 12850
 # Generated: 2027-01-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -5193,6 +5193,7 @@
 ||eunsetee.com^
 ||eur-ukp.adsrvr.org^
 ||europe.event-tracking.samsung.com^
+||europehog.com^
 ||euw.unrulymedia.com^
 ||ev.chitchat.tv^
 ||evadav.com^
@@ -8806,6 +8807,7 @@
 ||posthog-element-call.element.io^
 ||posthog-metrics.element.io^
 ||posthog.antarcticwallet.com^
+||posthog.com^
 ||posthog.element.io^
 ||posthog.hss.element.io^
 ||posthog.platform24.tv^
@@ -8903,6 +8905,7 @@
 ||protonurl.ch^
 ||prov-lg.alphonso.tv^
 ||proxy-skadnetwork.apple.com^
+||proxyhog.com^
 ||proxyjs.brdtnet.com^
 ||proxyjs.bright-sdk.com^
 ||proxyjs.luminatinet.com^

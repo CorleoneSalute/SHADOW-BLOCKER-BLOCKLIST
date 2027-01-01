@@ -1,6 +1,6 @@
 # ============================================================
 # AD NETWORK BLOCKLIST - BASIC
-# Total domains: 2872
+# Total domains: 2875
 # Generated: 2027-01-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1307,6 +1307,7 @@
 ||eu-x.mgid.com^
 ||eu.adswizz.com^
 ||eur-ukp.adsrvr.org^
+||europehog.com^
 ||euw.unrulymedia.com^
 ||event.bidmachine.io^
 ||event.outbrain.com^
@@ -2006,6 +2007,7 @@
 ||popup.taboola.com^
 ||post.update.criteo.com^
 ||postbacks.net^
+||posthog.com^
 ||postrelease.com^
 ||postsupport.net^
 ||powerium.net^
@@ -2042,6 +2044,7 @@
 ||prod-bid.applovin.com^
 ||prod-mediate-events.applovin.com^
 ||prod-ms.applovin.com^
+||proxyhog.com^
 ||pubads.g.doubleclick.net^
 ||pubguard.com^
 ||pubguard.io^

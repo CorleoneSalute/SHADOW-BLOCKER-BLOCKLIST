@@ -1,6 +1,6 @@
 # ============================================================
 # AD NETWORK BLOCKLIST - AGGRESSIVE
-# Total domains: 2882
+# Total domains: 2885
 # Generated: 2027-01-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1311,6 +1311,7 @@ eu-eb2.3lift.com
 eu-x.mgid.com
 eu.adswizz.com
 eur-ukp.adsrvr.org
+europehog.com
 euw.unrulymedia.com
 event.bidmachine.io
 event.outbrain.com
@@ -2013,6 +2014,7 @@ popadpartners.com
 popup.taboola.com
 post.update.criteo.com
 postbacks.net
+posthog.com
 postrelease.com
 postsupport.net
 powerium.net
@@ -2049,6 +2051,7 @@ prod-a4.applovin.com
 prod-bid.applovin.com
 prod-mediate-events.applovin.com
 prod-ms.applovin.com
+proxyhog.com
 pubads.g.doubleclick.net
 pubguard.com
 pubguard.io

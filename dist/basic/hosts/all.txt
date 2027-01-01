@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12323
+# Total domains: 12326
 # Generated: 2027-01-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -5029,6 +5029,7 @@
 0.0.0.0 eunsetee.com
 0.0.0.0 eur-ukp.adsrvr.org
 0.0.0.0 europe.event-tracking.samsung.com
+0.0.0.0 europehog.com
 0.0.0.0 euw.unrulymedia.com
 0.0.0.0 ev.chitchat.tv
 0.0.0.0 evadav.com
@@ -8448,6 +8449,7 @@
 0.0.0.0 posthog-element-call.element.io
 0.0.0.0 posthog-metrics.element.io
 0.0.0.0 posthog.antarcticwallet.com
+0.0.0.0 posthog.com
 0.0.0.0 posthog.element.io
 0.0.0.0 posthog.hss.element.io
 0.0.0.0 posthog.platform24.tv
@@ -8535,6 +8537,7 @@
 0.0.0.0 protected.media
 0.0.0.0 prov-lg.alphonso.tv
 0.0.0.0 proxy-skadnetwork.apple.com
+0.0.0.0 proxyhog.com
 0.0.0.0 proxyjs.brdtnet.com
 0.0.0.0 proxyjs.bright-sdk.com
 0.0.0.0 proxyjs.luminatinet.com
