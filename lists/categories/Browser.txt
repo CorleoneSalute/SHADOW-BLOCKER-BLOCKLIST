@@ -437,6 +437,17 @@ analytics.acelauncher.com
 analytics.vpn-browser.com
 vpn-browser.com !
 
+# Wave Browser ⚠️ adware/PUP
+
+wavebrowser.co
+wavebrowser.com
+wavebrowser.net
+gowavebrowser.com
+gowavebrowser.co
+wavebrowserpro.com
+wavebrowserbase.com
+mywavehome.net
+
 # HOLA BROWSER
 
 # Infinix XOS browser bloatware
