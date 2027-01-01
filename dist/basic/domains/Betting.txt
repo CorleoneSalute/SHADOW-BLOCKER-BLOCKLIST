@@ -1,6 +1,6 @@
 # ============================================================
 # BETTING BLOCKLIST - BASIC
-# Total domains: 501
+# Total domains: 514
 # Generated: 2027-01-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -219,6 +219,7 @@ fp.virginbet.com
 fp.web.tulotero.com
 fp.web.tulotero.es
 fp.web.tulotero.mx
+fp.winbet.bg
 fwtrack.asianconnect88.com
 fwtrack.casino.click
 fwtrack.freespin.com
@@ -447,11 +448,14 @@ tracker.getsbet.ro
 tracker.williamhill.com
 tracking-api.apps.odibets.com
 tracking.888africa.com
+tracking.affiliates.winbet.ro
+tracking.africawin365.com
 tracking.azar365.com
 tracking.azar777.com
 tracking.azarlatino.com
 tracking.bet-match.io
 tracking.bet.buzz
+tracking.betfa.com
 tracking.chanced.com
 tracking.espn.com
 tracking.festwin.com
@@ -462,17 +466,24 @@ tracking.ib56920.ads.betou.bet.br
 tracking.ib65939.ads.sortenabet.bet.br
 tracking.ib70914.betou.bet.br
 tracking.ib93107.mkt.betou.bet.br
+tracking.irbet365.com
+tracking.manotobet.com
+tracking.metabet.tv
 tracking.oddschecker.com
 tracking.orangegames.com
+tracking.portbet.com
 tracking.punt.com
 tracking.setanta.bet
 tracking.sortenabet.bet.br
 tracking.sportsbet.com.au
 tracking.sportsbet.com.au.edgekey.net
+tracking.superbets.do
 tracking.unibet.com
+tracking.winbet.bet
 tracking.youdagames.com
 trackju.lonestarcasino.com
 trackju.realprize.com
+trk.888bets.co.ao
 trk.betfair.com
 trk.cassino.bet.br
 trk.firstbet.co.za
@@ -480,6 +491,7 @@ trk.jackpota.com
 trk.pinnacle.com
 trk.playbet.net
 trk.supabets.co.za
+trk.superbets.do
 trk.vera.bet.br
 ua.888poker.com
 ua.ggpoker.com
@@ -500,6 +512,7 @@ uat.kingcasino.com
 uat.mrluck.com
 uat.neds.com.au
 uat.parimatch.kz
+uat.winbet.bg
 uat2.dreamjackpot.com
 webanalytics.sportingbet.com
 woanalytics.gsn.com

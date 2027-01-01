@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12304
+# Total domains: 12317
 # Generated: 2027-01-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -5445,6 +5445,7 @@
 ||fp.web.tulotero.com^
 ||fp.web.tulotero.es^
 ||fp.web.tulotero.mx^
+||fp.winbet.bg^
 ||fp.yahoo.com^
 ||fpjs.io^
 ||fpmetrics.sumsub.com^
@@ -11096,6 +11097,8 @@
 ||tracking.acer.com^
 ||tracking.admitad.com^
 ||tracking.affilae.com^
+||tracking.affiliates.winbet.ro^
+||tracking.africawin365.com^
 ||tracking.afrointroductions.com^
 ||tracking.americas.business.samsung.com^
 ||tracking.amwell.com^
@@ -11120,6 +11123,7 @@
 ||tracking.befrugal.com^
 ||tracking.bet-match.io^
 ||tracking.bet.buzz^
+||tracking.betfa.com^
 ||tracking.bidstack.com^
 ||tracking.bitly.com^
 ||tracking.bitninja.com^
@@ -11213,6 +11217,7 @@
 ||tracking.internationalcupid.com^
 ||tracking.internetdownloadmanager.com^
 ||tracking.intl.miui.com^
+||tracking.irbet365.com^
 ||tracking.japancupid.com^
 ||tracking.jwplayer.com^
 ||tracking.kelkoo.com^
@@ -11227,9 +11232,11 @@
 ||tracking.livuchat.com^
 ||tracking.loopcloud.com^
 ||tracking.malaysiancupid.com^
+||tracking.manotobet.com^
 ||tracking.marketing.untappd.com^
 ||tracking.mbmtw.garena.com^
 ||tracking.meitu.com^
+||tracking.metabet.tv^
 ||tracking.mexicancupid.com^
 ||tracking.mg.garena.com^
 ||tracking.micron.com^
@@ -11268,6 +11275,7 @@
 ||tracking.playit.pk^
 ||tracking.podigee.com^
 ||tracking.pornhoarder.tv^
+||tracking.portbet.com^
 ||tracking.preply.com^
 ||tracking.privateinternetaccess.com^
 ||tracking.prizerebel.com^
@@ -11311,6 +11319,7 @@
 ||tracking.styleseat.com^
 ||tracking.suebiads.com^
 ||tracking.suebiadvertising.com^
+||tracking.superbets.do^
 ||tracking.supersonicads.com^
 ||tracking.surfshark.com^
 ||tracking.surveyjunkie.com^
@@ -11344,6 +11353,7 @@
 ||tracking.vodafone.de^
 ||tracking.vodafone.it^
 ||tracking.weddingwire.com^
+||tracking.winbet.bet^
 ||tracking.wisepops.com^
 ||tracking.www.linkedin-ei.com^
 ||tracking.xbox-interactive.com^
@@ -11403,6 +11413,7 @@
 ||triplelift.com^
 ||triplelift.net^
 ||trk-v4.pinterest.com^
+||trk.888bets.co.ao^
 ||trk.account.stripchat.com^
 ||trk.agreements.hertz.com^
 ||trk.bellesa.co^
@@ -11434,6 +11445,7 @@
 ||trk.send.carbonify.de^
 ||trk.sender.stripchat.com^
 ||trk.supabets.co.za^
+||trk.superbets.do^
 ||trk.trx.vimeo.com^
 ||trk.vera.bet.br^
 ||trk.vetapet.com^
@@ -11519,6 +11531,7 @@
 ||uat.mrluck.com^
 ||uat.neds.com.au^
 ||uat.parimatch.kz^
+||uat.winbet.bg^
 ||uat2.dreamjackpot.com^
 ||uba.huaweicloud.com^
 ||ubacollect-drcn.cloud.dbankcloud.cn^

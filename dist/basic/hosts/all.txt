@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12304
+# Total domains: 12317
 # Generated: 2027-01-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -5445,6 +5445,7 @@
 0.0.0.0 fp.web.tulotero.com
 0.0.0.0 fp.web.tulotero.es
 0.0.0.0 fp.web.tulotero.mx
+0.0.0.0 fp.winbet.bg
 0.0.0.0 fp.yahoo.com
 0.0.0.0 fpjs.io
 0.0.0.0 fpmetrics.sumsub.com
@@ -11096,6 +11097,8 @@
 0.0.0.0 tracking.acer.com
 0.0.0.0 tracking.admitad.com
 0.0.0.0 tracking.affilae.com
+0.0.0.0 tracking.affiliates.winbet.ro
+0.0.0.0 tracking.africawin365.com
 0.0.0.0 tracking.afrointroductions.com
 0.0.0.0 tracking.americas.business.samsung.com
 0.0.0.0 tracking.amwell.com
@@ -11120,6 +11123,7 @@
 0.0.0.0 tracking.befrugal.com
 0.0.0.0 tracking.bet-match.io
 0.0.0.0 tracking.bet.buzz
+0.0.0.0 tracking.betfa.com
 0.0.0.0 tracking.bidstack.com
 0.0.0.0 tracking.bitly.com
 0.0.0.0 tracking.bitninja.com
@@ -11213,6 +11217,7 @@
 0.0.0.0 tracking.internationalcupid.com
 0.0.0.0 tracking.internetdownloadmanager.com
 0.0.0.0 tracking.intl.miui.com
+0.0.0.0 tracking.irbet365.com
 0.0.0.0 tracking.japancupid.com
 0.0.0.0 tracking.jwplayer.com
 0.0.0.0 tracking.kelkoo.com
@@ -11227,9 +11232,11 @@
 0.0.0.0 tracking.livuchat.com
 0.0.0.0 tracking.loopcloud.com
 0.0.0.0 tracking.malaysiancupid.com
+0.0.0.0 tracking.manotobet.com
 0.0.0.0 tracking.marketing.untappd.com
 0.0.0.0 tracking.mbmtw.garena.com
 0.0.0.0 tracking.meitu.com
+0.0.0.0 tracking.metabet.tv
 0.0.0.0 tracking.mexicancupid.com
 0.0.0.0 tracking.mg.garena.com
 0.0.0.0 tracking.micron.com
@@ -11268,6 +11275,7 @@
 0.0.0.0 tracking.playit.pk
 0.0.0.0 tracking.podigee.com
 0.0.0.0 tracking.pornhoarder.tv
+0.0.0.0 tracking.portbet.com
 0.0.0.0 tracking.preply.com
 0.0.0.0 tracking.privateinternetaccess.com
 0.0.0.0 tracking.prizerebel.com
@@ -11311,6 +11319,7 @@
 0.0.0.0 tracking.styleseat.com
 0.0.0.0 tracking.suebiads.com
 0.0.0.0 tracking.suebiadvertising.com
+0.0.0.0 tracking.superbets.do
 0.0.0.0 tracking.supersonicads.com
 0.0.0.0 tracking.surfshark.com
 0.0.0.0 tracking.surveyjunkie.com
@@ -11344,6 +11353,7 @@
 0.0.0.0 tracking.vodafone.de
 0.0.0.0 tracking.vodafone.it
 0.0.0.0 tracking.weddingwire.com
+0.0.0.0 tracking.winbet.bet
 0.0.0.0 tracking.wisepops.com
 0.0.0.0 tracking.www.linkedin-ei.com
 0.0.0.0 tracking.xbox-interactive.com
@@ -11403,6 +11413,7 @@
 0.0.0.0 triplelift.com
 0.0.0.0 triplelift.net
 0.0.0.0 trk-v4.pinterest.com
+0.0.0.0 trk.888bets.co.ao
 0.0.0.0 trk.account.stripchat.com
 0.0.0.0 trk.agreements.hertz.com
 0.0.0.0 trk.bellesa.co
@@ -11434,6 +11445,7 @@
 0.0.0.0 trk.send.carbonify.de
 0.0.0.0 trk.sender.stripchat.com
 0.0.0.0 trk.supabets.co.za
+0.0.0.0 trk.superbets.do
 0.0.0.0 trk.trx.vimeo.com
 0.0.0.0 trk.vera.bet.br
 0.0.0.0 trk.vetapet.com
@@ -11519,6 +11531,7 @@
 0.0.0.0 uat.mrluck.com
 0.0.0.0 uat.neds.com.au
 0.0.0.0 uat.parimatch.kz
+0.0.0.0 uat.winbet.bg
 0.0.0.0 uat2.dreamjackpot.com
 0.0.0.0 uba.huaweicloud.com
 0.0.0.0 ubacollect-drcn.cloud.dbankcloud.cn

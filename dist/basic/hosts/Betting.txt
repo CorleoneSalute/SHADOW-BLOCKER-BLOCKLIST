@@ -1,6 +1,6 @@
 # ============================================================
 # BETTING BLOCKLIST - BASIC
-# Total domains: 501
+# Total domains: 514
 # Generated: 2027-01-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -219,6 +219,7 @@
 0.0.0.0 fp.web.tulotero.com
 0.0.0.0 fp.web.tulotero.es
 0.0.0.0 fp.web.tulotero.mx
+0.0.0.0 fp.winbet.bg
 0.0.0.0 fwtrack.asianconnect88.com
 0.0.0.0 fwtrack.casino.click
 0.0.0.0 fwtrack.freespin.com
@@ -447,11 +448,14 @@
 0.0.0.0 tracker.williamhill.com
 0.0.0.0 tracking-api.apps.odibets.com
 0.0.0.0 tracking.888africa.com
+0.0.0.0 tracking.affiliates.winbet.ro
+0.0.0.0 tracking.africawin365.com
 0.0.0.0 tracking.azar365.com
 0.0.0.0 tracking.azar777.com
 0.0.0.0 tracking.azarlatino.com
 0.0.0.0 tracking.bet-match.io
 0.0.0.0 tracking.bet.buzz
+0.0.0.0 tracking.betfa.com
 0.0.0.0 tracking.chanced.com
 0.0.0.0 tracking.espn.com
 0.0.0.0 tracking.festwin.com
@@ -462,17 +466,24 @@
 0.0.0.0 tracking.ib65939.ads.sortenabet.bet.br
 0.0.0.0 tracking.ib70914.betou.bet.br
 0.0.0.0 tracking.ib93107.mkt.betou.bet.br
+0.0.0.0 tracking.irbet365.com
+0.0.0.0 tracking.manotobet.com
+0.0.0.0 tracking.metabet.tv
 0.0.0.0 tracking.oddschecker.com
 0.0.0.0 tracking.orangegames.com
+0.0.0.0 tracking.portbet.com
 0.0.0.0 tracking.punt.com
 0.0.0.0 tracking.setanta.bet
 0.0.0.0 tracking.sortenabet.bet.br
 0.0.0.0 tracking.sportsbet.com.au
 0.0.0.0 tracking.sportsbet.com.au.edgekey.net
+0.0.0.0 tracking.superbets.do
 0.0.0.0 tracking.unibet.com
+0.0.0.0 tracking.winbet.bet
 0.0.0.0 tracking.youdagames.com
 0.0.0.0 trackju.lonestarcasino.com
 0.0.0.0 trackju.realprize.com
+0.0.0.0 trk.888bets.co.ao
 0.0.0.0 trk.betfair.com
 0.0.0.0 trk.cassino.bet.br
 0.0.0.0 trk.firstbet.co.za
@@ -480,6 +491,7 @@
 0.0.0.0 trk.pinnacle.com
 0.0.0.0 trk.playbet.net
 0.0.0.0 trk.supabets.co.za
+0.0.0.0 trk.superbets.do
 0.0.0.0 trk.vera.bet.br
 0.0.0.0 ua.888poker.com
 0.0.0.0 ua.ggpoker.com
@@ -500,6 +512,7 @@
 0.0.0.0 uat.mrluck.com
 0.0.0.0 uat.neds.com.au
 0.0.0.0 uat.parimatch.kz
+0.0.0.0 uat.winbet.bg
 0.0.0.0 uat2.dreamjackpot.com
 0.0.0.0 webanalytics.sportingbet.com
 0.0.0.0 woanalytics.gsn.com
