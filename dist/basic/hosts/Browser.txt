@@ -1,6 +1,6 @@
 # ============================================================
 # BROWSER BLOCKLIST - BASIC
-# Total domains: 371
+# Total domains: 379
 # Generated: 2027-01-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -201,6 +201,8 @@
 0.0.0.0 get.shouji.sogou.com
 0.0.0.0 gjapplog.ucweb.com
 0.0.0.0 glam.telemetry.mozilla.org
+0.0.0.0 gowavebrowser.co
+0.0.0.0 gowavebrowser.com
 0.0.0.0 h5api.shouji.sogou.com
 0.0.0.0 hisavana-adx.transacme.com
 0.0.0.0 hisavana.com
@@ -265,6 +267,7 @@
 0.0.0.0 ms.yandex.ru
 0.0.0.0 mtj.baidu.com
 0.0.0.0 mywallet.ads.bravesoftware.com
+0.0.0.0 mywavehome.net
 0.0.0.0 nadvideo2.baidu.com
 0.0.0.0 nadvideocm.baidu.com
 0.0.0.0 nlog.baidu.com
@@ -369,6 +372,11 @@
 0.0.0.0 ucstat.baidu.com
 0.0.0.0 union.baidu.com
 0.0.0.0 update.ping.android.shouji.sogou.com
+0.0.0.0 wavebrowser.co
+0.0.0.0 wavebrowser.com
+0.0.0.0 wavebrowser.net
+0.0.0.0 wavebrowserbase.com
+0.0.0.0 wavebrowserpro.com
 0.0.0.0 wkctj.baidu.com
 0.0.0.0 workflow.telemetry.mozilla.org
 0.0.0.0 ws-ios.shouji.sogou.com

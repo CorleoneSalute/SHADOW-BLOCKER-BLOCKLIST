@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12873
+# Total domains: 12881
 # Generated: 2027-01-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -5879,6 +5879,8 @@
 ||gosmspro.com^
 ||got.pubnative.net^
 ||gotarget.com.br^
+||gowavebrowser.co^
+||gowavebrowser.com^
 ||gozendata.com^
 ||gplog-sg.byteoversea.com^
 ||gplog-va-useast2a.byteoversea.com^
@@ -8069,6 +8071,7 @@
 ||mypasslock.com^
 ||myshagaholic.com^
 ||mywallet.ads.bravesoftware.com^
+||mywavehome.net^
 ||myweb3id.io^
 ||n.ads1-adnow.com^
 ||n.clarity.ms^
@@ -12424,6 +12427,11 @@
 ||watchadsontape.com^
 ||watwait.com^
 ||wave.outbrain.com^
+||wavebrowser.co^
+||wavebrowser.com^
+||wavebrowser.net^
+||wavebrowserbase.com^
+||wavebrowserpro.com^
 ||wcs.naver.com^
 ||wd.adcolony.com^
 ||wdmixer.net^
