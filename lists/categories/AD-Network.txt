@@ -1,7 +1,7 @@
 AD NETWORK BLOCKLIST 
 
 # Total domains: 2893
-# Total platforms: 558
+# Total platforms: 563
 # Last update: 2027/01/01
 # Note: trailing "!" marks a domain as aggressive-only
 
@@ -4519,3 +4519,32 @@ auxml.com
 posthog.com
 proxyhog.com
 europehog.com
+
+# BitAds
+
+bitads.ai
+
+# newadserver.com
+
+newadserver.com
+
+# adsctrl.net
+
+adsctrl.net
+
+# AD MAX Hungary
+
+admax.hu
+
+# Azerion Group N.V.
+
+azerion.com
+strossle.com
+widespace.com
+targetspot.com
+delta-projects.se
+the-moneytizer.com
+pubgalaxy.com
+inskinmedia.com
+vlyby.com
+sublime-skinz.com
