@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12872
+# Total domains: 12873
 # Generated: 2027-01-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -326,6 +326,7 @@
 0.0.0.0 ad.iqiyi.com
 0.0.0.0 ad.javmost.com
 0.0.0.0 ad.jp.dell.com
+0.0.0.0 ad.leaphealth.fitness
 0.0.0.0 ad.lemon.cchan.tv
 0.0.0.0 ad.lenovo.com.cn
 0.0.0.0 ad.lgappstv.com

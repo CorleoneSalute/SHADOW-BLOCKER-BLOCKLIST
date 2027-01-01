@@ -1,10 +1,11 @@
 # ============================================================
 # FITNESS BLOCKLIST - AGGRESSIVE
-# Total domains: 50
+# Total domains: 51
 # Generated: 2027-01-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
+0.0.0.0 ad.leaphealth.fitness
 0.0.0.0 ads.myfitnesspal.com
 0.0.0.0 advanalytics.underarmour.com
 0.0.0.0 analytic.underarmour.com
