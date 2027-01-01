@@ -1,6 +1,6 @@
 # ============================================================
 # MOBILE OEM TELECOM OPERATORS BLOCKLIST - BASIC
-# Total domains: 1137
+# Total domains: 1138
 # Generated: 2027-01-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -253,6 +253,7 @@ cldata-ads-ru.heytapmobile.com
 click.hicloud.com
 click.mibrasil.com.br
 click.oneplus.cn
+client-logger.tv.tele2.net
 clientapi-samsung.dtignite.com
 cloudi-sg.browser.heytapmobile.com
 cloudi-th.browser.heytapmobile.com

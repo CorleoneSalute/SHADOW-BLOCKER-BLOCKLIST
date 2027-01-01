@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12360
+# Total domains: 12361
 # Generated: 2027-01-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -3940,6 +3940,7 @@ client-analytics.dropbox.com
 client-event-reporter.twitch.tv
 client-log.box.com
 client-log.dropbox.com
+client-logger.tv.tele2.net
 client-logs-r.wbx2.com
 client-telemetry.roblox.com
 client-telemetry.us-east-1.amazonaws.com

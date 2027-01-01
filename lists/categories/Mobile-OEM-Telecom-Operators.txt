@@ -1,6 +1,6 @@
 # Mobile OEM & Telecom Operators Blocklist
 
-# Total domains: 1188
+# Total domains: 1189
 # Last update: 2027/01/01
 # Note: trailing "!" marks a domain as aggressive-only
 
