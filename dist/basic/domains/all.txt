@@ -1,7 +1,7 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12292
-# Generated: 2026-12-31 (UTC) - auto-generated, do not edit by hand
+# Total domains: 12299
+# Generated: 2027-01-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -263,6 +263,7 @@ ad.alipay.com
 ad.alx.24h.tv
 ad.angel-live.com
 ad.aniu.tv
+ad.api.3g.youku.com
 ad.api.biligame.net
 ad.apsalar.com
 ad.baidu.com
@@ -357,6 +358,7 @@ ad.xiaomi.com
 ad.xiaomi.com.mgslb.com
 ad.yahoo.com
 ad.yieldlab.net
+ad.youku.com
 ad01.udb.bf1.yahoo.com
 ad1.gtie.dell.com
 ad1.reddit.com
@@ -8196,6 +8198,7 @@ pc-clarity.us.dell.com
 pc-mon-va.byteoversea.com
 pc-mon.snssdk.com
 pcad.video.baidu.com
+pcapp-data-collect.youku.com
 pcc-v1.log.mgtv.net
 pccleaner.cn
 pccleaner.site
@@ -8387,6 +8390,7 @@ playable.remerge.io
 playcougar.com
 playdigo.com
 player-analytics.onestream.live
+player-lg.youku.com
 player-metrics.crunchyroll.com
 player-telemetry.amazon.com
 player-telemetry.tv.apple.com
@@ -8457,6 +8461,7 @@ prd-usw2-requestattribution-iad.apple.com
 prderrordumphsm.samsungcloudsolution.com
 prderrordumpssm.samsungcloudsolution.com
 prderrordumpssm.samsungcloudsolution.net
+pre.playlog.youku.com
 pre.smartplugin.youbora.com
 prebid-adapter.taboola.com
 prebid.ad.smaato.net
@@ -9910,6 +9915,7 @@ ssp.qq.com
 ssp.smartyads.com
 ssp.sportsthread.com
 ssp.xiaomi.com
+ssp.youku.com
 ssp.zeasn.tv
 ssp.zetaglobal.com
 sspapi-prd.samsungrs.com
@@ -11575,6 +11581,7 @@ upu.samsungelectronics.com
 urban-vpn.com
 urbanshield.com
 urc.taboolasyndication.com
+urchin.lstat.ykimg.com
 url4077.ads-service.tiktok.com
 urlcash.com
 urlmetryka.pl

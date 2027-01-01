@@ -1,7 +1,7 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12816
-# Generated: 2026-12-31 (UTC) - auto-generated, do not edit by hand
+# Total domains: 12823
+# Generated: 2027-01-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -284,6 +284,7 @@
 ||ad.alx.24h.tv^
 ||ad.angel-live.com^
 ||ad.aniu.tv^
+||ad.api.3g.youku.com^
 ||ad.api.biligame.net^
 ||ad.apsalar.com^
 ||ad.baidu.com^
@@ -378,6 +379,7 @@
 ||ad.xiaomi.com.mgslb.com^
 ||ad.yahoo.com^
 ||ad.yieldlab.net^
+||ad.youku.com^
 ||ad01.udb.bf1.yahoo.com^
 ||ad1.gtie.dell.com^
 ||ad1.reddit.com^
@@ -8530,6 +8532,7 @@
 ||pc-mon-va.byteoversea.com^
 ||pc-mon.snssdk.com^
 ||pcad.video.baidu.com^
+||pcapp-data-collect.youku.com^
 ||pcc-v1.log.mgtv.net^
 ||pccleaner.cn^
 ||pccleaner.site^
@@ -8736,6 +8739,7 @@
 ||playdigo.com^
 ||player-analytics.hbomax.com^
 ||player-analytics.onestream.live^
+||player-lg.youku.com^
 ||player-metrics.crunchyroll.com^
 ||player-metrics.hotstar.com^
 ||player-metrics.hulu.com^
@@ -8815,6 +8819,7 @@
 ||prderrordumphsm.samsungcloudsolution.com^
 ||prderrordumpssm.samsungcloudsolution.com^
 ||prderrordumpssm.samsungcloudsolution.net^
+||pre.playlog.youku.com^
 ||pre.smartplugin.youbora.com^
 ||prebid-adapter.taboola.com^
 ||prebid.ad.smaato.net^
@@ -10336,6 +10341,7 @@
 ||ssp.smartyads.com^
 ||ssp.sportsthread.com^
 ||ssp.xiaomi.com^
+||ssp.youku.com^
 ||ssp.zeasn.tv^
 ||ssp.zetaglobal.com^
 ||sspapi-prd.samsungrs.com^
@@ -12054,6 +12060,7 @@
 ||urban-vpn.com^
 ||urbanshield.com^
 ||urc.taboolasyndication.com^
+||urchin.lstat.ykimg.com^
 ||ureca.samsungapps.com^
 ||url.dev^
 ||url4077.ads-service.tiktok.com^

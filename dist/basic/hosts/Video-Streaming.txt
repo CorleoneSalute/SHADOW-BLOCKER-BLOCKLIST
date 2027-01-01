@@ -1,7 +1,7 @@
 # ============================================================
 # VIDEO STREAMING BLOCKLIST - BASIC
-# Total domains: 547
-# Generated: 2026-12-31 (UTC) - auto-generated, do not edit by hand
+# Total domains: 554
+# Generated: 2027-01-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -28,10 +28,12 @@
 0.0.0.0 ad.9tv.co.il
 0.0.0.0 ad.alx.24h.tv
 0.0.0.0 ad.aniu.tv
+0.0.0.0 ad.api.3g.youku.com
 0.0.0.0 ad.cp68.ott.cibntv.net
 0.0.0.0 ad.iqiyi.com
 0.0.0.0 ad.lemon.cchan.tv
 0.0.0.0 ad.mobile.youku.com
+0.0.0.0 ad.youku.com
 0.0.0.0 adgen-cdn.connatix.com
 0.0.0.0 adgen.connatix.com
 0.0.0.0 adinsights.netflix.net
@@ -394,6 +396,7 @@
 0.0.0.0 otel-collector-mgmt.infra-priv-cloud1.arte.tv
 0.0.0.0 otel.zba-prod.k8s.zattoo.com
 0.0.0.0 parsely.com
+0.0.0.0 pcapp-data-collect.youku.com
 0.0.0.0 pcc-v1.log.mgtv.net
 0.0.0.0 pcp-live-metrics-service.netflix.com
 0.0.0.0 pcweb-v1.log.mgtv.net
@@ -406,6 +409,7 @@
 0.0.0.0 pixel.disco.nowtv.it
 0.0.0.0 pixel.justwatch.com
 0.0.0.0 pixel.parsely.com
+0.0.0.0 player-lg.youku.com
 0.0.0.0 player-metrics.crunchyroll.com
 0.0.0.0 player-telemetry.amazon.com
 0.0.0.0 player-telemetry.tv.apple.com
@@ -414,6 +418,7 @@
 0.0.0.0 pluto.tv.sc.omtrdc.net
 0.0.0.0 posthog.platform24.tv
 0.0.0.0 ppad.gslb.pptv.com
+0.0.0.0 pre.playlog.youku.com
 0.0.0.0 pre.smartplugin.youbora.com
 0.0.0.0 presentationtracking.netflix.com
 0.0.0.0 protected.media
@@ -465,6 +470,7 @@
 0.0.0.0 sports-metrics.espn.com
 0.0.0.0 srv.pixel.parsely.com
 0.0.0.0 ssai.brightcove.com
+0.0.0.0 ssp.youku.com
 0.0.0.0 static.chartbeat.com
 0.0.0.0 stats.adultswim.com
 0.0.0.0 stats.bilibili.com
@@ -523,6 +529,7 @@
 0.0.0.0 tvlog.cp81.ott.cibntv.net
 0.0.0.0 tvp-ads-log.samsungads.com
 0.0.0.0 um-sgtm.delishkitchen.tv
+0.0.0.0 urchin.lstat.ykimg.com
 0.0.0.0 us-east-1-1.telemetry.insights.video.a2z.com
 0.0.0.0 us-east-1-2.telemetry.insights.video.a2z.com
 0.0.0.0 us-east-1-3.telemetry.insights.video.a2z.com

@@ -1,7 +1,7 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12292
-# Generated: 2026-12-31 (UTC) - auto-generated, do not edit by hand
+# Total domains: 12299
+# Generated: 2027-01-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -263,6 +263,7 @@
 0.0.0.0 ad.alx.24h.tv
 0.0.0.0 ad.angel-live.com
 0.0.0.0 ad.aniu.tv
+0.0.0.0 ad.api.3g.youku.com
 0.0.0.0 ad.api.biligame.net
 0.0.0.0 ad.apsalar.com
 0.0.0.0 ad.baidu.com
@@ -357,6 +358,7 @@
 0.0.0.0 ad.xiaomi.com.mgslb.com
 0.0.0.0 ad.yahoo.com
 0.0.0.0 ad.yieldlab.net
+0.0.0.0 ad.youku.com
 0.0.0.0 ad01.udb.bf1.yahoo.com
 0.0.0.0 ad1.gtie.dell.com
 0.0.0.0 ad1.reddit.com
@@ -8196,6 +8198,7 @@
 0.0.0.0 pc-mon-va.byteoversea.com
 0.0.0.0 pc-mon.snssdk.com
 0.0.0.0 pcad.video.baidu.com
+0.0.0.0 pcapp-data-collect.youku.com
 0.0.0.0 pcc-v1.log.mgtv.net
 0.0.0.0 pccleaner.cn
 0.0.0.0 pccleaner.site
@@ -8387,6 +8390,7 @@
 0.0.0.0 playcougar.com
 0.0.0.0 playdigo.com
 0.0.0.0 player-analytics.onestream.live
+0.0.0.0 player-lg.youku.com
 0.0.0.0 player-metrics.crunchyroll.com
 0.0.0.0 player-telemetry.amazon.com
 0.0.0.0 player-telemetry.tv.apple.com
@@ -8457,6 +8461,7 @@
 0.0.0.0 prderrordumphsm.samsungcloudsolution.com
 0.0.0.0 prderrordumpssm.samsungcloudsolution.com
 0.0.0.0 prderrordumpssm.samsungcloudsolution.net
+0.0.0.0 pre.playlog.youku.com
 0.0.0.0 pre.smartplugin.youbora.com
 0.0.0.0 prebid-adapter.taboola.com
 0.0.0.0 prebid.ad.smaato.net
@@ -9910,6 +9915,7 @@
 0.0.0.0 ssp.smartyads.com
 0.0.0.0 ssp.sportsthread.com
 0.0.0.0 ssp.xiaomi.com
+0.0.0.0 ssp.youku.com
 0.0.0.0 ssp.zeasn.tv
 0.0.0.0 ssp.zetaglobal.com
 0.0.0.0 sspapi-prd.samsungrs.com
@@ -11575,6 +11581,7 @@
 0.0.0.0 urban-vpn.com
 0.0.0.0 urbanshield.com
 0.0.0.0 urc.taboolasyndication.com
+0.0.0.0 urchin.lstat.ykimg.com
 0.0.0.0 url4077.ads-service.tiktok.com
 0.0.0.0 urlcash.com
 0.0.0.0 urlmetryka.pl

@@ -1,6 +1,6 @@
 # In-File Duplicate Domain Report
 
-Generated: 2026-12-31 02:37 UTC
+Generated: 2027-01-01 05:23 UTC
 
 Domains that appear more than once within the SAME category
 file - usually a copy-paste mistake in a large file. The build
@@ -12,7 +12,7 @@ identical (same case, same trailing "!" flag). "no" means they
 differ - worth a closer look, since a mismatched "!" flag
 changes which tier the domain ends up in.
 
-24 duplicate domain(s) found across 5 file(s):
+26 duplicate domain(s) found across 5 file(s):
 
 ## AD-Network
 
@@ -61,5 +61,7 @@ changes which tier the domain ends up in.
 
 | Domain | Lines | Exact match |
 |---|---|---|
+| lstat.youku.com | 390, 759 | yes |
+| playlog.youku.com | 391, 761 | yes |
 | ads.every.tv | 437, 723 | yes |
 

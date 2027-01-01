@@ -1,7 +1,7 @@
 # ============================================================
 # VIDEO STREAMING BLOCKLIST - BASIC
-# Total domains: 547
-# Generated: 2026-12-31 (UTC) - auto-generated, do not edit by hand
+# Total domains: 554
+# Generated: 2027-01-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -28,10 +28,12 @@ ad.1movies.tv
 ad.9tv.co.il
 ad.alx.24h.tv
 ad.aniu.tv
+ad.api.3g.youku.com
 ad.cp68.ott.cibntv.net
 ad.iqiyi.com
 ad.lemon.cchan.tv
 ad.mobile.youku.com
+ad.youku.com
 adgen-cdn.connatix.com
 adgen.connatix.com
 adinsights.netflix.net
@@ -394,6 +396,7 @@ nqs.youbora.com
 otel-collector-mgmt.infra-priv-cloud1.arte.tv
 otel.zba-prod.k8s.zattoo.com
 parsely.com
+pcapp-data-collect.youku.com
 pcc-v1.log.mgtv.net
 pcp-live-metrics-service.netflix.com
 pcweb-v1.log.mgtv.net
@@ -406,6 +409,7 @@ pixalate.com
 pixel.disco.nowtv.it
 pixel.justwatch.com
 pixel.parsely.com
+player-lg.youku.com
 player-metrics.crunchyroll.com
 player-telemetry.amazon.com
 player-telemetry.tv.apple.com
@@ -414,6 +418,7 @@ plex-attribution.plex.tv
 pluto.tv.sc.omtrdc.net
 posthog.platform24.tv
 ppad.gslb.pptv.com
+pre.playlog.youku.com
 pre.smartplugin.youbora.com
 presentationtracking.netflix.com
 protected.media
@@ -465,6 +470,7 @@ sports-analytics.peacocktv.com
 sports-metrics.espn.com
 srv.pixel.parsely.com
 ssai.brightcove.com
+ssp.youku.com
 static.chartbeat.com
 stats.adultswim.com
 stats.bilibili.com
@@ -523,6 +529,7 @@ tvinteractive.tv
 tvlog.cp81.ott.cibntv.net
 tvp-ads-log.samsungads.com
 um-sgtm.delishkitchen.tv
+urchin.lstat.ykimg.com
 us-east-1-1.telemetry.insights.video.a2z.com
 us-east-1-2.telemetry.insights.video.a2z.com
 us-east-1-3.telemetry.insights.video.a2z.com
