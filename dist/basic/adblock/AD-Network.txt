@@ -1,6 +1,6 @@
 # ============================================================
 # AD NETWORK BLOCKLIST - BASIC
-# Total domains: 2895
+# Total domains: 2897
 # Generated: 2027-01-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1395,6 +1395,8 @@
 ||flurry.com^
 ||fmax13.lol^
 ||forest.fyber.com^
+||forgeplatform-ssp.com^
+||forgeplatform.io^
 ||fp.btloader.com^
 ||fra1-ib.adnxs-simple.com^
 ||fra1-ib.adnxs.com^

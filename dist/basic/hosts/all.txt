@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12346
+# Total domains: 12348
 # Generated: 2027-01-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -5418,6 +5418,8 @@
 0.0.0.0 foreigngirlfriend.com
 0.0.0.0 foreignpb.android.shouji.sogou.com
 0.0.0.0 forest.fyber.com
+0.0.0.0 forgeplatform-ssp.com
+0.0.0.0 forgeplatform.io
 0.0.0.0 formcomplete.zoominfo.com
 0.0.0.0 fortect.com
 0.0.0.0 forti.home.brightdata.com
