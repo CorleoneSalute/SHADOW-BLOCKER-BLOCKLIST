@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12841
+# Total domains: 12842
 # Generated: 2027-01-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -11411,6 +11411,7 @@ track.mayhem.cbssports.com
 track.me.eu.panasonic.com
 track.meetwithmature.com
 track.mgid.com
+track.mukiz.com
 track.myflotracker.com
 track.nativo.com
 track.naturalcycles.com

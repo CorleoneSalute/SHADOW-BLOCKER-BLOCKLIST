@@ -1,6 +1,6 @@
 # ============================================================
 # GAMING BLOCKLIST - AGGRESSIVE
-# Total domains: 158
+# Total domains: 159
 # Generated: 2027-01-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -145,6 +145,7 @@
 0.0.0.0 telemetry.unrealengine.com
 0.0.0.0 tlog.moba.garena.tw
 0.0.0.0 trac.rockstargames.com
+0.0.0.0 track.mukiz.com
 0.0.0.0 tracker.5eplaycdn.com
 0.0.0.0 tracking.api-web.shadow.tech
 0.0.0.0 tracking.epicgames.com

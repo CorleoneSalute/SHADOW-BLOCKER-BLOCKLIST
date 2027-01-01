@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12317
+# Total domains: 12318
 # Generated: 2027-01-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -10940,6 +10940,7 @@
 0.0.0.0 track.me.eu.panasonic.com
 0.0.0.0 track.meetwithmature.com
 0.0.0.0 track.mgid.com
+0.0.0.0 track.mukiz.com
 0.0.0.0 track.myflotracker.com
 0.0.0.0 track.nativo.com
 0.0.0.0 track.naturalcycles.com

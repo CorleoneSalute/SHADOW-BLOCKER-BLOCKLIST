@@ -1,6 +1,6 @@
 # ============================================================
 # GAMING BLOCKLIST - BASIC
-# Total domains: 151
+# Total domains: 152
 # Generated: 2027-01-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -138,6 +138,7 @@
 ||telemetry.unrealengine.com^
 ||tlog.moba.garena.tw^
 ||trac.rockstargames.com^
+||track.mukiz.com^
 ||tracker.5eplaycdn.com^
 ||tracking.api-web.shadow.tech^
 ||tracking.epicgames.com^
