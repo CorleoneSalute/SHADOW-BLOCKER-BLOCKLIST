@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12369
+# Total domains: 12371
 # Generated: 2027-01-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -4079,6 +4079,7 @@ collecte-mobile.orange.fr
 collection-point.api.gymshark.com
 collection.ae.maxsight.com
 collection.eu.maxsight.com
+collection.linefriends.com
 collection.passfort.com
 collection.risk.lexisnexis.com
 collection.uae.passfort.com
@@ -5058,6 +5059,7 @@ event.cn.msi.com
 event.collector.scopely.io
 event.dc.heytapmobi.com
 event.dramabloom.live
+event.linetv.tw
 event.mackeeper.com
 event.mi.com
 event.msi.com

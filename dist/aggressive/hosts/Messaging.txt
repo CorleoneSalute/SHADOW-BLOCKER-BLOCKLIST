@@ -1,6 +1,6 @@
 # ============================================================
 # MESSAGING BLOCKLIST - AGGRESSIVE
-# Total domains: 54
+# Total domains: 56
 # Generated: 2027-01-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -22,6 +22,7 @@
 0.0.0.0 analytics.rocket.chat
 0.0.0.0 analytics.viber.com
 0.0.0.0 androiddiag.discord.com
+0.0.0.0 collection.linefriends.com
 0.0.0.0 collector.jaeger.matrix.org
 0.0.0.0 collector.rocket.chat
 0.0.0.0 crashlogs.whatsapp.net
@@ -31,6 +32,7 @@
 0.0.0.0 data-events.cdn.viber.com
 0.0.0.0 dc-telemetry.net
 0.0.0.0 ect-analytics.line-apps.com
+0.0.0.0 event.linetv.tw
 0.0.0.0 fortune-sentry.line-apps.com
 0.0.0.0 graph.whatsapp.com
 0.0.0.0 graph.whatsapp.net

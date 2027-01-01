@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12893
+# Total domains: 12895
 # Generated: 2027-01-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -4188,6 +4188,7 @@
 0.0.0.0 collection-point.api.gymshark.com
 0.0.0.0 collection.ae.maxsight.com
 0.0.0.0 collection.eu.maxsight.com
+0.0.0.0 collection.linefriends.com
 0.0.0.0 collection.passfort.com
 0.0.0.0 collection.risk.lexisnexis.com
 0.0.0.0 collection.uae.passfort.com
@@ -5226,6 +5227,7 @@
 0.0.0.0 event.collector.scopely.io
 0.0.0.0 event.dc.heytapmobi.com
 0.0.0.0 event.dramabloom.live
+0.0.0.0 event.linetv.tw
 0.0.0.0 event.mackeeper.com
 0.0.0.0 event.mi.com
 0.0.0.0 event.msi.com
