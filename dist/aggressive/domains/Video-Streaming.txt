@@ -1,6 +1,6 @@
 # ============================================================
 # VIDEO STREAMING BLOCKLIST - AGGRESSIVE
-# Total domains: 602
+# Total domains: 603
 # Generated: 2027-01-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -309,6 +309,7 @@ inferred.litix.io
 insights.conviva.com
 insights.video.a2z.com
 intelligence.conviva.com
+iytcdn.com
 jwpltx.com
 k.pluto.tv
 layer.bz.mgtv.com

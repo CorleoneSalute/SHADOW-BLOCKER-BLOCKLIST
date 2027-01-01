@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12823
+# Total domains: 12824
 # Generated: 2027-01-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -6453,6 +6453,7 @@ iwantblacks.com
 iwanthotties.com
 iwantu.com
 iwork-events.apple.com
+iytcdn.com
 j.clarity.ms
 j.gs
 j.ligatus.com

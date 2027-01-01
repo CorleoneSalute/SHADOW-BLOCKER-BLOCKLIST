@@ -1,6 +1,6 @@
 # ============================================================
 # VIDEO STREAMING BLOCKLIST - BASIC
-# Total domains: 554
+# Total domains: 555
 # Generated: 2027-01-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -294,6 +294,7 @@ inferred.litix.io
 insights.conviva.com
 insights.video.a2z.com
 intelligence.conviva.com
+iytcdn.com
 jwpltx.com
 k.pluto.tv
 layer.bz.mgtv.com

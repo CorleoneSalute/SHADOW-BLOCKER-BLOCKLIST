@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12299
+# Total domains: 12300
 # Generated: 2027-01-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -6179,6 +6179,7 @@
 0.0.0.0 iwanthotties.com
 0.0.0.0 iwantu.com
 0.0.0.0 iwork-events.apple.com
+0.0.0.0 iytcdn.com
 0.0.0.0 j.clarity.ms
 0.0.0.0 j.gs
 0.0.0.0 j.ligatus.com
