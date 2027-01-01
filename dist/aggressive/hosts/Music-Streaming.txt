@@ -1,6 +1,6 @@
 # ============================================================
 # MUSIC STREAMING BLOCKLIST - AGGRESSIVE
-# Total domains: 70
+# Total domains: 71
 # Generated: 2027-01-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -65,6 +65,7 @@
 0.0.0.0 sentry.kugou.com
 0.0.0.0 smetrics.pandora.com
 0.0.0.0 smetrics.siriusxm.com
+0.0.0.0 ssp.tencentmusic.com
 0.0.0.0 stats.pandora.com
 0.0.0.0 telemetry.soundcloud.com
 0.0.0.0 track.liveone.com

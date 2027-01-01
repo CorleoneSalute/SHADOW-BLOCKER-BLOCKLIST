@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12300
+# Total domains: 12301
 # Generated: 2027-01-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -9915,6 +9915,7 @@
 0.0.0.0 ssp.qq.com
 0.0.0.0 ssp.smartyads.com
 0.0.0.0 ssp.sportsthread.com
+0.0.0.0 ssp.tencentmusic.com
 0.0.0.0 ssp.xiaomi.com
 0.0.0.0 ssp.youku.com
 0.0.0.0 ssp.zeasn.tv

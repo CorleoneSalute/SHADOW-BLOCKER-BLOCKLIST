@@ -1,6 +1,6 @@
 # ============================================================
 # MUSIC STREAMING BLOCKLIST - BASIC
-# Total domains: 62
+# Total domains: 63
 # Generated: 2027-01-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -57,6 +57,7 @@
 ||sentry.kugou.com^
 ||smetrics.pandora.com^
 ||smetrics.siriusxm.com^
+||ssp.tencentmusic.com^
 ||stats.pandora.com^
 ||telemetry.soundcloud.com^
 ||track.liveone.com^

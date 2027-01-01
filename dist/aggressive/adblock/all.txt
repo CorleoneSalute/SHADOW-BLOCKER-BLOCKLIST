@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12824
+# Total domains: 12825
 # Generated: 2027-01-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -10341,6 +10341,7 @@
 ||ssp.qq.com^
 ||ssp.smartyads.com^
 ||ssp.sportsthread.com^
+||ssp.tencentmusic.com^
 ||ssp.xiaomi.com^
 ||ssp.youku.com^
 ||ssp.zeasn.tv^
