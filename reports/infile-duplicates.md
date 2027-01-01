@@ -1,6 +1,6 @@
 # In-File Duplicate Domain Report
 
-Generated: 2027-01-01 22:44 UTC
+Generated: 2027-01-01 22:48 UTC
 
 Domains that appear more than once within the SAME category
 file - usually a copy-paste mistake in a large file. The build
@@ -39,12 +39,12 @@ changes which tier the domain ends up in.
 
 | Domain | Lines | Exact match |
 |---|---|---|
-| sp-track.sbotop.net | 151, 841 | yes |
-| analytics.888poker.com | 169, 784 | yes |
-| analytics.888poker.de | 170, 787 | yes |
-| analytics.bwin.com | 599, 801 | yes |
-| analytics.partycasino.com | 600, 806 | yes |
-| webanalytics.sportingbet.com | 601, 800 | yes |
+| sp-track.sbotop.net | 151, 840 | yes |
+| analytics.888poker.com | 169, 783 | yes |
+| analytics.888poker.de | 170, 786 | yes |
+| analytics.bwin.com | 599, 800 | yes |
+| analytics.partycasino.com | 600, 805 | yes |
+| webanalytics.sportingbet.com | 601, 799 | yes |
 
 ## Telehealth-Digital-Health
 

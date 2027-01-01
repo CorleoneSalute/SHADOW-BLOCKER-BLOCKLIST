@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12895
+# Total domains: 12897
 # Generated: 2027-01-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -9848,11 +9848,13 @@ sentry.api.236zlot.com
 sentry.api.29solobet.com
 sentry.api.336zlot.com
 sentry.api.337zlot.com
+sentry.api.369zlot.com
 sentry.api.378baywin.com
 sentry.api.536baywin.com
 sentry.api.538baywin.com
 sentry.api.558baywin.com
 sentry.api.566baywin.com
+sentry.api.574baywin.com
 sentry.api.613betorspin.com
 sentry.api.616betorspin.com
 sentry.api.622betorspin.com
