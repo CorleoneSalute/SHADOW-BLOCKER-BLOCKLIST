@@ -1,7 +1,7 @@
 # BETTING BLOCKLIST
 
 # Total domains: 523
-# Total platforms: 155
+# Total platforms: 156
 # Last update: 2027/01/01
 # Note: trailing "!" marks a domain as aggressive-only
 
@@ -923,3 +923,8 @@ trk.superbets.do
 # Port Achia Trading Limitada
 
 trk.888bets.co.ao
+
+# Funco Inc.
+
+events.pokerskill.com
+stats.fun.country
