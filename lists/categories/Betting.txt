@@ -1,7 +1,7 @@
 # BETTING BLOCKLIST
 
 # Total domains: 510
-# Total platforms: 144
+# Total platforms: 155
 # Last update: 2026/12/30
 # Note: trailing "!" marks a domain as aggressive-only
 
@@ -877,3 +877,49 @@ mkt.elbochincheapuestas.bet
 # cdn4life.com ⚠️ Affiliate redirect/tracking endpoint on Turkish illegal betting sites
 
 cdn4life.com
+
+# Africawin365
+
+tracking.africawin365.com
+
+# Irbet365
+
+tracking.irbet365.com
+
+# Manotobet
+
+tracking.manotobet.com
+
+# Metanet.tv
+
+tracking.metabet.tv
+
+# Portbet
+
+tracking.portbet.com
+
+# Winbet.bet
+
+tracking.winbet.bet
+
+# Global Interactive Solution Ltd.
+
+tracking.affiliates.winbet.ro
+
+# Winbet.bg
+
+fp.winbet.bg
+uat.winbet.bg
+
+# Ex Lux N.V.
+
+tracking.betfa.com
+
+# SuperBets
+
+tracking.superbets.do
+trk.superbets.do
+
+# Port Achia Trading Limitada
+
+trk.888bets.co.ao
