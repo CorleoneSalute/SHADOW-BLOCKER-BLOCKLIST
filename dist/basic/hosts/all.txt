@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12357
+# Total domains: 12358
 # Generated: 2027-01-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -6688,6 +6688,7 @@
 0.0.0.0 logger.stardrama.tv
 0.0.0.0 logger.streamguys1.com
 0.0.0.0 logger.streamyard.com
+0.0.0.0 logger.tele2.ee
 0.0.0.0 logger.watchporn.to
 0.0.0.0 logging-janus.env.ubble.ai
 0.0.0.0 logging-report-api.bunny.net

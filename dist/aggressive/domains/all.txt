@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12881
+# Total domains: 12882
 # Generated: 2027-01-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -6983,6 +6983,7 @@ logger.scite.ai
 logger.stardrama.tv
 logger.streamguys1.com
 logger.streamyard.com
+logger.tele2.ee
 logger.watchporn.to
 logging-janus.env.ubble.ai
 logging-report-api.bunny.net

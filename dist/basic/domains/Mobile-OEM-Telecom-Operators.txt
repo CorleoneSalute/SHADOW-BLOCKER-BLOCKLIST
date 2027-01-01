@@ -1,6 +1,6 @@
 # ============================================================
 # MOBILE OEM TELECOM OPERATORS BLOCKLIST - BASIC
-# Total domains: 1136
+# Total domains: 1137
 # Generated: 2027-01-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -594,6 +594,7 @@ log.zte.com.cn
 logbak.dbankcloud.com
 logbak.hicloud.com
 logforward.browser.heytapmobi.com
+logger.tele2.ee
 logs.n.xiaomi.com
 logs.rmnapp.t-mobile.com
 logserver.hicloud.com

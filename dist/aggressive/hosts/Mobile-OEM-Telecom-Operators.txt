@@ -1,6 +1,6 @@
 # ============================================================
 # MOBILE OEM TELECOM OPERATORS BLOCKLIST - AGGRESSIVE
-# Total domains: 1187
+# Total domains: 1188
 # Generated: 2027-01-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -631,6 +631,7 @@
 0.0.0.0 logbak.dbankcloud.com
 0.0.0.0 logbak.hicloud.com
 0.0.0.0 logforward.browser.heytapmobi.com
+0.0.0.0 logger.tele2.ee
 0.0.0.0 logs.n.xiaomi.com
 0.0.0.0 logs.rmnapp.t-mobile.com
 0.0.0.0 logserver.hicloud.com
