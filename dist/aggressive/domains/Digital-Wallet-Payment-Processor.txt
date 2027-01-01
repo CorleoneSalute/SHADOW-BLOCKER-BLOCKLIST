@@ -1,6 +1,6 @@
 # ============================================================
 # DIGITAL WALLET PAYMENT PROCESSOR BLOCKLIST - AGGRESSIVE
-# Total domains: 99
+# Total domains: 104
 # Generated: 2027-01-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -35,6 +35,8 @@ analyticsdash.alpay.io
 antarcticwallet.com
 apples-analytics.pad.squareup.com
 blog.ads.paytm.com
+cc.cantonwallet.com
+cc.send.it
 checkout-analytics-backend.payever.org
 collect.skrill.com
 errors.stripe.com
@@ -67,10 +69,13 @@ otel-collector.xenithpay.com
 paypal.112.2o7.net
 paypal.demdex.net
 paypal.tt.omtrdc.net
+ph.send.app
+pht.send.app
 pix-h.infinitepay.io
 pix.infinitepay.io
 pixel.mercadopago.com
 posthog.antarcticwallet.com
+pp.cantonwallet.com
 push-collector.happypointcard.com
 q.stripe.com
 sentry-int.paytmpayments.com

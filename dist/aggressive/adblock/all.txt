@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12842
+# Total domains: 12847
 # Generated: 2027-01-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -3713,7 +3713,9 @@
 ||cc-metrics.adobe.io^
 ||cc.ad.intl.xiaomi.com^
 ||cc.adingo.jp^
+||cc.cantonwallet.com^
 ||cc.di.runestone.samsung.com^
+||cc.send.it^
 ||cd.navdmp.com^
 ||cdl.metrics.unpaywall.org^
 ||cdn-adn-https.rayjump.com^
@@ -8604,12 +8606,14 @@
 ||personalized.adikteev.com^
 ||pf.fluct.jp^
 ||ph-info-lgsmartad-com.aws-prd.net^
+||ph.send.app^
 ||pheecith.com^
 ||phoenix360.iolo.com^
 ||phoenixads.co.in^
 ||phoenixads.net^
 ||phoenixsoftwares.in^
 ||phonesubmissions.apple.com^
+||pht.send.app^
 ||pi.ias.xiaomi.com^
 ||pi.reddit.com^
 ||pi.subsplash.com^
@@ -8812,6 +8816,7 @@
 ||powerium.net^
 ||powersuite.com^
 ||powferads.com^
+||pp.cantonwallet.com^
 ||pp2-api.nextmillennium.io^
 ||ppad.gslb.pptv.com^
 ||ppcmate.com^
