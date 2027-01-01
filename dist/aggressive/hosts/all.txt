@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12891
+# Total domains: 12893
 # Generated: 2027-01-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -936,6 +936,7 @@
 0.0.0.0 ads.slidebean.com
 0.0.0.0 ads.snap.com
 0.0.0.0 ads.snapchat.com
+0.0.0.0 ads.snapppay.ir
 0.0.0.0 ads.sortenabet.bet.br
 0.0.0.0 ads.soundcloud.com
 0.0.0.0 ads.speedbit.com
@@ -5232,6 +5233,7 @@
 0.0.0.0 event.parimatch.kz
 0.0.0.0 event.platform.tunein.com
 0.0.0.0 event.realme.com
+0.0.0.0 event.snapppay.ir
 0.0.0.0 event.sxyprn.co
 0.0.0.0 event.vanceai.com
 0.0.0.0 event.watchporn.to
