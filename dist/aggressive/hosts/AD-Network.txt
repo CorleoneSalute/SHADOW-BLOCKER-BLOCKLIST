@@ -1,6 +1,6 @@
 # ============================================================
 # AD NETWORK BLOCKLIST - AGGRESSIVE
-# Total domains: 2885
+# Total domains: 2893
 # Generated: 2027-01-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1298,6 +1298,7 @@
 0.0.0.0 epom.com
 0.0.0.0 epomapps.com
 0.0.0.0 eqikeji.com
+0.0.0.0 eqtv.io
 0.0.0.0 equativ.com
 0.0.0.0 erohub.com
 0.0.0.0 esasyads28.mobi
@@ -1590,6 +1591,7 @@
 0.0.0.0 inmobi.com
 0.0.0.0 inner-active.com
 0.0.0.0 inner-active.mobi
+0.0.0.0 insideall.com
 0.0.0.0 insight.adsrvr.org
 0.0.0.0 insightenterprisells.com
 0.0.0.0 insights.hybrid.ai
@@ -1634,6 +1636,7 @@
 0.0.0.0 jstrp.adform.net
 0.0.0.0 jungroup.com
 0.0.0.0 justwebads.com
+0.0.0.0 kamino.com
 0.0.0.0 kayzen.io
 0.0.0.0 kelltanads.bid
 0.0.0.0 kelltanadsltd.com
@@ -1673,6 +1676,7 @@
 0.0.0.0 lijit.net
 0.0.0.0 likervertising.com
 0.0.0.0 linkdatnet.com
+0.0.0.0 liquidm.com
 0.0.0.0 live.chartboost.com
 0.0.0.0 live.demand.primis.tech
 0.0.0.0 live.primis.tech
@@ -2210,6 +2214,7 @@
 0.0.0.0 sandflos.com
 0.0.0.0 santaads.com
 0.0.0.0 santils.com
+0.0.0.0 sascdn.com
 0.0.0.0 sasyads28.mobi
 0.0.0.0 satellite.plista.com
 0.0.0.0 sb.quantserve.com
@@ -2260,6 +2265,7 @@
 0.0.0.0 serve.iga.com.au
 0.0.0.0 servedby-buysellads.com
 0.0.0.0 server.adform.net
+0.0.0.0 serverside.ai
 0.0.0.0 servg.eskimi.com
 0.0.0.0 service.youappi.com
 0.0.0.0 servicer-asia.mgid.com
@@ -2395,6 +2401,7 @@
 0.0.0.0 strikerads.com
 0.0.0.0 strossle.com
 0.0.0.0 stx.sharethrough.com
+0.0.0.0 styria-digital.com
 0.0.0.0 sublime.xyz
 0.0.0.0 sublimeskinz.com
 0.0.0.0 successwe.site
@@ -2874,6 +2881,7 @@
 0.0.0.0 yingliangads.com
 0.0.0.0 yiweiads.cn
 0.0.0.0 yiweiads.com
+0.0.0.0 yoc-adserver.com
 0.0.0.0 youappi.com
 0.0.0.0 yoyi.com.cn
 0.0.0.0 yuppieads.com

@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12850
+# Total domains: 12858
 # Generated: 2027-01-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -5087,6 +5087,7 @@
 0.0.0.0 epsonanalytics.com
 0.0.0.0 eptelemetry.sophosapps.com
 0.0.0.0 eqikeji.com
+0.0.0.0 eqtv.io
 0.0.0.0 equativ.com
 0.0.0.0 er2d2.criteo.com
 0.0.0.0 ermandlocal1-analytics.medianova.com
@@ -6344,6 +6345,7 @@
 0.0.0.0 innovative-sol.com
 0.0.0.0 input.shouji.sogou.com
 0.0.0.0 inscape.tv
+0.0.0.0 insideall.com
 0.0.0.0 insight.adsrvr.org
 0.0.0.0 insightenterprisells.com
 0.0.0.0 insights-api-ms.brightdata.com
@@ -6511,6 +6513,7 @@
 0.0.0.0 kaitect.com
 0.0.0.0 kaizen-data.kameleoon.eu
 0.0.0.0 kaizen-data.kameleoon.io
+0.0.0.0 kamino.com
 0.0.0.0 kayzen.io
 0.0.0.0 kb.adf.ly
 0.0.0.0 kdtrk.net
@@ -6660,6 +6663,7 @@
 0.0.0.0 linksfly.me
 0.0.0.0 linkshare.com
 0.0.0.0 linkvertise.com
+0.0.0.0 liquidm.com
 0.0.0.0 litix.mux.com
 0.0.0.0 littlefield.logs.roku.com
 0.0.0.0 live-analytics.bilibili.com
@@ -9641,6 +9645,7 @@
 0.0.0.0 santils.com
 0.0.0.0 sapi.ads.oppomobile.com
 0.0.0.0 sardine.ai
+0.0.0.0 sascdn.com
 0.0.0.0 sasyads28.mobi
 0.0.0.0 satellite.plista.com
 0.0.0.0 sb.quantserve.com
@@ -9921,6 +9926,7 @@
 0.0.0.0 servedby-buysellads.com
 0.0.0.0 server-analytics.snapchat.com
 0.0.0.0 server.adform.net
+0.0.0.0 serverside.ai
 0.0.0.0 servg.eskimi.com
 0.0.0.0 service-ad-impression-proxy.clusters.pluto.tv
 0.0.0.0 service.githubusercontent.com
@@ -10628,6 +10634,7 @@
 0.0.0.0 stsdk.vivoglobal.com
 0.0.0.0 ststfstats.megawinslots.com
 0.0.0.0 stx.sharethrough.com
+0.0.0.0 styria-digital.com
 0.0.0.0 su89-cdn.net
 0.0.0.0 sublime.xyz
 0.0.0.0 sublimeskinz.com
@@ -12775,6 +12782,7 @@
 0.0.0.0 ylog1.huya.com
 0.0.0.0 ylog2.huya.com
 0.0.0.0 ylog3.huya.com
+0.0.0.0 yoc-adserver.com
 0.0.0.0 yokatvonline.com
 0.0.0.0 yolovers.com
 0.0.0.0 youappi.com

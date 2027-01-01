@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12326
+# Total domains: 12334
 # Generated: 2027-01-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -4928,6 +4928,7 @@ epomapps.com
 epsonanalytics.com
 eptelemetry.sophosapps.com
 eqikeji.com
+eqtv.io
 equativ.com
 er2d2.criteo.com
 ermandlocal1-analytics.medianova.com
@@ -6079,6 +6080,7 @@ inner-active.mobi
 innovative-sol.com
 input.shouji.sogou.com
 inscape.tv
+insideall.com
 insight.adsrvr.org
 insightenterprisells.com
 insights-api-ms.brightdata.com
@@ -6236,6 +6238,7 @@ kadam.network
 kaitect.com
 kaizen-data.kameleoon.eu
 kaizen-data.kameleoon.io
+kamino.com
 kayzen.io
 kb.adf.ly
 kdtrk.net
@@ -6369,6 +6372,7 @@ linkrex.net
 linksfly.link
 linksfly.me
 linkshare.com
+liquidm.com
 litix.mux.com
 littlefield.logs.roku.com
 live-cm-ad-08-18.video.globo.com
@@ -9235,6 +9239,7 @@ sandflos.com
 santaads.com
 santils.com
 sapi.ads.oppomobile.com
+sascdn.com
 sasyads28.mobi
 satellite.plista.com
 sb.quantserve.com
@@ -9507,6 +9512,7 @@ serve.retargeter.com
 servedby-buysellads.com
 server-analytics.snapchat.com
 server.adform.net
+serverside.ai
 servg.eskimi.com
 service-ad-impression-proxy.clusters.pluto.tv
 service.githubusercontent.com
@@ -10180,6 +10186,7 @@ strossle.com
 stsdk.vivoglobal.com
 ststfstats.megawinslots.com
 stx.sharethrough.com
+styria-digital.com
 su89-cdn.net
 sublime.xyz
 sublimeskinz.com
@@ -12255,6 +12262,7 @@ ylog.huya.com
 ylog1.huya.com
 ylog2.huya.com
 ylog3.huya.com
+yoc-adserver.com
 yokatvonline.com
 yolovers.com
 youappi.com

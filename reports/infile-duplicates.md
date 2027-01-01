@@ -1,6 +1,6 @@
 # In-File Duplicate Domain Report
 
-Generated: 2027-01-01 06:29 UTC
+Generated: 2027-01-01 06:36 UTC
 
 Domains that appear more than once within the SAME category
 file - usually a copy-paste mistake in a large file. The build
@@ -12,25 +12,26 @@ identical (same case, same trailing "!" flag). "no" means they
 differ - worth a closer look, since a mismatched "!" flag
 changes which tier the domain ends up in.
 
-26 duplicate domain(s) found across 5 file(s):
+27 duplicate domain(s) found across 5 file(s):
 
 ## AD-Network
 
 | Domain | Lines | Exact match |
 |---|---|---|
-| btloader.com | 484, 4395 | yes |
-| chartboost.com | 838, 4193 | yes |
-| smartyads.com | 1417, 4249 | yes |
-| quantserve.com | 1433, 4386 | yes |
-| admixer.com | 2027, 4099 | yes |
-| admixer.net | 2028, 4100 | yes |
-| cleverads.com | 2301, 4444 | yes |
-| adselect.net | 3574, 4083 | yes |
-| novaads.io | 3618, 4122 | yes |
-| easyads28.mobi | 3906, 4202 | yes |
-| maxsa648.website | 3949, 3951 | yes |
-| maxthu741.site | 3950, 3952 | yes |
-| ad-delivery.net | 4396, 4471 | yes |
+| sharethrough.com | 469, 1728 | yes |
+| btloader.com | 484, 4398 | yes |
+| chartboost.com | 837, 4196 | yes |
+| smartyads.com | 1411, 4252 | yes |
+| quantserve.com | 1427, 4389 | yes |
+| admixer.com | 2030, 4102 | yes |
+| admixer.net | 2031, 4103 | yes |
+| cleverads.com | 2304, 4447 | yes |
+| adselect.net | 3577, 4086 | yes |
+| novaads.io | 3621, 4125 | yes |
+| easyads28.mobi | 3909, 4205 | yes |
+| maxsa648.website | 3952, 3954 | yes |
+| maxthu741.site | 3953, 3955 | yes |
+| ad-delivery.net | 4399, 4474 | yes |
 
 ## Betting
 

@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12850
+# Total domains: 12858
 # Generated: 2027-01-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -5087,6 +5087,7 @@
 ||epsonanalytics.com^
 ||eptelemetry.sophosapps.com^
 ||eqikeji.com^
+||eqtv.io^
 ||equativ.com^
 ||er2d2.criteo.com^
 ||ermandlocal1-analytics.medianova.com^
@@ -6344,6 +6345,7 @@
 ||innovative-sol.com^
 ||input.shouji.sogou.com^
 ||inscape.tv^
+||insideall.com^
 ||insight.adsrvr.org^
 ||insightenterprisells.com^
 ||insights-api-ms.brightdata.com^
@@ -6511,6 +6513,7 @@
 ||kaitect.com^
 ||kaizen-data.kameleoon.eu^
 ||kaizen-data.kameleoon.io^
+||kamino.com^
 ||kayzen.io^
 ||kb.adf.ly^
 ||kdtrk.net^
@@ -6660,6 +6663,7 @@
 ||linksfly.me^
 ||linkshare.com^
 ||linkvertise.com^
+||liquidm.com^
 ||litix.mux.com^
 ||littlefield.logs.roku.com^
 ||live-analytics.bilibili.com^
@@ -9641,6 +9645,7 @@
 ||santils.com^
 ||sapi.ads.oppomobile.com^
 ||sardine.ai^
+||sascdn.com^
 ||sasyads28.mobi^
 ||satellite.plista.com^
 ||sb.quantserve.com^
@@ -9921,6 +9926,7 @@
 ||servedby-buysellads.com^
 ||server-analytics.snapchat.com^
 ||server.adform.net^
+||serverside.ai^
 ||servg.eskimi.com^
 ||service-ad-impression-proxy.clusters.pluto.tv^
 ||service.githubusercontent.com^
@@ -10628,6 +10634,7 @@
 ||stsdk.vivoglobal.com^
 ||ststfstats.megawinslots.com^
 ||stx.sharethrough.com^
+||styria-digital.com^
 ||su89-cdn.net^
 ||sublime.xyz^
 ||sublimeskinz.com^
@@ -12775,6 +12782,7 @@
 ||ylog1.huya.com^
 ||ylog2.huya.com^
 ||ylog3.huya.com^
+||yoc-adserver.com^
 ||yokatvonline.com^
 ||yolovers.com^
 ||youappi.com^

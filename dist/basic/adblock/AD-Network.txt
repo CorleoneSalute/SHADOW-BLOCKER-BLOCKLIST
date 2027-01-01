@@ -1,6 +1,6 @@
 # ============================================================
 # AD NETWORK BLOCKLIST - BASIC
-# Total domains: 2875
+# Total domains: 2883
 # Generated: 2027-01-01 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -1294,6 +1294,7 @@
 ||epom.com^
 ||epomapps.com^
 ||eqikeji.com^
+||eqtv.io^
 ||equativ.com^
 ||erohub.com^
 ||esasyads28.mobi^
@@ -1584,6 +1585,7 @@
 ||inmobi.com^
 ||inner-active.com^
 ||inner-active.mobi^
+||insideall.com^
 ||insight.adsrvr.org^
 ||insightenterprisells.com^
 ||insights.hybrid.ai^
@@ -1628,6 +1630,7 @@
 ||jstrp.adform.net^
 ||jungroup.com^
 ||justwebads.com^
+||kamino.com^
 ||kayzen.io^
 ||kelltanads.bid^
 ||kelltanadsltd.com^
@@ -1667,6 +1670,7 @@
 ||lijit.net^
 ||likervertising.com^
 ||linkdatnet.com^
+||liquidm.com^
 ||live.chartboost.com^
 ||live.demand.primis.tech^
 ||live.primis.tech^
@@ -2203,6 +2207,7 @@
 ||sandflos.com^
 ||santaads.com^
 ||santils.com^
+||sascdn.com^
 ||sasyads28.mobi^
 ||satellite.plista.com^
 ||sb.quantserve.com^
@@ -2253,6 +2258,7 @@
 ||serve.iga.com.au^
 ||servedby-buysellads.com^
 ||server.adform.net^
+||serverside.ai^
 ||servg.eskimi.com^
 ||service.youappi.com^
 ||servicer-asia.mgid.com^
@@ -2388,6 +2394,7 @@
 ||strikerads.com^
 ||strossle.com^
 ||stx.sharethrough.com^
+||styria-digital.com^
 ||sublime.xyz^
 ||sublimeskinz.com^
 ||successwe.site^
@@ -2864,6 +2871,7 @@
 ||yingliangads.com^
 ||yiweiads.cn^
 ||yiweiads.com^
+||yoc-adserver.com^
 ||youappi.com^
 ||yoyi.com.cn^
 ||yuppieads.com^
