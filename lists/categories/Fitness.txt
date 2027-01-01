@@ -103,3 +103,7 @@ analytics.supersapiens.com
 
 sgtm.bediet.pl
 tracking.bediet.pl
+
+# Leap Health Fitness Limited
+
+ad.leaphealth.fitness
