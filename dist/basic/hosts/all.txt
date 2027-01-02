@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12381
+# Total domains: 12386
 # Generated: 2027-01-02 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -261,6 +261,7 @@
 0.0.0.0 ad.afreecatv.com
 0.0.0.0 ad.alipay.com
 0.0.0.0 ad.alx.24h.tv
+0.0.0.0 ad.amtv.pe
 0.0.0.0 ad.angel-live.com
 0.0.0.0 ad.aniu.tv
 0.0.0.0 ad.api.3g.youku.com
@@ -4850,6 +4851,7 @@
 0.0.0.0 dynamic.zetaglobal.com
 0.0.0.0 dz1dt3wqswdezgx4j2ryem5iad.apple.com
 0.0.0.0 e-ad-monitor.huya.com
+0.0.0.0 e-ad.americatv.com.pe
 0.0.0.0 e-planning.net
 0.0.0.0 e-tracking.fujitsu.com
 0.0.0.0 e.ad.xiaomi.com
@@ -5516,6 +5518,7 @@
 0.0.0.0 fwtrack.ticketnetwork.com
 0.0.0.0 fwx.rtb.linkedin.com
 0.0.0.0 fyber.com
+0.0.0.0 g-e-ad.americatv.com.pe
 0.0.0.0 g-logsdk.kwai-pro.com
 0.0.0.0 g.baidu.com
 0.0.0.0 g.bing.com
@@ -9110,6 +9113,7 @@
 0.0.0.0 rv-gateway.supersonicads.com
 0.0.0.0 rxcdn.1rx.io
 0.0.0.0 rxr.ravm.tv
+0.0.0.0 s-ad.americatv.com.pe
 0.0.0.0 s-adx.geo.op-mobile.opera.com
 0.0.0.0 s-adx.geo2.op-mobile.opera.com
 0.0.0.0 s-adx.op-mobile.opera.com
@@ -9148,6 +9152,7 @@
 0.0.0.0 s1-adfly.com
 0.0.0.0 s1.adform.net
 0.0.0.0 s1.fwmrm.net
+0.0.0.0 s2.ad.amtv.pe
 0.0.0.0 s2.adform.net
 0.0.0.0 s2.go-mpulse.net
 0.0.0.0 s2517.com

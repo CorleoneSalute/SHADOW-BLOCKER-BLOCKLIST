@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12381
+# Total domains: 12386
 # Generated: 2027-01-02 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -261,6 +261,7 @@ ad.adsrvr.org
 ad.afreecatv.com
 ad.alipay.com
 ad.alx.24h.tv
+ad.amtv.pe
 ad.angel-live.com
 ad.aniu.tv
 ad.api.3g.youku.com
@@ -4850,6 +4851,7 @@ dynamic.remerge.io
 dynamic.zetaglobal.com
 dz1dt3wqswdezgx4j2ryem5iad.apple.com
 e-ad-monitor.huya.com
+e-ad.americatv.com.pe
 e-planning.net
 e-tracking.fujitsu.com
 e.ad.xiaomi.com
@@ -5516,6 +5518,7 @@ fwtrack.freespin.com
 fwtrack.ticketnetwork.com
 fwx.rtb.linkedin.com
 fyber.com
+g-e-ad.americatv.com.pe
 g-logsdk.kwai-pro.com
 g.baidu.com
 g.bing.com
@@ -9110,6 +9113,7 @@ rux.rtb.linkedin.com
 rv-gateway.supersonicads.com
 rxcdn.1rx.io
 rxr.ravm.tv
+s-ad.americatv.com.pe
 s-adx.geo.op-mobile.opera.com
 s-adx.geo2.op-mobile.opera.com
 s-adx.op-mobile.opera.com
@@ -9148,6 +9152,7 @@ s.update.criteo.com
 s1-adfly.com
 s1.adform.net
 s1.fwmrm.net
+s2.ad.amtv.pe
 s2.adform.net
 s2.go-mpulse.net
 s2517.com

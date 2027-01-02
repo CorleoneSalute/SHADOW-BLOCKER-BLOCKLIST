@@ -1,6 +1,6 @@
 # ============================================================
 # VIDEO STREAMING BLOCKLIST - BASIC
-# Total domains: 561
+# Total domains: 566
 # Generated: 2027-01-02 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -27,6 +27,7 @@
 0.0.0.0 ad.1movies.tv
 0.0.0.0 ad.9tv.co.il
 0.0.0.0 ad.alx.24h.tv
+0.0.0.0 ad.amtv.pe
 0.0.0.0 ad.aniu.tv
 0.0.0.0 ad.api.3g.youku.com
 0.0.0.0 ad.cp68.ott.cibntv.net
@@ -244,6 +245,7 @@
 0.0.0.0 documentary-analytics.curiositystream.com
 0.0.0.0 dogus-ads-cdn.dygdigital.com
 0.0.0.0 dpapm.log.mgtv.net
+0.0.0.0 e-ad.americatv.com.pe
 0.0.0.0 ec-app.log.mgtv.com
 0.0.0.0 ec.log.mgtv.com
 0.0.0.0 engage.kaltura.com
@@ -270,6 +272,7 @@
 0.0.0.0 fluid-player-analytics.sky.it
 0.0.0.0 fng-ads.fox.com
 0.0.0.0 fp-analytics.hotstar.com
+0.0.0.0 g-e-ad.americatv.com.pe
 0.0.0.0 gallery-metrics.api.brightcove.com
 0.0.0.0 games.analytics.netflix.net
 0.0.0.0 geo.justwatch.com
@@ -438,10 +441,12 @@
 0.0.0.0 recommendations-telemetry.netflix.com
 0.0.0.0 recommendations.jwplayer.com
 0.0.0.0 rum.netflix.com
+0.0.0.0 s-ad.americatv.com.pe
 0.0.0.0 s-iads.svc.litv.tv
 0.0.0.0 s.c.jwpltx.com
 0.0.0.0 s.jwpltx.com
 0.0.0.0 s.n.jwpltx.com
+0.0.0.0 s2.ad.amtv.pe
 0.0.0.0 sa-east-1-1.telemetry.insights.video.a2z.com
 0.0.0.0 sanalytics.adultswim.co.uk
 0.0.0.0 sanalytics.tbs.com

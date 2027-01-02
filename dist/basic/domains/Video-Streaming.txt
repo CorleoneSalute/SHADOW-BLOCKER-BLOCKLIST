@@ -1,6 +1,6 @@
 # ============================================================
 # VIDEO STREAMING BLOCKLIST - BASIC
-# Total domains: 561
+# Total domains: 566
 # Generated: 2027-01-02 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -27,6 +27,7 @@ ad-proxy-ws.canal-plus.com
 ad.1movies.tv
 ad.9tv.co.il
 ad.alx.24h.tv
+ad.amtv.pe
 ad.aniu.tv
 ad.api.3g.youku.com
 ad.cp68.ott.cibntv.net
@@ -244,6 +245,7 @@ disneyplus.com.ssl.sc.omtrdc.net
 documentary-analytics.curiositystream.com
 dogus-ads-cdn.dygdigital.com
 dpapm.log.mgtv.net
+e-ad.americatv.com.pe
 ec-app.log.mgtv.com
 ec.log.mgtv.com
 engage.kaltura.com
@@ -270,6 +272,7 @@ experience.piano.io
 fluid-player-analytics.sky.it
 fng-ads.fox.com
 fp-analytics.hotstar.com
+g-e-ad.americatv.com.pe
 gallery-metrics.api.brightcove.com
 games.analytics.netflix.net
 geo.justwatch.com
@@ -438,10 +441,12 @@ realtime.youbora.com
 recommendations-telemetry.netflix.com
 recommendations.jwplayer.com
 rum.netflix.com
+s-ad.americatv.com.pe
 s-iads.svc.litv.tv
 s.c.jwpltx.com
 s.jwpltx.com
 s.n.jwpltx.com
+s2.ad.amtv.pe
 sa-east-1-1.telemetry.insights.video.a2z.com
 sanalytics.adultswim.co.uk
 sanalytics.tbs.com
