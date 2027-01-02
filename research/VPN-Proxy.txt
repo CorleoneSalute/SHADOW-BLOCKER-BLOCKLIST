@@ -1,8 +1,6 @@
 VPN & PROXY RESEARCH LIST
 
-### 🟢 MULLVAD VPN
-
-```
+MULLVAD VPN
 mullvad.net
 mullvad.com
 api.mullvad.net
@@ -16,13 +14,8 @@ blog.mullvad.net
 *.mullvad.net
 mullvad.onion
 github.com/mullvad
-```
 
----
-
-### 🟢 IVPN
-
-```
+IVPN
 ivpn.net
 api.ivpn.net
 www.ivpn.net
@@ -39,14 +32,8 @@ stats.ivpn.net
 *.gw.ivpn.net
 community.ivpn.net
 github.com/ivpn
-```
 
----
-
-### 🟢 PROTONVPN
-
-**Core Services:**
-```
+PROTONVPN
 protonvpn.com
 protonvpn.ch
 api.protonvpn.ch
@@ -68,10 +55,6 @@ dl.protonvpn.com
 sentry.protonvpn.com
 blog.protonvpn.com
 github.com/ProtonVPN
-```
-
-**Proton Ecosystem**
-```
 proton.me
 mail.proton.me
 drive.proton.me
@@ -95,22 +78,12 @@ protonmail.com
 protonmail.ch
 pm.me
 proton.foundation
-```
-
-**Analytics/Metrics (Block):**
-```
 api.protonvpn.ch/vpn/v1/logicals
 api.protonvpn.ch/metrics
 telemetry.protonvpn.com
 events.protonvpn.com
-```
 
----
-
-### 🟢 RISEUP VPN
-
-**Core Services:**
-```
+RISEUP VPN
 riseup.net
 www.riseup.net
 black.riseup.net
@@ -119,19 +92,11 @@ support.riseup.net
 riseupstatus.net
 0xacab.org
 gitlab.com/riseup-vpn
-```
-
-**API:**
-```
 api.black.riseup.net:443
 api.black.riseup.net:9001
 api.black.riseup.net/3/cert
 api.black.riseup.net/3/config/eip-service.json
 black.riseup.net/ca.crt
-```
-
-**VPN Gateways:**
-```
 vpn01-sea.riseup.net
 vpn02-par.riseup.net
 vpn03-par.riseup.net
@@ -151,13 +116,8 @@ vpn16-sea.riseup.net
 vpn17-mia.riseup.net
 vpn18-mtl.riseup.net
 vpn19-ams.riseup.net
-```
 
----
-
-### 🟢 CALYX VPN
-
-```
+CALYX VPN
 calyxinstitute.org
 www.calyxinstitute.org
 calyx.net
@@ -174,13 +134,8 @@ black.calyx.net
 fdroid.calyx.net
 gitlab.com/CalyxOS
 gitlab.com/calyxinstitute
-```
 
----
-
-### 🟢 NYM VPN
-
-```
+NYM VPN
 nym.com
 nymvpn.com
 www.nym.com
@@ -193,13 +148,8 @@ nymtech.net
 validator.nymtech.net
 github.com/nymtech/nym-vpn-client
 github.com/nymtech
-```
 
----
-
-### 🟢 LOKINET (Oxen Project)
-
-```
+LOKINET
 lokinet.org
 www.lokinet.org
 oxen.io
@@ -211,13 +161,8 @@ github.com/oxen-io/lokinet
 oxen.rocks
 oxen.directory
 loki.network
-```
 
----
-
-### 🟢 MASQ NETWORK
-
-```
+MASQ NETWORK
 masqbrowser.com
 www.masqbrowser.com
 masq.ai
@@ -227,23 +172,13 @@ node.masqbrowser.com
 testnet.masqbrowser.com
 github.com/MASQ-Project
 github.com/MASQ-Project/Node
-```
-
-**Blockchain/Web3
-```
 polygon-rpc.com
 rpc.ankr.com
 polygon.llamarpc.com
 api.etherscan.io
 polygonscan.com
-```
 
----
-
-### 🟡 NORDVPN
-
-**Core Services:**
-```
+NORDVPN
 nordvpn.com
 api.nordvpn.com
 nordvpnapi.com
@@ -260,10 +195,6 @@ tefincom.co
 packethub.com
 napps-1.com
 napps-2.com
-```
-
-**Nord Security**
-```
 nordaccount.com
 nordsecurity.com
 nordlayer.com
@@ -272,10 +203,6 @@ nordcdn.com
 *.nordcdn.com
 downloads.nordcdn.com
 github.com/NordSecurity
-```
-
-**Analytics & Telemetry (Block):**
-```
 analytics.nordvpn.com
 metrics.nordvpn.com
 events.nordvpn.com
@@ -287,14 +214,8 @@ stats.nordvpn.com
 data.nordvpn.com
 log.nordvpn.com
 cdn.nordvpn.com
-```
 
----
-
-### 🟡 EXPRESSVPN (Kape-Owned)
-
-**Core Services:**
-```
+EXPRESSVPN
 expressvpn.com
 api.expressvpn.com
 expressvpnapi.com
@@ -318,10 +239,6 @@ kape.io
 kapetechnologies.com
 crossrider.com
 github.com/expressvpn
-```
-
-**Analytics/Telemetry (Block):**
-```
 telemetry.expressvpn.com
 analytics.expressvpn.com
 metrics.expressvpn.com
@@ -330,14 +247,8 @@ tracking.expressvpn.com
 stats.expressvpn.com
 data.expressvpn.com
 cdn.expressvpn.com
-```
 
----
-
-### 🟡 PRIVATE INTERNET ACCESS / PIA (Kape-Owned)
-
-**Core Services:**
-```
+PRIVATE INTERNET ACCESS / PIA
 privateinternetaccess.com
 piaservers.net
 www.privateinternetaccess.com
@@ -354,23 +265,13 @@ serverlist.piaservers.net
 kape.com
 kape.io
 helpdesk.kape.com
-```
-
-**Analytics (Block):**
-```
 analytics.privateinternetaccess.com
 telemetry.privateinternetaccess.com
 metrics.privateinternetaccess.com
 events.privateinternetaccess.com
 tracking.privateinternetaccess.com
-```
 
----
-
-### 🟡 CYBERGHOST (Kape-Owned)
-
-**Core Services:**
-```
+CYBERGHOST
 cyberghostvpn.com
 api.cyberghostvpn.com
 api2.cyberghostvpn.com
@@ -387,23 +288,13 @@ cyberghostprivacy.com
 kape.com
 kape.io
 kapetechnologies.com
-```
-
-**Analytics (Block):**
-```
 analytics.cyberghostvpn.com
 telemetry.cyberghostvpn.com
 metrics.cyberghostvpn.com
 events.cyberghostvpn.com
 tracking.cyberghostvpn.com
-```
 
----
-
-### 🟡 SURFSHARK (Nord Security-Owned)
-
-**Core Services:**
-```
+SURFSHARK
 surfshark.com
 api.surfshark.com
 my.surfshark.com
@@ -418,10 +309,6 @@ antivirus.surfshark.com
 alternative-id.surfshark.com
 nexus.surfshark.com
 github.com/Surfshark
-```
-
-**Analytics (Block):**
-```
 analytics.surfshark.com
 metrics.surfshark.com
 telemetry.surfshark.com
@@ -430,14 +317,8 @@ tracking.surfshark.com
 stats.surfshark.com
 data.surfshark.com
 cdn.surfshark.com
-```
 
----
-
-### 🟡 TUNNELBEAR (Gen Digital / McAfee-Owned)
-
-**Core Services:**
-```
+TUNNELBEAR
 tunnelbear.com
 www.tunnelbear.com
 api.tunnelbear.com
@@ -446,20 +327,11 @@ account.tunnelbear.com
 mcafee.com
 gen.xyz
 gendigital.com
-```
-
-**Analytics (Block):**
-```
 analytics.tunnelbear.com
 telemetry.tunnelbear.com
 metrics.tunnelbear.com
-```
 
----
-
-### 🟡 ZENMATE (Closed 2023)
-
-```
+ZENMATE
 zenmate.com
 www.zenmate.com
 api.zenmate.com
@@ -469,15 +341,8 @@ zenguard.de
 analytics.zenmate.com
 telemetry.zenmate.com
 tracking.zenmate.com
-```
 
----
-
-### 🟡 IPVANISH (Ziff Davis / NetProtect)
-
-
-**Core Services:**
-```
+IPVANISH
 ipvanish.com
 www.ipvanish.com
 api.ipvanish.com
@@ -502,23 +367,11 @@ netprotect.com
 ziffdavis.com
 vipresecurity.com
 vipre.com
-```
-
-**Analytics (Block):**
-```
 analytics.ipvanish.com
 telemetry.ipvanish.com
 metrics.ipvanish.com
-```
 
----
-
-### 🟡 VYPRVPN (Certida LLC)
-
-> ⚠️ Golden Frog → Certida LLC (Texas, 2023)
-
-**Core Services:**
-```
+VYPRVPN
 vyprvpn.com
 www.vyprvpn.com
 api.vyprvpn.com
@@ -532,20 +385,10 @@ certida.com
 www.certida.com
 support.certida.com
 controlpanel.goldenfrog.com
-```
-
-**Analytics (Block):**
-```
 analytics.vyprvpn.com
 telemetry.vyprvpn.com
-```
 
----
-
-### 🟡 WINDSCRIBE
-
-**Core Services:**
-```
+WINDSCRIBE
 windscribe.com
 www.windscribe.com
 api.windscribe.com
@@ -556,20 +399,10 @@ windscribe.io
 windscribestatic.com
 assets2.windscribe.com
 github.com/Windscribe
-```
-
-**Analytics (Block):**
-```
 analytics.windscribe.com
 telemetry.windscribe.com
-```
 
----
-
-### 🟡 HIDE.ME
-
-**Core Services:**
-```
+HIDE.ME
 hide.me
 www.hide.me
 api.hide.me
@@ -579,20 +412,10 @@ status.hide.me
 hideservers.net
 *.hideservers.net
 eventure.com
-```
-
-**Analytics (Block):**
-```
 analytics.hide.me
 telemetry.hide.me
-```
 
----
-
-### 🟡 PUREVPN
-
-**Core Services:**
-```
+PUREVPN
 purevpn.com
 www.purevpn.com
 api.purevpn.com
@@ -609,21 +432,11 @@ secure.com
 puresquare.com
 ivacy.com
 pwnedpass.com
-```
-
-**Analytics (Block):**
-```
 analytics.purevpn.com
 telemetry.purevpn.com
 tracking.purevpn.com
-```
 
----
-
-### 🟡 TORGUARD
-
-**Core Services:**
-```
+TORGUARD
 torguard.net
 www.torguard.net
 api.torguard.net
@@ -634,19 +447,9 @@ status.torguard.net
 torguardvpnapp.com
 torguardblog.com
 vpnetworks.com
-```
-
-**Analytics (Block):**
-```
 analytics.torguard.net
-```
 
----
-
-### 🟡 ASTRILL VPN
-
-**Core Services:**
-```
+ASTRILL VPN
 astrill.com
 www.astrill.com
 api.astrill.com
@@ -662,20 +465,10 @@ astrill-cdn.com
 astrill-mirror.com
 astrill.com/business-vpn
 astrillrcpusdryujyzbsl7wsugvyfc5s6veyrpkojiqbrorgkfdxvid.onion
-```
-
-**Analytics (Block):**
-```
 analytics.astrill.com
 telemetry.astrill.com
-```
 
----
-
-### 🟡 AIRVPN
-
-**Core Services:**
-```
+AIRVPN
 airvpn.org
 www.airvpn.org
 airvpn.info
@@ -698,32 +491,16 @@ dns.airservers.org
 exit.airservers.org
 eddie.website
 gitlab.com/AirVPN
-{countrycode}.vpn.airdns.org
-{countrycode}.ipv6.vpn.airdns.org
-{countrycode}.all.vpn.airdns.org
-{servername}.airservers.org
-```
 
----
-
-### 🟡 TRUST.ZONE VPN
-
-```
+TRUST.ZONE VPN
 trust.zone
 www.trust.zone
 client.trust.zone
 download.trust.zone
 api.trust.zone
 tersysgroup.com
-```
 
----
-
-### 🟡 PRIVATEVPN
-
-> ⚠️ Privat Kommunikation Sverige AB
-
-```
+PRIVATEVPN
 privatevpn.com
 www.privatevpn.com
 api.privatevpn.com
@@ -733,14 +510,8 @@ support.privatevpn.com
 cdn.privatevpn.com
 download.privatevpn.com
 blog.privatevpn.com
-```
 
----
-
-### 🟡 KEEPSOLID VPN UNLIMITED
-
-**Core Services:**
-```
+KEEPSOLID VPN UNLIMITED
 keepsolid.com
 www.keepsolid.com
 vpnunlimited.com
@@ -760,13 +531,8 @@ status.keepsolid.com
 dns.keepsolid.com
 monodefense.com
 kscoin.io
-```
 
----
-
-### 🟡 F-SECURE VPN
-
-```
+F-SECURE VPN
 f-secure.com
 www.f-secure.com
 freedome.f-secure.com
@@ -782,14 +548,8 @@ cdn.f-secure.com
 withsecure.com
 www.withsecure.com
 status.withsecure.com
-```
 
----
-
-### 🟡 SURFEASY (Opera-Owned — Browser extension Closed 2021)
-
-**Core Services:**
-```
+SURFEASY
 surfeasy.com
 www.surfeasy.com
 api.surfeasy.com
@@ -809,13 +569,8 @@ sitecheck2.opera.com
 opera-mini.net
 exchange.opera.com
 features.opera-api.com
-```
 
----
-
-### 🟡 BITDEFENDER VPN
-
-```
+BITDEFENDER VPN
 bitdefender.com
 www.bitdefender.com
 central.bitdefender.com
@@ -834,13 +589,8 @@ catch-nimbus.bitdefender.net
 *.nimbus.bitdefender.net
 nimbusvpn.com
 bdvpn.bitdefender.com
-```
 
----
-
-### 🟡 AVAST SECURELINE VPN (Gen Digital)
-
-```
+AVAST SECURELINE VPN
 avast.com
 www.avast.com
 id.avast.com
@@ -865,26 +615,16 @@ support.hidemyass.com
 cdn.hidemyass.com
 api2.hidemyass.com
 downloads.hidemyass.com
-```
 
----
-
-### 🟡 AVG SECURE VPN (Gen Digital)
-
-```
+AVG SECURE VPN
 avg.com
 www.avg.com
 secure.avg.com
 account.avg.com
 *.avg.com
 *.avcdn.net
-```
 
----
-
-### 🟡 NORTON SECURE VPN (Gen Digital)
-
-```
+NORTON SECURE VPN
 norton.com
 us.norton.com
 my.norton.com
@@ -896,21 +636,13 @@ norton.com/setup
 symantec.com
 gendigital.com
 
-
-### ❌ ATLAS VPN (Closed 2024)
-
-```
+ATLAS VPN
 atlasvpn.com
 www.atlasvpn.com
 api.atlasvpn.com
 app.atlasvpn.com
-```
 
----
-
-### 🟡 MEGA VPN
-
-```
+MEGA VPN
 mega.io
 mega.nz
 www.mega.io
@@ -920,13 +652,8 @@ eu.api.mega.co.nz
 g.api.mega.co.nz
 g.static.mega.co.nz
 *.mega.co.nz
-```
 
----
-
-### ❌ PERFECT PRIVACY (Closed - 2025)
-
-```
+PERFECT PRIVACY
 perfect-privacy.com
 www.perfect-privacy.com
 api.perfect-privacy.com
@@ -935,14 +662,8 @@ ns1.perfect-privacy.com
 ns2.perfect-privacy.com
 ns3.perfect-privacy.com
 ns4.perfect-privacy.com
-{servername}.perfect-privacy.com
-```
 
----
-
-### 🟡 PSIPHON
-
-```
+PSIPHON
 psiphon.ca
 psiphon.com
 psiphon3.com
@@ -956,15 +677,8 @@ feedback.psiphon3.com
 github.com/Psiphon-Inc
 github.com/Psiphon-Labs
 cdnjs.cloudflare.com
-```
 
----
-
-### 🟡 LANTERN
-
-> ⚠️ Brave New Software. Domain fronting kullanır.
-
-```
+LANTERN
 lantern.io
 getlantern.org
 www.lantern.io
@@ -977,13 +691,8 @@ pt.getiantem.org
 github.com/getlantern
 github.com/getlantern/flashlight
 bravenewsoftware.org
-```
 
----
-
-### 🟡 PRIVADOVPN
-
-```
+PRIVADOVPN
 privadovpn.com
 www.privadovpn.com
 privado.io
@@ -992,28 +701,15 @@ api.privado.io
 *.vpn.privado.io
 vpn.privado.io
 support.privado.live
-```
 
----
-
-### 🟡 OVPN (Point Wild-Owned)
-
-> ⚠️ Pango/Aura → Point Wild
-
-```
+OVPN
 ovpn.com
 www.ovpn.com
 vilfo.com
 pointwild.com
 www.pointwild.com
-```
 
----
-
-### 🟡 AZIREVPN (Malwarebytes-Owned)
-
-
-```
+AZIREVPN
 azirevpn.com
 www.azirevpn.com
 blog.azirevpn.com
@@ -1024,13 +720,8 @@ github.com/azirevpn
 malwarebytes.com
 my.malwarebytes.com
 threatdown.com
-```
 
----
-
-### 🟡 CACTUSVPN
-
-```
+CACTUSVPN
 cactusvpn.com
 www.cactusvpn.com
 api.cactusvpn.com
@@ -1039,13 +730,8 @@ account.cactusvpn.com
 cdn.cactusvpn.com
 download.cactusvpn.com
 billing.cactusvpn.com
-```
 
----
-
-### 🔴 iTOP VPN (IObit / Orange View Limited)
-
-```
+iTOP VPN
 itopvpn.com
 www.itopvpn.com
 *.itopvpn.com
@@ -1059,15 +745,8 @@ iobit.com
 www.iobit.com
 orangeview.com
 orangeview.ltd
-```
 
----
-
-### 🟡 PLANET VPN
-
-> ⚠️ FREE VPN PLANET S.R.L. — Romania
-
-```
+PLANET VPN
 freevpnplanet.com
 planetvpn.com
 api.freevpnplanet.com
@@ -1076,34 +755,19 @@ account.freevpnplanet.com
 download.freevpnplanet.com
 cdn.freevpnplanet.com
 blog.freevpnplanet.com
-```
 
----
-
-### 🟡 ZORRO VPN
-
-```
+ZORRO VPN
 zorrovpn.com
 www.zorrovpn.com
 zorrovpn.io
 api.zorrovpn.com
 support.zorrovpn.com
 account.zorrovpn.com
-```
 
----
-
-### ❌ INCOGNITO VPN (Closed - 2023)
-
-```
+INCOGNITO VPN
 incognitovpn.com
-```
 
----
-
-### 🟡 CLEARVPN (MacPaw - Ukraine)
-
-```
+CLEARVPN
 clearvpn.com
 macpaw.com/clearvpn
 macpaw.com
@@ -1113,15 +777,8 @@ account.macpaw.com
 store.macpaw.com
 api.clearvpn.com
 support.clearvpn.com
-```
 
----
-
-### 🟡 BOLEHVPN
-
-> ⚠️ BV Internet Services 
-
-```
+BOLEHVPN
 bolehvpn.net
 www.bolehvpn.net
 users.bolehvpn.net
@@ -1130,13 +787,8 @@ ukpptp.bolehvpn.net
 api.bolehvpn.net
 support.bolehvpn.net
 billing.bolehvpn.net
-```
 
----
-
-### 🟡 GOOSEVPN
-
-```
+GOOSEVPN
 goosevpn.com
 www.goosevpn.com
 support.goosevpn.com
@@ -1144,28 +796,16 @@ portal.goosevpn.com
 api.goosevpn.com
 cdn.goosevpn.com
 download.goosevpn.com
-```
 
----
-
-### 🟡 VPN.AC
-
-> ⚠️ Netsec Interactive Solutions — Romania.
-
-```
+VPN.AC
 vpn.ac
 www.vpn.ac
 api.vpn.ac
 my.vpn.ac
 account.vpn.ac
 cdn.vpn.ac
-```
 
----
-
-### 🔴 CRYPTOSTORM (⚠️⚠️⚠️ FBI HONEYPOT ALLEGATIONS)
-
-```
+CRYPTOSTORM
 cryptostorm.is
 www.cryptostorm.is
 cryptostorm.org
@@ -1175,26 +815,14 @@ cryptostorm.is/test
 cryptostorm.is/leaktest
 cryptostorm.is/dns.txt
 github.com/cryptostorm
-```
 
----
-
-### 🟡 BLACKVPN
-
-```
+BLACKVPN
 blackvpn.com
 www.blackvpn.com
 my.blackvpn.com
 api.blackvpn.com
-```
 
----
-
-### 🟡 ZOOGVPN
-
-> ⚠️ Zoog Services PC 
-
-```
+ZOOGVPN
 zoogvpn.com
 www.zoogvpn.com
 app.zoogvpn.com
@@ -1202,21 +830,11 @@ api.zoogvpn.com
 cdn.zoogvpn.com
 download.zoogvpn.com
 status.zoogvpn.com
-```
 
----
-
-### ❌ SLICKVPN (Closed - 2025)
-
-```
+SLICKVPN
 slickvpn.com
-```
 
----
-
-### 🟡 VEEPN
-
-```
+VEEPN
 veepn.com
 www.veepn.com
 api.veepn.com
@@ -1226,13 +844,8 @@ account.veepn.com
 support.veepn.com
 cdn.veepn.com
 github.com/VeePNcom
-```
 
----
-
-### 🟡 FASTESTVPN
-
-```
+FASTESTVPN
 fastestvpn.com
 www.fastestvpn.com
 support.fastestvpn.com
@@ -1240,16 +853,9 @@ account.fastestvpn.com
 api.fastestvpn.com
 download.fastestvpn.com
 billing.fastestvpn.com
-{location}.fastestvpn.com
-```
 
----
-
-### 🟡 CLOUDFLARE WARP / 1.1.1.1
-
-```
+CLOUDFLARE WARP / 1.1.1.1
 one.one.one.one
-1.1.1.1
 cloudflarewarp.com
 cloudflare.com/products/zero-trust/warp
 api.cloudflareclient.com
@@ -1259,7 +865,6 @@ zero-trust-client.cloudflareclient.com
 notifications.cloudflareclient.com
 pkg.cloudflareclient.com
 cloudflare-dns.com
-{ACCOUNT_ID}.cloudflare-gateway.com
 cp.cloudflare.com
 a.nel.cloudflare.com
 warp.cloudflare.com
@@ -1270,14 +875,8 @@ dash.cloudflare.com
 cloudflare-gateway.com
 developers.cloudflare.com/cloudflare-one
 developers.cloudflare.com/warp-client
-```
 
----
-
-### 🟡 NEWNODE VPN
-
-
-```
+NEWNODE VPN
 newnode.com
 www.newnode.com
 api.newnode.com
@@ -1285,13 +884,8 @@ cdn.newnode.com
 newnode.com/newnode-vpn
 github.com/clostra/newnode
 clostra.com
-```
 
----
-
-### 🟡 TOTALVPN (Point Wild-Owned)
-
-```
+TOTALVPN
 totalvpn.com
 www.totalvpn.com
 help.totalvpn.com
@@ -1302,23 +896,11 @@ download.totalvpn.com
 totalav.com
 www.totalav.com
 pointwild.com
-```
 
----
-
-### ❌ SAFERVPN (Closed - 2023)
-
-```
+SAFERVPN
 safervpn.com
-```
 
----
-
-### 🟡 SHELLFIRE VPN
-
-> ⚠️ Shellfire Gattung u. Behr GbR — Bad Vilbel
-
-```
+SHELLFIRE VPN
 shellfire.net
 www.shellfire.net
 shellfire.de
@@ -1327,28 +909,16 @@ account.shellfire.net
 api.shellfire.net
 my.shellfire.net
 billing.shellfire.net
-```
 
----
-
-### 🟡 BEARVPN
-
-```
+BEARVPN
 bearvpn.com
 www.bearvpn.com
 api.bearvpn.com
 support.bearvpn.com
 download.bearvpn.com
 account.bearvpn.com
-```
 
----
-
-### 🟡 LETSVPN
-
-> ⚠️ LetsGo Network Inc. 
-
-```
+LETSVPN
 letsvpn.world
 www.letsvpn.world
 api.letsvpn.world
@@ -1356,14 +926,8 @@ support.letsvpn.world
 download.letsvpn.world
 letsvpndownload.org
 d1xjcgb5rp7491.cloudfront.net
-```
 
----
-
-### 🟡 HIDEMY.NAME
-
-
-```
+HIDEMY.NAME
 hidemy.name
 www.hidemy.name
 hide.mn
@@ -1371,14 +935,8 @@ hidemy.io
 api.hidemy.name
 support.hidemy.name
 account.hidemy.name
-```
 
----
-
-### 🟡 BROWSEC VPN
-
-
-```
+BROWSEC VPN
 browsec.com
 www.browsec.com
 trafcfy.com
@@ -1388,15 +946,8 @@ rapidcdn.xyz
 browsec.io
 api.browsec.com
 github.com/browsec
-```
 
----
-
-### 🟡 HOXX VPN
-
-> ⚠️ VPN1 LLC — Miami, FL. Proxy 
-
-```
+HOXX VPN
 hoxx.com
 www.hoxx.com
 hoxx.net
@@ -1406,13 +957,8 @@ api2.hoxx.com
 hoxxvpn.com
 hoxxvpn.net
 account.hoxx.com
-```
 
----
-
-### 🔴 HOLA VPN (BOTNET!)
-
-```
+HOLA VPN
 hola.org
 hola.com
 hola.net
@@ -1428,15 +974,8 @@ brightdata.com
 lumtest.com
 zproxy.lum-superproxy.io
 brd.superproxy.io
-```
 
----
-
-### 🔴 HOTSPOT SHIELD / BETTERNET / ULTRAVPN / HEXATECH / TOUCHVPN / VPN360 (Point Wild)
-
-> ⚠️ Aura → Pango → Point Wild 
-
-```
+HOTSPOT SHIELD / BETTERNET / ULTRAVPN / HEXATECH / TOUCHVPN / VPN360
 hotspotshield.com
 anchorfree.com
 anchorfree.net
@@ -1475,12 +1014,8 @@ totalav.com
 totalsecurity.com
 ultraav.com
 ultrasecureav.com
-```
 
----
-
-**SuperVPN (SuperSoftTech — Jinrong Zheng)**
-```
+SuperVPN
 supervpn.best
 www.supervpn.best
 supervpn.net
@@ -1490,26 +1025,20 @@ www.supervpn.net
 acesuperapp.net
 supervpnapp.com
 supervpnfree.net
-```
 
-**TouchVPN:**
-```
+TouchVPN
 touchvpn.net
 touchvpn.com
 api.touchvpn.net
-```
 
-**VPN Master (Innovative Connecting / Guangzhou Bili):**
-```
+VPN Master
 vpnmaster.com
 www.vpnmaster.com
 api.vpnmaster.com
 vpnrobot.com
 vpnrobot.net
-```
 
-**Turbo VPN (Innovative Connecting):**
-```
+Turbo VPN
 turbovpn.com
 turbovpn.net
 turbovpn.co
@@ -1522,35 +1051,27 @@ allconnected.co
 free-vpn-master.com
 vpn-master.co
 vpnmaster.net
-```
 
-**Free VPN:**
-```
+Free VPN
 freevpn.org
 www.freevpn.org
-```
 
-**UFO VPN (DATA LEAK 2020!):**
-```
+UFO VPN
 ufovpn.io
 ufovpn.com
 www.ufovpn.io
 api.ufovpn.io
 vpnify.net
 vpnify.com
-```
 
-**Urban VPN (⚠️⚠️⚠️ AI CONVERSATION HARVESTING!):**
-```
+Urban VPN
 urban-vpn.com
 www.urban-vpn.com
 api-pro.urban-vpn.com
 analytics.urban-vpn.com
 stats.urban-vpn.com
-```
 
-**Additional Dangerous Free VPNs:**
-```
+Additional Dangerous Free VPNs
 dreamfii.com
 fastvpn.com
 flashvpn.com
@@ -1569,30 +1090,18 @@ proxpn.com
 www.proxpn.com
 vpngate.net
 www.vpngate.net
-```
 
----
-
-### 🔴 CHINA-BASED VPNs
-
-**VPN for China / Green VPN:**
-```
+VPN for China / Green VPN
 greenvpn.net
 greenvpn.org
-```
 
-**Thunder VPN:**
-```
+Thunder VPN
 thundervpn.com
-```
 
-**Snap VPN:**
-```
+Snap VPN
 snapvpn.com
-```
 
-**Qihoo 360 VPN:**
-```
+Qihoo 360 VPN
 qihoo.com
 360.cn
 360.com
@@ -1606,21 +1115,15 @@ qhsdk.com
 mse.360.cn
 update.360.cn
 dl.360safe.com
-```
 
-**VPN Proxy Master:**
-```
+VPN Proxy Master
 vpnproxymaster.com
 secureguardgroup.com
-```
 
-**All Connected:**
-```
+All Connected
 allconnected.co
-```
 
-**VPN Gate / SoftEther 
-
+VPN Gate / SoftEther
 vpngate.net
 www.vpngate.net
 www.softether.org
@@ -1632,20 +1135,8 @@ vpn.softether.net
 download.softether.org
 update.softether.org
 tsukuba.ac.jp
-```
 
-**LetsVPN :**
-```
-letsvpn.world
-```
-
----
-
-## 🆕 PROXY SERVICES
-
-### HideMyAss / HMA (Gen Digital / Avast)
-
-```
+HideMyAss / HMA
 hidemyass.com
 www.hidemyass.com
 hma.com
@@ -1660,21 +1151,11 @@ support.hidemyass.com
 cdn.hidemyass.com
 downloads.hidemyass.com
 hmaservers.net
-```
 
----
-
-### Hide.me Proxy
-
-```
+Hide.me Proxy
 hide.me/en/proxy
-```
 
----
-
-### ProxySite
-
-```
+ProxySite
 proxysite.com
 www.proxysite.com
 eu0.proxysite.com - eu22.proxysite.com
@@ -1687,13 +1168,8 @@ proxysite.pro
 proxysite.io
 proxysite.net
 proxysite.info
-```
 
----
-
-### KProxy (Closed)
-
-```
+KProxy
 kproxy.com
 www.kproxy.com
 kproxy.asia
@@ -1707,13 +1183,8 @@ hidedoor.com
 exorace.com
 sumalab.com
 ad5hash.com
-```
 
----
-
-### Hidester
-
-```
+Hidester
 hidester.com
 hidester.one
 hidester.org
@@ -1722,22 +1193,12 @@ www-proxy.hidester.one
 api.hidester.com
 dashboard.hidester.com
 proxy2.hidester.one
-```
 
----
-
-### VPN Book 
-
-```
+VPN Book
 vpnbook.com
 www.vpnbook.com
-```
 
----
-
-### Storm Proxies
-
-```
+Storm Proxies
 stormproxies.com
 help.stormproxies.com
 member.stormproxies.com
@@ -1745,13 +1206,8 @@ support.stormproxies.com
 api.stormproxies.com
 gate.stormproxies.com
 rotating.stormproxies.com
-```
 
----
-
-### ProxyRack
-
-```
+ProxyRack
 proxyrack.com
 api.proxyrack.net
 dashboard.proxyrack.com
@@ -1764,39 +1220,24 @@ global.rotating.proxyrack.net
 usa.static.proxyrack.net
 mobile.residential.proxyrack.net
 help.proxyrack.com
-```
 
----
-
-### Squid Proxies
-
-```
+Squid Proxies
 squidproxies.com
 www.squidproxies.com
 ip.squidproxies.com
 api.squidproxies.com
 dashboard.squidproxies.com
 fingerprint.squidproxies.com
-```
 
----
-
-### SOAX
-
-```
+SOAX
 soax.com
 www.soax.com
 soaxs.com
 api.soax.com
 dashboard.soax.com
 gate.soax.com
-```
 
----
-
-### NetNut
-
-```
+NetNut
 netnut.io
 www.netnut.io
 proxy.netnut.io
@@ -1808,13 +1249,8 @@ app.netnut.io
 scraper.netnut.io
 serp.netnut.io
 github.com/NetNut-Proxy-Network
-```
 
----
-
-### Webshare
-
-```
+Webshare
 webshare.io
 www.webshare.io
 proxy.webshare.io
@@ -1823,37 +1259,22 @@ api.webshare.io
 backend.webshare.io
 cdn.webshare.io
 github.com/webshare-io
-```
 
----
-
-### NodeMaven
-
-```
+NodeMaven
 nodemaven.com
 www.nodemaven.com
 api.nodemaven.com
 dashboard.nodemaven.com
 github.com/nodemaven
-```
 
----
-
-### Proxidize
-
-```
+Proxidize
 proxidize.com
 www.proxidize.com
 help.proxidize.com
 api.proxidize.com
 dashboard.proxidize.com
-```
 
----
-
-### IPRoyal
-
-```
+IPRoyal
 iproyal.com
 www.iproyal.com
 iproyal.cc
@@ -1867,25 +1288,15 @@ docs.iproyal.com
 dashboard.iproyal.com
 api.iproyal.com
 us.proxy.iproyal.com
-```
 
----
-
-### ProxyEmpire
-
-```
+ProxyEmpire
 proxyempire.io
 www.proxyempire.io
 dashboard.proxyempire.io
 api.proxyempire.io
 docs.proxyempire.io
-```
 
----
-
-### Rayobyte (Blazing SEO)
-
-```
+Rayobyte
 rayobyte.com
 www.rayobyte.com
 api.rayobyte.com
@@ -1893,13 +1304,8 @@ dashboard.rayobyte.com
 blazingseollc.com
 blazingseo.com
 github.com/rayobyte
-```
 
----
-
-### Shifter (Microleaves)
-
-```
+Shifter
 shifter.io
 www.shifter.io
 microleaves.com
@@ -1908,26 +1314,16 @@ backconnect.io
 api.shifter.io
 dashboard.shifter.io
 github.com/shifterio
-```
 
----
-
-### Proxy-Cheap
-
-```
+Proxy-Cheap
 proxy-cheap.com
 www.proxy-cheap.com
 api.proxy-cheap.com
 dashboard.proxy-cheap.com
 docs.proxy-cheap.com
 github.com/proxy-cheap
-```
 
----
-
-### GonzoProxy
-
-```
+GonzoProxy
 gonzoproxy.com
 www.gonzoproxy.com
 help.gonzoproxy.com
@@ -1935,24 +1331,14 @@ pool.gonzoproxy.com
 api.gonzoproxy.com
 dashboard.gonzoproxy.com
 gonzoproxy.com/api/1.1/wf/Generate_Proxy
-```
 
----
-
-### MarsProxies
-
-```
+MarsProxies
 marsproxies.com
 www.marsproxies.com
 api.marsproxies.com
 dashboard.marsproxies.com
-```
 
----
-
-### DataImpulse
-
-```
+DataImpulse
 dataimpulse.com
 www.dataimpulse.com
 app.dataimpulse.com
@@ -1961,13 +1347,8 @@ dashboard.dataimpulse.com
 docs.dataimpulse.com
 status.dataimpulse.com
 github.com/dataimpulse
-```
 
----
-
-### Infatica
-
-```
+Infatica
 infatica.io
 www.infatica.io
 pool.infatica.io
@@ -1979,13 +1360,8 @@ api.infatica.io
 docs.infatica.io
 status.infatica.io
 github.com/infatica-io
-```
 
----
-
-### Geonode
-
-```
+Geonode
 geonode.com
 www.geonode.com
 geonodeproxy.com
@@ -1994,121 +1370,71 @@ api.geonode.com
 dashboard.geonode.com
 docs.geonode.com
 github.com/GeoNodeQ
-```
 
----
-
-### ProxyScrape
-
-```
+ProxyScrape
 proxyscrape.com
 www.proxyscrape.com
 api.proxyscrape.com
 dashboard.proxyscrape.com
 docs.proxyscrape.com
 status.proxyscrape.com
-```
 
----
-
-### Asocks
-
-```
+Asocks
 asocks.com
 www.asocks.com
 api.asocks.com
 dashboard.asocks.com
 github.com/asocks
-```
 
----
-
-### Proxys.io
-
-```
+Proxys.io
 proxys.io
 www.proxys.io
 api.proxys.io
 dashboard.proxys.io
-```
 
----
-
-### LiveProxies
-
-```
+LiveProxies
 liveproxies.io
 www.liveproxies.io
 api.liveproxies.io
 dashboard.liveproxies.io
-```
 
----
-
-### FloppyData
-
-```
+FloppyData
 floppydata.com
 www.floppydata.com
 api.floppydata.com
 dashboard.floppydata.com
-```
 
----
-
-### LightningProxies
-
-```
+LightningProxies
 lightningproxies.net
 www.lightningproxies.net
 api.lightningproxies.net
 dashboard.lightningproxies.net
-```
 
----
-
-### Massive (Massive Proxies)
-
-```
+Massive
 joinmassive.com
 www.joinmassive.com
 api.joinmassive.com
 network.joinmassive.com
 docs.joinmassive.com
 sdk.joinmassive.com
-```
 
----
-
-### OculusProxies
-
-```
+OculusProxies
 oculusproxies.com
 www.oculusproxies.com
 docs.oculusproxies.com
 proxy.oculus-proxy.com
 api.oculusproxies.com
 dashboard.oculusproxies.com
-```
 
----
-
-### ABCProxy
-
-```
+ABCProxy
 abcproxy.com
 www.abcproxy.com
 api.abcproxy.com
 dashboard.abcproxy.com
 docs.abcproxy.com
 github.com/ABCProxy
-```
 
----
-
-### PIA S5 Proxy
-
-```
+PIA S5 Proxy
 piaproxy.com
 www.piaproxy.com
 piaproxys5.com
@@ -2117,13 +1443,8 @@ help.piaproxy.com
 blog.piaproxy.com
 api.piaproxy.com
 download.piaproxy.com
-```
 
----
-
-### 922 S5Proxy
-
-```
+922 S5Proxy
 922proxy.com
 www.922proxy.com
 922s5.com
@@ -2133,70 +1454,40 @@ download.922proxy.com
 help.922proxy.com
 blog.922proxy.com
 github.com/922Proxy
-```
 
----
-
-### Astroproxy
-
-```
+Astroproxy
 astroproxy.com
 www.astroproxy.com
 api.astroproxy.com
 dashboard.astroproxy.com
-```
 
----
-
-### MyPrivateProxy (MPP)
-
-```
+MyPrivateProxy
 myprivateproxy.net
 www.myprivateproxy.net
 my.myprivateproxy.net
 api.myprivateproxy.net
 dashboard.myprivateproxy.net
-```
 
----
-
-### SSLPrivateProxy
-
-```
+SSLPrivateProxy
 sslprivateproxy.com
 www.sslprivateproxy.com
 my.sslprivateproxy.com
 api.sslprivateproxy.com
 dashboard.sslprivateproxy.com
-```
 
----
-
-### HighProxies
-
-```
+HighProxies
 highproxies.com
 www.highproxies.com
 my.highproxies.com
 api.highproxies.com
 dashboard.highproxies.com
-```
 
----
-
-### BestProxyAndVPN
-
-```
+BestProxyAndVPN
 bestproxyandvpn.com
 www.bestproxyandvpn.com
 my.bestproxyandvpn.com
-```
 
----
-
-### IPFoxy
-
-```
+IPFoxy
 ipfoxy.com
 www.ipfoxy.com
 app.ipfoxy.com
@@ -2204,39 +1495,24 @@ api.ipfoxy.com
 dashboard.ipfoxy.com
 docs.ipfoxy.com
 blog.ipfoxy.com
-```
 
----
-
-### Proxy6
-
-```
+Proxy6
 proxy6.net
 www.proxy6.net
 px6.link
 px6.me
 api.proxy6.net
 dashboard.proxy6.net
-```
 
----
-
-### IPBurger
-
-```
+IPBurger
 ipburger.com
 www.ipburger.com
 api.ipburger.com
 dashboard.ipburger.com
 *.ipb.cloud
 app.ipb.cloud
-```
 
----
-
-### Proxy-Seller / Geonix
-
-```
+Proxy-Seller / Geonix
 proxy-seller.com
 www.proxy-seller.com
 api.proxy-seller.com
@@ -2244,13 +1520,8 @@ dashboard.proxy-seller.com
 docs.proxy-seller.com
 geonix.com
 proxy-sale.com
-```
 
----
-
-### YiLu Proxy
-
-```
+YiLu Proxy
 yiluproxy.com
 www.yiluproxy.com
 yilu.us
@@ -2260,26 +1531,12 @@ www.yiluproxy.org
 api.yiluproxy.com
 download.yiluproxy.com
 github.com/YiLuProxy
-```
 
----
-
-### 911Proxy
-
-> ⚠️ Shut down following FBI enforcement operation. 
-
-```
+911Proxy
 911proxy.com
 www.911proxy.com
-```
 
----
-
-### OkeyProxy
-
-> ⚠️ 150M+ IP, SOCKS5/HTTP(S)
-
-```
+OkeyProxy
 okeyproxy.com
 www.okeyproxy.com
 okeyproxy.net
@@ -2288,61 +1545,33 @@ dashboard.okeyproxy.com
 docs.okeyproxy.com
 blog.okeyproxy.com
 github.com/OkeyProxy/OkeyProxy
-```
 
----
-
-### OmegaProxy
-
-```
+OmegaProxy
 omegaproxy.com
 www.omegaproxy.com
-```
 
----
-
-### TheSocialProxy
-
-
-```
+TheSocialProxy
 thesocialproxy.com
 www.thesocialproxy.com
 api.thesocialproxy.com
 dashboard.thesocialproxy.com
 docs.thesocialproxy.com
 github.com/thesocialproxy
-```
 
----
-
-### Evomi
-
-```
+Evomi
 evomi.com
 www.evomi.com
 api.evomi.com
 dashboard.evomi.com
 docs.evomi.com
 github.com/evomi-company
-```
 
----
-
-### PacketStream
-
-```
+PacketStream
 packetstream.io
 www.packetstream.io
 api.packetstream.io
-```
 
----
-
-## TOR BRIDGES & OBFUSCATION
-
-### Tor Project
-
-```
+Tor Project
 torproject.org
 www.torproject.org
 bridges.torproject.org
@@ -2387,10 +1616,8 @@ status.torproject.org
 tb-build.torproject.org
 deb.torproject.org
 tor.eff.org
-```
 
-**Snowflake Broker (Domain Fronting):**
-```
+Snowflake Broker
 snowflake-broker.torproject.net
 snowflake-broker.torproject.net.global.prod.fastly.net
 cdn.sstatic.net
@@ -2399,10 +1626,8 @@ www.cdn77.com
 snowflake-broker.azureedge.net
 ajax.aspnetcdn.com
 az668014.vo.msecnd.net
-```
 
-**Snowflake STUN Sunucuları:**
-```
+Snowflake STUN Sunucuları
 stun.l.google.com
 stun.antisip.com
 stun.bluesip.net
@@ -2412,27 +1637,15 @@ stun.sonetel.net
 stun.uls.co.za
 stun.voipgate.com
 stun.voys.nl
-```
 
----
-
-## DECENTRALIZED VPNs
-
-### Orchid VPN
-
-```
+Orchid VPN
 orchid.com
 www.orchid.com
 account.orchid.com
 github.com/OrchidTechnologies
 oxt.me
-```
 
----
-
-### Mysterium Network
-
-```
+Mysterium Network
 mysterium.network
 api.mysterium.network
 mysteriumvpn.com
@@ -2452,43 +1665,24 @@ portalsvpn.com
 www.portalsvpn.com
 github.com/mysteriumnetwork/node
 github.com/MysteriumNetwork
-```
 
----
-
-### Sentinel DVPN
-
-```
+Sentinel DVPN
 sentinel.co
 dvpn.me
 hub.sentinel.co
 explorer.sentinel.co
 stats.sentinel.co
 github.com/sentinel-official
-```
 
----
-
-## SPLIT TUNNELING & SMART DNS
-
-### Smart DNS Proxy
-
-```
+Smart DNS Proxy
 smartdnsproxy.com
 support.smartdnsproxy.com
 www.smartdnsproxy.com
 api.smartdnsproxy.com
 status.smartdnsproxy.com
 media.smartdnsproxy.com
-```
 
----
-
-### Getflix
-
->  C Telekom Inc. + Digiport OU
-
-```
+Getflix
 getflix.com.au
 www.getflix.com.au
 support.getflix.com
@@ -2498,23 +1692,11 @@ billing.getflix.com
 my.getflix.com
 gfx.globalapi.net
 globalapi.net
-```
 
----
-
-### Unblock-Us (Closed)
-
-```
+Unblock-Us
 unblock-us.com
-```
 
----
-
-##  CORPORATE VPN SOLUTIONS
-
-### Cisco AnyConnect / Umbrella
-
-```
+Cisco AnyConnect / Umbrella
 cisco.com
 anyconnect.cisco.com
 secure-client.cisco.com
@@ -2542,15 +1724,8 @@ support.umbrella.com
 docs.umbrella.com
 status.umbrella.com
 ciscoconnectdns.com
-208.67.222.222
-208.67.220.220
-```
 
----
-
-### Palo Alto GlobalProtect
-
-```
+Palo Alto GlobalProtect
 paloaltonetworks.com
 globalprotect.paloaltonetworks.com
 portal.paloaltonetworks.com
@@ -2566,13 +1741,8 @@ identity.paloaltonetworks.com
 customerportal.paloaltonetworks.com
 support.paloaltonetworks.com
 docs.paloaltonetworks.com
-```
 
----
-
-### Fortinet FortiClient
-
-```
+Fortinet FortiClient
 fortinet.com
 forticlient.com
 forticloud.com
@@ -2596,13 +1766,8 @@ fnbaas.fortinet.com
 fpc.fortinet.com
 update.fortiguard.com
 registration.fortinet.com
-```
 
----
-
-### Pulse Secure / Ivanti Connect Secure
-
-```
+Pulse Secure / Ivanti Connect Secure
 pulsesecure.net
 ivanti.com
 ivanti.co.uk
@@ -2616,13 +1781,8 @@ support.pulsesecure.net
 docs.ivanti.com
 download.ivanti.com
 my.ivanti.com
-```
 
----
-
-### OpenVPN Access Server / CloudConnexa
-
-```
+OpenVPN Access Server / CloudConnexa
 openvpn.net
 *.openvpn.net
 downloads.openvpn.net
