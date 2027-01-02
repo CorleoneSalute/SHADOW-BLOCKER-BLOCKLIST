@@ -1,12 +1,6 @@
 SECURITY & BOT DETECTION RESEARCH LIST
 
-### ▶ Device Fingerprinting
-
----
-
-#### FingerprintJS / Fingerprint.com
-
-```
+FingerprintJS / Fingerprint.com
 fingerprint.com
 fingerprintjs.com
 fingerprintjs.net
@@ -18,14 +12,8 @@ eu.api.fpjs.io
 ap.api.fpjs.io
 metrics.fpjs.io
 cdn.fingerprint.com
-jsdelivr.com
-```
 
----
-
-#### SEON
-
-```
+SEON
 seon.io
 seon.com
 api.seon.io
@@ -59,26 +47,12 @@ view.insights.seon.io
 vpn.seon.io
 www.seon.io
 www.stg.seon.io
-```
 
----
-
-#### TruValidate (TransUnion)
-
-```
+TruValidate
 truvalidate.com
 api.truvalidate.com
-```
 
----
-
-### ▶ Data Broker Owned Platforms
-
----
-
-#### LexisNexis / ThreatMetrix
-
-```
+LexisNexis / ThreatMetrix
 threatmetrix.com
 tmx.au
 tmx.eu
@@ -145,13 +119,8 @@ www.risk.lexisnexis.co.uk
 www.stayintouch.lexisnexis.co.uk
 www.store.lexisnexis.co.uk
 www1.lexisnexis.co.uk
-```
 
----
-
-#### TransUnion (iovation)
-
-```
+TransUnion
 iovation.com
 iovation.net
 device.iovation.com
@@ -159,13 +128,8 @@ mpsnare.iesnare.com
 api.iovation.com
 ci-mpsnare.iovation.com
 first.iovation.com
-```
 
----
-
-#### Equifax (Kount)
-
-```
+Equifax
 kount.com
 kount.net
 identitytrust.com
@@ -175,17 +139,8 @@ api.kount.com
 api-sandbox.kount.com
 login.kount.com
 developer.kount.com
-```
 
----
-
-### ▶ Aggressive Bot Detection
-
----
-
-#### PerimeterX / HUMAN Security
-
-```
+PerimeterX / HUMAN Security
 perimeterx.net
 pxchk.net
 px-cloud.net
@@ -199,9 +154,9 @@ captcha.px-cloud.net
 api-gw.perimeterx.com
 api-meta.perimeterx.com
 collector.perimeterx.net
-collector-*.perimeterx.net  (WILDCARD)
-collector-*.px-cloud.net    (WILDCARD)
-sapi-*.perimeterx.net       (WILDCARD)
+collector-*.perimeterx.net
+collector-*.px-cloud.net
+sapi-*.perimeterx.net
 adquality-staging.humansecurity.com
 adquality-testing.humansecurity.com
 adquality.humansecurity.com
@@ -246,7 +201,6 @@ ad-api-prd.perimeterx.com
 ad-api-stg.perimeterx.com
 ad-classifier-dev.perimeterx.com
 api-gw-stg.perimeterx.com
-api-gw.perimeterx.com
 api-temp.perimeterx.com
 api.perimeterx.com
 assets.perimeterx.com
@@ -292,7 +246,6 @@ chen-collector-stg.perimeterx.net
 client-fst.perimeterx.net
 client-temp.perimeterx.net
 client-test.perimeterx.net
-client.perimeterx.net
 collector-global-http-lb-stg.perimeterx.net
 collector-stg.perimeterx.net
 cs.perimeterx.net
@@ -307,13 +260,8 @@ rgprd.perimeterx.net
 sa-stg.perimeterx.net
 test-certificate.perimeterx.net
 www.perimeterx.net
-```
 
----
-
-#### DataDome
-
-```
+DataDome
 datadome.co
 datadome.com
 datadome-cdn.net
@@ -330,30 +278,16 @@ captcha-delivery.com
 ct.captcha-delivery.com
 package.datadome.co
 geo.captcha-delivery.com
-```
 
----
-
-#### Kasada
-
-```
+Kasada
 kasada.io
 kasada.net
 kpsdk.io
 kpsdk.net
 cdn.kasada.io
 api.kasada.io
-```
 
-> **Headers:** x-kpsdk-ct | x-kpsdk-cd | x-kpsdk-st
-
-### ▶ Bot Management Platforms
-
----
-
-#### Arkose Labs (FunCAPTCHA)
-
-```
+Arkose Labs
 arkoselabs.com
 arkose.com
 funcaptcha.com
@@ -365,22 +299,15 @@ enforcement.arkoselabs.com
 verify.arkoselabs.com
 suncaptcha.com
 audio-us-beast-1.arkoselabs.com
-*.arkoselabs.com                          (WILDCARD)
+*.arkoselabs.com
 blizzard-api.arkoselabs.com
 us-east-1.arkoselabs.com
 ap-southeast-1.arkoselabs.com
 cdn.funcaptcha.com
 cdn.arkoselabs.com
 status.arkoselabs.com
-<company>-api.arkoselabs.com             (WILDCARD pattern)
-<company>-verify.arkoselabs.com          (WILDCARD pattern)
-```
 
----
-
-#### Shape Security (F5)
-
-```
+Shape Security
 shape-security.com
 shapesecurity.com
 shapesec.com
@@ -389,12 +316,8 @@ cdn.shapesecurity.com
 analytics.shapesecurity.com
 go.shapesecurity.com
 f5.com
-```
----
 
-#### Distil Networks (Imperva)
-
-```
+Distil Networks
 distilnetworks.com
 distilcdn.com
 api.distilnetworks.com
@@ -402,13 +325,8 @@ analytics.distilnetworks.com
 analytics.support.distilnetworks.com
 analyticsstaging.distilnetworks.com
 imperva.com
-```
 
----
-
-#### Reblaze / Link11
-
-```
+Reblaze / Link11
 reblaze.com
 reblaze.net
 rbzcdn.com
@@ -417,19 +335,14 @@ link11.com
 waap.docs.link11.com
 rbzdns.com
 d1.rbzdns.com
-*.d1.rbzdns.com   (WILDCARD)
+*.d1.rbzdns.com
 gb.docs.reblaze.com
-```
 
----
-
-#### Castle.io
-
-```
+Castle.io
 castle.io
-api.castle.io          — REST API (/v1/filter /v1/risk /v1/devices/)
-m.castle.io            — Monitor endpoint (/v1/monitor)
-cdn.castle.io          — CDN JavaScript
+api.castle.io
+m.castle.io
+cdn.castle.io
 app.castle.io
 reference.castle.io
 docs.castle.io
@@ -437,120 +350,70 @@ blog.castle.io
 dashboard.castle.io
 unpkg.com/@castleio/castle-js
 cdn.jsdelivr.net/npm/@castleio/castle-js
-```
 
----
-
-#### Netacea
-
-```
+Netacea
 netacea.com
 netacea.net
 api.netacea.com
-*.api.netacea.com       (WILDCARD)
-*.monitor.netacea.com   (WILDCARD)
+*.api.netacea.com
+*.monitor.netacea.com
 docs.netacea.com
 portal.netacea.com
 app.netacea.com
-```
 
----
-
-#### Cloudflare Bot Management
-
-```
+Cloudflare Bot Management
 challenges.cloudflare.com
 cf-assets.www.cloudflare.com
 static.cloudflareinsights.com
 assets.cloudflare.com
 api.cloudflare.com
-```
 
----
-
-#### Akamai Bot Manager
-
-```
+Akamai Bot Manager
 akamai.com
 akstat.io
-*.akstat.io       (WILDCARD)
-*.mpstat.us       (WILDCARD)
+*.akstat.io
+*.mpstat.us
 go-mpulse.net
 c.go-mpulse.net
 s.go-mpulse.net
 s2.go-mpulse.net
 control.akamai.com
 techdocs.akamai.com
-```
 
----
-
-#### Radware Bot Manager / ShieldSquare
-
-```
+Radware Bot Manager / ShieldSquare
 radware.com
 radwarebotmanager.com
 shieldsquare.com
 shieldsquare.net
-eupulse.shieldsquare.net     — Europe API endpoint
-scus.shieldsquare.net        — Global (US) API endpoint
-★ ss_sa.shieldsquare.net     — India/Asia endpoint
-★ ss_au.shieldsquare.net     — Australia endpoint
-★ ss_ew.shieldsquare.net     — Europe (EU West) endpoint
-★ ipfeed.shieldsquare.net    — Feed-based Protection endpoint
+eupulse.shieldsquare.net
+scus.shieldsquare.net
+ss_sa.shieldsquare.net
+ss_au.shieldsquare.net
+ss_ew.shieldsquare.net
+ipfeed.shieldsquare.net
 portal.radwarebotmanager.com
-```
 
----
-
-#### Prophaze
-
-```
+Prophaze
 prophaze.com
-```
 
----
-
-#### Myra Security
-
-```
+Myra Security
 myrasecurity.com
-★ api.myracloud.com   — API endpoint
-```
+api.myracloud.com
 
----
-
-#### CloudFilt
-
-```
+CloudFilt
 cloudfilt.com
 app.cloudfilt.com
-```
 
----
-
-#### AppTrana (Indusface)
-
-```
+AppTrana
 indusface.com
 docs.indusface.com
-```
 
----
-
-#### Fastly Bot Management
-
-```
+Fastly Bot Management
 fastly.com
 api.fastly.com
 rt.fastly.com
-```
 
----
-
-#### BitNinja
-
-```
+BitNinja
 bitninja.com
 bitninja.io
 api.bitninja.io
@@ -558,96 +421,52 @@ admin.bitninja.io
 doc.bitninja.io
 status.bitninja.io
 packages.bitninja.io
-```
 
----
-
-#### Edgio (Bot Manager)
-
-```
+Edgio
 edg.io
 edgio.com
 edgecast.com
 status.edg.io
 docs.edg.io
 edgio.app
-```
 
----
-
-#### Variti
-
-```
+Variti
 variti.com
 variti.io
-```
 
----
-
-#### Wallarm
-
-```
+Wallarm
 wallarm.com
-api.wallarm.com              — EU Cloud API (IP: 34.90.110.226)
-us1.api.wallarm.com          — US Cloud API
-★ node-data0.us1.wallarm.com — US node data (IP: 34.96.64.17)
-★ node-data1.us1.wallarm.com — US node data (IP: 34.110.183.149)
-★ node-data0.eu1.wallarm.com — EU node data (IP: 34.144.227.90)
-★ node-data1.eu1.wallarm.com — EU node data (IP: 34.160.38.183)
-★ my.wallarm.com             — EU Console
-★ us1.my.wallarm.com         — US Console
+api.wallarm.com
+us1.api.wallarm.com
+node-data0.us1.wallarm.com
+node-data1.us1.wallarm.com
+node-data0.eu1.wallarm.com
+node-data1.eu1.wallarm.com
+my.wallarm.com
+us1.my.wallarm.com
 eu1.api.wallarm.com
 apiconsole.us1.wallarm.com
 apiconsole.eu1.wallarm.com
 docs.wallarm.com
-```
 
----
-
-#### Salt Security
-
-```
+Salt Security
 salt.security
-```
 
----
-
-#### Cequence Security
-
-```
+Cequence Security
 cequence.ai
 helpdesk.cequence.ai
-```
 
----
-
-#### Traceable AI
-
-```
+Traceable AI
 traceable.ai
 api.traceable.ai
 docs.traceable.ai
 app.traceable.ai
-```
 
----
-
-#### BotGuard / Blackwall
-
-```
+BotGuard / Blackwall
 botguard.net
 blackwall.com
-```
 
----
-
-### ▶ Fraud Prevention Platforms
-
----
-
-#### Sift Science
-
-```
+Sift Science
 sift.com
 siftscience.com
 cdn.sift.com
@@ -657,43 +476,31 @@ events.sift.com
 decisions.sift.com
 cdn.siftscience.com
 b.siftscience.com
-```
 
----
-
-#### Forter
-
-```
+Forter
 forter.com
 forter.net
 cdn.forter.com
 api.forter.com
-*.api.forter.secure.com   (WILDCARD)
+*.api.forter.secure.com
 portal.forter.com
 api.forter.secure.com
-{site-id}.api.forter.secure.com   (WILDCARD pattern)
 cdn0.forter.com
 cdn3.forter.com
 cdn4.forter.com
 cdn5.forter.com
 cdn46.forter.com
-cdn*.forter.com           (WILDCARD)
+cdn*.forter.com
 kp1.forter.com
 kp2.forter.com
 kpstat.forter.com
 gg.kp2.forter.com
-[hash].cdn4.forter.com   (WILDCARD pattern)
 info.forter.com
 l.forter.com
 blog.forter.com
 m.api.forter.com
-```
 
----
-
-#### Riskified
-
-```
+Riskified
 riskified.com
 riskified.net
 beacon.riskified.com
@@ -721,238 +528,128 @@ otp.riskified.com
 sites.riskified.com
 dr.riskified.com
 c.riskified.com
-```
 
----
-
-#### Signifyd
-
-```
+Signifyd
 signifyd.com
 signifyd.net
-cdn-scripts.signifyd.com   — JS Fingerprint CDN (Amazon CloudFront)
-api.signifyd.com           — REST API
+cdn-scripts.signifyd.com
+api.signifyd.com
 cdn.signifyd.com
 developer.signifyd.com
 app.signifyd.com
-```
 
----
-
-#### Ravelin
-
-```
+Ravelin
 ravelin.com
 ravelin.net
 api.ravelin.com
 cdn.ravelin.net
 developer.ravelin.com
-```
 
----
-
-#### Sardine
-
-```
+Sardine
 sardine.ai
 docs.sardine.ai
 api.sardine.ai
 dev.sardine.ai
 crypto.sardine.ai
-★ au.sardine.ai   — Australia endpoint
-★ in.sardine.ai   — India endpoint
-★ ca.sardine.ai   — Canada endpoint
-```
+au.sardine.ai
+in.sardine.ai
+ca.sardine.ai
 
----
-
-#### AiPrise
-
-```
+AiPrise
 aiprise.com
 api-sandbox.aiprise.com
 docs.aiprise.com
-```
 
-> **API endpoint:** /run_user_verification
-
----
-
-#### Accertify (Amex)
-
-```
+Accertify
 accertify.com
 accdab.net
 accpg.accertify.net
 uat.accpg.accertify.net
 product-lab.accdab.net
-```
 
----
-
-#### Featurespace (ARIC Risk Hub)
-
-```
+Featurespace
 featurespace.com
 featurespace.co.uk
-```
----
 
-#### DataVisor
-
-```
+DataVisor
 datavisor.com
-```
 
----
-
-#### Mastercard (NuData Security)
-
-```
+Mastercard
 nudatasecurity.com
-```
 
----
-
-#### ThreatMark
-
-```
+ThreatMark
 threatmark.com
-★ scamflag.threatmark.com   — Scam Flag service endpoint
-```
+scamflag.threatmark.com
 
----
-
-#### XTN Cognitive Security
-
-```
+XTN Cognitive Security
 xtncognitivesecurity.com
 xtn-lab.com
-```
 
----
-
-#### Callsign
-
-```
+Callsign
 callsign.com
 docs.callsign.com
-```
 
----
-
-#### Feedzai
-
-```
+Feedzai
 feedzai.com
-```
 
----
-
-#### Transmit Security (Mosaic)
-
-```
+Transmit Security
 transmitsecurity.com
 transmitsecurity.io
 api.transmitsecurity.io
 riskid.security
-*.riskid.security          (WILDCARD)
-*.transmitsecurity.io      (WILDCARD)
+*.riskid.security
+*.transmitsecurity.io
 developer.transmitsecurity.com
-```
 
----
-
-#### NeuroID
-
-```
+NeuroID
 neuro-id.com
 api.neuro-id.com
 app.neuro-id.com
 analytics.neuro-id.com
-```
 
----
-
-#### Prove Identity
-
-```
+Prove Identity
 prove.com
 proveapis.com
 platform.proveapis.com
 platform.uat.proveapis.com
-★ prove-auth.proveapis.com   — Auth endpoint
+prove-auth.proveapis.com
 developer.prove.com
-```
 
----
-
-#### MaxMind (minFraud)
-
-```
+MaxMind
 maxmind.com
 minfraud.maxmind.com
 device.maxmind.com
 sandbox.maxmind.com
 dev.maxmind.com
 geoip.maxmind.com
-```
 
----
-
-#### Spec (SpecTrust)
-
-```
+Spec
 specprotected.com
 spectrust.com
-★ docs.specprotected.com         — Dokümantasyon
-★ engineering.specprotected.com  — Engineering Blog
-```
+docs.specprotected.com
+engineering.specprotected.com
 
----
-
-#### ActiveProspect / TrustedForm
-
-```
+ActiveProspect / TrustedForm
 activeprospect.com
 trustedform.com
-★ cert.trustedform.com   — Certificate endpoint
+cert.trustedform.com
 api.trustedform.com
 developers.activeprospect.com
 support.activeprospect.com
 community.activeprospect.com
-```
 
----
-
-#### Fraudlogix
-
-```
+Fraudlogix
 fraudlogix.com
-api.fraudlogix.com   — REST API (IP Risk Score + IVT)
-```
+api.fraudlogix.com
 
----
-
-### ▶ Click Fraud & Traffic Protection
-
----
-
-#### CHEQ
-
-```
+CHEQ
 cheq.ai
 events.cheq.ai
 cheqzone.com
 rti-us-east-1.cheqzone.com
 rti-eu-west-1.cheqzone.com
-```
 
----
-
-#### Anura
-
-```
+Anura
 anura.io
 direct.anura.io
 script.anura.io
@@ -961,13 +658,8 @@ docs.anura.io
 ads.anura.io
 ads2.anura.io
 go.anura.io
-```
 
----
-
-#### TrafficGuard
-
-```
+TrafficGuard
 trafficguard.ai
 api.trafficguard.ai
 api.gstage.trafficguard.ai
@@ -1072,57 +764,28 @@ www.click.gstage.trafficguard.ai
 www.click.trafficguard.ai
 www.tg-play.trafficguard.ai
 www.trafficguard.ai
-```
 
----
-
-#### ClickCease
-
-```
+ClickCease
 clickcease.com
 api.clickcease.com
 app.clickcease.com
-```
 
----
-
-#### ClickGUARD
-
-```
+ClickGUARD
 clickguard.com
 api.clickguard.com
 docs.api.clickguard.com
 help.clickguard.com
-```
 
----
-
-#### ClickPatrol
-
-```
+ClickPatrol
 clickpatrol.com
-```
 
----
-
-#### PPC Protect / Lunio
-
-```
+PPC Protect / Lunio
 lunio.ai
 ppcprotect.com
 trk.ppcprotect.com
 status.lunio.ai
-```
 
----
-
-### ▶ Click Fraud Detection
-
----
-
-#### Pixalate
-
-```
+Pixalate
 pixalate.com
 pixalate.net
 api.pixalate.com
@@ -1132,13 +795,8 @@ enterprise-api.pixalate.com
 ratings2.api.pixalate.com
 dashboardcdn.pixalate.com
 adrta.com
-```
 
----
-
-#### WhiteOps / HUMAN / Forensiq
-
-```
+WhiteOps / HUMAN / Forensiq
 whiteops.com
 looker.whiteops.com
 forensiq.com
@@ -1310,48 +968,24 @@ www.shopify-integration.impact.com
 www.thrive.impact.com
 www.videos.impact.com
 zoho-commerce.impact.com
-```
 
----
-
-#### GeoEdge
-
-```
+GeoEdge
 geoedge.com
 security-analytics.geoedge.com
 geoedge.net
 detector.geoedge.com
 api.geoedge.com
-```
 
----
-
-#### Confiant
-
-```
+Confiant
 confiant.com
 confiant.net
 cdn.confiant.com
 cdn.confiant-integrations.net
 confiant-integrations.net
-*.confiant-integrations.net   (WILDCARD)
+*.confiant-integrations.net
 matrix.confiant.com
-```
 
----
-```
-
----
-
----
-
-### ▶ CAPTCHA Providers
-
----
-
-#### reCAPTCHA (Google)
-
-```
+reCAPTCHA
 recaptcha.net
 www.recaptcha.net
 www.google.com
@@ -1360,13 +994,8 @@ recaptchaenterprise.googleapis.com
 www.gstatic.com
 fonts.gstatic.com
 apis.google.com
-```
 
----
-
-#### hCaptcha
-
-```
+hCaptcha
 hcaptcha.com
 hcaptcha.net
 newassets.hcaptcha.com
@@ -1374,15 +1003,10 @@ assets.hcaptcha.com
 api.hcaptcha.com
 js.hcaptcha.com
 imgs.hcaptcha.com
-*.hcaptcha.com   (WILDCARD)
+*.hcaptcha.com
 dashboard.hcaptcha.com
-```
 
----
-
-#### GeeTest
-
-```
+GeeTest
 geetest.com
 geetest.net
 static.geetest.com
@@ -1391,66 +1015,37 @@ gcaptcha4.geetest.com
 api-na.geetest.com
 api-eu.geetest.com
 api-ap.geetest.com
-*.geetest.com      (WILDCARD)
-*.geevisit.com     (WILDCARD) — Bot detection CDN
-*.gsensebot.com    (WILDCARD) — Bot scoring
-```
+*.geetest.com
+*.geevisit.com
+*.gsensebot.com
 
----
-
-#### FriendlyCAPTCHA
-
-```
+FriendlyCAPTCHA
 friendlycaptcha.com
 api.friendlycaptcha.com
 global.frcapi.com
 eu.frcapi.com
-★ eu-api.friendlycaptcha.eu   — EU-only GDPR endpoint
+eu-api.friendlycaptcha.eu
 friendlycaptcha.eu
 cdn.jsdelivr.net
-```
 
----
-
-#### MTCaptcha
-
-```
+MTCaptcha
 mtcaptcha.com
 service.mtcaptcha.com
 service2.mtcaptcha.com
-```
 
----
-
-#### KeyCAPTCHA
-
-```
+KeyCAPTCHA
 keycaptcha.com
 api.keycaptcha.com
 keycaptcha.ru
 backs.keycaptcha.com
 back10.keycaptcha.com
 back16.keycaptcha.com
-back*.keycaptcha.com   (WILDCARD)
-```
+back*.keycaptcha.com
 
----
-
-#### ConfirmHuman
-
-```
+ConfirmHuman
 confirmhuman.com
-```
 
----
-
-### ▶ Device Intelligence
-
----
-
-#### DeviceAtlas
-
-```
+DeviceAtlas
 deviceatlas.com
 deviceatlas.net
 api.deviceatlas.com
@@ -1461,13 +1056,8 @@ region1.deviceatlascloud.com
 region2.deviceatlascloud.com
 region3.deviceatlascloud.com
 api.deviceatlascloud.com
-```
 
----
-
-#### 51Degrees
-
-```
+51Degrees
 51degrees.com
 51degrees.net
 cloud.51degrees.com
@@ -1475,170 +1065,90 @@ developer.51degrees.com
 configure.51degrees.com
 docs.51degrees.com
 stats.51degrees.net
-```
 
----
-
-#### FraudLabsPro
-
-```
+FraudLabsPro
 fraudlabspro.com
 fraudlabspro.net
 api.fraudlabspro.com
-```
 
----
-
-#### TrustDecision
-
-```
+TrustDecision
 trustdecision.com
-★ apitd.net         — API base domain
-★ sg.apitd.net      — Singapore endpoint
-★ us.apitd.net      — US endpoint
-★ eu.apitd.net      — EU endpoint
-★ id.apitd.net      — Indonesia endpoint
-```
+apitd.net
+sg.apitd.net
+us.apitd.net
+eu.apitd.net
+id.apitd.net
 
----
-
-#### Shield
-
-```
+Shield
 shield.com
-```
 
----
-
-#### Incognia
-
-```
+Incognia
 incognia.com
 us.incognia.com
 developer.incognia.com
 docs.incognia.com
 metrics-assets.incognia.com
-```
 
----
-
-#### BioCatch
-
-```
+BioCatch
 biocatch.com
-```
 
----
-
-#### IPQS (IPQualityScore)
-
-```
+IPQS
 ipqualityscore.com
 us.ipqualityscore.com
 api.ipqualityscore.com
 ipqscdn.com
-```
 
----
-
-#### Verisoul
-
-```
+Verisoul
 verisoul.ai
 api.prod.verisoul.ai
-```
 
----
-
-#### JuicyScore
-
-```
+JuicyScore
 juicyscore.ai
 juicyscore.com
-```
 
----
-
-#### Trustfull
-
-```
+Trustfull
 trustfull.com
 fido.id
 api.fido.id
 docs.trustfull.com
-```
 
----
-
-#### Sensfrx
-
-```
+Sensfrx
 sensfrx.ai
 client.sensfrx.ai
 a.sensfrx.ai
 p.sensfrx.ai
 docs.sensfrx.ai
-```
 
----
-
-#### FOCAL by Mozn
-
-```
+FOCAL by Mozn
 getfocal.ai
 mozn.sa
 app.getfocal.ai
 api.getfocal.ai
-```
 
----
-
-#### Stytch
-
-```
+Stytch
 stytch.com
 telemetry.stytch.com
 elements.stytch.com
 api.stytch.com
 test.stytch.com
-```
 
----
-
-#### ID Dataweb
-
-```
+ID Dataweb
 iddataweb.com
 docs.iddataweb.com
-```
 
----
-
-#### Descope
-
-```
+Descope
 descope.com
 api.descope.com
 descopecdn.com
 static.descope.com
 auth.descope.com
-```
 
----
-
-#### Research Defender (Rep Data)
-
-```
+Research Defender
 researchdefender.com
 repdata.com
 api.researchdefender.com
-```
 
----
-
-#### Keyless
-
-```
+Keyless
 keyless.io
 api.keyless.io
 docs.keyless.io
