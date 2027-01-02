@@ -1,9 +1,6 @@
 VR ECOSYSTEM RESEARCH LIST
 
- META ECOSYSTEM
-
-### Meta Horizon Worlds ⚠️⚠️⚠️⚠️⚠️
-```
+Meta Horizon Worlds
 horizon.meta.com
 horizonworlds.meta.com
 oculus.com
@@ -11,10 +8,6 @@ oculusvr.com
 oculusrift.com
 oculuscdn.com
 meta.com
-```
-
-### Meta / Oculus API & Auth
-```
 graph.oculus.com
 secure.oculus.com
 auth.oculus.com
@@ -24,79 +17,19 @@ api.oculus.com
 cdn.oculus.com
 scontent.oculuscdn.com
 edge-chat.oculus.com
-```
-
-### Meta / Facebook Platform & CDN
-```
-facebook.com
-facebook.net
-fb.com
-fb.me
-fbcdn.net
-fbcdn.com
-fbsbx.com
-cdn.fbsbx.com
-facebook-hardware.com
-```
-
-### Meta / Facebook Graph & API
-```
-graph.facebook.com
-b-graph.facebook.com
-api.facebook.com
-b-api.facebook.com
-connect.facebook.net
-pixel.facebook.com
-upload.facebook.com
-rupload.facebook.com
-bigzipfiles.facebook.com
-l.facebook.com
-scgraph.facebook.com
-```
-
-### Meta / Facebook MQTT & Messaging
-```
-mqtt.c10r.facebook.com
-edge-mqtt.facebook.com
-edge-mqtt-shv-01-frc3.facebook.com
-mqtt-mini.facebook.com
-star.c10r.facebook.com
-star-mini.c10r.facebook.com
-portal.fb.com
-```
-
-### Meta / Facebook Telemetry & Analytics
-```
+work.meta.com
+devicemanager.meta.com
+www.oculus.com
+business.oculus.com
+avatars.meta.com
+avatar.meta.com
+presence.meta.com
 attn.tv
 tfbnw.net
 accountkit.com
 scontent.xx.fbcdn.net
-time.facebook.com
-```
 
-### Meta Enterprise & MDM
-```
-work.meta.com
-devicemanager.meta.com
-```
-
-### Meta Quest Store
-```
-www.oculus.com
-store.facebook.com
-business.oculus.com
-```
-
-### Meta Avatars & Presence
-```
-avatars.meta.com
-avatar.meta.com
-presence.meta.com
-```
- MAJOR SOSYAL VR PLATFORMS
-
-### VRChat ⚠️⚠️⚠️
-```
+VRChat
 vrchat.com
 vrchat.net
 www.vrchat.com
@@ -114,10 +47,8 @@ feedback.vrchat.com
 easyanticheat.net
 tilia.io
 thunes.com
-```
 
-### Rec Room ⚠️⚠️⚠️⚠️
-```
+Rec Room
 recroom.com
 rec.net
 api.rec.net
@@ -158,10 +89,8 @@ strings.rec.net
 strings-cdn.rec.net
 devportal.rec.net
 notifications.rec.net
-```
 
-### Second Life / Sansar ⚠️⚠️
-```
+Second Life / Sansar
 secondlife.com
 lindenlab.com
 sansar.com
@@ -181,11 +110,8 @@ api.secondlife.com
 secondlifegrid.net
 status.secondlifegrid.net
 id.secondlife.com
-lindenlab.freshdesk.com
-```
 
-### Spatial ⚠️⚠️
-```
+Spatial
 spatial.io
 spatial.net
 www.spatial.io
@@ -193,10 +119,8 @@ api.spatial.io
 cdn.spatial.io
 support.spatial.io
 toolkit.spatial.io
-```
 
-### Engage VR / Engage XR
-```
+Engage VR / Engage XR
 engagevr.io
 engagexr.io
 immersivevreducation.com
@@ -205,28 +129,22 @@ app.engagevr.io
 docs.engagevr.io
 support.engagevr.io
 portal.engagevr.io
-```
 
-### Arthur
-```
+Arthur
 arthur.digital
 meetinarthur.com
 api.arthur.digital
 newsroom.arthur.digital
 arthurtechnologies.zendesk.com
-```
 
-### Bigscreen VR
-```
+Bigscreen VR
 bigscreenvr.com
 bigscreenvr.net
 api.bigscreenvr.com
 store.bigscreenvr.com
 mybeyond.bigscreenvr.com
-```
 
-### ChilloutVR ⚠️
-```
+ChilloutVR
 abinteractive.net
 cvr.gg
 cck.cvr.gg
@@ -238,10 +156,8 @@ feedback.abinteractive.net
 hub.abinteractive.net
 chilloutvr.de
 docs.chilloutvr.net
-```
 
-### Resonite (NeosVR)
-```
+Resonite
 resonite.com
 api.resonite.com
 assets.resonite.com
@@ -254,11 +170,8 @@ uswest1.resonite.com
 au1.resonite.com
 japan1.resonite.com
 europe.resonite.com
-networktest.razortune.com
-```
 
-### Cluster (Japonya)
-```
+Cluster
 cluster.mu
 cluster.xyz
 api.cluster.mu
@@ -266,18 +179,14 @@ cdn.cluster.mu
 help.cluster.mu
 sdk.cluster.mu
 creator.cluster.mu
-```
 
-### Somnium Space
-```
+Somnium Space
 somniumspace.com
 somniumwave.com
 api.somniumspace.com
 store.somniumspace.com
-```
 
-### Decentraland
-```
+Decentraland
 decentraland.org
 dcl.gg
 play.decentraland.org
@@ -300,12 +209,8 @@ share.decentraland.zone
 events-notifier.decentraland.org
 events-notifier.decentraland.zone
 catalyst-monitor.decentraland.org
-livekit.io
-cloud.livekit.io
-```
 
-### The Sandbox
-```
+The Sandbox
 sandbox.game
 sandbox.io
 www.sandbox.game
@@ -314,17 +219,13 @@ developers.sandbox.game
 market.sandbox.game
 assets.sandbox.game
 dao.sandbox.game
-```
 
-### Hyperfy
-```
+Hyperfy
 hyperfy.io
 api.hyperfy.io
 docs.hyperfy.io
-```
 
-### Vircadia ✅ (Open Source)
-```
+Vircadia
 vircadia.com
 cdn.vircadia.com
 cdn-1.vircadia.com
@@ -332,56 +233,13 @@ docs.vircadia.dev
 docs.vircadia.com
 forum.vircadia.com
 apidocs.vircadia.dev
-```
 
----
-
-VR HARDWARE
-
-### Apple Vision Pro ⚠️⚠️
-```
+Apple Vision Pro
 apple.com
 visionpro.apple.com
 developer.apple.com
-spatial.apple.com
-apps.apple.com
-*.icloud.com
-*.mzstatic.com
-albert.apple.com
-captive.apple.com
-gs.apple.com
-humb.apple.com
-static.ips.apple.com
-tbsc.apple.com
-time-ios.apple.com
-time.apple.com
-*.push.apple.com
-deviceenrollment.apple.com
-deviceservices-external.apple.com
-gdmf.apple.com
-identity.apple.com
-iprofiles.apple.com
-mdmenrollment.apple.com
-vpp.itunes.apple.com
-*.appattest.apple.com
-axm-servicediscovery.apple.com
-*.business.apple.com
-appldnld.apple.com
-gg.apple.com
-mesu.apple.com
-updates.cdn-apple.com
-updates-http.cdn-apple.com
-xp.apple.com
-*.itunes.apple.com
-*.apps.apple.com
-amp-api.apps.apple.com
-appleid.cdn-apple.com
-idmsa.apple.com
-gateway.icloud.com
-```
 
-### HTC Vive / VIVERSE
-```
+HTC Vive / VIVERSE
 vive.com
 htc.com
 htcvive.com
@@ -405,10 +263,8 @@ news.viverse.com
 partners.viverse.com
 viverse.cn
 wavexr.com
-```
 
-### Pico / ByteDance ⚠️⚠️⚠️⚠️ (CHINA)
-```
+Pico / ByteDance
 picoxr.com
 pico-interactive.com
 api.picoxr.com
@@ -418,19 +274,15 @@ business.picoxr.com
 community.picoxr.com
 connectivitycheck.picovr.com
 connectivitycheck-global.picovr.com
-```
 
-### HP Reverb / Omnicept 
-```
+HP Reverb / Omnicept
 hp.com
 www.hp.com
 developers.hp.com
 omnicept-console.hpbp.io
 support.hp.com
-```
 
-### Pimax
-```
+Pimax
 pimax.com
 pimaxvr.com
 api.pimax.com
@@ -438,10 +290,8 @@ store.pimax.com
 community.pimax.com
 forum.pimax.com
 download.pimax.com
-```
 
-### Varjo ⚠️⚠️⚠️ (Enterprise — Eye tracking)
-```
+Varjo
 varjo.com
 developer.varjo.com
 account.varjo.com
@@ -452,10 +302,8 @@ portal.varjo.com
 telemetry.varjo.com
 api.varjo.com
 base.varjo.com
-```
 
-### Magic Leap (ML2 — ML1 EOL 2024)
-```
+Magic Leap
 magicleap.com
 magicleap.cloud
 magicleap.care
@@ -464,34 +312,23 @@ creator.magicleap.com
 developer-docs.magicleap.cloud
 forum.magicleap.cloud
 ml2-developer.magicleap.com
-```
 
-### Microsoft HoloLens
-```
+Microsoft HoloLens
 microsoft.com
 hololens.com
-applicationinsights.azure.com
-dc.services.visualstudio.com
-rt.services.visualstudio.com
-```
 
-### Lynx R1 
-```
+Lynx R1
 lynx-r.com
 portal.lynx-r.com
 lynx.miraheze.org
-```
 
-### Bigscreen Beyond
-```
+Bigscreen Beyond
 bigscreenvr.com
 bigscreenvr.net
 store.bigscreenvr.com
 mybeyond.bigscreenvr.com
-```
 
-### DPVR 
-```
+DPVR
 dpvr.com
 dpvr.cn
 dpvr-tech.com
@@ -500,81 +337,43 @@ developer.dpvr.com
 support.dpvr.com
 download.dpvr.com
 wearvr.com
-```
 
-### XREAL (Nreal) 
-```
+XREAL
 nreal.ai
 xreal.com
 developer.xreal.com
 docs.xreal.com
 xreal.gitbook.io
-```
 
-### ManageXR
-```
+ManageXR
 managexr.com
 managexrapi.com
 managexrcdn.com
-mighty-platform-prod.appspot.com
-us-central1-mighty-platform-prod.cloudfunctions.net
-mighty-platform-prod.firebaseio.com
-openrelay.metered.ca
-global.relay.metered.ca
-stun.relay.metered.ca
-time.android.com
-2.android.pool.ntp.org
-```
 
-### ArborXR
-```
+ArborXR
 arborxr.com
 xrdm.app
 *.xrdm.app
 abxr.us
 arborxrstatic.com
 network-test.arborxr.com
-```
 
-
-### Steam / SteamVR (Valve)
-```
-steampowered.com
-steamcommunity.com
-steamserver.net
-steamstatic.com
-steamcontent.com
-steamusercontent.com
-steam-chat.com
-steamcdn-a.akamaihd.net
-steambroadcast.akamaized.net
-partner.steamgames.com
-developer.valvesoftware.com
-```
-
-### SideQuest
-```
+SideQuest
 sidequestvr.com
 api.sidequestvr.com
 banter.sidequestvr.com
-```
 
-### iVRy
-```
+iVRy
 ivry.net
-``
 
-### VRoid Hub (Pixiv — Japonya)
-```
+VRoid Hub
 hub.vroid.com
 vroid.com
 api.vroid.com
 cdn.vroid.com
 developer.vroid.com
-```
 
-### Ready Player Me
-```
+Ready Player Me
 readyplayer.me
 readyplayer.dev
 api.readyplayer.me
@@ -584,44 +383,31 @@ avatars.readyplayer.me
 demo.readyplayer.me
 studio.readyplayer.me
 d1a370nemizbjq.cloudfront.net
-```
 
-
-### Sensorium Galaxy 
-```
+Sensorium Galaxy
 sensoriumgalaxy.com
 senso.live
 api.sensoriumgalaxy.com
 sensoriumxr.com
 app.sensoriumgalaxy.com
 dashboard.sensoriumgalaxy.com
-```
 
-### AMAZE (AmazeVR) 
-```
+AMAZE
 amazevr.com
 amazevrconcerts.com
 api.amazevr.com
 help.amazevr.com
 amazevr.zendesk.com
 txt-vrconcert.com
-```
 
-### Tribe XR (DJ Education)
-```
+Tribe XR
 tribexr.com
 api.tribexr.com
 help.tribexr.support
 docs.tribexr.com
 tribexr.chat
-```
 
----
-
-BEAT SABER ECOSYSTEM
-
-### Beat Saber ⚠️⚠️ (Meta owned)
-```
+Beat Saber
 beatsaber.com
 beatsabervr.com
 bsaber.com
@@ -631,32 +417,22 @@ bsmg.wiki
 bsmanager.io
 modelsaber.com
 vrcdn.live
-```
 
-### BeatLeader 
-```
+BeatLeader
 beatleader.xyz
 api.beatleader.xyz
 api.beatleader.com
 replay.beatleader.xyz
 cdn.replays.beatleader.xyz
 beatleader.wiki
-```
 
-### ScoreSaber 
-```
+ScoreSaber
 scoresaber.com
 cdn.scoresaber.com
 api.scoresaber.com
 docs.scoresaber.com
-```
 
----
-
-VR EDUCATION
-
-### ClassVR ⚠️⚠️⚠️
-```
+ClassVR
 classvr.com
 api.classvr.com
 portal.classvr.com
@@ -681,126 +457,84 @@ connect.learnpad.com
 *.eu-hub.link
 *.ap-hub.link
 *.me-hub.link
-```
 
-### Labster ⚠️⚠️
-```
+Labster
 labster.com
 api.labster.com
 simulations.labster.com
 app.labster.com
-```
 
-### Prisms VR ⚠️⚠️
-```
+Prisms VR
 prismsvr.com
 api.prismsvr.com
 dashboard.prismsvr.com
 app.prismsvr.com
-```
 
-### VirtualSpeech
-```
+VirtualSpeech
 virtualspeech.com
 *.virtualspeech.com
 api.virtualspeech.com
 app.virtualspeech.com
 dashboard.virtualspeech.com
-api.openai.com
-```
 
-### Wonda VR ⚠️⚠️
-```
+Wonda VR
 wondavr.com
 wonda.pro
 spaces.wondavr.com
 help.spaces.wondavr.com
 pro.wondavr.com
-```
 
----
-
-VR THERAPY/HEALTH
-
-### OxfordVR → BehaVR 
-```
+OxfordVR → BehaVR
 oxfordvr.org
 oxfordvr.co
 ovrhealth.com
 behavr.com
-```
 
-### AppliedVR 
-```
+AppliedVR
 appliedvr.io
 api.appliedvr.io
 portal.appliedvr.io
 app.appliedvr.io
-```
 
-### XRHealth 
-```
+XRHealth
 xr.health
 api.xr.health
 app.xr.health
 platform.xr.health
 portal.xr.health
 start.xr.health
-```
 
-### Rendever / Alcove 
-```
+Rendever / Alcove
 rendever.com
 api.rendever.com
 alcove.com
-```
 
-### Psious → PsyTech VR
-```
+Psious → PsyTech VR
 psious.com
 psytechvr.com
 psious.pro
-```
 
-### Floreo 
-```
+Floreo
 floreotech.com
 floreovr.com
 coach.floreovr.com
-```
 
-### Virtually Better (PTSD — VA)
-```
+Virtually Better
 virtuallybetter.com
 learn.virtuallybetter.com
-```
 
----
- VR FITNESS
-
-### Supernatural / Within 
-```
+Supernatural / Within
 getsupernatural.com
 within.co
-```
 
-### FitXR
-```
+FitXR
 fitxr.com
-```
 
-### Les Mills BODYCOMBAT VR
-```
+Les Mills BODYCOMBAT VR
 lesmills.com
 odders-lab.com
-```
 
----
-
- VR STREAMING 
-
-### LIV (Mixed Reality)
-```
+LIV
 liv.tv
 liv.app
 api.liv.tv
@@ -809,45 +543,33 @@ help.liv.tv
 livvr.zendesk.com
 docs.liv.tv
 portal.liv.tv
-```
 
-### OVR Toolkit
-```
+OVR Toolkit
 ovrtoolkit.co.uk
 wiki.ovrtoolkit.co.uk
 docs.ovrtoolkit.co.uk
-```
 
-### Virtual Desktop
-```
+Virtual Desktop
 vrdesktop.net
 api.vrdesktop.net
-```
 
-### ALVR ✅ (Open source)
-```
+ALVR
 alvr.dev
 alvr-org.github.io
 github.com/alvr-org
-```
 
-### Immersed / Visor
-```
+Immersed / Visor
 immersed.com
 api.immersed.com
 visor.com
 invest.immersed.com
 immersed.helpscoutdocs.com
-```
 
-### vSpatial
-```
+vSpatial
 vspatial.com
 api.vspatial.com
 downloads.vspatial.com
 support.vspatial.com
-```
 
-### Moonlight ✅ (Open source)
-```
+Moonlight
 moonlight-stream.org
