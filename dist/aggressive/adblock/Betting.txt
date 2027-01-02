@@ -1,6 +1,6 @@
 # ============================================================
 # BETTING BLOCKLIST - AGGRESSIVE
-# Total domains: 527
+# Total domains: 528
 # Generated: 2027-01-02 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -216,6 +216,7 @@
 ||fp.coinbase.com^
 ||fp.ggpoker.com^
 ||fp.livescorebet.com^
+||fp.mozzartbet.com^
 ||fp.pulsz.com^
 ||fp.underdogfantasy.com^
 ||fp.virginbet.com^

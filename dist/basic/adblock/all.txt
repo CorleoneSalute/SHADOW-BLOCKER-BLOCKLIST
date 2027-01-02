@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12380
+# Total domains: 12381
 # Generated: 2027-01-02 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -5458,6 +5458,7 @@
 ||fp.incognia.com^
 ||fp.infinitepay.io^
 ||fp.livescorebet.com^
+||fp.mozzartbet.com^
 ||fp.online-metrix.net^
 ||fp.passion.com^
 ||fp.prophaze.com^

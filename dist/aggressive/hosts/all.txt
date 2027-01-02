@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12904
+# Total domains: 12905
 # Generated: 2027-01-02 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -5657,6 +5657,7 @@
 0.0.0.0 fp.incognia.com
 0.0.0.0 fp.infinitepay.io
 0.0.0.0 fp.livescorebet.com
+0.0.0.0 fp.mozzartbet.com
 0.0.0.0 fp.online-metrix.net
 0.0.0.0 fp.passion.com
 0.0.0.0 fp.prophaze.com
