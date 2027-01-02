@@ -1,7 +1,7 @@
 # ============================================================
 # DIGITAL WALLET PAYMENT PROCESSOR BLOCKLIST - BASIC
-# Total domains: 101
-# Generated: 2027-01-01 (UTC) - auto-generated, do not edit by hand
+# Total domains: 102
+# Generated: 2027-01-02 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -83,6 +83,7 @@ sentry.payop.com
 sentry.squareup.com
 sentry.useepay.com
 sgtm.adyen.com
+sgtm.payoneer.com.cn.cdn.cloudflareanycast.net
 sgtm.skrill.com
 telemetry.sandbox.topperpay.com
 track-marketing.coins.ph

@@ -1,7 +1,7 @@
 # ============================================================
 # DIGITAL WALLET PAYMENT PROCESSOR BLOCKLIST - AGGRESSIVE
-# Total domains: 106
-# Generated: 2027-01-01 (UTC) - auto-generated, do not edit by hand
+# Total domains: 107
+# Generated: 2027-01-02 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -86,6 +86,7 @@
 0.0.0.0 sentry.squareup.com
 0.0.0.0 sentry.useepay.com
 0.0.0.0 sgtm.adyen.com
+0.0.0.0 sgtm.payoneer.com.cn.cdn.cloudflareanycast.net
 0.0.0.0 sgtm.skrill.com
 0.0.0.0 stat.tiara.kakaopay.com
 0.0.0.0 stats.paypal.com

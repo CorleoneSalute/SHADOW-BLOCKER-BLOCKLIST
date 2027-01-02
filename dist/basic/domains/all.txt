@@ -1,7 +1,7 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12373
-# Generated: 2027-01-01 (UTC) - auto-generated, do not edit by hand
+# Total domains: 12374
+# Generated: 2027-01-02 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
 
@@ -9639,6 +9639,7 @@ sgtm.militarycupid.com
 sgtm.muslima.com
 sgtm.nabidka.canalplus.com
 sgtm.nurx.com
+sgtm.payoneer.com.cn.cdn.cloudflareanycast.net
 sgtm.pinkcupid.com
 sgtm.planetwin365.it
 sgtm.pokerstars.be
