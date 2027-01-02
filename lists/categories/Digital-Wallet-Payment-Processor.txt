@@ -41,6 +41,7 @@ tracking.avangate.net
 # PAYONEER
 analytics.payoneer.com
 tracking.payoneer.com
+sgtm.payoneer.com.cn.cdn.cloudflareanycast.net
 
 # PAYTM
 ads.paytm.com
