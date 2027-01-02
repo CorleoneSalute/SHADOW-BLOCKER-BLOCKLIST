@@ -1,6 +1,6 @@
 # ============================================================
 # AD NETWORK BLOCKLIST - BASIC
-# Total domains: 2897
+# Total domains: 2903
 # Generated: 2027-01-02 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -229,6 +229,9 @@
 0.0.0.0 admedia.ro
 0.0.0.0 admeta.com
 0.0.0.0 admeta.network
+0.0.0.0 admetric.pro
+0.0.0.0 admetrics.io
+0.0.0.0 admetricx.com
 0.0.0.0 admix.in
 0.0.0.0 admixer.biz
 0.0.0.0 admixer.co.kr
@@ -485,6 +488,7 @@
 0.0.0.0 adtrck.online
 0.0.0.0 adtrck.org
 0.0.0.0 adtrck.pro
+0.0.0.0 adtribute.io
 0.0.0.0 adtryx.com
 0.0.0.0 adup-tech.com
 0.0.0.0 aduwant.com
@@ -821,6 +825,7 @@
 0.0.0.0 atiads.tv
 0.0.0.0 atjleads.com
 0.0.0.0 atozadvert.com
+0.0.0.0 attributionapp.com
 0.0.0.0 auction-load.unityads.unity3d.com
 0.0.0.0 auction.bidmachine.io
 0.0.0.0 auction.unityads.unity3d.com
@@ -1749,6 +1754,7 @@
 0.0.0.0 mediawoot.com
 0.0.0.0 meridian.sovrn.com
 0.0.0.0 metrics.applovin.com
+0.0.0.0 metricx.ai
 0.0.0.0 mfadsrvr.com
 0.0.0.0 mgid.com
 0.0.0.0 mgid.net

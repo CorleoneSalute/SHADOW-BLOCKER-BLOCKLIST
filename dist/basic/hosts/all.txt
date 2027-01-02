@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12374
+# Total domains: 12380
 # Generated: 2027-01-02 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -555,8 +555,11 @@
 0.0.0.0 admedia.ro
 0.0.0.0 admeta.com
 0.0.0.0 admeta.network
+0.0.0.0 admetric.pro
 0.0.0.0 admetrica.yandex.com
 0.0.0.0 admetrica.yandex.com.tr
+0.0.0.0 admetrics.io
+0.0.0.0 admetricx.com
 0.0.0.0 admin-advertising.roku.com
 0.0.0.0 admitad.com
 0.0.0.0 admix.in
@@ -1228,6 +1231,7 @@
 0.0.0.0 adtrck.online
 0.0.0.0 adtrck.org
 0.0.0.0 adtrck.pro
+0.0.0.0 adtribute.io
 0.0.0.0 adtryx.com
 0.0.0.0 adts.lgtvcommon.com
 0.0.0.0 adult.xyz
@@ -3167,6 +3171,7 @@
 0.0.0.0 attribution.branch.io
 0.0.0.0 attribution.remerge.io
 0.0.0.0 attribution.zetaglobal.com
+0.0.0.0 attributionapp.com
 0.0.0.0 au-info-lgsmartad-com.aws-prd.net
 0.0.0.0 au-rdx2-lgtvsdp-com.aws-prd.net
 0.0.0.0 au.ff.avast.sec.miui.com
@@ -7463,6 +7468,7 @@
 0.0.0.0 metricscdn2.eu.veri-das.com
 0.0.0.0 metricsha-drcn.dt.dbankcloud.cn
 0.0.0.0 metricstm.podcastle.ai
+0.0.0.0 metricx.ai
 0.0.0.0 metrika-api.yandex.com
 0.0.0.0 metrika-api.yandex.com.tr
 0.0.0.0 metrika.yandex.bymetrika.yandex.com

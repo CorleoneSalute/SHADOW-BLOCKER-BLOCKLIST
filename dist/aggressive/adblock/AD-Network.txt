@@ -1,6 +1,6 @@
 # ============================================================
 # AD NETWORK BLOCKLIST - AGGRESSIVE
-# Total domains: 2907
+# Total domains: 2913
 # Generated: 2027-01-02 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -229,6 +229,9 @@
 ||admedia.ro^
 ||admeta.com^
 ||admeta.network^
+||admetric.pro^
+||admetrics.io^
+||admetricx.com^
 ||admix.in^
 ||admixer.biz^
 ||admixer.co.kr^
@@ -486,6 +489,7 @@
 ||adtrck.online^
 ||adtrck.org^
 ||adtrck.pro^
+||adtribute.io^
 ||adtryx.com^
 ||adup-tech.com^
 ||aduwant.com^
@@ -823,6 +827,7 @@
 ||atiads.tv^
 ||atjleads.com^
 ||atozadvert.com^
+||attributionapp.com^
 ||auction-load.unityads.unity3d.com^
 ||auction.bidmachine.io^
 ||auction.unityads.unity3d.com^
@@ -1755,6 +1760,7 @@
 ||mediawoot.com^
 ||meridian.sovrn.com^
 ||metrics.applovin.com^
+||metricx.ai^
 ||mfadsrvr.com^
 ||mgid.com^
 ||mgid.net^

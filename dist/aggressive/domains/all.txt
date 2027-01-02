@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12898
+# Total domains: 12904
 # Generated: 2027-01-02 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -579,8 +579,11 @@ admedia.network
 admedia.ro
 admeta.com
 admeta.network
+admetric.pro
 admetrica.yandex.com
 admetrica.yandex.com.tr
+admetrics.io
+admetricx.com
 admin-advertising.roku.com
 admitad.com
 admix.in
@@ -1274,6 +1277,7 @@ adtrck.net
 adtrck.online
 adtrck.org
 adtrck.pro
+adtribute.io
 adtryx.com
 adts.lgtvcommon.com
 adult.xyz
@@ -3238,6 +3242,7 @@ attribution.adikteev.com
 attribution.branch.io
 attribution.remerge.io
 attribution.zetaglobal.com
+attributionapp.com
 au-info-lgsmartad-com.aws-prd.net
 au-rdx2-lgtvsdp-com.aws-prd.net
 au.ff.avast.sec.miui.com
@@ -7762,6 +7767,7 @@ metricscdn.veri-das.com
 metricscdn2.eu.veri-das.com
 metricsha-drcn.dt.dbankcloud.cn
 metricstm.podcastle.ai
+metricx.ai
 metrika-api.yandex.com
 metrika-api.yandex.com.tr
 metrika.yandex.bymetrika.yandex.com
