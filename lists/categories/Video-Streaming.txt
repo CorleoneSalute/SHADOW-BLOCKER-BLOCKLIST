@@ -774,6 +774,14 @@ analytics.mamadays.tv
  s-iads.svc.litv.tv
  liad.tv
 
+ # América Televisión (América TV)
+
+ e-ad.americatv.com.pe
+ g-e-ad.americatv.com.pe
+ s-ad.americatv.com.pe
+ ad.amtv.pe
+ s2.ad.amtv.pe
+
 # ============================================================
 # SPORT STREAMING
 # ============================================================
