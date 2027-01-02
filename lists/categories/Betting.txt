@@ -927,3 +927,7 @@ trk.888bets.co.ao
 
 events.pokerskill.com
 stats.fun.country
+
+# Mozzartbet
+
+fp.mozzartbet.com
