@@ -7372,6 +7372,7 @@ assets.channelplay.in
 assets.datarize.ai
 assets.eafit.edu.co
 assets.estudioseconomicos.co
+assets.experticity.com
 assets.garron.blog
 assets.garron.me
 assets.mikeroulston.com
@@ -7800,6 +7801,7 @@ azveac.pearl.ch
 azwucq.locservice.fr
 azwxpp.nequittezpas.jp
 azxhnt.uniformadvantage.com
+b-0.hexagon-cdn.com
 b.aecf.org
 b.allsecur.nl
 b.arenum.games
@@ -9371,6 +9373,7 @@ cdn.sy-d.io
 cdn.usefathom.com
 cdn.visits.dqapis.com
 cdn1.skrill.com
+cdn2.pantheon.io
 cdn7.baunetz.de
 cdnaffs.com
 cdnhst.xyz
@@ -10690,6 +10693,7 @@ cosmicsculptor.com
 cosmosjackson.com
 cosplaygalaxy.com
 cost1action.com
+costatips.com
 costumeoffers.com
 costwinner.com
 cotemaison.np6.com
@@ -11366,6 +11370,7 @@ d2o9p5vky89u4e.cloudfront.net
 d2oh4tlt9mrke9.cloudfront.net
 d2pozfvrp52dk4.cloudfront.net
 d2pt12ct4kmq21.cloudfront.net
+d2q7q67367cbre.cloudfront.net
 d2r1yp2w7bby2u.cloudfront.net
 d2rnkf2kqy5m6h.cloudfront.net
 d2t77mnxyo7adj.cloudfront.net
@@ -13671,6 +13676,7 @@ electronics.edm.globalsources.com
 electronics.sony-latin.com
 electronics.tradeshow.globalsources.com
 elegantboulevard.com
+elfbean.com
 elgas.actonservice.com
 elgreco.openapp.link
 elia.thermofisher.com
@@ -15333,6 +15339,7 @@ flashplayerfeedback.adobe.com
 flashstats.libsyn.com
 flashtexting.com
 flatpebble.com
+flauntsocial.com
 flavors.firmenich.com
 flcounter.com
 fldoai.municipal.com
@@ -16019,6 +16026,7 @@ gdt.qq.com
 gea-exchange-03.net.jumia.ug
 gear.echovisuals.com
 gearbubbles.com
+gearhero.net
 gecfnc.foresight.jp
 geckohost.net
 gedozw.autoscout24.cz
@@ -17226,6 +17234,7 @@ guoshipartners.com
 guq9.vente-unique.it
 gurgle.pcmag.com
 gurgle.spiceworks.com
+guruinsiders.com
 gus.host
 gustocooking.com
 gustygrandmother.com
@@ -26410,6 +26419,7 @@ mieru-ca.com
 miexgq.forevernew.co.nz
 mightyspiders.com
 mikelperaia.openapp.link
+mikesvilla.com
 mill-all.actonservice.com
 millhouses.com
 millswell.com
@@ -28859,6 +28869,7 @@ petal.calyxflowers.com
 petametrics.com
 petitechili.com
 pets.channeladvisor.com
+petsofas.com
 pevftg.shopee.sg
 peyqvn.falke.com
 pf.a23.in
@@ -29572,6 +29583,7 @@ primavera.actonservice.com
 prime.net.jumia.co.tz
 prime.rambler.ru
 primer.typekit.net
+primesfocus.com
 princessbeak.com
 printasylum.com
 priority-app.hotdoc.com.au
@@ -29622,6 +29634,7 @@ prod-foxkit.kts.fox
 prod.ew.srp.navigacloud.com
 prod.fennec.atp.fox
 prod.nitrosniffer.ottogroup.io
+prod.pyxis.atp.fox
 prod.tahoe-analytics.publishers.advertising.a2z.com
 prod.tracking.refinitiv.com
 proditor.sparda.de
@@ -29941,6 +29954,7 @@ pyqfjx.medwing.com
 pyramidarts.net
 pyrexar.actonservice.com
 pyrkxp.novafotograf.com
+pythonedge.com
 pytxsn.najlacnejsisport.sk
 pywiia.lfmall.co.kr
 pyxjkx.springjapan.com
@@ -30433,6 +30447,7 @@ recipearena.com
 recipediner.com
 recipepile.net
 recipepin.com
+recklesscoffee.com
 reco.target2sell.com
 recognified.net
 reconditeprison.com
@@ -31263,6 +31278,7 @@ s.metrics.artistsnetwork.com
 s.metrics.skyandtelescope.com
 s.metroland.com
 s.mississauga.com
+s.mozzartbet.com
 s.musicradio.com
 s.muskokaregion.com
 s.mygl.in
@@ -31939,6 +31955,7 @@ sayyac.net
 sb.mynewplace.com
 sbbanalytics.com
 sbc-app-links.specialized.com
+sbc.digitalocean.com
 sbcomniture.focus.de
 sbdhdq.zeeman.com
 sbeacon.sina.com.cn
@@ -33497,6 +33514,7 @@ smartselling.cz
 smartworksforme.actonservice.com
 smartytouch.co
 smartzonessva.com
+smashingants.com
 smashquartz.com
 smashshoe.com
 smashsurprise.com
@@ -37631,6 +37649,7 @@ sst.bwt.com
 sst.colemanfurniture.com
 sst.cooperativa.cl
 sst.fdiintelligence.com
+sst.gocar.be
 sst.koelewijn.nl
 sst.leroymerlin.pl
 sst.merchology.com
@@ -39198,6 +39217,7 @@ stnt.sky.de
 stockerator.com
 stockingsleet.com
 stockingsneeze.com
+stockspairs.com
 stocktheme.com
 stomachscience.com
 stonecalcom.com
@@ -39275,6 +39295,7 @@ strawburn.com
 strawroute.com
 stream-log.dditscdn.com
 stream.corporatefinanceinstitute.com
+stream.sociofyme.com
 streams.cablecar.sph.com.sg
 streamsend.com
 streamstats.prd.dlive.tv
@@ -44379,6 +44400,7 @@ tugngs.tui.com
 tuinfra.com
 tulip18.com
 tumbleicicle.com
+tundraprime.com
 tune.sckmediatv.com
 tuneupcoffee.com
 tunnl.com
