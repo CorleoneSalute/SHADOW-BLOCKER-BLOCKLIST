@@ -1,7 +1,7 @@
 AD NETWORK BLOCKLIST 
 
 # Total domains: 2907
-# Total platforms: 564
+# Total platforms: 570
 # Last update: 2027/01/01
 # Note: trailing "!" marks a domain as aggressive-only
 
@@ -4553,3 +4553,27 @@ sublime-skinz.com
 
 forgeplatform.io
 forgeplatform-ssp.com
+
+# Attribution
+
+attributionapp.com
+
+# Adtribute
+
+adtribute.io
+
+# AdMetricx
+
+admetricx.com
+
+# Metricx
+
+metricx.ai
+
+# Admetrics
+
+admetrics.io
+
+# AdMetric
+
+admetric.pro
