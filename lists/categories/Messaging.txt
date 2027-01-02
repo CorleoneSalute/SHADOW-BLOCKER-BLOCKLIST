@@ -85,3 +85,8 @@ ads-billing.discord.s3.amazonaws.com
 
 sentry.yalla.live
 sentry.yallapay.live
+
+# mychat.to
+
+ads.mychat.to
+ads1.mychat.to
