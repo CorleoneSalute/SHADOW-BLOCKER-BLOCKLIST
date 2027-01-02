@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - BASIC
-# Total domains: 12386
+# Total domains: 12388
 # Generated: 2027-01-02 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -861,6 +861,7 @@
 0.0.0.0 ads.mozilla.org
 0.0.0.0 ads.mrgreen.com
 0.0.0.0 ads.mxplayer.in
+0.0.0.0 ads.mychat.to
 0.0.0.0 ads.myfitnesspal.com
 0.0.0.0 ads.namava.tv
 0.0.0.0 ads.naver.com
@@ -972,6 +973,7 @@
 0.0.0.0 ads.zynga.com
 0.0.0.0 ads1-adnow.com
 0.0.0.0 ads1.huawei.com
+0.0.0.0 ads1.mychat.to
 0.0.0.0 ads1.reddit.com
 0.0.0.0 ads1.speedbit.com
 0.0.0.0 ads1.textra.me

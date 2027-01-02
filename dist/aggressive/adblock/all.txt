@@ -1,6 +1,6 @@
 # ============================================================
 # FULL BLOCKLIST - AGGRESSIVE
-# Total domains: 12910
+# Total domains: 12912
 # Generated: 2027-01-02 (UTC) - auto-generated, do not edit by hand
 # Source: lists/categories/ (canonical master files)
 # ============================================================
@@ -894,6 +894,7 @@
 ||ads.mozilla.org^
 ||ads.mrgreen.com^
 ||ads.mxplayer.in^
+||ads.mychat.to^
 ||ads.myfitnesspal.com^
 ||ads.namava.tv^
 ||ads.naver.com^
@@ -1009,6 +1010,7 @@
 ||ads.zynga.com^
 ||ads1-adnow.com^
 ||ads1.huawei.com^
+||ads1.mychat.to^
 ||ads1.reddit.com^
 ||ads1.speedbit.com^
 ||ads1.textra.me^
