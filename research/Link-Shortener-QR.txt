@@ -1,1015 +1,966 @@
 LINK SHORTENERS & QR RESEARCH LIST
-============================================
 
-============================================
-🔴 TIER 1: MAJOR COMMERCIAL SHORTENERS
-============================================
-
-BITLY - Market Leader
-0.0.0.0 bit.ly
-0.0.0.0 bitly.com
-0.0.0.0 j.mp
-0.0.0.0 bitly.is
-0.0.0.0 on.bitly.com
-0.0.0.0 bitly.ws
-0.0.0.0 developers.bitly.com
-0.0.0.0 api-ssl.bitly.com
-0.0.0.0 api.bitly.com
-0.0.0.0 app.bitly.com
-0.0.0.0 cdn.bitly.com
-0.0.0.0 static.bitly.com
-0.0.0.0 tracking.bitly.com
-0.0.0.0 analytics.bitly.com
-0.0.0.0 oauth.bitly.com
-0.0.0.0 cname.bitly.com
-0.0.0.0 marketplace.bitly.com
-0.0.0.0 webhooks.bitly.com
-0.0.0.0 login.bitly.com
-0.0.0.0 support.bitly.com
-0.0.0.0 blog.bitly.com
-0.0.0.0 pages.bitly.com
-0.0.0.0 bitly.lc
-0.0.0.0 bityl.co
+BITLY
+bit.ly
+bitly.com
+j.mp
+bitly.is
+on.bitly.com
+bitly.ws
+developers.bitly.com
+api-ssl.bitly.com
+api.bitly.com
+app.bitly.com
+cdn.bitly.com
+static.bitly.com
+tracking.bitly.com
+analytics.bitly.com
+oauth.bitly.com
+cname.bitly.com
+marketplace.bitly.com
+webhooks.bitly.com
+login.bitly.com
+support.bitly.com
+blog.bitly.com
+pages.bitly.com
+bitly.lc
+bityl.co
 
 REBRANDLY
-0.0.0.0 rebrandly.com
-0.0.0.0 rebrand.ly
-0.0.0.0 rb.gy
-0.0.0.0 cdn.rebrandly.com
-0.0.0.0 api.rebrandly.com
-0.0.0.0 app.rebrandly.com
-0.0.0.0 dashboard.rebrandly.com
-0.0.0.0 tracking.rebrandly.com
-0.0.0.0 auth.rebrandly.com
+rebrandly.com
+rebrand.ly
+rb.gy
+cdn.rebrandly.com
+api.rebrandly.com
+app.rebrandly.com
+dashboard.rebrandly.com
+tracking.rebrandly.com
+auth.rebrandly.com
 
 SHORT.IO
-0.0.0.0 short.io
-0.0.0.0 short.cm
-0.0.0.0 shrt.li
-0.0.0.0 shortcm.li
-0.0.0.0 api.short.io
-0.0.0.0 app.short.io
-0.0.0.0 analytics.short.io
-0.0.0.0 status.short.io
-0.0.0.0 blog.short.io
-0.0.0.0 help.short.io
-0.0.0.0 docs.short.io
-0.0.0.0 shortcm.xyz
+short.io
+short.cm
+shrt.li
+shortcm.li
+api.short.io
+app.short.io
+analytics.short.io
+status.short.io
+blog.short.io
+help.short.io
+docs.short.io
+shortcm.xyz
 
 TINYURL
-0.0.0.0 tinyurl.com
-0.0.0.0 tiny.cc
-0.0.0.0 preview.tinyurl.com
-0.0.0.0 tinyurl.support
-0.0.0.0 helpdesk.tinyurl.com
-0.0.0.0 api.tinyurl.com
-0.0.0.0 tinyurl.app
-0.0.0.0 tinyurl.hu
-0.0.0.0 tinyurl.mobi
+tinyurl.com
+tiny.cc
+preview.tinyurl.com
+tinyurl.support
+helpdesk.tinyurl.com
+api.tinyurl.com
+tinyurl.app
+tinyurl.hu
+tinyurl.mobi
 
-============================================
-
-============================================
-🔴 TIER 3: REGIONAL SHORTENERS
-============================================
-
-ANONYMOUS (PRIVACY-FOCUSED)
-0.0.0.0 is.gd
-0.0.0.0 v.gd
-0.0.0.0 da.gd
+ANONYMOUS
+is.gd
+v.gd
+da.gd
 
 RUSSIA
-0.0.0.0 clk.ru
-0.0.0.0 vk.cc
-0.0.0.0 to.ly
-0.0.0.0 rlu.ru
-0.0.0.0 vk-cc.com
-0.0.0.0 goo.su
-0.0.0.0 6url.ru
-0.0.0.0 surl.li
-# Yandex shortener
-0.0.0.0 clck.ru
-0.0.0.0 b23.ru
-0.0.0.0 go-link.ru
-0.0.0.0 kurl.ru
-0.0.0.0 urla.ru
-0.0.0.0 ezstat.ru
+clk.ru
+vk.cc
+to.ly
+rlu.ru
+vk-cc.com
+goo.su
+6url.ru
+surl.li
+clck.ru
+b23.ru
+go-link.ru
+kurl.ru
+urla.ru
+ezstat.ru
 
 CHINA
-0.0.0.0 suo.im
-0.0.0.0 dwz.cn
-0.0.0.0 t.cn
-0.0.0.0 url.cn
-0.0.0.0 163.fm
-0.0.0.0 t.itc.cn
-0.0.0.0 sinaurl.cn
-0.0.0.0 y.m.cn
-0.0.0.0 w.url.cn
-0.0.0.0 sourl.cn
-0.0.0.0 urlify.cn
-0.0.0.0 b23.tv
+suo.im
+dwz.cn
+t.cn
+url.cn
+163.fm
+t.itc.cn
+sinaurl.cn
+y.m.cn
+w.url.cn
+sourl.cn
+urlify.cn
+b23.tv
 
 VIETNAM
-0.0.0.0 bc.vc
-0.0.0.0 bcvc.live
+bc.vc
+bcvc.live
 
 JAPAN
-0.0.0.0 urx.nu
-0.0.0.0 ux.nu
+urx.nu
+ux.nu
 
 KOREA
-0.0.0.0 han.gl
-0.0.0.0 bitly.kr
-0.0.0.0 vo.la
+han.gl
+bitly.kr
+vo.la
 
 BRAZIL
-0.0.0.0 migre.me
+migre.me
 
 INDIA
-0.0.0.0 cut.li
+cut.li
 
 INDONESIA
-0.0.0.0 s.id
-0.0.0.0 home.s.id
-0.0.0.0 support.s.id
-0.0.0.0 helpdesk.s.id
-0.0.0.0 api.s.id
-0.0.0.0 blog.s.id
-0.0.0.0 microsite.s.id
-0.0.0.0 safe.s.id
-0.0.0.0 go.s.id
-0.0.0.0 analytics.s.id
-0.0.0.0 adm.s.id
-0.0.0.0 nl.s.id
+s.id
+home.s.id
+support.s.id
+helpdesk.s.id
+api.s.id
+blog.s.id
+microsite.s.id
+safe.s.id
+go.s.id
+analytics.s.id
+adm.s.id
+nl.s.id
 
 UKRAINE/RUSSIA
-0.0.0.0 once.to
-0.0.0.0 1e.to
+once.to
+1e.to
 
-TAIWAN - LIHI NETWORK
-0.0.0.0 lihi.biz
-0.0.0.0 lihi.cc
-0.0.0.0 lihi.one
-0.0.0.0 lihi.pro
-0.0.0.0 lihi.tv
-0.0.0.0 lihi.vip
-0.0.0.0 lihi1.cc
-0.0.0.0 lihi1.com
-0.0.0.0 lihi1.me
-0.0.0.0 lihi2.cc
-0.0.0.0 lihi2.com
-0.0.0.0 lihi2.me
-0.0.0.0 lihi3.cc
-0.0.0.0 lihi3.com
-0.0.0.0 lihi3.me
-0.0.0.0 lihipro.com
-0.0.0.0 lihivip.com
-
-============================================
-🔴 TIER 4: MALICIOUS/SPAM
-============================================
+TAIWAN
+lihi.biz
+lihi.cc
+lihi.one
+lihi.pro
+lihi.tv
+lihi.vip
+lihi1.cc
+lihi1.com
+lihi1.me
+lihi2.cc
+lihi2.com
+lihi2.me
+lihi3.cc
+lihi3.com
+lihi3.me
+lihipro.com
+lihivip.com
 
 ADF.LY NETWORK
-0.0.0.0 adf.ly
-0.0.0.0 j.gs
-0.0.0.0 q.gs
-0.0.0.0 u.bb
-0.0.0.0 ay.gy
-0.0.0.0 atominik.com
-0.0.0.0 cdn.adf.ly
-0.0.0.0 login.adf.ly
-0.0.0.0 logo.adf.ly
-0.0.0.0 static.adf.ly
-0.0.0.0 support.adf.ly
-0.0.0.0 v1.adf.ly
-0.0.0.0 web1.adf.ly
-0.0.0.0 s1-adfly.com
-0.0.0.0 cdn.ay.gy
-0.0.0.0 login.ay.gy
-0.0.0.0 microify.com
-0.0.0.0 bluenik.com
-0.0.0.0 tinyium.com
-0.0.0.0 babblecase.com
-0.0.0.0 riffhold.com
-0.0.0.0 pintient.com
-0.0.0.0 battleate.com
-0.0.0.0 casualient.com
-0.0.0.0 mmoity.com
-0.0.0.0 getrom.net
-0.0.0.0 zo.ee
-0.0.0.0 atomcurve.com
-0.0.0.0 bitigee.com
-0.0.0.0 flyserve.co
-0.0.0.0 tinyical.com
-0.0.0.0 picocurl.com
-0.0.0.0 simizer.com
-0.0.0.0 dataurbia.com
-0.0.0.0 viahold.com
-0.0.0.0 api.adf.ly
-0.0.0.0 kb.adf.ly
-0.0.0.0 v2.adf.ly
-0.0.0.0 mail.adf.ly
-0.0.0.0 custom.adf.ly
-0.0.0.0 api.ay.gy
-0.0.0.0 web3.adf.ly
-0.0.0.0 adult.xyz
-0.0.0.0 acconpit.com
-0.0.0.0 aciterar.com
-0.0.0.0 aclabink.com
-0.0.0.0 activeation.com
-0.0.0.0 activeterium.com
-0.0.0.0 agileurbia.com
-0.0.0.0 android-zone.org
-0.0.0.0 anthargo.com
-0.0.0.0 aporasal.net
-0.0.0.0 aspedrom.com
-0.0.0.0 atabencot.net
-0.0.0.0 atharori.net
-0.0.0.0 beteshis.com
-0.0.0.0 blaleela.com
-0.0.0.0 botemoda.com
-0.0.0.0 briskrange.com
-0.0.0.0 brisktopia.com
-0.0.0.0 caneddir.com
-0.0.0.0 cesinthi.com
-0.0.0.0 chinnica.net
-0.0.0.0 cigorsica.com
-0.0.0.0 clesolea.com
-0.0.0.0 coginator.com
-0.0.0.0 cogismith.com
-0.0.0.0 combostruct.com
-0.0.0.0 cowner.net
-0.0.0.0 crefranek.com
-0.0.0.0 criarysm.com
-0.0.0.0 dapalan.com
-0.0.0.0 dashsphere.com
-0.0.0.0 deciomm.com
-0.0.0.0 detonnot.com
-0.0.0.0 ducolomal.com
-0.0.0.0 ecleneue.com
-0.0.0.0 eleburic.com
-0.0.0.0 ethobleo.com
-0.0.0.0 eunsetee.com
-0.0.0.0 evassmat.com
-0.0.0.0 evolterr.com
-0.0.0.0 extrecey.com
-0.0.0.0 fainbory.com
-0.0.0.0 fasttory.com
-0.0.0.0 fawright.com
-0.0.0.0 fiaharam.net
-0.0.0.0 fumacrom.com
-0.0.0.0 furtelec.com
-0.0.0.0 gatustox.net
-0.0.0.0 gdanstum.net
-0.0.0.0 gloyah.net
-0.0.0.0 greponozy.com
-0.0.0.0 gusimp.net
-0.0.0.0 hideadew.com
-0.0.0.0 hinafinea.com
-0.0.0.0 homoluath.com
-0.0.0.0 hopigrarn.com
-0.0.0.0 hurirk.net
-0.0.0.0 infopade.com
-0.0.0.0 intamema.com
-0.0.0.0 ivononic.com
-0.0.0.0 kaitect.com
-0.0.0.0 keistaru.com
-0.0.0.0 kializer.com
-0.0.0.0 kibuilder.com
-0.0.0.0 kimechanic.com
-0.0.0.0 kudoflow.com
-0.0.0.0 larati.net
-0.0.0.0 legeerook.com
-0.0.0.0 libittarc.com
-0.0.0.0 linkjaunt.com
-0.0.0.0 locinealy.com
-0.0.0.0 lopoteam.com
-0.0.0.0 maetrimal.com
-0.0.0.0 meriabub.net
-0.0.0.0 metastead.com
-0.0.0.0 morebatet.com
-0.0.0.0 motriael.com
-0.0.0.0 movincle.com
-0.0.0.0 neswery.com
-0.0.0.0 nimbleinity.com
-0.0.0.0 onisedeo.com
-0.0.0.0 onizatop.net
-0.0.0.0 optitopt.com
-0.0.0.0 orablyro.com
-0.0.0.0 pheecith.com
-0.0.0.0 pladollmo.com
-0.0.0.0 prereheus.com
-0.0.0.0 quainator.com
-0.0.0.0 quamiller.com
-0.0.0.0 raboninco.com
-0.0.0.0 rainonit.com
-0.0.0.0 rantenah.com
-0.0.0.0 rapidteria.com
-0.0.0.0 rapidtory.com
-0.0.0.0 regecish.net
-0.0.0.0 scapognel.com
-0.0.0.0 scuseami.net
-0.0.0.0 skamaker.com
-0.0.0.0 skamason.com
-0.0.0.0 sluppend.com
-0.0.0.0 smeartha.com
-0.0.0.0 sprysphere.com
-0.0.0.0 stratoplot.com
-0.0.0.0 streamvoyage.com
-0.0.0.0 svencrai.com
+adf.ly
+j.gs
+q.gs
+u.bb
+ay.gy
+atominik.com
+cdn.adf.ly
+login.adf.ly
+logo.adf.ly
+static.adf.ly
+support.adf.ly
+v1.adf.ly
+web1.adf.ly
+s1-adfly.com
+cdn.ay.gy
+login.ay.gy
+microify.com
+bluenik.com
+tinyium.com
+babblecase.com
+riffhold.com
+pintient.com
+battleate.com
+casualient.com
+mmoity.com
+getrom.net
+zo.ee
+atomcurve.com
+bitigee.com
+flyserve.co
+tinyical.com
+picocurl.com
+simizer.com
+dataurbia.com
+viahold.com
+api.adf.ly
+kb.adf.ly
+v2.adf.ly
+mail.adf.ly
+custom.adf.ly
+api.ay.gy
+web3.adf.ly
+adult.xyz
+acconpit.com
+aciterar.com
+aclabink.com
+activeation.com
+activeterium.com
+agileurbia.com
+android-zone.org
+anthargo.com
+aporasal.net
+aspedrom.com
+atabencot.net
+atharori.net
+beteshis.com
+blaleela.com
+botemoda.com
+briskrange.com
+brisktopia.com
+caneddir.com
+cesinthi.com
+chinnica.net
+cigorsica.com
+clesolea.com
+coginator.com
+cogismith.com
+combostruct.com
+cowner.net
+crefranek.com
+criarysm.com
+dapalan.com
+dashsphere.com
+deciomm.com
+detonnot.com
+ducolomal.com
+ecleneue.com
+eleburic.com
+ethobleo.com
+eunsetee.com
+evassmat.com
+evolterr.com
+extrecey.com
+fainbory.com
+fasttory.com
+fawright.com
+fiaharam.net
+fumacrom.com
+furtelec.com
+gatustox.net
+gdanstum.net
+gloyah.net
+greponozy.com
+gusimp.net
+hideadew.com
+hinafinea.com
+homoluath.com
+hopigrarn.com
+hurirk.net
+infopade.com
+intamema.com
+ivononic.com
+kaitect.com
+keistaru.com
+kializer.com
+kibuilder.com
+kimechanic.com
+kudoflow.com
+larati.net
+legeerook.com
+libittarc.com
+linkjaunt.com
+locinealy.com
+lopoteam.com
+maetrimal.com
+meriabub.net
+metastead.com
+morebatet.com
+motriael.com
+movincle.com
+neswery.com
+nimbleinity.com
+onisedeo.com
+onizatop.net
+optitopt.com
+orablyro.com
+pheecith.com
+pladollmo.com
+prereheus.com
+quainator.com
+quamiller.com
+raboninco.com
+rainonit.com
+rantenah.com
+rapidteria.com
+rapidtory.com
+regecish.net
+scapognel.com
+scuseami.net
+skamaker.com
+skamason.com
+sluppend.com
+smeartha.com
+sprysphere.com
+stratoplot.com
+streamvoyage.com
+svencrai.com
 
 LINKBUCKS
-0.0.0.0 linkbucks.com
-0.0.0.0 any.gs
-0.0.0.0 cash4links.co
-0.0.0.0 amy.gs
-0.0.0.0 tinylink.co
+linkbucks.com
+any.gs
+cash4links.co
+amy.gs
+tinylink.co
 
 SPAM SHORTENERS
-0.0.0.0 ity.im
-0.0.0.0 cli.gs
-0.0.0.0 tinyarro.ws
-0.0.0.0 ta.gd
-0.0.0.0 zip.net
-0.0.0.0 shink.in
+ity.im
+cli.gs
+tinyarro.ws
+ta.gd
+zip.net
+shink.in
 
 SUSPICIOUS/UNRELIABLE
-0.0.0.0 shorturl.at
-0.0.0.0 cutt.ly
-0.0.0.0 cutt.bio
-0.0.0.0 api.cutt.ly
-0.0.0.0 2s.ms
-0.0.0.0 clk.sh
-0.0.0.0 clksh.com
-0.0.0.0 short.gy
-0.0.0.0 exe.io
-0.0.0.0 api.exe.io
-0.0.0.0 soo.gd
-0.0.0.0 gg.gg
-0.0.0.0 tiny.one
-0.0.0.0 za.gl
-0.0.0.0 za.uy
-0.0.0.0 zee.gl
-0.0.0.0 ay.live
-0.0.0.0 bit.do
-0.0.0.0 x.co
-0.0.0.0 l.wl.co
-0.0.0.0 shorturl.ae
-0.0.0.0 shorturl.asia
-0.0.0.0 shorturl.com
-0.0.0.0 shorturl.gg
-0.0.0.0 www.shrunken.com
-0.0.0.0 cutyion.com
-0.0.0.0 cuttlinks.com
-0.0.0.0 cutly.in
-0.0.0.0 vplink.in
+shorturl.at
+cutt.ly
+cutt.bio
+api.cutt.ly
+2s.ms
+clk.sh
+clksh.com
+short.gy
+exe.io
+api.exe.io
+soo.gd
+gg.gg
+tiny.one
+za.gl
+za.uy
+zee.gl
+ay.live
+bit.do
+x.co
+l.wl.co
+shorturl.ae
+shorturl.asia
+shorturl.com
+shorturl.gg
+www.shrunken.com
+cutyion.com
+cuttlinks.com
+cutly.in
+vplink.in
 
 MALWARE DISTRIBUTION
-0.0.0.0 ois.is
-0.0.0.0 c-lick.click
-0.0.0.0 t-e.site
-0.0.0.0 r-o.pro
-0.0.0.0 g16g.com
-0.0.0.0 cnhv.co
-0.0.0.0 bt.ly
+ois.is
+c-lick.click
+t-e.site
+r-o.pro
+g16g.com
+cnhv.co
+bt.ly
 
 QR CODE ABUSE
-0.0.0.0 qrco.de
-0.0.0.0 api.qrco.de
+qrco.de
+api.qrco.de
 
 IP LOGGER / TRACKER
-0.0.0.0 iplogger.co
-0.0.0.0 iplogger.com
-0.0.0.0 iplogger.info
-0.0.0.0 iplogger.org
-0.0.0.0 iplogger.ru
-0.0.0.0 ipgrabber.ru
-0.0.0.0 ipgraber.ru
+iplogger.co
+iplogger.com
+iplogger.info
+iplogger.org
+iplogger.ru
+ipgrabber.ru
+ipgraber.ru
 
-============================================
-🔴 TIER 5: COMMERCIAL PLATFORMS
-============================================
-
-BL.INK (ENTERPRISE)
-0.0.0.0 bl.ink
-0.0.0.0 blink.to
-0.0.0.0 developers.bl.ink
-0.0.0.0 developer.blink.app
-0.0.0.0 help.bl.ink
-0.0.0.0 app.bl.ink
-0.0.0.0 status.bl.ink
-0.0.0.0 trust.bl.ink
-0.0.0.0 blink.app
-0.0.0.0 eu.blink.app
-0.0.0.0 go.blink.app
+BL.INK
+bl.ink
+blink.to
+developers.bl.ink
+developer.blink.app
+help.bl.ink
+app.bl.ink
+status.bl.ink
+trust.bl.ink
+blink.app
+eu.blink.app
+go.blink.app
 
 CLICKMETER
-0.0.0.0 clickmeter.com
-0.0.0.0 clkmr.com
-0.0.0.0 trk.as
-0.0.0.0 9nl.us
-0.0.0.0 support.clickmeter.com
-0.0.0.0 api.clickmeter.com
-0.0.0.0 domains.clickmeter.com
-0.0.0.0 my.clickmeter.com
+clickmeter.com
+clkmr.com
+trk.as
+9nl.us
+support.clickmeter.com
+api.clickmeter.com
+domains.clickmeter.com
+my.clickmeter.com
 
-KUTT.IT (OPEN SOURCE)
-0.0.0.0 kutt.it
-0.0.0.0 api.kutt.it
-0.0.0.0 kutt.io
-0.0.0.0 docs.kutt.it
+KUTT.IT
+kutt.it
+api.kutt.it
+kutt.io
+docs.kutt.it
 
 DUB.CO / DUB.SH
-0.0.0.0 dub.co
-0.0.0.0 dub.sh
-0.0.0.0 api.dub.co
-0.0.0.0 app.dub.co
-0.0.0.0 go.dub.co
-0.0.0.0 d.to
-0.0.0.0 dubcdn.com
-0.0.0.0 www.dubcdn.com
-0.0.0.0 refer.dub.co
-0.0.0.0 site.dub.co
-0.0.0.0 git.new
-0.0.0.0 dub.link
-0.0.0.0 chatg.pt
-0.0.0.0 spti.fi
-0.0.0.0 cal.link
-0.0.0.0 amzn.id
-0.0.0.0 ggl.link
-0.0.0.0 fig.page
-0.0.0.0 status.dub.co
-0.0.0.0 docs.dub.co
-0.0.0.0 blog.dub.co
+dub.co
+dub.sh
+api.dub.co
+app.dub.co
+go.dub.co
+d.to
+dubcdn.com
+www.dubcdn.com
+refer.dub.co
+site.dub.co
+git.new
+dub.link
+chatg.pt
+spti.fi
+cal.link
+amzn.id
+ggl.link
+fig.page
+status.dub.co
+docs.dub.co
+blog.dub.co
 
 SNIPLY
-0.0.0.0 snip.ly
-0.0.0.0 sniply.io
-0.0.0.0 app.sniply.io
-0.0.0.0 api.sniply.io
-0.0.0.0 sniply.site
-0.0.0.0 lb-production.sniply.site
-0.0.0.0 support.snip.ly
+snip.ly
+sniply.io
+app.sniply.io
+api.sniply.io
+sniply.site
+lb-production.sniply.site
+support.snip.ly
 
 REPLUG
-0.0.0.0 rplg.co
-0.0.0.0 replug.io
-0.0.0.0 app.replug.io
-0.0.0.0 api.replug.io
-0.0.0.0 docs.replug.io
-0.0.0.0 blog.replug.io
-0.0.0.0 status.replug.io
-0.0.0.0 link.replug.io
-0.0.0.0 replug.link
+rplg.co
+replug.io
+app.replug.io
+api.replug.io
+docs.replug.io
+blog.replug.io
+status.replug.io
+link.replug.io
+replug.link
 
 JOTURL
-0.0.0.0 joturl.com
-0.0.0.0 api.joturl.com
-0.0.0.0 app.joturl.com
-0.0.0.0 cdn.joturl.com
-0.0.0.0 i1.joturl.com
+joturl.com
+api.joturl.com
+app.joturl.com
+cdn.joturl.com
+i1.joturl.com
 
 LINKLY
-0.0.0.0 linklyhq.com
-0.0.0.0 link.ly
-0.0.0.0 api.link.ly
-0.0.0.0 app.linklyhq.com
-0.0.0.0 status.linklyhq.com
+linklyhq.com
+link.ly
+api.link.ly
+app.linklyhq.com
+status.linklyhq.com
 
 ROCKETLINK
-0.0.0.0 rocketlink.io
-0.0.0.0 rkt.li
-0.0.0.0 app.rocketlink.io
-0.0.0.0 api.rocketlink.io
+rocketlink.io
+rkt.li
+app.rocketlink.io
+api.rocketlink.io
 
 PIXELME
-0.0.0.0 pixelme.me
-0.0.0.0 pixel.me
-0.0.0.0 app.pixelme.me
-0.0.0.0 api.pixelme.me
-0.0.0.0 getpixelme.com
-0.0.0.0 getpixelme.me
-0.0.0.0 pxlme.me
-0.0.0.0 cname.pxlme.me
-0.0.0.0 cdn.pixelme.me
-0.0.0.0 pixelme.app
-0.0.0.0 pixelme.io
+pixelme.me
+pixel.me
+app.pixelme.me
+api.pixelme.me
+getpixelme.com
+getpixelme.me
+pxlme.me
+cname.pxlme.me
+cdn.pixelme.me
+pixelme.app
+pixelme.io
 
 GENIUSLINK
-0.0.0.0 geni.us
-0.0.0.0 geniuslink.com
-0.0.0.0 app.geniuslink.com
-0.0.0.0 api.geniuslink.com
-0.0.0.0 api.geni.us
-0.0.0.0 intercom.geni.us
-0.0.0.0 music.geni.us
-0.0.0.0 books.geni.us
-0.0.0.0 help.geniuslink.com
-0.0.0.0 blog.geniuslink.com
+geni.us
+geniuslink.com
+app.geniuslink.com
+api.geniuslink.com
+api.geni.us
+intercom.geni.us
+music.geni.us
+books.geni.us
+help.geniuslink.com
+blog.geniuslink.com
 
 URLGENIUS
-0.0.0.0 urlgeni.us
-0.0.0.0 urlgenius.com
-0.0.0.0 app.urlgenius.com
-0.0.0.0 api-documentation.urlgeni.us
-0.0.0.0 pureoxygenlabs.com
-0.0.0.0 app.urlgeni.us
-0.0.0.0 blog.urlgeni.us
-0.0.0.0 creator.urlgeni.us
+urlgeni.us
+urlgenius.com
+app.urlgenius.com
+api-documentation.urlgeni.us
+pureoxygenlabs.com
+app.urlgeni.us
+blog.urlgeni.us
+creator.urlgeni.us
 
 CAMPAIGNTRACKER
-0.0.0.0 campaigntracker.com
-0.0.0.0 api.campaigntracker.com
+campaigntracker.com
+api.campaigntracker.com
 
 LINKJOY
-0.0.0.0 linkjoy.io
-0.0.0.0 app.linkjoy.io
-0.0.0.0 bio.linkjoy.io
-0.0.0.0 api.linkjoy.io
-0.0.0.0 cdn.linkjoy.io
+linkjoy.io
+app.linkjoy.io
+bio.linkjoy.io
+api.linkjoy.io
+cdn.linkjoy.io
 
 CAPSULINK
-0.0.0.0 capsulink.com
-0.0.0.0 api.capsulink.com
-0.0.0.0 app.capsulink.com
-0.0.0.0 support.capsulink.com
+capsulink.com
+api.capsulink.com
+app.capsulink.com
+support.capsulink.com
 
 RETARGETKIT
-0.0.0.0 retargetkit.com
-0.0.0.0 app.retargetkit.com
-0.0.0.0 api.retargetkit.com
-0.0.0.0 cdn.retargetkit.com
+retargetkit.com
+app.retargetkit.com
+api.retargetkit.com
+cdn.retargetkit.com
 
 URLSHORTER
-0.0.0.0 urlshorter.com
+urlshorter.com
 
 LINNKIN
-0.0.0.0 linnk.in
+linnk.in
 
-SLINK.TO (GEO-TARGETED SHORTENER)
-0.0.0.0 slink.to
+SLINK.TO
+slink.to
 
 CLKIM
-0.0.0.0 clkim.com
-0.0.0.0 api.clkim.com
-0.0.0.0 app.clkim.com
+clkim.com
+api.clkim.com
+app.clkim.com
 
 LINKO
-0.0.0.0 linko.me
-0.0.0.0 api.linko.me
-0.0.0.0 app.linko.me
+linko.me
+api.linko.me
+app.linko.me
 
 PXL.TO
-0.0.0.0 pxl.to
-0.0.0.0 api.pxl.to
-0.0.0.0 help.pxl.to
-0.0.0.0 www.pxl.to
+pxl.to
+api.pxl.to
+help.pxl.to
+www.pxl.to
 
 NIMBLE LINKS
-0.0.0.0 nimblelinks.com
-0.0.0.0 nimble.li
+nimblelinks.com
+nimble.li
 
 ZAPIER URL SHORTENER
-0.0.0.0 zpr.io
+zpr.io
 
 HIVE / HIVEAM
-0.0.0.0 hive.am
-0.0.0.0 hiveam.com
-0.0.0.0 hv.gs
-0.0.0.0 blog.hive.am
-0.0.0.0 myhive.li
-0.0.0.0 api.hiveam.com
-0.0.0.0 app.hiveam.com
-0.0.0.0 blog.hiveam.com
-
-============================================
-🔴 TIER 6: QR CODE GENERATORS
-============================================
+hive.am
+hiveam.com
+hv.gs
+blog.hive.am
+myhive.li
+api.hiveam.com
+app.hiveam.com
+blog.hiveam.com
 
 QR.IO
-0.0.0.0 qr.io
-0.0.0.0 api.qr.io
-0.0.0.0 app.qr.io
+qr.io
+api.qr.io
+app.qr.io
 
 QRCODE-MONKEY
-0.0.0.0 qr-code-generator.com
-0.0.0.0 qrcode-monkey.com
-0.0.0.0 api.qrcode-monkey.com
-0.0.0.0 free.qrcode-monkey.com
+qr-code-generator.com
+qrcode-monkey.com
+api.qrcode-monkey.com
+free.qrcode-monkey.com
 
 BEACONSTAC / UNIQODE
-0.0.0.0 beaconstac.com
-0.0.0.0 qr1.be
-0.0.0.0 uniqode.com
-0.0.0.0 api.beaconstac.com
-0.0.0.0 app.uniqode.com
-0.0.0.0 api.uniqode.com
-0.0.0.0 apidocs.beaconstac.com
-0.0.0.0 dashboard.uniqode.com
-0.0.0.0 tapnscan.me
-0.0.0.0 qr.tapnscan.me
-0.0.0.0 nfc.tapnscan.me
-0.0.0.0 custom.tapnscan.me
-0.0.0.0 qrcodes.pro
-0.0.0.0 linkpages.pro
-0.0.0.0 qr-codes.io
-0.0.0.0 trust.uniqode.com
-0.0.0.0 docs.uniqode.com
+beaconstac.com
+qr1.be
+uniqode.com
+api.beaconstac.com
+app.uniqode.com
+api.uniqode.com
+apidocs.beaconstac.com
+dashboard.uniqode.com
+tapnscan.me
+qr.tapnscan.me
+nfc.tapnscan.me
+custom.tapnscan.me
+qrcodes.pro
+linkpages.pro
+qr-codes.io
+trust.uniqode.com
+docs.uniqode.com
 
 FLOWCODE
-0.0.0.0 flowcode.com
-0.0.0.0 flw.cd
-0.0.0.0 api.flowcode.com
-0.0.0.0 app.flowcode.com
-0.0.0.0 developer-prod.flowcode.com
-0.0.0.0 support.flowcode.com
-0.0.0.0 help.flowcode.com
+flowcode.com
+flw.cd
+api.flowcode.com
+app.flowcode.com
+developer-prod.flowcode.com
+support.flowcode.com
+help.flowcode.com
 
-============================================
-🔴 TIER 7: ADDITIONAL SHORTENERS
-============================================
-
-0.0.0.0 reduced.to
-0.0.0.0 go.reduced.to
-0.0.0.0 api.reduced.to
-0.0.0.0 rip.to
-0.0.0.0 san.aq
-0.0.0.0 spoo.me
-0.0.0.0 api.spoo.me
-0.0.0.0 switchy.io
-0.0.0.0 hi.switchy.io
-0.0.0.0 developers.switchy.io
-0.0.0.0 help.switchy.io
-0.0.0.0 api.switchy.io
-0.0.0.0 app.switchy.io
-0.0.0.0 t2m.io
-0.0.0.0 t2mio.com
-0.0.0.0 api.t2mio.com
-0.0.0.0 app.t2mio.com
-0.0.0.0 t.t2m.io
-0.0.0.0 dashboard.t2mio.com
-0.0.0.0 blog.t2mio.com
-0.0.0.0 help.t2mio.com
-0.0.0.0 tinu.be
-0.0.0.0 t.ly
-0.0.0.0 api.t.ly
-0.0.0.0 app.t.ly
-0.0.0.0 docs.t.ly
-0.0.0.0 urlr.me
-0.0.0.0 yaso.su
-0.0.0.0 zlnk.com
-0.0.0.0 fox.ly
-0.0.0.0 foxlyme.com
-0.0.0.0 api.foxlyme.com
-0.0.0.0 app.foxlyme.com
-0.0.0.0 help.foxlyme.com
-0.0.0.0 lyn.bz
-0.0.0.0 shorten-url.com
-0.0.0.0 bli.nk
-0.0.0.0 lstu.fr
-0.0.0.0 huit.re
-0.0.0.0 frama.link
-0.0.0.0 framalink.org
-0.0.0.0 oe.cd
-0.0.0.0 urlhum.com
-0.0.0.0 app.urlhum.com
-0.0.0.0 api.urlhum.com
-0.0.0.0 sor.bz
-0.0.0.0 73.nu
-0.0.0.0 clicky.me
-0.0.0.0 kurzelinks.de
-0.0.0.0 linkhuddle.com
-0.0.0.0 linksplit.io
-
-# GENERAL SHORT URL SERVICES
-0.0.0.0 lc.cx
-0.0.0.0 x.gd
-0.0.0.0 t1p.de
-0.0.0.0 u.to
-0.0.0.0 ur3.us
-0.0.0.0 ulvis.net
-0.0.0.0 vurl.com
-0.0.0.0 wmojo.com
-0.0.0.0 xurl.es
-0.0.0.0 zaya.io
-0.0.0.0 zcu.io
-0.0.0.0 zeep.ly
-0.0.0.0 zi.ma
-0.0.0.0 zipurl.fr
-0.0.0.0 zln.do
-0.0.0.0 zlra.co
-0.0.0.0 zurl.co
-0.0.0.0 zurl.ir
-0.0.0.0 zurl.ws
-0.0.0.0 zws.im
-0.0.0.0 notlong.com
-0.0.0.0 metamark.net
-0.0.0.0 lmy.de
-0.0.0.0 ln.run
-0.0.0.0 lemde.fr
-0.0.0.0 hyperurl.co
-0.0.0.0 httpslink.com
-0.0.0.0 href.li
-0.0.0.0 hideout.cc
-0.0.0.0 gdurl.com
-0.0.0.0 firsturl.de
-0.0.0.0 firsturl.net
-0.0.0.0 faturl.com
-0.0.0.0 thinfi.com
-0.0.0.0 tpmr.com
-0.0.0.0 trackurl.link
-0.0.0.0 split.to
-0.0.0.0 supr.cl
-0.0.0.0 supr.link
-0.0.0.0 svy.mk
-0.0.0.0 simp.ly
-0.0.0.0 snip.link
-0.0.0.0 minilink.io
-0.0.0.0 ourl.co
-0.0.0.0 ourl.in
-0.0.0.0 ourl.tw
-0.0.0.0 reurl.cc
-0.0.0.0 smarturl.it
-0.0.0.0 smart.link
-0.0.0.0 linkbun.com
-0.0.0.0 linkjust.com
-0.0.0.0 linko.page
-0.0.0.0 linkopener.co
-0.0.0.0 links2.me
-0.0.0.0 linkshare.pro
-0.0.0.0 linkye.net
-0.0.0.0 lnk.bz
-0.0.0.0 lnk.direct
-0.0.0.0 lnk.do
-0.0.0.0 lnk.sk
-0.0.0.0 lnkiy.com
-0.0.0.0 lnkiy.in
-0.0.0.0 lnky.jp
-0.0.0.0 lnnk.in
-0.0.0.0 lnv.gy
-0.0.0.0 lin.ee
-
-# URL.* FAMILY
-0.0.0.0 url.cy
-0.0.0.0 url.ie
-0.0.0.0 url2.fr
-0.0.0.0 urls.fr
-0.0.0.0 urls.kr
-0.0.0.0 urluno.com
-0.0.0.0 urly.co
-0.0.0.0 urly.fi
-0.0.0.0 urlz.fr
-0.0.0.0 urlzs.com
-0.0.0.0 urt.io
-0.0.0.0 urli.ai
-
-# SHORTEN.* NETWORK
-0.0.0.0 shorten.asia
-0.0.0.0 shorten.ee
-0.0.0.0 shorten.is
-0.0.0.0 shorten.so
-0.0.0.0 shorten.tv
-0.0.0.0 shorten.world
-0.0.0.0 shorter.me
-
-============================================
-🔴 TIER 8: MONETIZATION SHORTENERS
-============================================
+ADDITIONAL SHORTENERS
+reduced.to
+go.reduced.to
+api.reduced.to
+rip.to
+san.aq
+spoo.me
+api.spoo.me
+switchy.io
+hi.switchy.io
+developers.switchy.io
+help.switchy.io
+api.switchy.io
+app.switchy.io
+t2m.io
+t2mio.com
+api.t2mio.com
+app.t2mio.com
+t.t2m.io
+dashboard.t2mio.com
+blog.t2mio.com
+help.t2mio.com
+tinu.be
+t.ly
+api.t.ly
+app.t.ly
+docs.t.ly
+urlr.me
+yaso.su
+zlnk.com
+fox.ly
+foxlyme.com
+api.foxlyme.com
+app.foxlyme.com
+help.foxlyme.com
+lyn.bz
+shorten-url.com
+bli.nk
+lstu.fr
+huit.re
+frama.link
+framalink.org
+oe.cd
+urlhum.com
+app.urlhum.com
+api.urlhum.com
+sor.bz
+73.nu
+clicky.me
+kurzelinks.de
+linkhuddle.com
+linksplit.io
+lc.cx
+x.gd
+t1p.de
+u.to
+ur3.us
+ulvis.net
+vurl.com
+wmojo.com
+xurl.es
+zaya.io
+zcu.io
+zeep.ly
+zi.ma
+zipurl.fr
+zln.do
+zlra.co
+zurl.co
+zurl.ir
+zurl.ws
+zws.im
+notlong.com
+metamark.net
+lmy.de
+ln.run
+lemde.fr
+hyperurl.co
+httpslink.com
+href.li
+hideout.cc
+gdurl.com
+firsturl.de
+firsturl.net
+faturl.com
+thinfi.com
+tpmr.com
+trackurl.link
+split.to
+supr.cl
+supr.link
+svy.mk
+simp.ly
+snip.link
+minilink.io
+ourl.co
+ourl.in
+ourl.tw
+reurl.cc
+smarturl.it
+smart.link
+linkbun.com
+linkjust.com
+linko.page
+linkopener.co
+links2.me
+linkshare.pro
+linkye.net
+lnk.bz
+lnk.direct
+lnk.do
+lnk.sk
+lnkiy.com
+lnkiy.in
+lnky.jp
+lnnk.in
+lnv.gy
+lin.ee
+url.cy
+url.ie
+url2.fr
+urls.fr
+urls.kr
+urluno.com
+urly.co
+urly.fi
+urlz.fr
+urlzs.com
+urt.io
+urli.ai
+shorten.asia
+shorten.ee
+shorten.is
+shorten.so
+shorten.tv
+shorten.world
+shorter.me
 
 LINKVERTISE
-0.0.0.0 linkvertise.com
-0.0.0.0 linkvertise.net
-0.0.0.0 link-to.net
-0.0.0.0 publisher.linkvertise.com
-0.0.0.0 lvcreator.zendesk.com
-0.0.0.0 linkvertise.download
-0.0.0.0 file-link.net
-0.0.0.0 direct-link.net
-0.0.0.0 up-to-down.net
-0.0.0.0 link-hub.net
-0.0.0.0 link-center.net
-0.0.0.0 link-target.net
-0.0.0.0 direkt-wissen.com
+linkvertise.com
+linkvertise.net
+link-to.net
+publisher.linkvertise.com
+lvcreator.zendesk.com
+linkvertise.download
+file-link.net
+direct-link.net
+up-to-down.net
+link-hub.net
+link-center.net
+link-target.net
+direkt-wissen.com
 
 LOOT-LINK / LOOTLABS
-0.0.0.0 loot-link.com
-0.0.0.0 loot-links.com
-0.0.0.0 lootdest.com
-0.0.0.0 lootlink.me
-0.0.0.0 lootlabs.gg
-0.0.0.0 lootlink.org
-0.0.0.0 lootlinks.co
-0.0.0.0 lootdest.info
-0.0.0.0 lootdest.org
-0.0.0.0 links-loot.com
-0.0.0.0 linksloot.net
-0.0.0.0 creators.lootlabs.gg
-0.0.0.0 explore.lootlabs.gg
-0.0.0.0 lootlinks.com
-0.0.0.0 cuty.io
-0.0.0.0 cety.io
-0.0.0.0 mendationforc.info
-0.0.0.0 rkns.link
-0.0.0.0 tinylink.onl
-0.0.0.0 cl.gy
+loot-link.com
+loot-links.com
+lootdest.com
+lootlink.me
+lootlabs.gg
+lootlink.org
+lootlinks.co
+lootdest.info
+lootdest.org
+links-loot.com
+linksloot.net
+creators.lootlabs.gg
+explore.lootlabs.gg
+lootlinks.com
+cuty.io
+cety.io
+mendationforc.info
+rkns.link
+tinylink.onl
+cl.gy
 
 WORK.INK
-0.0.0.0 work.ink
+work.ink
 
-SHORTE.ST - ⚠️ DEFUNCT
-0.0.0.0 shorte.st
-0.0.0.0 sh.st
+SHORTE.ST
+shorte.st
+sh.st
 
 OUO.IO
-0.0.0.0 ouo.io
-0.0.0.0 ouo.press
+ouo.io
+ouo.press
 
 SHRINKEARN / SHRINKME
-0.0.0.0 shrinkearn.com
-0.0.0.0 shrinkme.io
-0.0.0.0 api.shrinkearn.com
-0.0.0.0 api.shrinkme.io
-0.0.0.0 shrinkme.top
-0.0.0.0 shrinkme.click
-0.0.0.0 shrinkme.org
-0.0.0.0 shrinkme.info
-0.0.0.0 shrinke.me
-0.0.0.0 blog.shrinkme.io
+shrinkearn.com
+shrinkme.io
+api.shrinkearn.com
+api.shrinkme.io
+shrinkme.top
+shrinkme.click
+shrinkme.org
+shrinkme.info
+shrinke.me
+blog.shrinkme.io
 
 BINBUCKS
-0.0.0.0 binbucks.com
-0.0.0.0 api.binbucks.com
+binbucks.com
+api.binbucks.com
 
 UII.IO
-0.0.0.0 uii.io
-0.0.0.0 api.uii.io
+uii.io
+api.uii.io
 
 LINKREX
-0.0.0.0 linkrex.net
-0.0.0.0 api.linkrex.net
+linkrex.net
+api.linkrex.net
 
 ADFOC.US
-0.0.0.0 adfoc.us
+adfoc.us
 
 CPMLINK
-0.0.0.0 cpmlink.net
-0.0.0.0 api.cpmlink.net
+cpmlink.net
+api.cpmlink.net
 
 URLCASH
-0.0.0.0 urlcash.com
-0.0.0.0 urlcash.net
+urlcash.com
+urlcash.net
 
 PAYSKIP
-0.0.0.0 payskip.org
-0.0.0.0 payskip.me
+payskip.org
+payskip.me
 
 ALLY.SH
-0.0.0.0 ally.sh
+ally.sh
 
 SPASTE
-0.0.0.0 spaste.com
+spaste.com
 
 CLICKSFLY
-0.0.0.0 clicksfly.com
-0.0.0.0 api.clicksfly.com
-0.0.0.0 app.clicksfly.com
-0.0.0.0 clk.asia
+clicksfly.com
+api.clicksfly.com
+app.clicksfly.com
+clk.asia
 
 ADSHRINK
-0.0.0.0 adshrink.it
-0.0.0.0 api.adshrink.it
+adshrink.it
+api.adshrink.it
 
 VIVADS
-0.0.0.0 vivads.net
+vivads.net
 
 POWCLICK
-0.0.0.0 powclick.net
-0.0.0.0 short.pe
-0.0.0.0 api.powclick.net
+powclick.net
+short.pe
+api.powclick.net
 
 OKE.IO
-0.0.0.0 oke.io
-0.0.0.0 api.oke.io
+oke.io
+api.oke.io
 
 SKIPLINK
-0.0.0.0 skiplink.me
-0.0.0.0 skiplink.org
+skiplink.me
+skiplink.org
 
 DZ4LINK
-0.0.0.0 dz4link.com
+dz4link.com
 
 ADMYLINK
-0.0.0.0 admylink.com
+admylink.com
 
 ICUTLINK
-0.0.0.0 icutlink.com
-0.0.0.0 api.icutlink.com
+icutlink.com
+api.icutlink.com
 
 S2FLY
-0.0.0.0 s2fly.com
+s2fly.com
 
 SHRTFLY
-0.0.0.0 shrtfly.com
-0.0.0.0 api.shrtfly.com
-0.0.0.0 brixial.com
-0.0.0.0 app.shrtfly.com
-0.0.0.0 blog.shrtfly.com
+shrtfly.com
+api.shrtfly.com
+brixial.com
+app.shrtfly.com
+blog.shrtfly.com
 
 GESTYY
-0.0.0.0 gestyy.com
+gestyy.com
 
 SHORTCONNECT
-0.0.0.0 shortconnect.com
+shortconnect.com
 
 FREEHOTTIP
-0.0.0.0 freehottip.com
+freehottip.com
 
 AYLINK
-0.0.0.0 aylink.co
+aylink.co
 
 FC.LC
-0.0.0.0 fc.lc
-0.0.0.0 fc-lc.com
+fc.lc
+fc-lc.com
 
 COINURL
-0.0.0.0 coinurl.com
+coinurl.com
 
 CUR.LV
-0.0.0.0 cur.lv
+cur.lv
 
 ADLOCK
-0.0.0.0 adlock.org
+adlock.org
 
 LINKSHRINK
-0.0.0.0 linkshrink.net
-0.0.0.0 api.linkshrink.net
+linkshrink.net
+api.linkshrink.net
 
 ONI.VN
-0.0.0.0 oni.vn
+oni.vn
 
 SAFELINKING
-0.0.0.0 safelinking.net
+safelinking.net
 
 CUTWIN
-0.0.0.0 cutwin.com
-0.0.0.0 api.cutwin.com
+cutwin.com
+api.cutwin.com
 
 ADDITIONAL MONETIZATION SERVICES
-0.0.0.0 smoner.com
-0.0.0.0 uskip.me
-0.0.0.0 short.am
-0.0.0.0 exey.io
-0.0.0.0 exee.io
-0.0.0.0 exe.app
-0.0.0.0 eio.io
-
-============================================
-🔴 TIER 9: SURVEY SCAMS & PHISHING
-============================================
+smoner.com
+uskip.me
+short.am
+exey.io
+exee.io
+exe.app
+eio.io
 
 LINKSFLY NETWORK
-0.0.0.0 linksfly.me
-0.0.0.0 linksfly.link
-0.0.0.0 linkfly.to
+linksfly.me
+linksfly.link
+linkfly.to
 
-AINKA MEDIA (VIETNAM)
-0.0.0.0 tli.su
-0.0.0.0 shorter.gg
-0.0.0.0 shortener.space
-0.0.0.0 amlink.pro
-0.0.0.0 ainkamedia.com
-0.0.0.0 ainkamedia.net
+AINKA MEDIA
+tli.su
+shorter.gg
+shortener.space
+amlink.pro
+ainkamedia.com
+ainkamedia.net
 
 PHISHING
-0.0.0.0 kn8.site
-0.0.0.0 vt7.site
+kn8.site
+vt7.site
 
-============================================
-🔴 TIER 10: TEMPORARY/SELF-DESTRUCTING SHORTENERS
-============================================
+TEMPORARY/SELF-DESTRUCTING SHORTENERS
+1ty.me
+tlwsd.com
+thislinkwillselfdestruct.com
+tlwsd.in
+dyinglinks.com
+url.dev
+burn.link
+protonurl.ch
+link.qwertyforce.dev
 
-0.0.0.0 1ty.me
-0.0.0.0 tlwsd.com
-0.0.0.0 thislinkwillselfdestruct.com
-0.0.0.0 tlwsd.in
-0.0.0.0 dyinglinks.com
-0.0.0.0 url.dev
-0.0.0.0 burn.link
-0.0.0.0 protonurl.ch
-0.0.0.0 link.qwertyforce.dev
-
-============================================
-🔴 TIER 11: SMS SUBSCRIPTION TRAPS
-============================================
-
-0.0.0.0 9qr.de
-0.0.0.0 alturl.com
-0.0.0.0 budurl.com
-0.0.0.0 lc.chat
-0.0.0.0 linki.la
-0.0.0.0 minm.xyz
-0.0.0.0 s2r.co
-0.0.0.0 serveirc.com
-0.0.0.0 shrtco.de
-
-============================================
+SMS SUBSCRIPTION TRAPS
+9qr.de
+alturl.com
+budurl.com
+lc.chat
+linki.la
+minm.xyz
+s2r.co
+serveirc.com
+shrtco.de
